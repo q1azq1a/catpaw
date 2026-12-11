@@ -1,15 +1,15 @@
 /**
  * 玛卡巴卡云端剧场 Forward Widget
- * 聚合骨朵、豆瓣、精选剧场、热门番剧、芒果TV、FlixPatrol 与动画疯榜单
+ * 聚合骨朵、豆瓣、精选剧场、热门番剧、芒果TV、FlixPatrol、动画疯与新剧即将上线榜单
  */
 
 WidgetMetadata = {
   id: "rex.platform.patched",
   title: "平台剧场（角标补丁版）",
-  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜（角标补丁版：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道）",
+  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.7",
+  version: "2.2.8",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -110,6 +110,72 @@ WidgetMetadata = {
           type: "page",
           startPage: 1
         },
+        { name: "language", title: "語言", type: "language", value: "zh-CN" },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+      ]
+    },
+    {
+      title: "新剧即将上线",
+      description: "豆瓣即将上线的剧；支持按热度/时间排序、按地区/类型筛选",
+      functionName: "loadUpcoming",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        {
+          name: "sort",
+          title: "排序方式",
+          type: "enumeration",
+          value: "time",
+          enumOptions: [
+            { title: "按時間", value: "time" },
+            { title: "按熱度", value: "hot" }
+          ]
+        },
+        {
+          name: "region",
+          title: "地區",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部", value: "all" },
+            { title: "國產", value: "domestic" },
+            { title: "歐美", value: "western" },
+            { title: "日劇", value: "japanese" },
+            { title: "韓劇", value: "korean" },
+            { title: "其他", value: "other" }
+          ]
+        },
+        {
+          name: "genre",
+          title: "類型",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部", value: "all" },
+            { title: "劇情", value: "剧情" },
+            { title: "動畫", value: "动画" },
+            { title: "喜劇", value: "喜剧" },
+            { title: "愛情", value: "爱情" },
+            { title: "懸疑", value: "悬疑" },
+            { title: "科幻", value: "科幻" },
+            { title: "奇幻", value: "奇幻" },
+            { title: "犯罪", value: "犯罪" },
+            { title: "動作", value: "动作" },
+            { title: "冒險", value: "冒险" },
+            { title: "歷史", value: "历史" },
+            { title: "戰爭", value: "战争" },
+            { title: "恐怖", value: "恐怖" },
+            { title: "家庭", value: "家庭" },
+            { title: "紀錄片", value: "纪录片" },
+            { title: "驚悚", value: "惊悚" },
+            { title: "動作冒險", value: "动作冒险" },
+            { title: "科幻奇幻", value: "科幻奇幻" },
+            { title: "戰爭政治", value: "战争政治" }
+          ]
+        },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "on",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示上線日期", value: "on" }] },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
@@ -320,7 +386,9 @@ WidgetMetadata = {
           ]
         },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
       ]
     },
     {
@@ -452,7 +520,9 @@ WidgetMetadata = {
           ]
         },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
       ]
     },
     {
@@ -467,6 +537,90 @@ WidgetMetadata = {
         { name: "tag", title: "屬性", type: "enumeration", value: "動作", belongTo: { paramName: "filter", value: ["tags"] }, enumOptions: [{ title: "動作", value: "動作" }, { title: "冒險", value: "冒險" }, { title: "奇幻", value: "奇幻" }, { title: "異世界", value: "異世界" }, { title: "科幻", value: "科幻" }, { title: "校園", value: "校園" }, { title: "喜劇", value: "喜劇" }, { title: "戀愛", value: "戀愛" }, { title: "懸疑", value: "懸疑" }, { title: "運動", value: "運動" }, { title: "特攝", value: "特攝" }, { title: "BL", value: "BL" }, { title: "GL", value: "GL" }] },
         { name: "category", title: "類型", type: "enumeration", value: "電影", belongTo: { paramName: "filter", value: ["categories"] }, enumOptions: [{ title: "電影", value: "電影" }, { title: "OVA", value: "OVA" }, { title: "雙語", value: "雙語" }, { title: "泡麵番", value: "泡麵番" }, { title: "真人演出", value: "真人演出" }] },
         { name: "target", title: "對象", type: "enumeration", value: "闔家觀賞", belongTo: { paramName: "filter", value: ["targets"] }, enumOptions: [{ title: "闔家觀賞", value: "闔家觀賞" }, { title: "付費會員", value: "付費會員" }, { title: "年齡限制", value: "年齡限制" }] },
+        { name: "page", title: "頁碼", type: "page", startPage: 1 },
+        { name: "language", title: "語言", type: "language", value: "zh-CN" },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+      ]
+    },
+    {
+      title: "🏷️ 全球影剧类别",
+      description: "全球影剧类别榜单（TMDB discover，角标补丁版：补总集数/评分/当前集数）",
+      functionName: "loadGenreRank",
+      type: "video",
+      cacheDuration: 43200,
+      params: [
+        {
+          name: "sort_by",
+          title: "影视类型",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "🌟 全部 (影+剧混合)", value: "all" },
+            { title: "🎬 电影 (Movie)", value: "movie" },
+            { title: "📺 电视剧 (TV)", value: "tv" }
+          ]
+        },
+        {
+          name: "genre",
+          title: "题材流派",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "🌟 全部题材 (All)", value: "all" },
+            { title: "🛸 科幻 (Sci-Fi)", value: "scifi" },
+            { title: "🔍 悬疑 (Mystery)", value: "mystery" },
+            { title: "👻 恐怖 (Horror)", value: "horror" },
+            { title: "🔪 犯罪 (Crime)", value: "crime" },
+            { title: "💥 动作 (Action)", value: "action" },
+            { title: "😂 喜剧 (Comedy)", value: "comedy" },
+            { title: "❤️ 爱情 (Romance)", value: "romance" },
+            { title: "🎭 剧情 (Drama)", value: "drama" },
+            { title: "🐉 奇幻 (Fantasy)", value: "fantasy" },
+            { title: "🎨 动画 (Animation)", value: "animation" },
+            { title: "🎥 纪录片 (Documentary)", value: "documentary" }
+          ]
+        },
+        {
+          name: "region",
+          title: "国家/地区",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "🌍 全球 (所有国家)", value: "all" },
+            { title: "🇨🇳 中国大陆", value: "cn" },
+            { title: "🇭🇰 中国香港", value: "hk" },
+            { title: "🇹🇼 中国台湾", value: "tw" },
+            { title: "🏮 港台 (香港+台湾)", value: "hktw" },
+            { title: "🇯🇵 日本", value: "jp" },
+            { title: "🇰🇷 韩国", value: "kr" },
+            { title: "🌸 日韩合集", value: "jpkr" },
+            { title: "🇹🇭 泰国", value: "th" },
+            { title: "🇸🇬 新加坡", value: "sg" },
+            { title: "🇲🇾 马来西亚", value: "my" },
+            { title: "🇮🇳 印度", value: "in" },
+            { title: "🌏 亚太大区", value: "apac" },
+            { title: "🇺🇸 美国", value: "us" },
+            { title: "🇬🇧 英国", value: "gb" },
+            { title: "🇩🇪 德国", value: "de" },
+            { title: "🇸🇪 瑞典", value: "se" },
+            { title: "🇪🇺 欧洲全境", value: "europe" },
+            { title: "🇪🇸 西班牙", value: "es" },
+            { title: "🇲🇽 墨西哥", value: "mx" },
+            { title: "💃 西语/拉丁美洲", value: "latin" }
+          ]
+        },
+        {
+          name: "order_rule",
+          title: "排序规则",
+          type: "enumeration",
+          value: "popularity",
+          enumOptions: [
+            { title: "🔥 热门趋势", value: "popularity" },
+            { title: "⭐ 评分最高", value: "rating" },
+            { title: "📅 最新上线", value: "time" }
+          ]
+        },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
@@ -1130,10 +1284,10 @@ const DmghgCur = {
 };
 
 const TmdbInfo = {
-  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], origin: [], lang: "", seasons: [], hasNext: false, hasNextKnown: false }; },
-  // v2.2.7：缓存键升 v3，刷掉 v2.2.6 的旧口径缓存（total 只取 number_of_episodes、
-  // 无 hasNext 字段；新口径见 _fetchOne 三口径取大与 apply 完结判定收紧）
-  key(id) { return "tmdbinfo:v3:" + id; },
+  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], origin: [], lang: "", seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "" }; },
+  // v2.2.8：缓存键升 v4，刷掉 v3 的旧口径缓存（v3 条目无 poster/backdrop/firstAir，
+  // 动画疯等无海报源回填时会读不到；新口径见 _fetchOne 回填字段）
+  key(id) { return "tmdbinfo:v4:" + id; },
   // TMDB 请求并发上限 + 失败重试一次：首页多行并发调用时无上限爆发会触发限流，
   // season 请求失败曾使 airCur=-1 并被缓存，频道间集数就此分叉
   _sem: 0,
@@ -1251,6 +1405,9 @@ const TmdbInfo = {
       info.origin = (Array.isArray(d.origin_country) ? d.origin_country : []).map(c => String(c || "").toUpperCase()).filter(Boolean);
       info.lang = String(d.original_language || "").toLowerCase();
       info.genres = (Array.isArray(d.genres) ? d.genres : []).map(g => Math.floor(Number(g && g.id)) || 0).filter(x => x > 0);
+      info.poster = String(d.poster_path || "");
+      info.backdrop = String(d.backdrop_path || "");
+      info.firstAir = String(d.first_air_date || d.release_date || "");
       if (!info.ended) {
         try { info.airCur = await this.fetchAir(id, info); } catch (e) { info.airCur = -2; }
       }
@@ -1272,7 +1429,17 @@ const TmdbInfo = {
   async apply(items) {
     const jobs = [];
     for (const it of items) {
-      if (!it || it.mediaType !== "tv") continue;
+      if (!it) continue;
+      if (it.mediaType === "movie") {
+        // 列表页副标题（用户 2026-12-11 22:54 定口径，短格式）：电影「年月 ★评分」
+        // （如 2026-12 ★8.0；rating 来自 discover/豆瓣已带的分，不另发
+        // TMDB 请求；无评分只写年月，无日期不写 subtitle、不编造；分隔符单个空格）
+        const mr = Number(it.rating) > 0 ? Math.round(Number(it.rating) * 10) / 10 : 0;
+        const mdate = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(it.releaseDate || ""));
+        if (mdate) it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? " ★" + mr.toFixed(1) : "");
+        continue;
+      }
+      if (it.mediaType !== "tv") continue;
       const m = /^(?:douban-airing|tmdb):tv:(\d+)$/.exec(String(it.link || it.id || ""));
       if (!m) continue;
       jobs.push(this.fetchOne(Number(m[1])).then(async info => {
@@ -1281,6 +1448,10 @@ const TmdbInfo = {
         if (!rating && info.vote > 0) rating = info.vote;
         if (!rating) { const dr = parseFloat(it.doubanRating); if (dr > 0) rating = dr; }
         if (rating > 0) it.rating = Math.round(rating * 10) / 10;
+        // 海报/首播日回填：仅补条目缺失的字段（动画疯等源无海报数据时用 TMDB detail 补齐）
+        if (!it.posterPath && info.poster) it.posterPath = info.poster;
+        if (!it.backdropPath && info.backdrop) it.backdropPath = info.backdrop;
+        if (!it.releaseDate && info.firstAir) it.releaseDate = info.firstAir;
         // 当前集数三源取大：豆瓣 episodeText / TMDB 分集播出日期累计 / 动漫共和国 continu（动画）
         const firstLine = typeof it.description === "string" ? it.description.split("\n")[0] : "";
         const st = parseEpisodeState(it.durationText) || parseEpisodeState(firstLine) || {};
@@ -1321,6 +1492,24 @@ const TmdbInfo = {
         if (rating > 0 && gt.indexOf("★") < 0) gt = gt ? gt + sep + "★" + (Math.round(rating * 10) / 10).toFixed(1) : "★" + (Math.round(rating * 10) / 10).toFixed(1);
         if (emitTotal) gt = gt ? gt + sep + "总" + total + "集" : "总" + total + "集";
         if (gt) it.genreTitle = gt;
+        // 列表页副标题口径（用户 2026-12-11 22:54 定口径，短格式）：剧集「YYYY-MM 集数段」
+        // 连载「2026-11 8/10集」、完结「2026-11 6集全」、未播「2026-11 共8集」、
+        // 只有当前集数「2026-11 715集」；评分、类型不进副标题；无日期只写集数段，
+        // 无集数只写年月，两者皆无不写 subtitle、不编造；日期取 releaseDate 前 7 位，
+        // 前面已由 info.firstAir 回填缺失值。集数段与右上药丸 durationText 分开算
+        // （药丸仍用「更新至N集/全N集/共N集」旧形态）。首页模板副标题另走
+        // metaText「年份 · 类型」，与 subtitle 无关。
+        const ym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate).slice(0, 7) : "";
+        let epSeg = "";
+        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t + unit + "全"; }
+        else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
+        else if (cur > 0 && total > 0 && emitTotal) epSeg = cur + "/" + total + unit;
+        else if (cur > 0) epSeg = cur + unit;
+        else if (total > 0) epSeg = "共" + total + unit;
+        const segs = [];
+        if (ym) segs.push(ym);
+        if (epSeg) segs.push(epSeg);
+        if (segs.length) it.subtitle = segs.join(" ");
       }).catch(() => {}));
     }
     await Promise.all(jobs);
@@ -1431,7 +1620,7 @@ async function loadDoubanComments(params = {}) {
   const comments = data?.comments || {};
   // tmdb 类型会被宿主用官方简介覆盖 description；这里改用 url 类型自带字段，
   // 热评才能原样进入卡片，同时保留原始 tmdb ID 供详情页还原。
-  return (Utils.paginate(list, params.page) || []).map(raw => {
+  const items = (Utils.paginate(list, params.page) || []).map(raw => {
     if (!raw || raw.type === "text") return raw;
     const mediaType = raw.mediaType || "tv";
     const tmdbId = Number(raw.tmdbId || raw.id);
@@ -1457,16 +1646,42 @@ async function loadDoubanComments(params = {}) {
       releaseDate: raw.releaseDate
     };
   }).filter(Boolean);
+  if (params.airing !== "on") return items;
+  // 热评是卡片正文：富集只补角标字段，description 原样还原，不被集数首行覆盖
+  const desc = new Map(items.map(it => [it.link, it.description]));
+  const enriched = await TmdbInfo.apply(items);
+  for (const it of enriched) if (desc.has(it.link)) it.description = desc.get(it.link);
+  return enriched;
 }
 
 /**
  * 热评条目的详情：还原成 tmdb 条目，交回 Rex 原生详情页。
  */
 async function loadDetail(link) {
-  const match = /^(?:tmdb|douban-airing):(movie|tv):(\d+)$/.exec(String(link || ""));
+  const match = /^(?:tmdb|douban-airing|douban-upcoming):(movie|tv):(\d+)$/.exec(String(link || ""));
   if (!match) return null;
   const mediaType = match[1], tmdbId = match[2];
   const key = `${mediaType}.${tmdbId}`;
+  // douban-upcoming 链接在 douban-upcoming.json 里找，详情带上线日期与平台
+  if (String(link || "").startsWith("douban-upcoming:")) {
+    const data = await Utils.fetch("douban-upcoming.json");
+    if (data === Utils.emptyTips) return null;
+    const raw = (data.items || []).find(entry =>
+      `${entry.mediaType || "tv"}.${Number(entry.id)}` === key);
+    if (!raw) return { id: tmdbId, type: "tmdb", mediaType };
+    const meta = [];
+    if (raw.platform) meta.push(raw.platform);
+    if (raw.releaseDate) meta.push(raw.releaseDate + " 上线");
+    return {
+      id: tmdbId, type: "tmdb", mediaType,
+      title: stripSeason(raw.title),
+      description: meta.length
+        ? meta.join(" · ") + (raw.description ? "\n" + raw.description : "")
+        : raw.description,
+      posterPath: raw.posterPath, backdropPath: raw.backdropPath || raw.posterPath,
+      rating: raw.rating, genreTitle: raw.genreTitle, releaseDate: raw.releaseDate
+    };
+  }
   const data = await Utils.fetch("douban-hot.json");
   if (data === Utils.emptyTips) return null;
   for (const channel of Object.keys(data)) {
@@ -1489,6 +1704,148 @@ async function loadDetail(link) {
   }
   return { id: tmdbId, type: "tmdb", mediaType };
 }
+
+// 播出地区归组：douban-upcoming.json 的 region（pubdate 括号里的地区，
+// 如 中国大陆/美国/日本/韩国网络…）→ 筛选项
+function upcomingGroupRegion(region) {
+  const r = String(region || "");
+  if (!r) return "other";
+  if (/中国|大陆|香港|台湾|港台/.test(r)) return "domestic";
+  if (/日本/.test(r)) return "japanese";
+  if (/韩国/.test(r)) return "korean";
+  if (/美国|英国|法国|德国|加拿大|澳大利亚|西班牙|意大利|俄罗斯|印度|爱尔兰|荷兰|瑞典|挪威|丹麦|芬兰|比利时|瑞士|奥地利|葡萄牙|希腊|土耳其|巴西|墨西哥|阿根廷|新西兰|南非|以色列/.test(r)) return "western";
+  return "other";
+}
+
+// 剧名去季数：只展示剧名，如“匹兹堡医护前线 第三季”→“匹兹堡医护前线”，
+// “Jet Lag: The Game Season 20”→“Jet Lag: The Game”。只去掉末尾的季数
+// 或冒号前的季数（如“魏家逆子成首辅第十二季：文正篇”去掉“第十二季”）。
+function stripSeason(title) {
+  var t = String(title || "").trim();
+  t = t.replace(/\s*第[一二三四五六七八九十百\d]+季\s*$/, "");
+  t = t.replace(/\s*第[一二三四五六七八九十百\d]+季(?=\s*[：:])/, "");
+  t = t.replace(/\s*Season\s*\d+\s*$/i, "");
+  t = t.trim();
+  return t || String(title || "").trim();
+}
+
+// 上线角标文字：今日/明日/后天/M.DD + 上线，有平台再追加平台，
+// 如“今日上线”、“明日上线 · 爱奇艺”、“12.25上线 · 腾讯视频”。
+function upcomingBadge(releaseDate, platform) {
+  var d = String(releaseDate || "");
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
+  var label = "";
+  if (m) {
+    var target = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var diff = Math.round((target - today) / 86400000);
+    if (diff === 0) label = "今日";
+    else if (diff === 1) label = "明日";
+    else if (diff === 2) label = "后天";
+    else label = Number(m[2]) + "." + Number(m[3]);
+    label += "上线";
+  }
+  if (platform) label = label ? label + " · " + platform : platform;
+  return label;
+}
+
+// 即将上线条目：保留首播日期、播出平台、想看人数、播出地区，供首页组件用。
+// 没有横图的用海报兜底（首张 16:9 卡）；没有想看人数/平台/地区的不写。
+// 剧名去掉季数后缀，只展示剧名。
+function toUpcomingItem(item) {
+  if (!item || item.type === "text") return null;
+  const id = Number(item.id);
+  if (!Number.isFinite(id) || id <= 0) return null;
+  const mediaType = item.mediaType || "tv";
+  if (!["movie", "tv"].includes(mediaType)) return null;
+  const out = {
+    id: `${mediaType}.${id}`, type: "tmdb", mediaType,
+    title: stripSeason(item.title), posterPath: item.posterPath,
+    backdropPath: item.backdropPath || item.posterPath,
+    description: item.description, genreTitle: item.genreTitle,
+    releaseDate: item.releaseDate
+  };
+  if (item.rating > 0) out.rating = item.rating;
+  if (item.platform) out.platform = item.platform;
+  if (typeof item.wishCount === "number" && item.wishCount > 0) out.wishCount = item.wishCount;
+  if (item.region) out.region = item.region;
+  if (item.doubanId) out.doubanId = String(item.doubanId);
+  return out;
+}
+
+// 播出角标开启时：在 tmdb 条目上补角标字段（不再换成 url 条目）。
+// 教训：url 条目会被宿主精简投影，releaseDate/subtitle 这些展示字段
+// 到不了首页组件，角标就画不出来；tmdb 条目是标准媒体条目，
+// releaseDate 才能透传给组件画角标，subtitle 才能在卡片上显示。
+// 角标文字给 episodeText 与 durationText（首页卡片用）；列表页副标题
+// 另按用户 2026-12-11 22:54 定口径写：未播剧无集数段，只写上线年月
+// （YYYY-MM）；电影按电影口径「年月 ★评分」。无日期不写 subtitle、不编造。
+function toUpcomingAiringItem(item) {
+  const base = toUpcomingItem(item);
+  if (!base) return null;
+  const badge = upcomingBadge(item.releaseDate, item.platform);
+  const meta = [];
+  if (item.platform) meta.push(item.platform);
+  if (item.releaseDate) meta.push(item.releaseDate + " 上线");
+  if (meta.length) {
+    base.description = meta.join(" · ") + (base.description ? "\n" + base.description : "");
+  }
+  if (badge) {
+    base.episodeText = badge;
+    base.durationText = badge;
+  }
+  const ud = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(item.releaseDate || ""));
+  if (ud) {
+    if (base.mediaType === "movie") {
+      const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
+      base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? " ★" + ur.toFixed(1) : "");
+    } else {
+      base.subtitle = ud[1] + "-" + ud[2];
+    }
+  }
+  return base;
+}
+
+/**
+ * 子模块：新剧即将上线（豆瓣即将播出榜单，GitHub 提前抓好的数据）
+ * 整页返回（不分页），首页组件靠它渲染完整榜单与“共 N 部”计数。
+ */
+async function loadUpcoming(params = {}) {
+  const data = await Utils.fetch("douban-upcoming.json");
+  if (data === Utils.emptyTips) return data;
+
+  let items = (data.items || []).slice();
+  // 地区筛选：按播出地区归组
+  const region = String(params.region || "all");
+  if (region !== "all") {
+    items = items.filter(item => upcomingGroupRegion(item.region) === region);
+  }
+  // 类型筛选：genreTitle 是逗号拼接的多个类型，命中其一即可
+  const genre = String(params.genre || "all");
+  if (genre !== "all") {
+    items = items.filter(item =>
+      String(item.genreTitle || "").split(",").map(g => g.trim()).includes(genre));
+  }
+  // 排序：默认按时间（首播日期升序）；按热度用 wishCount 降序，没数据的按 0 算，同热度按时间
+  const sort = String(params.sort || "time");
+  if (sort === "hot") {
+    items.sort((a, b) => {
+      const wa = typeof a.wishCount === "number" ? a.wishCount : 0;
+      const wb = typeof b.wishCount === "number" ? b.wishCount : 0;
+      if (wb !== wa) return wb - wa;
+      return String(a.releaseDate).localeCompare(String(b.releaseDate));
+    });
+  } else {
+    items.sort((a, b) => String(a.releaseDate).localeCompare(String(b.releaseDate)));
+  }
+  // 播出角標开启时返回带上线日期角标的条目（与豆瓣熱榜同款做法）；
+  // 关闭时返回原榜单的 tmdb 条目。两种都去掉剧名里的季数。角标默认开启。
+  const airing = String(params.airing || "on");
+  if (airing === "on") return items.map(toUpcomingAiringItem).filter(Boolean);
+  return items.map(toUpcomingItem).filter(Boolean);
+}
+
 
 /**
  * 模块 2：加载精选剧场
@@ -1570,7 +1927,19 @@ async function loadGuduo(params = {}) {
   const data = await Utils.fetch("guduo-hot.json");
   if (data === Utils.emptyTips) return data;
   const list = data?.categories?.[params.category || "剧集"] || [];
-  return Utils.toVideoItems(Utils.paginate(list, params.page));
+  const pageItems = Utils.paginate(list, params.page);
+  if (params.airing !== "on") return Utils.toVideoItems(pageItems);
+  const airingItems = pageItems.map(raw => {
+    if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
+    const tmdbId = Number(raw.tmdbId || raw.id);
+    if (!Number.isFinite(tmdbId) || tmdbId <= 0) return null;
+    const link = `tmdb:tv:${tmdbId}`;
+    return { id: link, link, type: "url", title: raw.title || "", mediaType: "tv",
+      description: raw.description || "", genreTitle: raw.genreTitle || "", releaseDate: raw.releaseDate || "",
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Number(raw.rating) : undefined };
+  }).filter(Boolean);
+  return TmdbInfo.apply(airingItems);
 }
 
 /**
@@ -1589,7 +1958,17 @@ async function loadAniGamer(params = {}) {
     const list = sort === "monthly" && filter !== "all" && values[filter].includes(selectedValue)
       ? data.filters?.monthly?.[filter]?.[selectedValue]?.[page] || []
       : data.lists[sort]?.[page] || [];
-    return Utils.toVideoItems(list);
+    if (params.airing !== "on") return Utils.toVideoItems(list);
+    const airingItems = list.map(raw => {
+      if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
+      const tmdbId = Number(raw.tmdbId || raw.id);
+      if (!Number.isFinite(tmdbId) || tmdbId <= 0) return null;
+      const link = `tmdb:tv:${tmdbId}`;
+      return { id: link, link, type: "url", title: raw.sourceTitle || raw.title || "", mediaType: "tv",
+        description: "", genreTitle: "", releaseDate: "",
+        posterPath: "", backdropPath: "", rating: undefined };
+    }).filter(Boolean);
+    return TmdbInfo.apply(airingItems);
   } catch (error) {
     let reason = error.message || String(error);
     const status = await Utils.fetch("anigamer-status.json");
@@ -1630,7 +2009,20 @@ async function loadFlixPatrol(params = {}) {
     seen.add(key);
     unique.push(item);
   }
-  return Utils.toVideoItems(Utils.paginate(unique, params.page, 24));
+  const pageItems = Utils.paginate(unique, params.page, 24);
+  if (params.airing !== "on") return Utils.toVideoItems(pageItems);
+  const airingItems = pageItems.map(raw => {
+    const mediaType = raw.mediaType === "movie" ? "movie" : "tv";
+    if (mediaType !== "tv") return Utils.toVideoItem(raw);
+    const tmdbId = Number(raw.tmdbId || raw.id);
+    if (!Number.isFinite(tmdbId) || tmdbId <= 0) return null;
+    const link = `tmdb:tv:${tmdbId}`;
+    return { id: link, link, type: "url", title: raw.tmdbTitle || raw.title || "", mediaType: "tv",
+      description: raw.description || "", genreTitle: "", releaseDate: raw.releaseDate || "",
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Number(raw.rating) : undefined };
+  }).filter(Boolean);
+  return TmdbInfo.apply(airingItems);
 }
 
 /**
@@ -1952,4 +2344,105 @@ async function loadQqTeaserMerged(params = {}) {
     console.error("[loadQqTeaserMerged] 失败:", error.message || error);
     throw error;
   }
+}
+
+// ---- v2.2.8：全球影剧类别（终极聚合 loadGenreRank 同口径：TMDB discover + 角标富集）----
+// 类型映射与终极聚合 ADVANCED_GENRE_MAP 一致（movie/tv 双口径）；地区映射与 REGION_MAP 一致
+const GENRE_RANK_GENRES = {
+  all: { movie: "", tv: "" },
+  scifi: { movie: "878", tv: "10765" },
+  mystery: { movie: "9648", tv: "9648" },
+  horror: { movie: "27", tv: "27" },
+  crime: { movie: "80", tv: "80" },
+  action: { movie: "28", tv: "10759" },
+  comedy: { movie: "35", tv: "35" },
+  romance: { movie: "10749", tv: "10749" },
+  drama: { movie: "18", tv: "18" },
+  fantasy: { movie: "14", tv: "10765" },
+  animation: { movie: "16", tv: "16" },
+  documentary: { movie: "99", tv: "99" }
+};
+const GENRE_RANK_REGIONS = {
+  all: "", cn: "CN", hk: "HK", tw: "TW", hktw: "HK|TW", jp: "JP", kr: "KR",
+  jpkr: "JP|KR", th: "TH", sg: "SG", my: "MY", in: "IN",
+  apac: "CN|HK|TW|JP|KR|TH|SG|MY|IN", us: "US", gb: "GB", de: "DE", se: "SE",
+  europe: "GB|DE|FR|IT|ES|SE|NO|DK|FI|NL|BE|CH|AT|IE", es: "ES", mx: "MX",
+  latin: "ES|MX|AR|CO|CL|PE|VE"
+};
+// TMDB 类型 id → 中文名（discover 只给 genre_ids，角标副标题取 genreTitle 前两类）
+const GENRE_RANK_NAMES = {
+  28: "动作", 12: "冒险", 16: "动画", 35: "喜剧", 80: "犯罪", 99: "纪录片",
+  18: "剧情", 10751: "家庭", 14: "奇幻", 36: "历史", 27: "恐怖", 10402: "音乐",
+  9648: "悬疑", 10749: "爱情", 878: "科幻", 10770: "电视电影", 53: "惊悚",
+  10752: "战争", 37: "西部", 10759: "动作冒险", 10762: "儿童", 10763: "新闻",
+  10764: "真人秀", 10765: "科幻奇幻", 10766: "肥皂剧", 10767: "脱口秀", 10768: "战争政治"
+};
+function genreRankGenreText(ids) {
+  const names = (Array.isArray(ids) ? ids : []).map(id => GENRE_RANK_NAMES[Math.floor(Number(id)) || 0]).filter(Boolean);
+  return names.join(", ");
+}
+async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
+  const map = GENRE_RANK_GENRES[genre] || GENRE_RANK_GENRES.all;
+  const genreId = map[mediaType] || "";
+  const origin = GENRE_RANK_REGIONS[region] || "";
+  const sortBy = sortRule === "rating" ? "vote_average.desc"
+    : sortRule === "time" ? (mediaType === "movie" ? "primary_release_date.desc" : "first_air_date.desc")
+    : "popularity.desc";
+  const params = { language: "zh-CN", page, sort_by: sortBy, include_adult: false, include_video: false };
+  if (genreId) params.with_genres = genreId;
+  if (origin) params.with_origin_country = origin;
+  params["vote_count.gte"] = sortRule === "rating" ? 200 : 10;
+  if (sortRule === "time") {
+    const d = new Date(); d.setMonth(d.getMonth() + 1);
+    const max = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    if (mediaType === "movie") params["primary_release_date.lte"] = max;
+    else params["first_air_date.lte"] = max;
+  }
+  const res = await TmdbInfo.tmdbGet("discover/" + mediaType, params);
+  const results = (res && Array.isArray(res.results)) ? res.results : [];
+  return results.map(item => {
+    const date = item.release_date || item.first_air_date || "";
+    const id = Math.floor(Number(item.id)) || 0;
+    const vote = Number(item.vote_average) || 0;
+    return {
+      id: "tmdb:" + mediaType + ":" + id, link: "tmdb:" + mediaType + ":" + id,
+      type: "url", mediaType, title: item.title || item.name || "",
+      genreTitle: genreRankGenreText(item.genre_ids), releaseDate: date,
+      description: item.overview || "",
+      posterPath: item.poster_path || "", backdropPath: item.backdrop_path || "",
+      rating: vote > 0 ? Math.round(vote * 10) / 10 : 0,
+      _popularity: Number(item.popularity) || 0, _date: date || "1970-01-01"
+    };
+  }).filter(it => it.title && it.id !== "tmdb:" + mediaType + ":0");
+}
+async function loadGenreRank(params = {}) {
+  const page = Math.max(1, parseInt(params.page, 10) || 1);
+  const mediaType = params.sort_by || "all";
+  const genre = params.genre || "all";
+  const region = params.region || "all";
+  const sortRule = params.order_rule || "popularity";
+  let items = [];
+  try {
+    if (mediaType === "all") {
+      const [movies, tvs] = await Promise.all([
+        fetchGenreRank("movie", genre, region, sortRule, page),
+        fetchGenreRank("tv", genre, region, sortRule, page)
+      ]);
+      items = movies.concat(tvs);
+      items.sort((a, b) => sortRule === "time" ? (new Date(b._date) - new Date(a._date))
+        : sortRule === "rating" ? ((b.rating || 0) - (a.rating || 0))
+        : (b._popularity - a._popularity));
+      items = items.slice(0, 20);
+    } else if (mediaType === "movie" || mediaType === "tv") {
+      items = await fetchGenreRank(mediaType, genre, region, sortRule, page);
+    } else {
+      items = [];
+    }
+  } catch (e) {
+    if (page === 1) return Utils.emptyTips;
+    return [];
+  }
+  if (!items.length) return page === 1 ? [{ id: "empty", type: "text", title: "未找到符合条件" }] : [];
+  for (const it of items) { delete it._popularity; delete it._date; }
+  return TmdbInfo.apply(items);
 }

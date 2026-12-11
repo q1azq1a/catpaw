@@ -7,10 +7,10 @@
 WidgetMetadata = {
   id: "rex.yingshi.patched",
   title: "影视榜单（修复版）",
-  description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，副标题统一为年份·类型·评分，剧集补 TMDB 集数角标）",
+  description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.13",
+  version: "1.3.14",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -2452,6 +2452,7 @@ async function __ysOrig_loadDoubanItemsFromApi(params = {}) {
     return {
       id: item.id,
       type: "douban",
+      subtype: item.subtype,
       title: item.title,
       coverUrl: (item.cover && item.cover.url) || item.cover_url || (item.pic && (item.pic.large || item.pic.normal)),
       description: formatItemDescription({
@@ -2838,6 +2839,7 @@ async function loadDoubanRecommendItems(params = {}, mediaType = "movie") {
     mappedItems.push({
       id: String(item.id),
       type: "douban",
+      subtype: item.subtype,
       title: item.title,
       coverUrl: cover,
       description: formatItemDescription({
@@ -3924,7 +3926,7 @@ async function imdbSuggestionCover(ttId) {
   return undefined;
 }
 
-async function imdbBuildItems(rows, startRank) {
+async function imdbBuildItems(rows, startRank, mt) {
   try { await fetchTmdbGenres(); } catch (e) {}
   const out = new Array(rows.length);
   const CONC = 6;
@@ -3954,6 +3956,7 @@ async function imdbBuildItems(rows, startRank) {
         out[base + j] = {
           id: ttId,
           type: "url",
+          mediaType: mt,
           link: "https://www.imdb.com/title/" + ttId + "/",
           title: enTitle,
           description: "IMDb Top250 第" + rank + "名 · IMDb评分 " + Number(imdbRating).toFixed(1),
@@ -3973,10 +3976,10 @@ async function __ysOrig_loadImdbCardItems(params = {}) {
   const { start, limit } = calculatePagination(params);
   // Top250 电影 / 剧集：内嵌官方数据集名单
   if (/chart\/top\//.test(url) || /chart\/top($|[?#])/.test(url)) {
-    return await imdbBuildItems(IMDB_TOP250_MOVIES.slice(start, start + limit), start);
+    return await imdbBuildItems(IMDB_TOP250_MOVIES.slice(start, start + limit), start, "movie");
   }
   if (/chart\/toptv/.test(url)) {
-    return await imdbBuildItems(IMDB_TOP250_TV.slice(start, start + limit), start);
+    return await imdbBuildItems(IMDB_TOP250_TV.slice(start, start + limit), start, "tv");
   }
   // 热门榜：IMDb 页面被 WAF 拦截，以 TMDB trending 兜底（条目为 TMDB 评分）
   if (/moviemeter|tvmeter/.test(url)) {
@@ -5960,7 +5963,108 @@ const __ysEpisodeInfo = {
   }
 };
 
-//===============副标题统一（修复版 v1.3.7）：年份 · 类型 · 评分===============
+//===============副标题最终口径（修复版 v1.3.14，用户 2026-12-11 22:54 定版，取代 22:44/22:45 的年月日版）===============
+// 列表页副标题：剧集「年月 当前/总集」（连载）或「年月 总集全」（完结），如 2026-01 8/12集、2008-01 62集全；
+// 电影「年月 ★评分」（如 1994-09 ★9.3；无评分只写年月）。分隔符统一单个空格，副标题里不再出现 " · "。
+// 评分、类型一律不进列表页副标题；首页副标题是模板侧的事（年份·类型，走 home 模板 metaText），不在此改。
+// 集数段合成：durationText（__ysEpisodeInfo.apply 产物）+ genreTitle 尾「总N集」tag——
+//  "全N集"→"N集全"；"更新至C集"+总T集（T>C）→"C/T集"；无总集数 tag 时只写当前集数
+//  （"C集"，与平台/终极聚合补丁同口径），不编造。无日期不编造（只有集数段时只写集数段）；
+//  无集数数据不编造（只有年月时只写年月）；两者皆无不写 subtitle。
+// 日期可信度（__ysSubtitleDate，沿用上一轮）：-01-01 一律只认年；日=01 的月-only 垫日期，
+// 月本身是真实的，新口径只显年月、不显日，故年月段可信（旧口径显全日期时才需整段丢弃）。
+// 日期可信度（只认真实日期，绝不编造月日）：
+//  - TMDB 原始字段 release_date/first_air_date：全信；
+//  - mediaType tv/movie 的条目：releaseDate 来自 TMDB（直接或经 parseDate_bg 原样保留），
+//    全信，但结尾 -01-01 除外（IMDb 兜底 year+"-01-01"，只认年）；
+//  - bgm_air_date/air_date（Bangumi 日历 API，恒为完整日期）：全信；
+//  - 其余（mediaType anime/缺失：豆瓣、未匹配 TMDB 的 Bangumi）：releaseDate 全日期且日≠01
+//    才信；日=01 只认年月（月-only 垫成的 YYYY-MM-01 与真 1 号无法区分，日不可信，
+//    电影只取年月无影响）；-01-01 只认年；裸年只认年。
+// 残缺口：真 1 月 1 日/每月 1 号首播的剧集在非 TMDB 来源下会丢日期段（只写集数段），
+// 换取不把垫出来的 1 月 1 日/1 号当真日期。
+function __ysSubtitleDate(item) {
+  const out = { full: "", ym: "", year: "" };
+  const raw = String(item.release_date || item.first_air_date || "").trim();
+  let m = raw.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (m) { out.full = raw; out.ym = m[1] + "-" + m[2]; out.year = m[1]; return out; }
+  const bgm = String(item.bgm_air_date || item.air_date || "").trim();
+  m = bgm.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (m) { out.full = bgm; out.ym = m[1] + "-" + m[2]; out.year = m[1]; return out; }
+  const trusted = item.mediaType === "tv" || item.mediaType === "movie" || item.media_type === "tv" || item.media_type === "movie";
+  const rd = String(item.releaseDate || "").trim();
+  m = rd.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (m) {
+    out.year = m[1];
+    if (m[2] === "01" && m[3] === "01") return out; // 年-only 垫的，只认年
+    out.ym = m[1] + "-" + m[2];
+    if (trusted || m[3] !== "01") out.full = rd;
+    return out;
+  }
+  if (/^(\d{4})$/.test(rd)) { out.year = rd; return out; }
+  const y = __ysSubtitleYear(item);
+  if (y) out.year = y;
+  return out;
+}
+// 电影/剧集判定：mediaType 优先；豆瓣裸条目（无 mediaType）看 itemType/subtype；
+// 再看入口级 fallbackKind；最后默认电影口径（保留年份·评分，
+// 剧集口径在无集数数据时会整段空白）。注意只在副标题内判定，不写回 item，
+// 否则 __ysEpisodeInfo 会拿豆瓣 id 当 TMDB id 查集数。
+function __ysMediaKind(item, fallbackKind) {
+  const mt = item.mediaType || item.media_type || "";
+  if (mt === "movie") return "movie";
+  if (mt === "tv" || mt === "anime") return "tv";
+  const it = String(item.itemType || "");
+  if (it === "电影" || it === "movie") return "movie";
+  if (it === "剧集" || it === "电视剧" || it === "tv") return "tv";
+  const st = String(item.subtype || "");
+  if (st === "movie") return "movie";
+  if (st === "tv") return "tv";
+  if (fallbackKind === "movie" || fallbackKind === "tv") return fallbackKind;
+  return "movie";
+}
+// 剧集副标题集数段：把药丸文案（durationText）+ genreTitle「总N集」tag 合成短格式。
+// 连载「C/T集」、完结「T集全」；总集数不可靠（无 tag）时只写当前集数「C集」，不编造；
+// 其余形态（未播「共T集」等）沿用 durationText 原文。
+function __ysSubtitleEpSeg(item) {
+  const dur = String(item.durationText || "").trim();
+  if (!dur) return "";
+  const ended = dur.match(/^全(\d+)集$/);
+  if (ended) return ended[1] + "集全";
+  const cur = dur.match(/^更新至(\d+)集$/);
+  if (cur) {
+    const total = String(item.genreTitle || "").match(/总(\d+)集/);
+    if (total && Number(total[1]) > Number(cur[1])) return cur[1] + "/" + total[1] + "集";
+    return cur[1] + "集";
+  }
+  return dur;
+}
+function __ysApplySubtitle(items, fallbackKind) {
+  if (!Array.isArray(items)) return items;
+  return items.map(function (item) {
+    if (!item || typeof item !== "object" || !item.title) return item;
+    const kind = __ysMediaKind(item, fallbackKind);
+    const r = Number(item.rating);
+    const rating = isFinite(r) && r > 0 ? Math.round(r * 10) / 10 : 0;
+    const d = __ysSubtitleDate(item);
+    const segs = [];
+    if (kind === "movie") {
+      if (d.ym) segs.push(d.ym);
+      else if (d.year) segs.push(d.year);
+      if (rating > 0) segs.push("★" + rating.toFixed(1));
+    } else {
+      // 剧集：日期段只取年月（d.ym，无则退年份；-01-01 垫的日期 __ysSubtitleDate 已只给年）；
+      // 集数段走 __ysSubtitleEpSeg 合成短格式；无集数数据时不编造，评分、类型不进副标题
+      if (d.ym) segs.push(d.ym);
+      else if (d.year) segs.push(d.year);
+      const ep = __ysSubtitleEpSeg(item);
+      if (ep) segs.push(ep);
+    }
+    if (segs.length > 0) item.subtitle = segs.join(" ");
+    return item;
+  });
+}
+// 四段扩展保留：年份取自 releaseDate/card_subtitle/description
 function __ysSubtitleYear(item) {
   const d = item.releaseDate || item.release_date || item.first_air_date || item.year || "";
   let m = String(d).match(/(\d{4})/);
@@ -5984,34 +6088,21 @@ function __ysSubtitleGenres(item) {
   if (uniq.length === 0 && item.bgm_id) return "动画";
   return uniq[0] || "";
 }
-function __ysApplySubtitle(items) {
-  if (!Array.isArray(items)) return items;
-  return items.map(function (item) {
-    if (!item || typeof item !== "object" || !item.title) return item;
-    const segs = [];
-    const y = __ysSubtitleYear(item); if (y) segs.push(y);
-    const g = __ysSubtitleGenres(item); if (g) segs.push(g);
-    const r = Number(item.rating);
-    if (isFinite(r) && r > 0) segs.push(r.toFixed(1));
-    if (segs.length > 0) item.subtitle = segs.join(" · ");
-    return item;
-  });
-}
 // 入口包装（v1.3.11）：显式函数声明包装，替代 eval 重绑。
 // eval 按字符串找函数名在加密/混淆运行时可能静默失败（try/catch 吞掉），
 // 导致集数/副标题 apply 在真机上从未执行；显式声明与入口同名，宿主按名调用即命中。
-async function __ysWrapEntry(orig, params) { return __ysApplySubtitle(await __ysEpisodeInfo.apply(await orig(params))); }
-async function loadTodayHotTV(params) { return __ysWrapEntry(__ysOrig_loadTodayHotTV, params || {}); }
-async function loadTodayHotMovies(params) { return __ysWrapEntry(__ysOrig_loadTodayHotMovies, params || {}); }
+async function __ysWrapEntry(orig, params, fallbackKind) { return __ysApplySubtitle(await __ysEpisodeInfo.apply(await orig(params)), fallbackKind); }
+async function loadTodayHotTV(params) { return __ysWrapEntry(__ysOrig_loadTodayHotTV, params || {}, "tv"); }
+async function loadTodayHotMovies(params) { return __ysWrapEntry(__ysOrig_loadTodayHotMovies, params || {}, "movie"); }
 async function tmdbTopRated(params) { return __ysWrapEntry(__ysOrig_tmdbTopRated, params || {}); }
-async function tmdbUpcomingMovies(params) { return __ysWrapEntry(__ysOrig_tmdbUpcomingMovies, params || {}); }
+async function tmdbUpcomingMovies(params) { return __ysWrapEntry(__ysOrig_tmdbUpcomingMovies, params || {}, "movie"); }
 async function tmdbDiscoverByNetwork(params) { return __ysWrapEntry(__ysOrig_tmdbDiscoverByNetwork, params || {}); }
 async function tmdbCompanies(params) { return __ysWrapEntry(__ysOrig_tmdbCompanies, params || {}); }
 async function loadEnhancedDoubanList(params) { return __ysWrapEntry(__ysOrig_loadEnhancedDoubanList, params || {}); }
 async function loadDoubanHotListWithTmdb(params) { return __ysWrapEntry(__ysOrig_loadDoubanHotListWithTmdb, params || {}); }
 async function loadDoubanItemsFromApi(params) { return __ysWrapEntry(__ysOrig_loadDoubanItemsFromApi, params || {}); }
-async function loadDoubanRecommendMovies(params) { return __ysWrapEntry(__ysOrig_loadDoubanRecommendMovies, params || {}); }
-async function loadDoubanRecommendShows(params) { return __ysWrapEntry(__ysOrig_loadDoubanRecommendShows, params || {}); }
+async function loadDoubanRecommendMovies(params) { return __ysWrapEntry(__ysOrig_loadDoubanRecommendMovies, params || {}, "movie"); }
+async function loadDoubanRecommendShows(params) { return __ysWrapEntry(__ysOrig_loadDoubanRecommendShows, params || {}, "tv"); }
 async function loadImdbCardItems(params) { return __ysWrapEntry(__ysOrig_loadImdbCardItems, params || {}); }
 async function fetchRecentHot_bg(params) { return __ysWrapEntry(__ysOrig_fetchRecentHot_bg, params || {}); }
 async function fetchAirtimeRanking_bg(params) { return __ysWrapEntry(__ysOrig_fetchAirtimeRanking_bg, params || {}); }
