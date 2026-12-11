@@ -5965,7 +5965,7 @@ const __ysEpisodeInfo = {
 
 //===============副标题最终口径（修复版 v1.3.14，用户 2026-12-11 22:54 定版，取代 22:44/22:45 的年月日版）===============
 // 列表页副标题：剧集「年月 当前/总集」（连载）或「年月 总集全」（完结），如 2026-01 8/12集、2008-01 62集全；
-// 电影「年月 ★评分」（如 1994-09 ★9.3；无评分只写年月）。分隔符统一单个空格，副标题里不再出现 " · "。
+// 电影「年月  ★评分」（如 1994-09  ★9.3，年月后两个空格、★作分隔，不加 ·；用户 2026-12-11 23:22 定口径；无评分只写年月）。
 // 评分、类型一律不进列表页副标题；首页副标题是模板侧的事（年份·类型，走 home 模板 metaText），不在此改。
 // 集数段合成：durationText（__ysEpisodeInfo.apply 产物）+ genreTitle 尾「总N集」tag——
 //  "全N集"→"N集全"；"更新至C集"+总T集（T>C）→"C/T集"；无总集数 tag 时只写当前集数
@@ -6060,7 +6060,8 @@ function __ysApplySubtitle(items, fallbackKind) {
       const ep = __ysSubtitleEpSeg(item);
       if (ep) segs.push(ep);
     }
-    if (segs.length > 0) item.subtitle = segs.join(" ");
+    // 剧集两段用「 · 」分隔，电影两段用两个空格分隔（23:22：电影 ★ 本身作分隔，不加 ·）
+    if (segs.length > 0) item.subtitle = kind === "movie" ? segs.join("  ") : segs.join(" · ");
     return item;
   });
 }

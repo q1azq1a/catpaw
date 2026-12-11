@@ -1469,10 +1469,10 @@ const UltimeInfo = {
     }
     if (rating > 0) gt = gt ? gt + " / ★" + rating.toFixed(1) : "★" + rating.toFixed(1);
     if (mediaType === "tv" && emitTotal) gt = gt ? gt + " / 总" + total + "集" : "总" + total + "集";
-    // 列表页副标题口径（用户规则 2026-12-11 22:54 改短版，取代 22:44 版）：
-    // 剧集连载「YYYY-MM 当前/总集」（如 2026-11 8/12集），完结「YYYY-MM 总集全」
-    // （如 2026-01 12集全）；电影「YYYY-MM ★评分」（如 2026-05 ★8.0）。分隔符统一
-    // 单个空格，副标题里不再出现 " · "；年月只到月（不要年月日）。无日期/无集数/
+    // 列表页副标题口径（用户规则 2026-12-11 23:21 改分隔符为「 · 」，23:22 再改电影
+    // 不用 ·：剧集连载「YYYY-MM · 当前/总集」（如 2026-11 · 8/12集），完结「YYYY-MM · 总集全」
+    // （如 2026-01 · 12集全）；电影「YYYY-MM  ★评分」（如 2026-05  ★8.0，年月后两个空格、
+    // ★作分隔）。剧集两段用「 · 」分隔；年月只到月（不要年月日）。无日期/无集数/
     // 无评分均不编造（缺哪段省哪段：只有集数段只写集数段，只有年月只写年月）。
     // 评分、类型不进副标题。首页模板副标题另走 metaText「年份 · 类型」，与
     // subtitle 无关；durationText（右上角集数药丸）与 genreTitle（★评分/总N集
@@ -1500,7 +1500,7 @@ const UltimeInfo = {
       rating: rating
     };
     if (dur) item.durationText = dur;
-    if (segs.length) item.subtitle = segs.join(" ");
+    if (segs.length) item.subtitle = mediaType === "movie" ? segs.join("  ") : segs.join(" · ");
     return item;
   },
   // 入口返回的裸身份列表 -> 富集条目列表；text 条目原样透传；detail 失败退回裸身份（宿主自行渲染，不丢条目）

@@ -1431,12 +1431,12 @@ const TmdbInfo = {
     for (const it of items) {
       if (!it) continue;
       if (it.mediaType === "movie") {
-        // 列表页副标题（用户 2026-12-11 22:54 定口径，短格式）：电影「年月 ★评分」
-        // （如 2026-12 ★8.0；rating 来自 discover/豆瓣已带的分，不另发
-        // TMDB 请求；无评分只写年月，无日期不写 subtitle、不编造；分隔符单个空格）
+        // 列表页副标题（用户 2026-12-11 23:22 再改，取代 23:21：电影评分不用加 ·，已有 ★
+        // 作分隔，年月后加两个空格）：电影「年月  ★评分」（如 2026-12  ★8.0；rating 来自
+        // discover/豆瓣已带的分，不另发 TMDB 请求；无评分只写年月，无日期不写 subtitle、不编造）
         const mr = Number(it.rating) > 0 ? Math.round(Number(it.rating) * 10) / 10 : 0;
         const mdate = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(it.releaseDate || ""));
-        if (mdate) it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? " ★" + mr.toFixed(1) : "");
+        if (mdate) it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
         continue;
       }
       if (it.mediaType !== "tv") continue;
@@ -1492,9 +1492,9 @@ const TmdbInfo = {
         if (rating > 0 && gt.indexOf("★") < 0) gt = gt ? gt + sep + "★" + (Math.round(rating * 10) / 10).toFixed(1) : "★" + (Math.round(rating * 10) / 10).toFixed(1);
         if (emitTotal) gt = gt ? gt + sep + "总" + total + "集" : "总" + total + "集";
         if (gt) it.genreTitle = gt;
-        // 列表页副标题口径（用户 2026-12-11 22:54 定口径，短格式）：剧集「YYYY-MM 集数段」
-        // 连载「2026-11 8/10集」、完结「2026-11 6集全」、未播「2026-11 共8集」、
-        // 只有当前集数「2026-11 715集」；评分、类型不进副标题；无日期只写集数段，
+        // 列表页副标题口径（用户 2026-12-11 23:21 定口径：年月后加「 · 」分隔）：剧集「YYYY-MM · 集数段」
+        // 连载「2026-11 · 8/10集」、完结「2026-11 · 6集全」、未播「2026-11 · 共8集」、
+        // 只有当前集数「2026-11 · 715集」；评分、类型不进副标题；无日期只写集数段，
         // 无集数只写年月，两者皆无不写 subtitle、不编造；日期取 releaseDate 前 7 位，
         // 前面已由 info.firstAir 回填缺失值。集数段与右上药丸 durationText 分开算
         // （药丸仍用「更新至N集/全N集/共N集」旧形态）。首页模板副标题另走
@@ -1509,7 +1509,7 @@ const TmdbInfo = {
         const segs = [];
         if (ym) segs.push(ym);
         if (epSeg) segs.push(epSeg);
-        if (segs.length) it.subtitle = segs.join(" ");
+        if (segs.length) it.subtitle = segs.join(" · ");
       }).catch(() => {}));
     }
     await Promise.all(jobs);
@@ -1779,8 +1779,9 @@ function toUpcomingItem(item) {
 // 到不了首页组件，角标就画不出来；tmdb 条目是标准媒体条目，
 // releaseDate 才能透传给组件画角标，subtitle 才能在卡片上显示。
 // 角标文字给 episodeText 与 durationText（首页卡片用）；列表页副标题
-// 另按用户 2026-12-11 22:54 定口径写：未播剧无集数段，只写上线年月
-// （YYYY-MM）；电影按电影口径「年月 ★评分」。无日期不写 subtitle、不编造。
+// 另按用户 2026-12-11 23:21/23:22 定口径写：未播剧无集数段，只写上线年月
+// （YYYY-MM）；电影按电影口径「年月  ★评分」（年月后两个空格，★作分隔、不加 ·）。
+// 无日期不写 subtitle、不编造。
 function toUpcomingAiringItem(item) {
   const base = toUpcomingItem(item);
   if (!base) return null;
@@ -1799,7 +1800,7 @@ function toUpcomingAiringItem(item) {
   if (ud) {
     if (base.mediaType === "movie") {
       const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
-      base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? " ★" + ur.toFixed(1) : "");
+      base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
     } else {
       base.subtitle = ud[1] + "-" + ud[2];
     }
