@@ -5963,14 +5963,18 @@ const __ysEpisodeInfo = {
   }
 };
 
-//===============副标题最终口径（修复版 v1.3.14，用户 2026-12-11 22:54 定版，取代 22:44/22:45 的年月日版）===============
-// 列表页副标题：剧集「年月 当前/总集」（连载）或「年月 总集全」（完结），如 2026-01 8/12集、2008-01 62集全；
-// 电影「年月  ★评分」（如 1994-09  ★9.3，年月后两个空格、★作分隔，不加 ·；用户 2026-12-11 23:22 定口径；无评分只写年月）。
-// 评分、类型一律不进列表页副标题；首页副标题是模板侧的事（年份·类型，走 home 模板 metaText），不在此改。
+//===============副标题最终口径（修复版 v1.3.14，用户 2026-12-11 23:55 定、23:58 补过百规则）===============
+// 列表页副标题：剧集「年月·集数段 ★评分」（如 2026-12·11/18 ★8.3、2008-01·全62 ★9.5；
+// 年月与集数段用 · 无空格隔开，评分前单个空格、有评分才 append）；电影「年月  ★评分」
+// （如 1994-09  ★9.3，年月后两个空格、★作分隔，不加 ·；用户 2026-12-11 23:22 定口径；无评分只写年月）。
+// 集数段不带「集」字：连载「当前/总」、完结「全总」、仅当前「当前」、仅总数「共总」；
+// 总数>100（严格大于）时不显示总数：连载只写当前集数、完结只写总数本身裸数字、
+// 仅总数时集数段整体省略；总数恰好 100 仍显示。无集数数据时按电影式「年月  ★评分」。
+// 类型一律不进列表页副标题；首页副标题是模板侧的事（年月·类型，走 home 模板 metaText），不在此改。
 // 集数段合成：durationText（__ysEpisodeInfo.apply 产物）+ genreTitle 尾「总N集」tag——
-//  "全N集"→"N集全"；"更新至C集"+总T集（T>C）→"C/T集"；无总集数 tag 时只写当前集数
-//  （"C集"，与平台/终极聚合补丁同口径），不编造。无日期不编造（只有集数段时只写集数段）；
-//  无集数数据不编造（只有年月时只写年月）；两者皆无不写 subtitle。
+//  "全N集"→"全N"；"更新至C集"+总T集（T>C）→"C/T"；无总集数 tag 时只写当前集数
+//  （"C"，与平台/终极聚合补丁同口径），不编造。无日期不编造（只有集数段时只写集数段+评分）；
+//  无集数数据不编造（只有年月+评分时按电影式）；两者皆无不写 subtitle。
 // 日期可信度（__ysSubtitleDate，沿用上一轮）：-01-01 一律只认年；日=01 的月-only 垫日期，
 // 月本身是真实的，新口径只显年月、不显日，故年月段可信（旧口径显全日期时才需整段丢弃）。
 // 日期可信度（只认真实日期，绝不编造月日）：
@@ -6023,20 +6027,26 @@ function __ysMediaKind(item, fallbackKind) {
   if (fallbackKind === "movie" || fallbackKind === "tv") return fallbackKind;
   return "movie";
 }
-// 剧集副标题集数段：把药丸文案（durationText）+ genreTitle「总N集」tag 合成短格式。
-// 连载「C/T集」、完结「T集全」；总集数不可靠（无 tag）时只写当前集数「C集」，不编造；
-// 其余形态（未播「共T集」等）沿用 durationText 原文。
+// 剧集副标题集数段：把药丸文案（durationText）+ genreTitle「总N集」tag 合成短格式（不带「集」字）。
+// 连载「C/T」、完结「全T」；总集数不可靠（无 tag）时只写当前集数「C」，不编造；
+// 未播「共T集」→「共T」；总数>100 时只写当前集数（完结写总数裸数字、仅总数时返回 "" 省略整段）。
+// 其余形态（「共N期」等）沿用 durationText 原文。
 function __ysSubtitleEpSeg(item) {
   const dur = String(item.durationText || "").trim();
   if (!dur) return "";
   const ended = dur.match(/^全(\d+)集$/);
-  if (ended) return ended[1] + "集全";
+  if (ended) { const t = Number(ended[1]); return t > 100 ? String(t) : "全" + t; }
   const cur = dur.match(/^更新至(\d+)集$/);
   if (cur) {
     const total = String(item.genreTitle || "").match(/总(\d+)集/);
-    if (total && Number(total[1]) > Number(cur[1])) return cur[1] + "/" + total[1] + "集";
-    return cur[1] + "集";
+    if (total && Number(total[1]) > Number(cur[1])) {
+      const t = Number(total[1]);
+      return t > 100 ? cur[1] : cur[1] + "/" + total[1];
+    }
+    return cur[1];
   }
+  const upcoming = dur.match(/^共(\d+)集$/);
+  if (upcoming) { const t = Number(upcoming[1]); return t > 100 ? "" : "共" + t; }
   return dur;
 }
 function __ysApplySubtitle(items, fallbackKind) {
@@ -6047,21 +6057,25 @@ function __ysApplySubtitle(items, fallbackKind) {
     const r = Number(item.rating);
     const rating = isFinite(r) && r > 0 ? Math.round(r * 10) / 10 : 0;
     const d = __ysSubtitleDate(item);
-    const segs = [];
+    const rTxt = rating > 0 ? "★" + rating.toFixed(1) : "";
     if (kind === "movie") {
+      const segs = [];
       if (d.ym) segs.push(d.ym);
       else if (d.year) segs.push(d.year);
       if (rating > 0) segs.push("★" + rating.toFixed(1));
+      if (segs.length > 0) item.subtitle = segs.join("  ");
     } else {
-      // 剧集：日期段只取年月（d.ym，无则退年份；-01-01 垫的日期 __ysSubtitleDate 已只给年）；
-      // 集数段走 __ysSubtitleEpSeg 合成短格式；无集数数据时不编造，评分、类型不进副标题
-      if (d.ym) segs.push(d.ym);
-      else if (d.year) segs.push(d.year);
+      // 剧集新口径（2026-12-11 23:55/23:58）：「年月·集数段 ★评分」，年月与集数段
+      // 用 · 无空格隔开，评分前单个空格、有评分才 append；集数段不带「集」字，
+      // 总数>100 时只写当前集数（完结写总数裸数字、仅总数时集数段省略，见
+      // __ysSubtitleEpSeg）；无集数数据时按电影式「年月  ★评分」（两个空格）；
+      // 无日期只写集数段+评分；两者皆无不写 subtitle。日期段取年月，无则退年份。
+      const dateSeg = d.ym || d.year || "";
       const ep = __ysSubtitleEpSeg(item);
-      if (ep) segs.push(ep);
+      if (dateSeg && ep) item.subtitle = dateSeg + "·" + ep + (rTxt ? " " + rTxt : "");
+      else if (dateSeg) item.subtitle = dateSeg + (rTxt ? "  " + rTxt : "");
+      else if (ep) item.subtitle = ep + (rTxt ? " " + rTxt : "");
     }
-    // 剧集两段用「 · 」分隔，电影两段用两个空格分隔（23:22：电影 ★ 本身作分隔，不加 ·）
-    if (segs.length > 0) item.subtitle = kind === "movie" ? segs.join("  ") : segs.join(" · ");
     return item;
   });
 }

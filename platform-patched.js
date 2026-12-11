@@ -1492,24 +1492,28 @@ const TmdbInfo = {
         if (rating > 0 && gt.indexOf("★") < 0) gt = gt ? gt + sep + "★" + (Math.round(rating * 10) / 10).toFixed(1) : "★" + (Math.round(rating * 10) / 10).toFixed(1);
         if (emitTotal) gt = gt ? gt + sep + "总" + total + "集" : "总" + total + "集";
         if (gt) it.genreTitle = gt;
-        // 列表页副标题口径（用户 2026-12-11 23:21 定口径：年月后加「 · 」分隔）：剧集「YYYY-MM · 集数段」
-        // 连载「2026-11 · 8/10集」、完结「2026-11 · 6集全」、未播「2026-11 · 共8集」、
-        // 只有当前集数「2026-11 · 715集」；评分、类型不进副标题；无日期只写集数段，
-        // 无集数只写年月，两者皆无不写 subtitle、不编造；日期取 releaseDate 前 7 位，
-        // 前面已由 info.firstAir 回填缺失值。集数段与右上药丸 durationText 分开算
-        // （药丸仍用「更新至N集/全N集/共N集」旧形态）。首页模板副标题另走
-        // metaText「年份 · 类型」，与 subtitle 无关。
+        // 列表页副标题新口径（用户 2026-12-11 23:55 定、23:58 补过百规则）：
+        // 剧集「YYYY-MM·集数段 ★评分」（年月与集数段用 · 无空格隔开，评分前单个空格，
+        // 有评分才 append）；集数段不带「集」字：连载「当前/总」、完结「全总」、
+        // 仅当前「当前」、仅总数「共总」；总数>100（严格大于）时不显示总数：连载只写
+        // 当前集数、完结只写总数本身裸数字、仅总数时集数段整体省略；总数恰好 100
+        // 仍显示。无集数数据时按电影式「YYYY-MM  ★评分」（两个空格）；无日期只写
+        // 集数段+评分；两者皆无不写 subtitle、不编造。unit 为「期」时保留单位
+        // （用户只要求去「集」）；SxxEyy 原样。集数段与右上药丸 durationText 分开算
+        // （药丸仍用「更新至N集/全N集/共N集」旧形态，见 EXPERIENCE 13.21 待确认问题）。
+        // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关。
         const ym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate).slice(0, 7) : "";
+        const u = unit === "集" ? "" : unit;
         let epSeg = "";
-        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t + unit + "全"; }
+        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? String(t) : "全" + t + u; }
         else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
-        else if (cur > 0 && total > 0 && emitTotal) epSeg = cur + "/" + total + unit;
-        else if (cur > 0) epSeg = cur + unit;
-        else if (total > 0) epSeg = "共" + total + unit;
-        const segs = [];
-        if (ym) segs.push(ym);
-        if (epSeg) segs.push(epSeg);
-        if (segs.length) it.subtitle = segs.join(" · ");
+        else if (cur > 0 && total > 0 && emitTotal) epSeg = total > 100 ? String(cur) : cur + "/" + total + u;
+        else if (cur > 0) epSeg = String(cur) + u;
+        else if (total > 0) epSeg = total > 100 ? "" : "共" + total + u;
+        const rTxt = rating > 0 ? "★" + (Math.round(rating * 10) / 10).toFixed(1) : "";
+        if (ym && epSeg) it.subtitle = ym + "·" + epSeg + (rTxt ? " " + rTxt : "");
+        else if (ym) it.subtitle = ym + (rTxt ? "  " + rTxt : "");
+        else if (epSeg) it.subtitle = epSeg + (rTxt ? " " + rTxt : "");
       }).catch(() => {}));
     }
     await Promise.all(jobs);
@@ -1779,8 +1783,8 @@ function toUpcomingItem(item) {
 // 到不了首页组件，角标就画不出来；tmdb 条目是标准媒体条目，
 // releaseDate 才能透传给组件画角标，subtitle 才能在卡片上显示。
 // 角标文字给 episodeText 与 durationText（首页卡片用）；列表页副标题
-// 另按用户 2026-12-11 23:21/23:22 定口径写：未播剧无集数段，只写上线年月
-// （YYYY-MM）；电影按电影口径「年月  ★评分」（年月后两个空格，★作分隔、不加 ·）。
+// 另按用户 2026-12-11 23:55/23:58 新口径写：待播剧无集数段，按无集数数据走电影式
+// 「YYYY-MM  ★评分」（有评分 append，两个空格；无评分只写年月）；电影同口径。
 // 无日期不写 subtitle、不编造。
 function toUpcomingAiringItem(item) {
   const base = toUpcomingItem(item);
@@ -1798,12 +1802,8 @@ function toUpcomingAiringItem(item) {
   }
   const ud = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(item.releaseDate || ""));
   if (ud) {
-    if (base.mediaType === "movie") {
-      const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
-      base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
-    } else {
-      base.subtitle = ud[1] + "-" + ud[2];
-    }
+    const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
+    base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
   }
   return base;
 }
@@ -2405,11 +2405,17 @@ async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
     const date = item.release_date || item.first_air_date || "";
     const id = Math.floor(Number(item.id)) || 0;
     const vote = Number(item.vote_average) || 0;
+    // 首页模板读日期只认简介里的「首播：YYYY-MM-DD」（url 条目 releaseDate 到不了
+    // 首页组件，见 EXPERIENCE 13.21 根因）；剧集按豆瓣 airing builder 同口径在简介
+    // 首行补首播行，电影不补（豆瓣 builder 只给剧集补）。TMDB 日期已零补齐，仍校验
+    // 全日期才补，不编造。
+    const premiere = mediaType === "tv" && /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    const desc = [premiere, item.overview || ""].filter(Boolean).join("\n");
     return {
       id: "tmdb:" + mediaType + ":" + id, link: "tmdb:" + mediaType + ":" + id,
       type: "url", mediaType, title: item.title || item.name || "",
       genreTitle: genreRankGenreText(item.genre_ids), releaseDate: date,
-      description: item.overview || "",
+      description: desc,
       posterPath: item.poster_path || "", backdropPath: item.backdrop_path || "",
       rating: vote > 0 ? Math.round(vote * 10) / 10 : 0,
       _popularity: Number(item.popularity) || 0, _date: date || "1970-01-01"
