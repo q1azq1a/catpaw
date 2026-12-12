@@ -1,1 +1,29 @@
-{"description": "makk-评分集数 首页包依赖模块合集：平台剧场/终极聚合角标补丁版与首页各行依赖的外部模块，一次装齐。导入首页包前先装本合集。", "icon": "", "logo": "", "name": "makk-collection", "title": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖 + 评分/集数 · 依赖模块", "widgets": [{"author": "MakkaPakka518（补丁版）", "description": "平台剧场角标补丁版：豆瓣热榜补 TMDB 总集数/评分，当前集数三源取大（豆瓣/TMDB播出日期/动漫共和国），含英/西语/台/欧美动画派生频道，爱优腾芒哔看点恢复集数，剧场行可开播出角标；新增「全球影剧类别」入口（TMDB discover，欧美/英国/西语/美漫/台剧行指回该入口），TOP10/纪录片/国漫/巴哈姆特行可开播出角标；基于上游 2.3.3，新增「新剧即将上线」入口（上线日期角标）；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道（类型/首播行回填），芒果与排名版 TOP10 列表页副标题富集（REXENC 加密版）", "icon": "", "id": "rex.platform.patched", "requiredVersion": "0.0.1", "title": "平台剧场（角标补丁版）", "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform-patched.js?v=229", "version": "2.2.9"}, {"author": "MakkaPakka518（补丁版）", "description": "终极聚合角标补丁版，基于上游 1.4.0：7 个入口原样保留，按 TMDB 补总集数/当前集数/评分，剧集右上角集数药丸、左下角评分药丸，列表副标题剧集「年月 当前/总集」或「年月 总集全」、电影「年月 ★评分」（REXENC 加密版）", "icon": "", "id": "rex.ultime.patched", "requiredVersion": "0.0.1", "title": "终极聚合（角标补丁版）", "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime-patched.js?v=141", "version": "1.4.1"}, {"author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖", "description": "makk-评分集数 首页包依赖模块：电影流派探索等行依赖模块", "icon": "", "id": "cinephile_hub_ultimate", "requiredVersion": "0.0.1", "title": "影迷宝藏", "url": "https://rex.778477.xyz/api/modules/5c133580-3860-46b9-945d-225c364e1f51/raw", "version": "1.0.5"}, {"author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖", "description": "makk-评分集数 首页包依赖模块：电影分类行依赖模块", "icon": "", "id": "global_series_makka_rex", "requiredVersion": "0.0.1", "title": "全球影视专区", "url": "https://rex.778477.xyz/api/modules/7195529c-0297-4e38-82c0-f423e04dd630/raw", "version": "2.1.1"}, {"author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖", "description": "makk-评分集数 首页包依赖模块：流媒体独家原创行依赖模块", "icon": "", "id": "platform.originals.ui.fix", "requiredVersion": "0.0.1", "title": "流媒体·独家原创", "url": "https://rex.778477.xyz/api/modules/df79bbcd-ffbd-4531-963d-edde811221a0/raw", "version": "1.0.6"}, {"author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖", "description": "makk-评分集数 首页包依赖模块：二次元聚合行依赖模块", "icon": "", "id": "anime_omni_fix_pro_rex", "requiredVersion": "0.0.1", "title": "二次元全境聚合", "url": "https://rex.778477.xyz/api/modules/f186f868-3e95-49af-ae82-49ea32852c1e/raw", "version": "2.5.0"}, {"author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖", "description": "makk-评分集数 首页包依赖模块：播出平台等行依赖模块", "icon": "", "id": "makka_global_networks", "requiredVersion": "0.0.1", "title": "影视聚合All In One", "url": "https://rex.778477.xyz/api/modules/8cc87cf9-ac5c-4fa7-8102-34f61f6f09bc/raw", "version": "1.2.5"}, {"author": "Rex", "description": "makk-评分集数 首页包依赖模块：正在热映/播出平台等行依赖的官方 TMDB 模块", "icon": "", "id": "rex.tmdb", "requiredVersion": "0.0.1", "title": "Rex TMDB", "url": "https://assets.rexnow.tv/scripts/rex-tmdb.js", "version": "1.2.4"}, {"author": "Rex", "description": "makk-评分集数 首页包依赖模块：二次元近期趋势等行依赖的官方 Bangumi 模块", "icon": "", "id": "rex.bangumi", "requiredVersion": "0.0.1", "title": "动漫数据", "url": "https://assets.rexnow.tv/scripts/bangumi.js", "version": "1.0.1"}]}
+{
+  "description": "makk-评分集数 首页包依赖的补丁模块合集（平台剧场+终极聚合角标补丁版），一次装齐/更新。Makka 原版与 Rex 官方模块已另行安装，不在此合集内。",
+  "icon": "",
+  "logo": "",
+  "name": "makk-collection",
+  "title": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖 + 评分/集数 · 依赖模块",
+  "widgets": [
+    {
+      "author": "MakkaPakka518（补丁版）",
+      "description": "平台剧场角标补丁版：豆瓣热榜补 TMDB 总集数/评分，当前集数三源取大（豆瓣/TMDB播出日期/动漫共和国），含英/西语/台/欧美动画派生频道，爱优腾芒哔看点恢复集数，剧场行可开播出角标；新增「全球影剧类别」入口（TMDB discover，欧美/英国/西语/美漫/台剧行指回该入口），TOP10/纪录片/国漫/巴哈姆特行可开播出角标；基于上游 2.3.3，新增「新剧即将上线」入口（上线日期角标）；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道（类型/首播行回填），芒果与排名版 TOP10 列表页副标题富集（REXENC 加密版）",
+      "icon": "",
+      "id": "rex.platform.patched",
+      "requiredVersion": "0.0.1",
+      "title": "平台剧场（角标补丁版）",
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform-patched.js?v=229",
+      "version": "2.2.9"
+    },
+    {
+      "author": "MakkaPakka518（补丁版）",
+      "description": "终极聚合角标补丁版，基于上游 1.4.0：7 个入口原样保留，按 TMDB 补总集数/当前集数/评分，剧集右上角集数药丸、左下角评分药丸，列表副标题剧集「年月 当前/总集」或「年月 总集全」、电影「年月 ★评分」（REXENC 加密版）",
+      "icon": "",
+      "id": "rex.ultime.patched",
+      "requiredVersion": "0.0.1",
+      "title": "终极聚合（角标补丁版）",
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime-patched.js?v=141",
+      "version": "1.4.1"
+    }
+  ]
+}
