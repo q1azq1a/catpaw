@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.16",
+  version: "1.3.17",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5990,7 +5990,7 @@ const __ysEpisodeInfo = {
 // 列表页副标题：剧集「年月·集数段 ★评分」（如 2026-12·11/18 ★8.3、2008-01·62集 ★9.5；
 // 年月与集数段用 · 无空格隔开，评分前单个空格、有评分才 append）；电影「年月  ★评分」
 // （如 1994-09  ★9.3，年月后两个空格、★作分隔，不加 ·；用户 2026-12-11 23:22 定口径；无评分只写年月）。
-// 集数段：连载「当前/总」不带「集」字、完结「全总集」（2026-12-12 用户定：完结≤100 全N集、过百全N）、仅当前「当前」、仅总数「共总」；
+// 集数段：连载「当前/总」不带「集」字、完结「全总」（2026-12-12 14:00 用户定：完结副标题全N不带集）、仅当前「当前」、仅总数「共总」；
 // 总数>100（严格大于）时不显示总数：连载只写当前集数、完结过百写全N、
 // 仅总数时集数段整体省略；总数恰好 100 仍显示。无集数数据时按电影式「年月  ★评分」。
 // 类型一律不进列表页副标题；首页副标题是模板侧的事（年月·类型，走 home 模板 metaText），不在此改。
@@ -6051,14 +6051,14 @@ function __ysMediaKind(item, fallbackKind) {
   return "movie";
 }
 // 剧集副标题集数段：把药丸文案（durationText）+ genreTitle「总N集」tag 合成短格式（不带「集」字）。
-// 连载「C/T」、完结「全T集」；总集数不可靠（无 tag）时只写当前集数「C」，不编造；
-// 未播「共T集」→「共T」；总数>100 时连载只写当前集数（完结写全N、仅总数时返回 "" 省略整段）。
+// 连载「C/T」、完结「全T」；总集数不可靠（无 tag）时只写当前集数「C」，不编造；
+// 未播「共T集」→「共T」；总数>100 时连载只写当前集数（完结一律全N、仅总数时返回 "" 省略整段）。
 // 其余形态（「共N期」等）沿用 durationText 原文。
 function __ysSubtitleEpSeg(item) {
   const dur = String(item.durationText || "").trim();
   if (!dur) return "";
   const ended = dur.match(/^全(\d+)集$/);
-  if (ended) { const t = Number(ended[1]); return t > 100 ? "全" + t : "全" + t + "集"; }
+  if (ended) { const t = Number(ended[1]); return "全" + t; }
   const cur = dur.match(/^更新至(\d+)集$/);
   if (cur) {
     const total = String(item.genreTitle || "").match(/总(\d+)集/);

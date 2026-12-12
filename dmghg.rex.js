@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.18",
+    version: "2.2.19",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -695,7 +695,7 @@ function continuBadgeText(continu) {
 }
 // v2.2.17 列表页副标题统一规则: 连载总集数≤100「YYYY-MM·当前/总 ★评分」
 // (连载段不带「集」), 连载总集数>100 只写当前集数裸数字「YYYY-MM·508 ★评分」;
-// 完结≤100「YYYY-MM·N集 ★评分」, 完结>100 只写裸数字。角标过百仍「508/554」。
+// 完结「YYYY-MM·全N ★评分」(2026-12-12 14:00 用户定: 全N不带集, 防挤掉评分)。角标完结仍「全N集」、过百「508/554」。
 // 年月只取 TMDB 完整首播日; 未绑定/查不到时降级为「集数段 ★评分」或仅集数段,
 // 不拿上游年份垫出的 01 月冒充。无集数时有年月/评分写「YYYY-MM ★评分」,
 // 两者皆无才回退排期原文。首页副标题由模板另行拼「年月 · 更新时间」, 不读此字段。
@@ -706,7 +706,7 @@ function listSubtitle(badge, total, ended, rating, releaseDate) {
     if (ep >= 1) {
         if (ended) {
             var n = ep;
-            seg = n > 100 ? ("全" + n) : ("全" + n + "集");
+            seg = "全" + n;
         } else if (tot > ep) {
             seg = tot > 100 ? String(ep) : (ep + "/" + tot);
         } else {

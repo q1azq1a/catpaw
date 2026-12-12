@@ -12,8 +12,8 @@
       "id": "rex.yingshi.patched",
       "requiredVersion": "0.0.2",
       "title": "影视榜单（修复版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi-patched.js?v=1316",
-      "version": "1.3.16"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi-patched.js?v=1317",
+      "version": "1.3.17"
     }
   ]
 }
