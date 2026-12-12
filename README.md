@@ -53,3 +53,16 @@ https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/dmghg-home-poster
 https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/dmghg-home-landscape.rex
 ```
 
+## 影视榜单修复版
+
+模块已包含在上面的合集里；也可以单独订阅 v1.3.15：
+
+```
+https://raw.githubusercontent.com/q1azq1a/catpaw/main/yingshi-patched.rex
+```
+
+首页包（下载后在 Rex 里导入）。竖版：
+
+```
+https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/yingshi-home-poster.rex
+```
