@@ -1,5 +1,5 @@
 {
-  "description": "makk-评分集数 首页包依赖的补丁模块合集（平台剧场+终极聚合角标补丁版），一次装齐/更新。Makka 原版与 Rex 官方模块已另行安装，不在此合集内。",
+  "description": "makk-评分集数 首页包依赖的补丁模块合集（平台剧场+终极聚合角标补丁版），另含影视榜单修复版，一次装齐/更新。Makka 原版与 Rex 官方模块已另行安装，不在此合集内。",
   "icon": "",
   "logo": "",
   "name": "makk-collection",
@@ -24,6 +24,16 @@
       "title": "终极聚合（角标补丁版）",
       "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime-patched.js?v=141",
       "version": "1.4.1"
+    },
+    {
+      "author": "阿米诺斯（修复版）",
+      "description": "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb Top250 改用官方数据集+TMDB匹配恢复，列表页副标题：剧集年月·当前/总集或总集全、电影年月·★评分，剧集集数默认恒显（TMDB分集日期口径，URL角标形态且剥离TMDB身份字段防宿主覆盖），Bangumi 列表改 bangumi.tv，豆瓣 Top250 封面/年份修复）（REXENC 加密版）",
+      "icon": "",
+      "id": "rex.yingshi.patched",
+      "requiredVersion": "0.0.2",
+      "title": "影视榜单（修复版）",
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi-patched.js?v=1314",
+      "version": "1.3.14"
     }
   ]
 }
