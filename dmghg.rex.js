@@ -16,11 +16,11 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.15",
+    version: "2.2.16",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
-    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.15：版式统一——列表页竖版海报、副标题年月·集数 ★评分；首页副标题保留集数·更新时间·评分，播出角标）",
+    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.16：首页副标题与完结角标修复——集数原文冗余进 genreTitle tag、到顶无下一集按 makk 口径判完结；首页副标题集数·更新时间·评分，列表页年月·集数 ★评分，播出角标）",
     author: "dmghg",
     modules: [
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
@@ -781,6 +781,9 @@ function withAiringBadge(item) {
         t = t.trim();
         if (t && gtParts.indexOf(t) < 0) gtParts.push(t);
     });
+    // v2.2.16 集数原文冗余 tag: 宿主投影若剥离 durationText/简介首行, 首页模板仍可
+    // 从 genreTitle 解析「更新至N集/全N集」拼副标题首段与右下角标, 不退成「共N集」。
+    if (epText && gtParts.indexOf(epText) < 0) gtParts.push(epText);
     if (gtParts.length) item.genreTitle = gtParts.join(","); else delete item.genreTitle;
     var sub = listSubtitle(b, 0, !!(b && b.ended), 0, "");
     if (sub) item.subtitle = sub; else delete item.subtitle;
@@ -1147,7 +1150,9 @@ function buildTmdbItem(base, m, airing) {
     if (rating > 0) item.rating = rating;
     // v2.2.14 总集数与完结判定 (收紧, 修长寿国漫假完结): 完结 = continu 完结判定
     // OR TMDB status Ended/Canceled OR (当前>=总集数 且 detail 新鲜验证 且 TMDB
-    // 无下一集排期 且 continu 无排期信号)。cur>=total 单独不再判完结——TMDB 总数
+    // 无下一集排期)。v2.2.16 与 makk 平台补丁同口径: continu 残留排期不再阻断
+    // 到顶完结——末集播出后上游排期文本常未清, 旧口径会把「全10集」压成「更新至10集」。
+    // cur>=total 单独不再判完结——TMDB 总数
     // 随播出上调、缓存/口径滞后时旧总数会把连载剧误判完结 (武神主宰 715>=702)。
     // 总集数 tag 发射护栏: 总数<当前 (已失效) 不发; 总数==当前但未完结不发
     // (模板侧 cur>=total 会拼「全N集」); 完结时排期段去掉 (副标题/description/tag 同步)。
@@ -1155,7 +1160,7 @@ function buildTmdbItem(base, m, airing) {
     var badge0 = parseContinuBadge(base.subtitle);
     var epN = (badge0 && badge0.episode >= 1) ? badge0.episode : 0;
     var detailFresh = !!(m._detailOk || m._detailFresh);
-    var cappedEnded = totalEps > 0 && epN >= totalEps && detailFresh && !!m.hasNextKnown && !m.hasNext && !(badge0 && badge0.schedule);
+    var cappedEnded = totalEps > 0 && epN >= totalEps && detailFresh && !!m.hasNextKnown && !m.hasNext;
     var effEnded = !!(badge0 && badge0.ended) || !!m.finished || cappedEnded;
     var emitTotal = totalEps > 0 && !(epN >= 1 && totalEps < epN) && !(epN >= 1 && totalEps === epN && !effEnded);
     var badge = null, epText = "";
@@ -1200,6 +1205,9 @@ function buildTmdbItem(base, m, airing) {
             t = t.trim();
             if (t && gtParts.indexOf(t) < 0) gtParts.push(t);
         });
+        // v2.2.16 集数原文冗余 tag (总 tag 之前): durationText/简介首行任一通道被
+        // 宿主投影剥离时, 模板仍能从 genreTitle 解析完结/连载状态与当前集数。
+        if (epText && gtParts.indexOf(epText) < 0) gtParts.push(epText);
         // v2.2.13 总集数 tag 放末尾: 不占 makka11 meta 前三, 供角标模板拼「当前/总集数」
         // v2.2.14 发射护栏见上 (失效总数不发, 防模板拼出假「全N集」)
         if (emitTotal) gtParts.push("总" + totalEps + "集");
