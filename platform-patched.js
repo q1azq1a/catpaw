@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.9",
+  version: "2.2.10",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1438,10 +1438,33 @@ const TmdbInfo = {
         // discover/豆瓣已带的分，不另发 TMDB 请求；无评分只写年月，无日期不写 subtitle、不编造）
         const mr = Number(it.rating) > 0 ? Math.round(Number(it.rating) * 10) / 10 : 0;
         const mdate = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(it.releaseDate || ""));
-        if (mdate) it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
+        if (mdate) {
+          it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
+          // 首页 meta 日期通道：简介补首播行（url 条目 releaseDate 可能到不了模板）
+          if (!/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
+            it.description = "首播：" + String(it.releaseDate) + (it.description ? "\n" + it.description : "");
+          }
+        }
         continue;
       }
       if (it.mediaType !== "tv") continue;
+      // 兜底副标题（同步先写，富集成功后覆盖）：防富集失败/跳过时宿主拿
+      // durationText「全N集」当副标题；已有 subtitle 里的全N 一并归一为 N集。
+      if (typeof it.subtitle === "string" && it.subtitle) {
+        it.subtitle = it.subtitle.replace(/全\s*(\d+)\s*(集|期|话)/g, "$1$2").replace(/全\s*(\d+)(?![\d集期话])/g, "$1集");
+      } else {
+        const fst = parseEpisodeState(it.durationText) || {};
+        const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate).slice(0, 7) : "";
+        const fu = fst.unit && fst.unit !== "集" ? fst.unit : "";
+        let fseg = "";
+        if (fst.ended && fst.total > 0) fseg = fst.total > 100 ? String(fst.total) : String(fst.total) + (fu || "集");
+        else if (fst.cur > 0 && fst.total > fst.cur) fseg = fst.total > 100 ? String(fst.cur) : fst.cur + "/" + fst.total + fu;
+        else if (fst.cur > 0) fseg = String(fst.cur) + fu;
+        else if (fst.total > 0) fseg = fst.total > 100 ? "" : "共" + fst.total + fu;
+        const fr = Number(it.rating) > 0 ? "★" + (Math.round(Number(it.rating) * 10) / 10).toFixed(1) : "";
+        if (fym && fseg) it.subtitle = fym + "·" + fseg + (fr ? " " + fr : "");
+        else if (fseg) it.subtitle = fseg + (fr ? " " + fr : "");
+      }
       const m = /^(?:douban-airing|tmdb):tv:(\d+)$/.exec(String(it.link || it.id || ""));
       if (!m) continue;
       jobs.push(this.fetchOne(Number(m[1])).then(async info => {
@@ -1501,8 +1524,14 @@ const TmdbInfo = {
           const gtxt = genreRankGenreText(info.genres);
           if (gtxt) it.genreTitle = gtxt;
         }
-        const airDate = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate)
-          : (/^\d{4}-\d{2}-\d{2}$/.test(String(info.firstAir || "")) ? String(info.firstAir) : "");
+        const rdFull = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate) : "";
+        const faFull = /^\d{4}-\d{2}-\d{2}$/.test(String(info.firstAir || "")) ? String(info.firstAir) : "";
+        // -01-01 是年-only 垫日期：TMDB 有真实首播日时优先用真实日期纠正月份
+        const airDate = (rdFull && !/-01-01$/.test(rdFull)) ? rdFull : (faFull || rdFull);
+        if (airDate && airDate !== rdFull) it.releaseDate = airDate;
+        if (airDate && /首播[:：]\s*\d{4}-01-01/.test(String(it.description || "")) && !/-01-01$/.test(airDate)) {
+          it.description = String(it.description).replace(/首播[:：]\s*\d{4}-01-01/, "首播：" + airDate);
+        }
         if (airDate && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
           const lines = typeof it.description === "string" && it.description ? it.description.split("\n") : [];
           while (lines.length && lines[lines.length - 1] === "") lines.pop();
@@ -1526,7 +1555,7 @@ const TmdbInfo = {
         // （用户只要求去「集」）；SxxEyy 原样。集数段与右上药丸 durationText 分开算
         // （药丸仍用「更新至N集/全N集/共N集」旧形态，见 EXPERIENCE 13.21 待确认问题）。
         // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关。
-        const ym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate).slice(0, 7) : "";
+        const ym = airDate ? airDate.slice(0, 7) : "";
         const u = unit === "集" ? "" : unit;
         let epSeg = "";
         if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? String(t) : String(t) + (u || "集"); }
@@ -1625,7 +1654,7 @@ async function loadDouban(params = {}) {
     const { title, mediaType, description, genreTitle, releaseDate, posterPath, backdropPath, rating, episodeText, doubanRating } = raw;
     const link = `douban-airing:${item.id.replace(".", ":")}`;
     // 首页可能只收到年份；完整首播日和集数走已能透传的简介。
-    const premiere = mediaType === "tv" && /^\d{4}-\d{2}-\d{2}$/.test(releaseDate) ? `首播：${releaseDate}` : "";
+    const premiere = /^\d{4}-\d{2}-\d{2}$/.test(releaseDate) ? `首播：${releaseDate}` : "";
     return { id: link, link, type: "url", title, mediaType,
       description: episodeText || premiere ? [episodeText, premiere, description].filter(Boolean).join("\n") : description,
       genreTitle, releaseDate, posterPath, backdropPath, rating, doubanRating,
@@ -1678,7 +1707,13 @@ async function loadDoubanComments(params = {}) {
   // 热评是卡片正文：富集只补角标字段，description 原样还原，不被集数首行覆盖
   const desc = new Map(items.map(it => [it.link, it.description]));
   const enriched = await TmdbInfo.apply(items);
-  for (const it of enriched) if (desc.has(it.link)) it.description = desc.get(it.link);
+  for (const it of enriched) if (desc.has(it.link)) {
+    it.description = desc.get(it.link);
+    // 还原热评会抹掉 apply 补的首播行：全日期时补回，保首页 meta 年月通道
+    if (/^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/首播[:：]/.test(it.description)) {
+      it.description = "首播：" + it.releaseDate + (it.description ? "\n" + it.description : "");
+    }
+  }
   return enriched;
 }
 
@@ -2371,7 +2406,7 @@ async function loadQqTeaserMerged(params = {}) {
       const tmdbId = Number(entry.tmdbId);
       const link = `tmdb:${mediaType}:${tmdbId}`;
       const episodeText = normalizeEpisodeText(entry.episodeText, mediaType);
-      const premiere = mediaType === "tv" && /^\d{4}-\d{2}-\d{2}$/.test(entry.releaseDate || "") ? `首播：${entry.releaseDate}` : "";
+      const premiere = /^\d{4}-\d{2}-\d{2}$/.test(entry.releaseDate || "") ? `首播：${entry.releaseDate}` : "";
       return {
         id: link, link, type: "url", mediaType, tmdbId,
         title: mgTitleClean(entry.displayTitle || entry.title),
@@ -2453,7 +2488,7 @@ async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
     // 首页组件，见 EXPERIENCE 13.21 根因）；剧集按豆瓣 airing builder 同口径在简介
     // 首行补首播行，电影不补（豆瓣 builder 只给剧集补）。TMDB 日期已零补齐，仍校验
     // 全日期才补，不编造。
-    const premiere = mediaType === "tv" && /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    const premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
     const desc = [premiere, item.overview || ""].filter(Boolean).join("\n");
     return {
       id: "tmdb:" + mediaType + ":" + id, link: "tmdb:" + mediaType + ":" + id,

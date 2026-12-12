@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.1",
+    version: "1.4.2",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1497,7 +1497,7 @@ const UltimeInfo = {
       type: "url",
       mediaType: mediaType,
       title: info.title,
-      description: dur ? dur + (info.overview ? "\n" + info.overview : "") : (info.overview || ""),
+      description: [dur, dateStr ? "首播：" + dateStr : "", info.overview || ""].filter(Boolean).join("\n"),
       genreTitle: gt,
       releaseDate: info.firstAir,
       posterPath: info.poster,

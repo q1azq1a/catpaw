@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.14",
+  version: "1.3.15",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5778,8 +5778,8 @@ const __ysEpisodeInfo = {
   _sem: 0,
   _queue: [],
   _inflight: {},
-  empty() { return { total: 0, cur: 0, airCur: -1, ended: false, hasNext: false, failed: false, seasons: [] }; },
-  key(id) { return "yingshi-ep:v1:" + id; },
+  empty() { return { total: 0, cur: 0, airCur: -1, ended: false, hasNext: false, failed: false, seasons: [], firstAir: "", genreIds: [], poster: "", backdrop: "" }; },
+  key(id) { return "yingshi-ep:v2:" + id; },
   airKey(id, season) { return "yingshi-air:v1:" + id + ":" + season; },
   async _acquire() {
     if (this._sem < 6) { this._sem++; return; }
@@ -5875,6 +5875,10 @@ const __ysEpisodeInfo = {
       return info;
     }
     if (!d || typeof d !== "object") { info.failed = true; return info; }
+    info.firstAir = String(d.first_air_date || "");
+    info.genreIds = (Array.isArray(d.genres) ? d.genres : []).map(function (g) { return Math.floor(Number(g && g.id)) || 0; }).filter(function (x) { return x > 0; });
+    info.poster = String(d.poster_path || "");
+    info.backdrop = String(d.backdrop_path || "");
     info.seasons = (Array.isArray(d.seasons) ? d.seasons : []).map(function (x) { return [Math.floor(Number(x && x.season_number)) || 0, Math.floor(Number(x && x.episode_count)) || 0]; }).filter(function (pair) { return pair[0] > 0; });
     const seasonSum = info.seasons.reduce(function (sum, pair) { return sum + pair[1]; }, 0);
     const last = d.last_episode_to_air;
@@ -5917,6 +5921,14 @@ const __ysEpisodeInfo = {
     if (ended) { const t = displayTotal > 0 ? displayTotal : cur; if (t > 0) dur = "全" + t + "集"; }
     else if (cur > 0) dur = "更新至" + cur + "集";
     else if (displayTotal > 0) dur = "共" + displayTotal + "集";
+    // 日期回填：裸年/-01-01 垫日期/缺失时用 TMDB 真实首播日，首页 meta 才能显年月
+    const rdNow = String(item.releaseDate || "");
+    if (info.firstAir && /^\d{4}-\d{2}-\d{2}$/.test(info.firstAir) &&
+        (!/^\d{4}-\d{2}-\d{2}$/.test(rdNow) || /-01-01$/.test(rdNow))) {
+      item.releaseDate = info.firstAir;
+    }
+    if (!item.posterPath && info.poster) item.posterPath = info.poster;
+    if (!item.backdropPath && info.backdrop) item.backdropPath = info.backdrop;
     if (dur) {
       item.durationText = dur;
       // description 首行再放一份集数：模板可从 durationText 或首行任一通道解析。
@@ -5924,7 +5936,18 @@ const __ysEpisodeInfo = {
       const firstLine = desc.split("\n")[0].trim();
       if (firstLine !== dur) item.description = desc ? dur + "\n" + desc : dur;
     }
+    // 首播行：模板 meta 日期通道（url 条目 releaseDate 可能到不了模板）
+    const rdFull2 = /^\d{4}-\d{2}-\d{2}$/.test(String(item.releaseDate || "")) && !/-01-01$/.test(String(item.releaseDate)) ? String(item.releaseDate) : "";
+    if (rdFull2 && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(item.description || ""))) {
+      const lines = String(item.description || "") ? String(item.description).split("\n") : [];
+      const at = lines.length && /^(?:更新至\d+集|全\d+集|共\d+集)$/.test(lines[0].trim()) ? 1 : 0;
+      lines.splice(at, 0, "首播：" + rdFull2);
+      item.description = lines.join("\n");
+    }
     let gt = String(item.genreTitle || "");
+    if (!gt.replace(/★[\d.]+/g, "").trim() && Array.isArray(info.genreIds) && info.genreIds.length) {
+      gt = info.genreIds.map(function (id) { return mapTmdbGenreIdToChineseName(id); }).filter(Boolean).join("•");
+    }
     gt = gt.replace(/(^|[•·,，、\s]+)总\d+集(?=$|[•·,，、\s])/g, "$1").replace(/[•·,，、\s]+$/, "").trim();
     // 与已验证链路（动漫共和国/平台剧场）同形：genreTitle 用逗号分隔，评分一位小数
     gt = gt.replace(/[•·]/g, ",");
@@ -6106,7 +6129,69 @@ function __ysSubtitleGenres(item) {
 // 入口包装（v1.3.11）：显式函数声明包装，替代 eval 重绑。
 // eval 按字符串找函数名在加密/混淆运行时可能静默失败（try/catch 吞掉），
 // 导致集数/副标题 apply 在真机上从未执行；显式声明与入口同名，宿主按名调用即命中。
-async function __ysWrapEntry(orig, params, fallbackKind) { return __ysApplySubtitle(await __ysEpisodeInfo.apply(await orig(params)), fallbackKind); }
+
+// 日期富集（v1.3.15）：首页 meta 要「年月 · 类型」，豆瓣裸条目只有年、IMDb 未匹配
+// 兜底 -01-01、电影条目无集数富集，月份在源头就丢了。能查 TMDB 的补真实日期：
+//  - 有 TMDB id 的电影/剧集：detail 取 release_date/first_air_date；
+//  - 豆瓣裸条目：按标题+年份精确匹配 TMDB 搜索（标题全等且年份一致才采信，防错配），
+//    只补日期不换 id/海报/标题。查不到保持只有年，不编造月份。结果缓存 30 天。
+function __ysFullDate(v) {
+  const d = String(v || "");
+  return /^\d{4}-\d{2}-\d{2}$/.test(d) && !/-01-01$/.test(d) ? d : "";
+}
+function __ysInsertPremiere(item) {
+  const d = __ysFullDate(item.releaseDate);
+  if (!d || /首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(item.description || ""))) return;
+  const lines = String(item.description || "") ? String(item.description).split("\n") : [];
+  const at = lines.length && /^(?:更新至\d+集|全\d+集|共\d+集)$/.test(lines[0].trim()) ? 1 : 0;
+  lines.splice(at, 0, "首播：" + d);
+  item.description = lines.join("\n");
+}
+async function __ysDateEnrich(items) {
+  if (!Array.isArray(items)) return items;
+  const jobs = [];
+  for (const item of items) {
+    if (!item || typeof item !== "object" || !item.title) continue;
+    if (__ysFullDate(item.releaseDate)) { __ysInsertPremiere(item); continue; }
+    const kind = __ysMediaKind(item, "");
+    const tmdbId = Math.floor(Number(item.tmdb_id || item.tmdbId || (item.type === "tmdb" ? item.id : 0))) || 0;
+    const year = String(item.releaseDate || "").match(/^(\d{4})/);
+    const cacheKey = "ys-date:v1:" + (tmdbId > 0 ? kind + ":" + tmdbId : "douban:" + kind + ":" + item.title + ":" + (year ? year[1] : ""));
+    jobs.push((async function () {
+      let date = "";
+      try {
+        const cached = Widget.storage.get(cacheKey);
+        const cv = typeof cached === "string" ? JSON.parse(cached) : cached;
+        if (cv && typeof cv.date === "string" && Date.now() - (Number(cv.ts) || 0) < 30 * 86400000) date = cv.date;
+      } catch (e) {}
+      if (!date) {
+        try {
+          if (tmdbId > 0) {
+            const d = await __ysEpisodeInfo.tmdbGet(kind + "/" + tmdbId, { language: "zh-CN" });
+            date = __ysFullDate(d && (d.release_date || d.first_air_date));
+            if (date && !item.genreTitle && Array.isArray(d.genres)) {
+              item.genreTitle = d.genres.map(function (g) { return mapTmdbGenreIdToChineseName(g && g.id); }).filter(Boolean).join("•");
+            }
+          } else if (item.type === "douban" && year) {
+            const body = await __ysEpisodeInfo.tmdbGet("search/" + kind, { query: item.title, language: "zh-CN", include_adult: "false" });
+            const norm = function (t) { return String(t || "").replace(/[\s·・:：\-—_]/g, "").toLowerCase(); };
+            for (const r of (body && body.results) || []) {
+              const rd = __ysFullDate(r && (r.release_date || r.first_air_date));
+              if (!rd || rd.slice(0, 4) !== year[1]) continue;
+              const titles = [r.title, r.name, r.original_title, r.original_name];
+              if (titles.some(function (t) { return norm(t) === norm(item.title); })) { date = rd; break; }
+            }
+          }
+        } catch (e) { date = ""; }
+        try { Widget.storage.set(cacheKey, { ts: Date.now(), date: date }); } catch (e) {}
+      }
+      if (date) { item.releaseDate = date; __ysInsertPremiere(item); }
+    })());
+  }
+  await Promise.all(jobs);
+  return items;
+}
+async function __ysWrapEntry(orig, params, fallbackKind) { return __ysApplySubtitle(await __ysDateEnrich(await __ysEpisodeInfo.apply(await orig(params))), fallbackKind); }
 async function loadTodayHotTV(params) { return __ysWrapEntry(__ysOrig_loadTodayHotTV, params || {}, "tv"); }
 async function loadTodayHotMovies(params) { return __ysWrapEntry(__ysOrig_loadTodayHotMovies, params || {}, "movie"); }
 async function tmdbTopRated(params) { return __ysWrapEntry(__ysOrig_tmdbTopRated, params || {}); }

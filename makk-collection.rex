@@ -12,8 +12,8 @@
       "id": "rex.platform.patched",
       "requiredVersion": "0.0.1",
       "title": "平台剧场（角标补丁版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform-patched.js?v=229",
-      "version": "2.2.9"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform-patched.js?v=230",
+      "version": "2.2.10"
     },
     {
       "author": "MakkaPakka518（补丁版）",
@@ -22,8 +22,8 @@
       "id": "rex.ultime.patched",
       "requiredVersion": "0.0.1",
       "title": "终极聚合（角标补丁版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime-patched.js?v=141",
-      "version": "1.4.1"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime-patched.js?v=142",
+      "version": "1.4.2"
     },
     {
       "author": "阿米诺斯（修复版）",
@@ -32,8 +32,8 @@
       "id": "rex.yingshi.patched",
       "requiredVersion": "0.0.2",
       "title": "影视榜单（修复版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi-patched.js?v=1314",
-      "version": "1.3.14"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi-patched.js?v=1315",
+      "version": "1.3.15"
     }
   ]
 }
