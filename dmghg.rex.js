@@ -16,11 +16,11 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.16",
+    version: "2.2.17",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
-    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.16：首页副标题与完结角标修复——集数原文冗余进 genreTitle tag、到顶无下一集按 makk 口径判完结；首页副标题集数·更新时间·评分，列表页年月·集数 ★评分，播出角标）",
+    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.17：首页副标题年月·更新时间，列表页过百只写当前集数；播出角标）",
     author: "dmghg",
     modules: [
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
@@ -693,11 +693,12 @@ function continuBadgeText(continu) {
     if (!b || !(b.episode >= 1)) return "";
     return b.ended ? ("全" + b.episode + "集") : ("更新至" + b.episode + "集");
 }
-// v2.2.15 列表页副标题统一规则: 「YYYY-MM·当前/总 ★评分」(连载段不带「集」);
-// 完结≤100「YYYY-MM·N集 ★评分」, 总数/完结数>100 省「集」只写裸数字。
+// v2.2.17 列表页副标题统一规则: 连载总集数≤100「YYYY-MM·当前/总 ★评分」
+// (连载段不带「集」), 连载总集数>100 只写当前集数裸数字「YYYY-MM·508 ★评分」;
+// 完结≤100「YYYY-MM·N集 ★评分」, 完结>100 只写裸数字。角标过百仍「508/554」。
 // 年月只取 TMDB 完整首播日; 未绑定/查不到时降级为「集数段 ★评分」或仅集数段,
 // 不拿上游年份垫出的 01 月冒充。无集数时有年月/评分写「YYYY-MM ★评分」,
-// 两者皆无才回退排期原文。首页副标题由模板另行拼「集数·更新时间·评分」, 不读此字段。
+// 两者皆无才回退排期原文。首页副标题由模板另行拼「年月 · 更新时间」, 不读此字段。
 function listSubtitle(badge, total, ended, rating, releaseDate) {
     var ep = badge && badge.episode >= 1 ? badge.episode : 0;
     var tot = Math.floor(Number(total) || 0);
@@ -707,7 +708,7 @@ function listSubtitle(badge, total, ended, rating, releaseDate) {
             var n = ep;
             seg = n > 100 ? String(n) : (n + "集");
         } else if (tot > ep) {
-            seg = ep + "/" + tot;
+            seg = tot > 100 ? String(ep) : (ep + "/" + tot);
         } else {
             seg = ep > 100 ? String(ep) : (ep + "集");
         }
@@ -752,8 +753,8 @@ function nextAirLine(schedule, episode, now) {
 function airingOn(params) {
     return String((params && params.airing) || "on") !== "off";
 }
-// url 型条目 (未绑定) 角标: subtitle 即 continu 原文, 集数写 durationText、副标题三段
-// 「集数 · 排期」(未绑定无评分段; 完结只剩集数段「全N集」, 无集数时排期原文兜底)。
+// url 型条目 (未绑定) 角标: subtitle 即 continu 原文, 集数写 durationText; 首页副标题
+// 由模板拼排期原文 (未绑定无 TMDB 年月, 只显更新时间), 列表页 subtitle 另行降级。
 // v2.2.9 按 MakkaPakka 样式对齐: description 首行 episodeText (组件样式解析通道之一),
 // genreTitle 顺序「排期,原类型...」供组件样式 meta 行; 未绑定条目 releaseDate 为
 function withAiringBadge(item) {
@@ -1145,7 +1146,7 @@ function buildTmdbItem(base, m, airing) {
     // TMDB 评分 (v2.2.6): rating 字段供 App 卡片评分位渲染; vote_average=0 表示尚无评分,
     // 不伪造不显示。副标题形态分开关:
     // 列表页 subtitle 统一「年月·集数 ★评分」规则 (见 listSubtitle);
-    // 首页副标题由模板用 durationText/排期 tag/rating 另拼集数·更新时间·评分。
+    // 首页副标题由模板用首播年月通道/排期 tag 另拼「年月 · 更新时间」, 不含集数/评分。
     var rating = (typeof m.vote_average === "number" && m.vote_average > 0) ? Math.round(m.vote_average * 10) / 10 : 0;
     if (rating > 0) item.rating = rating;
     // v2.2.14 总集数与完结判定 (收紧, 修长寿国漫假完结): 完结 = continu 完结判定
@@ -1174,7 +1175,8 @@ function buildTmdbItem(base, m, airing) {
             item.durationText = epText;
         }
     }
-    // 列表页副标题不分 airing 开关统一规则口径; 总数失效/未发射时不拼当前/总集。
+    // 列表页副标题不分 airing 开关统一规则口径; 总数失效/未发射时不拼当前/总集,
+    // 连载总数>100 只写当前集数 (角标仍当前/总集)。
     var listSub = listSubtitle(badge0, emitTotal ? totalEps : 0, effEnded, rating, item.releaseDate || "");
     if (listSub) item.subtitle = listSub; else delete item.subtitle;
     var desc = stripHtml(m.overview);
@@ -1208,14 +1210,24 @@ function buildTmdbItem(base, m, airing) {
         // v2.2.16 集数原文冗余 tag (总 tag 之前): durationText/简介首行任一通道被
         // 宿主投影剥离时, 模板仍能从 genreTitle 解析完结/连载状态与当前集数。
         if (epText && gtParts.indexOf(epText) < 0) gtParts.push(epText);
+        // v2.2.17 首播年月冗余 tag: 首页副标题「年月 · 更新时间」的年月通道。
+        // 只写 TMDB 完整首播日的年月; 未绑定条目的上游年份垫月不进 tag, 防冒充。
+        if (item.releaseDate) gtParts.push("首播" + item.releaseDate.slice(0, 7));
         // v2.2.13 总集数 tag 放末尾: 不占 makka11 meta 前三, 供角标模板拼「当前/总集数」
         // v2.2.14 发射护栏见上 (失效总数不发, 防模板拼出假「全N集」)
         if (emitTotal) gtParts.push("总" + totalEps + "集");
         if (gtParts.length) item.genreTitle = gtParts.join(",");
     } else {
         if (desc) item.description = desc.length > 300 ? desc.slice(0, 300) : desc;
-        if (base.genreTitle) item.genreTitle = base.genreTitle;
-        if (emitTotal) item.genreTitle = (item.genreTitle ? item.genreTitle + "," : "") + "总" + totalEps + "集";
+        var offGtParts = [];
+        String(base.genreTitle || "").split(/[,，、\/]/).forEach(function (t) {
+            t = t.trim();
+            if (t && offGtParts.indexOf(t) < 0) offGtParts.push(t);
+        });
+        // airing=off 同样带首播年月 tag, 供首页模板拼「年月 · 更新时间」。
+        if (item.releaseDate) offGtParts.push("首播" + item.releaseDate.slice(0, 7));
+        if (emitTotal) offGtParts.push("总" + totalEps + "集");
+        if (offGtParts.length) item.genreTitle = offGtParts.join(",");
     }
     return item;
 }
