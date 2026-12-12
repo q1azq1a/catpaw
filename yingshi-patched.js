@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.15",
+  version: "1.3.16",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5990,12 +5990,12 @@ const __ysEpisodeInfo = {
 // 列表页副标题：剧集「年月·集数段 ★评分」（如 2026-12·11/18 ★8.3、2008-01·62集 ★9.5；
 // 年月与集数段用 · 无空格隔开，评分前单个空格、有评分才 append）；电影「年月  ★评分」
 // （如 1994-09  ★9.3，年月后两个空格、★作分隔，不加 ·；用户 2026-12-11 23:22 定口径；无评分只写年月）。
-// 集数段：连载「当前/总」不带「集」字、完结「总集」（2026-12-12 用户改，全N→N集，最终口径）、仅当前「当前」、仅总数「共总」；
-// 总数>100（严格大于）时不显示总数：连载只写当前集数、完结只写总数本身裸数字、
+// 集数段：连载「当前/总」不带「集」字、完结「全总集」（2026-12-12 用户定：完结≤100 全N集、过百全N）、仅当前「当前」、仅总数「共总」；
+// 总数>100（严格大于）时不显示总数：连载只写当前集数、完结过百写全N、
 // 仅总数时集数段整体省略；总数恰好 100 仍显示。无集数数据时按电影式「年月  ★评分」。
 // 类型一律不进列表页副标题；首页副标题是模板侧的事（年月·类型，走 home 模板 metaText），不在此改。
 // 集数段合成：durationText（__ysEpisodeInfo.apply 产物）+ genreTitle 尾「总N集」tag——
-//  "全N集"→"全N"；"更新至C集"+总T集（T>C）→"C/T"；无总集数 tag 时只写当前集数
+//  "全N集"原样；"更新至C集"+总T集（T>C）→"C/T"；无总集数 tag 时只写当前集数
 //  （"C"，与平台/终极聚合补丁同口径），不编造。无日期不编造（只有集数段时只写集数段+评分）；
 //  无集数数据不编造（只有年月+评分时按电影式）；两者皆无不写 subtitle。
 // 日期可信度（__ysSubtitleDate，沿用上一轮）：-01-01 一律只认年；日=01 的月-only 垫日期，
@@ -6051,14 +6051,14 @@ function __ysMediaKind(item, fallbackKind) {
   return "movie";
 }
 // 剧集副标题集数段：把药丸文案（durationText）+ genreTitle「总N集」tag 合成短格式（不带「集」字）。
-// 连载「C/T」、完结「T集」；总集数不可靠（无 tag）时只写当前集数「C」，不编造；
-// 未播「共T集」→「共T」；总数>100 时只写当前集数（完结写总数裸数字、仅总数时返回 "" 省略整段）。
+// 连载「C/T」、完结「全T集」；总集数不可靠（无 tag）时只写当前集数「C」，不编造；
+// 未播「共T集」→「共T」；总数>100 时连载只写当前集数（完结写全N、仅总数时返回 "" 省略整段）。
 // 其余形态（「共N期」等）沿用 durationText 原文。
 function __ysSubtitleEpSeg(item) {
   const dur = String(item.durationText || "").trim();
   if (!dur) return "";
   const ended = dur.match(/^全(\d+)集$/);
-  if (ended) { const t = Number(ended[1]); return t > 100 ? String(t) : String(t) + "集"; }
+  if (ended) { const t = Number(ended[1]); return t > 100 ? "全" + t : "全" + t + "集"; }
   const cur = dur.match(/^更新至(\d+)集$/);
   if (cur) {
     const total = String(item.genreTitle || "").match(/总(\d+)集/);
@@ -6090,7 +6090,7 @@ function __ysApplySubtitle(items, fallbackKind) {
     } else {
       // 剧集新口径（2026-12-11 23:55/23:58）：「年月·集数段 ★评分」，年月与集数段
       // 用 · 无空格隔开，评分前单个空格、有评分才 append；集数段不带「集」字，
-      // 总数>100 时只写当前集数（完结写总数裸数字、仅总数时集数段省略，见
+      // 总数>100 时连载只写当前集数（完结写全N、仅总数时集数段省略，见
       // __ysSubtitleEpSeg）；无集数数据时按电影式「年月  ★评分」（两个空格）；
       // 无日期只写集数段+评分；两者皆无不写 subtitle。日期段取年月，无则退年份。
       const dateSeg = d.ym || d.year || "";

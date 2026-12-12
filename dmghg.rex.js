@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.17",
+    version: "2.2.18",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -706,7 +706,7 @@ function listSubtitle(badge, total, ended, rating, releaseDate) {
     if (ep >= 1) {
         if (ended) {
             var n = ep;
-            seg = n > 100 ? String(n) : (n + "集");
+            seg = n > 100 ? ("全" + n) : ("全" + n + "集");
         } else if (tot > ep) {
             seg = tot > 100 ? String(ep) : (ep + "/" + tot);
         } else {

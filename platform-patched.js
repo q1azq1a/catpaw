@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.10",
+  version: "2.2.11",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1449,15 +1449,20 @@ const TmdbInfo = {
       }
       if (it.mediaType !== "tv") continue;
       // 兜底副标题（同步先写，富集成功后覆盖）：防富集失败/跳过时宿主拿
-      // durationText「全N集」当副标题；已有 subtitle 里的全N 一并归一为 N集。
+      // durationText「全N集」当副标题；已有 subtitle 完结段一并归一为「全N集」
+      // （2026-12-12 用户定：完结≤100 全N集、过百全N）。
       if (typeof it.subtitle === "string" && it.subtitle) {
-        it.subtitle = it.subtitle.replace(/全\s*(\d+)\s*(集|期|话)/g, "$1$2").replace(/全\s*(\d+)(?![\d集期话])/g, "$1集");
+        const normEnded = (pre, n, unit) => Number(n) > 100 ? pre + "全" + n : pre + "全" + n + unit;
+        it.subtitle = it.subtitle.replace(/全\s*(\d+)\s*(集|期|话)/g, (m, n, unit) => normEnded("", n, unit))
+          .replace(/全\s*(\d+)(?![\d集期话])/g, (m, n) => normEnded("", n, "集"))
+          .replace(/·(\d+)(集|期|话)(?=\s★|$)/g, (m, n, unit) => normEnded("·", n, unit))
+          .replace(/^(\d+)(集|期|话)(?=\s★|$)/g, (m, n, unit) => normEnded("", n, unit));
       } else {
         const fst = parseEpisodeState(it.durationText) || {};
         const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate).slice(0, 7) : "";
         const fu = fst.unit && fst.unit !== "集" ? fst.unit : "";
         let fseg = "";
-        if (fst.ended && fst.total > 0) fseg = fst.total > 100 ? String(fst.total) : String(fst.total) + (fu || "集");
+        if (fst.ended && fst.total > 0) fseg = fst.total > 100 ? "全" + fst.total : "全" + fst.total + (fu || "集");
         else if (fst.cur > 0 && fst.total > fst.cur) fseg = fst.total > 100 ? String(fst.cur) : fst.cur + "/" + fst.total + fu;
         else if (fst.cur > 0) fseg = String(fst.cur) + fu;
         else if (fst.total > 0) fseg = fst.total > 100 ? "" : "共" + fst.total + fu;
@@ -1547,9 +1552,9 @@ const TmdbInfo = {
         if (gt) it.genreTitle = gt;
         // 列表页副标题新口径（用户 2026-12-11 23:55 定、23:58 补过百规则）：
         // 剧集「YYYY-MM·集数段 ★评分」（年月与集数段用 · 无空格隔开，评分前单个空格，
-        // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「总集」（2026-12-12 用户改，全N→N集，最终口径）、
+        // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「全总集」（2026-12-12 用户定：完结≤100 全N集、过百全N）、
         // 仅当前「当前」、仅总数「共总」；总数>100（严格大于）时不显示总数：连载只写
-        // 当前集数、完结只写总数本身裸数字、仅总数时集数段整体省略；总数恰好 100
+        // 当前集数、完结过百写全N、仅总数时集数段整体省略；总数恰好 100
         // 仍显示。无集数数据时按电影式「YYYY-MM  ★评分」（两个空格）；无日期只写
         // 集数段+评分；两者皆无不写 subtitle、不编造。unit 为「期」时保留单位
         // （用户只要求去「集」）；SxxEyy 原样。集数段与右上药丸 durationText 分开算
@@ -1558,7 +1563,7 @@ const TmdbInfo = {
         const ym = airDate ? airDate.slice(0, 7) : "";
         const u = unit === "集" ? "" : unit;
         let epSeg = "";
-        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? String(t) : String(t) + (u || "集"); }
+        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? "全" + t : "全" + t + (u || "集"); }
         else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
         else if (cur > 0 && total > 0 && emitTotal) epSeg = total > 100 ? String(cur) : cur + "/" + total + u;
         else if (cur > 0) epSeg = String(cur) + u;

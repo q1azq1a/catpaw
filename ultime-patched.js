@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.2",
+    version: "1.4.3",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1462,7 +1462,7 @@ const UltimeInfo = {
       const cappedEnded = total > 0 && cur >= total && cur <= maintained && info.hasNextKnown && !info.hasNext;
       const ended = info.ended || cappedEnded;
       emitTotal = total > 0 && !(cur >= 1 && total < cur) && !(cur >= 1 && total === cur && !ended);
-      if (ended) { const t = Math.max(total, cur); if (t > 0) { dur = "全" + t + "集"; epSeg = t > 100 ? String(t) : String(t) + "集"; } }
+      if (ended) { const t = Math.max(total, cur); if (t > 0) { dur = "全" + t + "集"; epSeg = t > 100 ? "全" + t : "全" + t + "集"; } }
       else if (cur > 0 && total > 0) { dur = "更新至" + cur + "集"; epSeg = total > 100 ? String(cur) : cur + "/" + total; }
       else if (cur > 0) { dur = "更新至" + cur + "集"; epSeg = String(cur); }
       else if (total > 0) { dur = "共" + total + "集"; epSeg = total > 100 ? "" : String(total); }
@@ -1471,9 +1471,9 @@ const UltimeInfo = {
     if (mediaType === "tv" && emitTotal) gt = gt ? gt + " / 总" + total + "集" : "总" + total + "集";
     // 列表页副标题新口径（用户 2026-12-11 23:55 定、23:58 补过百规则）：
     // 剧集「YYYY-MM·集数段 ★评分」（年月与集数段用 · 无空格隔开，评分前单个空格，
-    // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「总集」（2026-12-12 用户改，全N→N集，最终口径）、
+    // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「全总集」（2026-12-12 用户定：完结≤100 全N集、过百全N）、
     // 仅当前「当前」、仅总数写裸数字；总数>100（严格大于）时不显示总数：连载只写
-    // 当前集数、完结只写总数本身裸数字、仅总数时集数段整体省略；总数恰好 100
+    // 当前集数、完结过百写全N、仅总数时集数段整体省略；总数恰好 100
     // 仍显示。无集数数据时按电影式「YYYY-MM  ★评分」（两个空格）；无日期只写
     // 集数段+评分；两者皆无不写 subtitle、不编造。电影口径不变「YYYY-MM  ★评分」。
     // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关；durationText
