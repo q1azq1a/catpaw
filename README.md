@@ -7,6 +7,9 @@ Rex 模块与首页包。版式按 2026-12-12 定版：贴合文字小玻璃块�
 
 导入顺序：先添加/刷新模块订阅，再导入首页包（旧首页删掉再导）。链接都在代码块里，点代码块右上角的复制按钮即可复制。
 
+注意区分两种 .rex：**订阅清单**（makk-collection.rex、dmghg.rex）在 Rex 里用订阅链接添加；
+**首页包**（rex-home/ 下的 .rex）不能当订阅添加，要先下载成文件，再在 Rex 里导入。
+
 ## 模块合集（平台剧场 + 终极聚合 + 影视榜单补丁版）
 
 合集订阅（在 Rex 里用订阅链接添加，标题「makk-评分集数」）：
@@ -50,16 +53,3 @@ https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/dmghg-home-poster
 https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/dmghg-home-landscape.rex
 ```
 
-## 影视榜单修复版
-
-模块订阅 v1.3.15（在 Rex 里用订阅链接添加）：
-
-```
-https://raw.githubusercontent.com/q1azq1a/catpaw/main/yingshi-patched.rex
-```
-
-首页包（下载后在 Rex 里导入）。竖版：
-
-```
-https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex-home/yingshi-home-poster.rex
-```
