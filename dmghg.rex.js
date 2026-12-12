@@ -16,11 +16,11 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.14",
+    version: "2.2.15",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
-    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.14：修长寿国漫假完结——总集数取 TMDB 多口径最大值、完结判定收紧、总数缓存 24 小时刷新与自愈；封面 TMDB 主海报、默认横版+播出角标、副标题集数·更新时间·评分）",
+    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.15：版式统一——列表页竖版海报、副标题年月·集数 ★评分；首页副标题保留集数·更新时间·评分，播出角标）",
     author: "dmghg",
     modules: [
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
@@ -693,16 +693,30 @@ function continuBadgeText(continu) {
     if (!b || !(b.episode >= 1)) return "";
     return b.ended ? ("全" + b.episode + "集") : ("更新至" + b.episode + "集");
 }
-// v2.2.10 角标开副标题三段: 「集数 · 更新时间(排期) · 评分」
-// (如「更新至203集 · 周六11:00 · ★8.5」; 完结无排期段「全24集 · ★8.5」;
-// 集数解析不出时回退「排期 · ★评分」——排期段即 continu 原文去尾「更」兜底,
-// 「正片」类只作兜底段不进集数段; 无评分省略 ★ 段。rating=0 表示无评分段)
-function airingSubtitle(badge, rating) {
-    var parts = [];
-    if (badge && badge.episode >= 1) parts.push(badge.ended ? ("全" + badge.episode + "集") : ("更新至" + badge.episode + "集"));
-    if (badge && badge.schedule) parts.push(badge.schedule);
-    if (rating > 0) parts.push("★" + rating.toFixed(1));
-    return parts.join(" · ");
+// v2.2.15 列表页副标题统一规则: 「YYYY-MM·当前/总 ★评分」(连载段不带「集」);
+// 完结≤100「YYYY-MM·N集 ★评分」, 总数/完结数>100 省「集」只写裸数字。
+// 年月只取 TMDB 完整首播日; 未绑定/查不到时降级为「集数段 ★评分」或仅集数段,
+// 不拿上游年份垫出的 01 月冒充。无集数时有年月/评分写「YYYY-MM ★评分」,
+// 两者皆无才回退排期原文。首页副标题由模板另行拼「集数·更新时间·评分」, 不读此字段。
+function listSubtitle(badge, total, ended, rating, releaseDate) {
+    var ep = badge && badge.episode >= 1 ? badge.episode : 0;
+    var tot = Math.floor(Number(total) || 0);
+    var seg = "";
+    if (ep >= 1) {
+        if (ended) {
+            var n = ep;
+            seg = n > 100 ? String(n) : (n + "集");
+        } else if (tot > ep) {
+            seg = ep + "/" + tot;
+        } else {
+            seg = ep > 100 ? String(ep) : (ep + "集");
+        }
+    }
+    var ym = /^\d{4}-\d{2}-\d{2}$/.test(String(releaseDate || "")) ? String(releaseDate).slice(0, 7) : "";
+    var main = ym && seg ? (ym + "·" + seg) : (seg || ym);
+    if (!main && badge && badge.schedule) main = badge.schedule;
+    if (rating > 0) main = main ? (main + " ★" + rating.toFixed(1)) : ("★" + rating.toFixed(1));
+    return main;
 }
 // v2.2.9 description 排期行 (makka11 组件样式可解析形态「MM/DD 播第N集」):
 // 按排期 (周X HH:MM, 含「二六10:00」多日简写) 计算下一次播出日期, 集号 N+1。
@@ -768,7 +782,7 @@ function withAiringBadge(item) {
         if (t && gtParts.indexOf(t) < 0) gtParts.push(t);
     });
     if (gtParts.length) item.genreTitle = gtParts.join(","); else delete item.genreTitle;
-    var sub = airingSubtitle(b, 0);
+    var sub = listSubtitle(b, 0, !!(b && b.ended), 0, "");
     if (sub) item.subtitle = sub; else delete item.subtitle;
     return item;
 }
@@ -1114,17 +1128,11 @@ function buildTmdbItem(base, m, airing) {
     var poster = String(m.poster_path || "").trim();
     if (poster) item.posterPath = poster;
     else if (base.coverUrl) item.coverUrl = base.coverUrl;
-    // backdropPath 保留 (详情页横版图可用)。v2.2.9: airing=on 且有真实 backdrop 时加
-    // coverRatio 1.7778 切横版卡——真机证据: 原生行与 MakkaPakka 豆瓣热榜的药丸都
-    // 出现在横版卡上, v2.2.7 横版无 durationText、v2.2.8 有 durationText 无横版均未出
-    // 药丸, 「横版+durationText」组合本版首试。makka11 组件样式图片只读 backdropPath
-    // (posterPath 不读): airing=on 且 TMDB 无 backdrop 时以 poster 完整 URL 兜底填
-    // backdropPath (竖版图被横版框裁切胜过空白), 此时不写 coverRatio (原生保持竖版)。
-    // airing=off 不写 coverRatio、不兜底 (v2.2.6 竖版回退形态不变)。
+    // backdropPath 保留供详情页横版图; v2.2.15 起不写 coverRatio, 列表页统一竖版海报。
+    // airing=on 且 TMDB 无 backdrop 时以 poster 完整 URL 兜底填 backdropPath, 供旧组件样式读图。
     var backdrop = String(m.backdrop_path || "").trim();
     if (backdrop) {
         item.backdropPath = backdrop;
-        if (airing) item.coverRatio = 1.7778;
     } else if (airing) {
         if (poster) item.backdropPath = "https://image.tmdb.org/t/p/w780" + poster;
         else if (base.coverUrl) item.backdropPath = base.coverUrl;
@@ -1133,12 +1141,8 @@ function buildTmdbItem(base, m, airing) {
     if (/^\d{4}-\d{2}-\d{2}$/.test(air)) item.releaseDate = air;
     // TMDB 评分 (v2.2.6): rating 字段供 App 卡片评分位渲染; vote_average=0 表示尚无评分,
     // 不伪造不显示。副标题形态分开关:
-    // - airing=on: 「集数 · 排期 · ★评分」三段 (v2.2.10 定版: 默认横版+角标,
-    //   副标题集数与药丸同文并列展示; 完结无排期段, 无集数回退「排期 · ★评分」,
-    //   无评分省略 ★ 段)
-    // - airing=off: continu 原文 (v2.2.10 起不再加「★评分 · 」前缀——网格页副标题
-    //   带评分易截断且冗余; rating 字段保留供卡片评分位/详情使用, 只去副标题展示。
-    //   continu 为空则无副标题, 「正片」类原文照常显示)
+    // 列表页 subtitle 统一「年月·集数 ★评分」规则 (见 listSubtitle);
+    // 首页副标题由模板用 durationText/排期 tag/rating 另拼集数·更新时间·评分。
     var rating = (typeof m.vote_average === "number" && m.vote_average > 0) ? Math.round(m.vote_average * 10) / 10 : 0;
     if (rating > 0) item.rating = rating;
     // v2.2.14 总集数与完结判定 (收紧, 修长寿国漫假完结): 完结 = continu 完结判定
@@ -1164,10 +1168,10 @@ function buildTmdbItem(base, m, airing) {
             epText = effEnded ? ("全" + badge.episode + "集") : ("更新至" + badge.episode + "集");
             item.durationText = epText;
         }
-        var sub = airingSubtitle(badge, rating);
-        if (sub) item.subtitle = sub; else delete item.subtitle;
     }
-    // airing=off: item.subtitle 已是 base.subtitle (continu 原文), 不再拼 ★评分 前缀
+    // 列表页副标题不分 airing 开关统一规则口径; 总数失效/未发射时不拼当前/总集。
+    var listSub = listSubtitle(badge0, emitTotal ? totalEps : 0, effEnded, rating, item.releaseDate || "");
+    if (listSub) item.subtitle = listSub; else delete item.subtitle;
     var desc = stripHtml(m.overview);
     if (!desc && base.description) desc = base.description;
     if (airing) {
@@ -1385,7 +1389,14 @@ async function resolveTmdb(items, budgetMs, airing) {
             }
         });
     }
-    return perItem.map(function (p) { return p.match ? buildTmdbItem(p.item, p.match, airing) : (airing ? withAiringBadge(p.item) : p.item); });
+    return perItem.map(function (p) {
+        if (p.match) return buildTmdbItem(p.item, p.match, airing);
+        if (airing) return withAiringBadge(p.item);
+        var b = parseContinuBadge(p.item && p.item.subtitle);
+        var sub = listSubtitle(b, 0, !!(b && b.ended), 0, "");
+        if (sub) p.item.subtitle = sub; else delete p.item.subtitle;
+        return p.item;
+    });
 }
 async function search(params) {
     // 页码: 缺失/0/负数/非数字一律按第 1 页; 第 1 页已合并全部结果, page>1 返回 [] 防翻页重复
