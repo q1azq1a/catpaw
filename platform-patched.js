@@ -1494,7 +1494,7 @@ const TmdbInfo = {
         if (gt) it.genreTitle = gt;
         // 列表页副标题新口径（用户 2026-12-11 23:55 定、23:58 补过百规则）：
         // 剧集「YYYY-MM·集数段 ★评分」（年月与集数段用 · 无空格隔开，评分前单个空格，
-        // 有评分才 append）；集数段不带「集」字：连载「当前/总」、完结「全总」、
+        // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「总集」（2026-12-12 用户改，全N→N集，最终口径）、
         // 仅当前「当前」、仅总数「共总」；总数>100（严格大于）时不显示总数：连载只写
         // 当前集数、完结只写总数本身裸数字、仅总数时集数段整体省略；总数恰好 100
         // 仍显示。无集数数据时按电影式「YYYY-MM  ★评分」（两个空格）；无日期只写
@@ -1505,7 +1505,7 @@ const TmdbInfo = {
         const ym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate).slice(0, 7) : "";
         const u = unit === "集" ? "" : unit;
         let epSeg = "";
-        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? String(t) : "全" + t + u; }
+        if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = t > 100 ? String(t) : String(t) + (u || "集"); }
         else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
         else if (cur > 0 && total > 0 && emitTotal) epSeg = total > 100 ? String(cur) : cur + "/" + total + u;
         else if (cur > 0) epSeg = String(cur) + u;
