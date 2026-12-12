@@ -6,10 +6,10 @@
 WidgetMetadata = {
   id: "rex.platform.patched",
   title: "平台剧场（角标补丁版）",
-  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道）",
+  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.8",
+  version: "2.2.9",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -323,6 +323,8 @@ WidgetMetadata = {
             { title: "高分優先", value: "rating" }
           ]
         },
+        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
+          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] },
         {
           name: "page",
           title: "頁碼",
@@ -1486,6 +1488,28 @@ const TmdbInfo = {
         else if (cur > 0) dur = "更新至" + cur + unit;
         else if (total > 0) dur = "共" + total + unit;
         if (dur) { it.durationText = dur; this.syncFirstLine(it, dur); }
+        // v2.2.9 首页副标题通道补齐：FlixPatrol/动画疯等 builder 的 genreTitle 写空、
+        // 简介无「首播：」行，模板 metaText 拼不出「年月 · 类型」（TOP10/巴哈姆特行
+        // 标题下整行不显示，骨朵行缺年月）。无真实类型时用 TMDB genres 回填（已有
+        // 类型不重复补，避免与豆瓣/骨朵/看点标签叠两份）；简介缺首播行时插入，
+        // 位置在集数首行之后，与豆瓣 builder 的 [集数, 首播, 简介] 结构一致，
+        // 不覆盖集数首行通道。日期取回填后的 releaseDate、缺失退 TMDB 首播日，
+        // 全日期才补、不编造。
+        const gtSegs = String(it.genreTitle || "").split(/[,，]|\s\/\s/).map(s => s.trim()).filter(Boolean)
+          .filter(s => s.indexOf("★") < 0 && !/^总\d+(?:集|期|话)$/.test(s));
+        if (!gtSegs.length) {
+          const gtxt = genreRankGenreText(info.genres);
+          if (gtxt) it.genreTitle = gtxt;
+        }
+        const airDate = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate)
+          : (/^\d{4}-\d{2}-\d{2}$/.test(String(info.firstAir || "")) ? String(info.firstAir) : "");
+        if (airDate && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
+          const lines = typeof it.description === "string" && it.description ? it.description.split("\n") : [];
+          while (lines.length && lines[lines.length - 1] === "") lines.pop();
+          const at = lines.length && parseEpisodeState(lines[0]) ? 1 : 0;
+          lines.splice(at, 0, "首播：" + airDate);
+          it.description = lines.join("\n");
+        }
         // genreTitle 末尾追加 ★评分 tag 与「总N集」tag（不污染 meta 前段类型）
         const sep = it.genreTitle && it.genreTitle.indexOf(" / ") >= 0 ? " / " : ",";
         let gt = it.genreTitle || "";
@@ -1918,7 +1942,24 @@ async function loadMangoTV(params = {}) {
   let list = data?.[sort_by] || [];
 
   list = Utils.sortList(list, params.sort_type); // 同步调用
-  return Utils.toVideoItems(Utils.paginate(list, params.page));
+  const page = Utils.paginate(list, params.page);
+  if (params.airing !== "on") return Utils.toVideoItems(page);
+  // v2.2.9 airing 富集分支（仿骨朵 builder）：转 url 型经 TmdbInfo.apply，
+  // 列表页副标题按规则写；无 tmdbId 的条目回退裸身份不丢弃，榜单口径不变。
+  const airingItems = page.map(raw => {
+    if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
+    const tmdbId = Number(raw.tmdbId || raw.id);
+    if (!Number.isFinite(tmdbId) || tmdbId <= 0) return Utils.toVideoItem(raw);
+    const link = `tmdb:tv:${tmdbId}`;
+    const premiere = /^\d{4}-\d{2}-\d{2}$/.test(raw.releaseDate || "") ? `首播：${raw.releaseDate}` : "";
+    return { id: link, link, type: "url", title: raw.title || "", mediaType: "tv",
+      description: [premiere, raw.description].filter(Boolean).join("\n"),
+      genreTitle: raw.genreTitle || "", releaseDate: raw.releaseDate || "",
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Number(raw.rating) : undefined,
+      ...(raw.episodeText ? { durationText: raw.episodeText } : {}) };
+  }).filter(Boolean);
+  return TmdbInfo.apply(airingItems);
 }
 
 /**
@@ -2064,7 +2105,10 @@ async function loadFlixPatrolRanked(params = {}) {
         description: String(raw.rank)
       });
     }
-    return items;
+    // v2.2.9：经 TmdbInfo.apply 富集，列表页副标题按规则写（剧集补类型/首播行
+    // 通道同 TOP10 行）；名次数字留在简介里不被集数首行覆盖丢失，首页 template-9
+    // 名次取宿主 layout.index、原版样式不受影响。
+    return TmdbInfo.apply(items);
   } catch (error) {
     console.error("[loadFlixPatrolRanked] 失败:", error.message || error);
     throw error;
