@@ -6,12 +6,15 @@
 //   {"key":"dongpiandi","name":"懂片帝","type":3,"api":"./dongpiandi.js",
 //    "ext":{"hosts":["https://dongpian10.com","https://dongpiandi.ai","https://dongpian6.com"],
 //           "username":"","password":"","cookie":"",
-//           "pageSize":20,"maxLines":20,"officialLines":20}}
-// 线路策略：line_options 全量收集，只优先官方/专享的 1080P/4K（4K 在前）；
+//           "pageSize":20,"maxLines":20,"officialLines":20,"preferQuality":"1080"}}
+// 线路策略：line_options 全量收集，只优先官方/专享的 1080P/4K；
+// 起播默认 1080P 先行（带宽约为 4K 的 1/3~1/4、首帧快，1080 不可达自动回退 4K），
+// ext.preferQuality 填 "4k" 则 4K 先行。
 // 无符合线路时才逐级放宽到官方/专享其它清晰度、再到全部可播线路，避免无源可播。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
 // 填 cookie 直接用登录态；只填账号密码则播放时尝试登录换 session；都不填匿名用采集线路。
-// 多域名：首次调用顺序短超时测速选最快（桥接不支持并发、并发会互相取消），失败自动切下一个。
+// 多域名：首次顺序测速（桥接不支持并发、并发会互相取消），首选域名够快就不再测其余；
+// 选定域名/签名密钥/登录态/票据解析结果在模块级缓存，跨集、跨实例复用，不重复测速登录。
 //
 // 说明：
 //  * 不落任何密钥常量 —— 首次调用时从站点 bundle 里提取签名密钥，进程内缓存；
@@ -173,18 +176,29 @@ var RETURN_JSON = true;
 
 /* ───────────────────────────────── 站点实现 */
 
+// 模块级共享缓存：TVBox 可能每集新建 spider 实例，闭包内缓存会每集重测域名/重抓 bundle/重登录。
+// 按 hosts+账号指纹分桶（密码只取内存哈希做键、不落盘不进日志），ext 变更自动换桶。
+var SHARED = {};
+function sharedFor(key) {
+  if (!SHARED[key]) SHARED[key] = {
+    host: "", hostPicked: false, confByHost: {}, htmlByHost: {},
+    cookie: "", authToken: "", loginState: 0, loginAt: 0,
+    presetCache: {}, durCache: {}, ticketCache: {}
+  };
+  return SHARED[key];
+}
+function fingerprint(str) {
+  var h = 5381;
+  for (var i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
+  return h.toString(36);
+}
+
 function createSpider(site) {
   var hosts = DEF_HOSTS.slice();
   var host = DEF_HOST;
-  var hostPicked = false;
   var ext = {};
-  var conf = null;          // { key: "<hmac key>" }
-  var confByHost = {};
-  var cookie = "";          // ai_movie_session=...
-  var authToken = "";
-  var loginTried = false;
-  var presetCache = {};     // token → skip preset
-  var durCache = {};        // m3u8 url → 秒
+  var conf = null;
+  var sh = sharedFor("default");
 
   function init(e) {
     if (!e) return;
@@ -199,7 +213,10 @@ function createSpider(site) {
     hs = hs.map(function (h) { return str(h).trim().replace(/\/+$/, ""); })
            .filter(function (h) { return /^https?:\/\//i.test(h); });
     if (hs.length) { hosts = hs; host = hs[0]; }
-    if (ext.cookie) cookie = normalizeCookie(ext.cookie);
+    var acct = str(ext.username || ext.account).trim();
+    sh = sharedFor(hosts.join("|") + "#" + acct + "#" + fingerprint(str(ext.password)) + "#" + fingerprint(str(ext.cookie)));
+    if (sh.host && hosts.indexOf(sh.host) >= 0) host = sh.host;
+    if (ext.cookie) sh.cookie = normalizeCookie(ext.cookie);
     if (num(ext.pageSize) > 0) PAGE_LIMIT = Math.min(60, num(ext.pageSize));
     if (num(ext.maxLines) > 0) MAX_LINES = Math.min(40, num(ext.maxLines));
     if (num(ext.officialLines) >= 0 && ext.officialLines !== undefined && ext.officialLines !== "")
@@ -212,30 +229,38 @@ function createSpider(site) {
     if (!c) return "";
     return c.indexOf("=") >= 0 ? c : "ai_movie_session=" + c;
   }
-  function loggedIn() { return !!(cookie || authToken); }
+  function loggedIn() { return !!(sh.cookie || sh.authToken); }
 
-  // 多域名测速：顺序探测（桥接并发会互相取消），短超时，选最快可用者，进程内只测一次
+  // 多域名测速：顺序探测（桥接并发会互相取消）。首选域名 ≤900ms 直接采用、不再测其余
+  // （旧版 3 个域名首页全下载一遍才选）；慢/失败才继续测，选最快者。
+  // 探测拿到的首页 HTML 存下给 ensureConf 复用，省一次首页抓取。结果模块级缓存，跨集只测一次。
   async function pickHost() {
-    if (hostPicked || hosts.length < 2) { hostPicked = true; return host; }
-    hostPicked = true;
+    if (sh.hostPicked || hosts.length < 2) { sh.hostPicked = true; if (sh.host) host = sh.host; return host; }
+    sh.hostPicked = true;
     var best = null, bestMs = Infinity;
     for (var i = 0; i < hosts.length; i++) {
       var t0 = Date.now();
       try {
         var res = await call(hosts[i] + "/", {
-          headers: { "User-Agent": UA, "Accept": "text/html" }, timeout: 3500
+          headers: { "User-Agent": UA, "Accept": "text/html" }, timeout: 2000
         });
         var code = num(res.code), ms = Date.now() - t0;
-        if (code >= 200 && code < 400 && ms < bestMs) { best = hosts[i]; bestMs = ms; }
-      } catch (err) { /* 该域名不可达，试下一个 */ }
+        if (code >= 200 && code < 400) {
+          if (res.content) sh.htmlByHost[hosts[i]] = str(res.content);
+          if (ms < bestMs) { best = hosts[i]; bestMs = ms; }
+          if (ms <= 900) break;
+        }
+      } catch (err) { }
     }
     if (best) host = best;
+    sh.host = host;
     return host;
   }
   function rotateHost() {
     var i = hosts.indexOf(host);
     host = hosts[(i + 1) % hosts.length];
-    conf = confByHost[host] || null;
+    sh.host = host;
+    conf = sh.confByHost[host] || null;
     return host;
   }
 
@@ -266,7 +291,7 @@ function createSpider(site) {
         if (String(k).toLowerCase() === "set-cookie") {
           var v = Array.isArray(hs2[k]) ? hs2[k].join("; ") : str(hs2[k]);
           var m = v.match(/ai_movie_session=[^;]+/);
-          if (m) cookie = m[0];
+          if (m) sh.cookie = m[0];
         }
       }
     } catch (err) { /* 忽略 */ }
@@ -281,8 +306,8 @@ function createSpider(site) {
       "Referer": host + "/",
       "Origin": host
     };
-    if (cookie) h.Cookie = cookie;
-    if (authToken) h.Authorization = "Bearer " + authToken;
+    if (sh.cookie) h.Cookie = sh.cookie;
+    if (sh.authToken) h.Authorization = "Bearer " + sh.authToken;
     return h;
   }
 
@@ -322,27 +347,27 @@ function createSpider(site) {
 
   async function ensureConf(force) {
     await pickHost();
-    if (!force && confByHost[host] && confByHost[host].key) { conf = confByHost[host]; return conf; }
+    if (!force && sh.confByHost[host] && sh.confByHost[host].key) { conf = sh.confByHost[host]; return conf; }
     if (!force && conf && conf.key) return conf;
     if (ext.key) {
       conf = { key: str(ext.key) };
-      confByHost[host] = conf;
+      sh.confByHost[host] = conf;
       return conf;
     }
-    var html = await getText(host + "/");
+    var html = sh.htmlByHost[host] || await getText(host + "/", 8000);
     var urls = pickBundles(html);
     if (!urls.length) throw new Error("首页未找到 /assets/*.js，站点可能改版 @ " + host);
     for (var i = 0; i < urls.length; i++) {
       var js = "";
       try {
-        js = await getText(urls[i]);
+        js = await getText(urls[i], 10000);
       } catch (err) {
         continue;
       }
       var m = js.match(/"([0-9a-f]{64})"\.trim\(\)/) || js.match(/"([0-9a-f]{64})"/);
       if (m && m[1]) {
         conf = { key: m[1], from: urls[i] };
-        confByHost[host] = conf;
+        sh.confByHost[host] = conf;
         return conf;
       }
     }
@@ -385,10 +410,10 @@ function createSpider(site) {
   }
 
   // pathWithQuery 形如 "/v1/browse/catalog?page=1&limit=20"；签名对它整体计算
-  async function apiOnce(method, pathWithQuery, body, retried) {
+  async function apiOnce(method, pathWithQuery, body, retried, timeout) {
     var c = await ensureConf(false);
     var url = host + pathWithQuery;
-    var options = { headers: signHeaders(method, pathWithQuery, c.key), timeout: 20000 };
+    var options = { headers: signHeaders(method, pathWithQuery, c.key), timeout: timeout || 12000 };
     if (body !== undefined && body !== null) {
       options.method = "POST";
       options.postType = "json";
@@ -403,7 +428,7 @@ function createSpider(site) {
     if (code === 401 && !retried) {
       // 签名密钥被站点轮换 → 重抓一次 bundle 再试一次
       await ensureConf(true);
-      return apiOnce(method, pathWithQuery, body, true);
+      return apiOnce(method, pathWithQuery, body, true, timeout);
     }
     if (code && (code < 200 || code >= 300)) throw new Error(errText(res, pathWithQuery));
     var txt = str(res.content);
@@ -415,11 +440,11 @@ function createSpider(site) {
     }
   }
 
-  async function api(method, pathWithQuery, body, retried) {
+  async function api(method, pathWithQuery, body, retried, timeout) {
     var lastErr = null;
     for (var i = 0; i < Math.max(1, hosts.length); i++) {
       try {
-        return await apiOnce(method, pathWithQuery, body, retried);
+        return await apiOnce(method, pathWithQuery, body, retried, timeout);
       } catch (err) {
         lastErr = err;
         var msg = err && err.message ? err.message : str(err);
@@ -433,49 +458,50 @@ function createSpider(site) {
 
   // 账号密码登录（选填）：换 ai_movie_session / token；接口为同族 /v1 约定，未真机验证，
   // 失败不阻断匿名播放。手动 cookie 优先，填了 cookie 不再走账号登录。
+  // 旧版 3 路径×3 字段名=9 次×12s 全串行、每集重试，是起播慢的大头；现只试 3 个
+  // 路径/字段名对角组合、6s 超时，结果模块级缓存（失败负缓存 15 分钟，跨集不重试）。
   async function ensureLogin() {
-    if (loggedIn() || loginTried) return loggedIn();
+    if (loggedIn()) return true;
+    if (sh.loginState === 2 && Date.now() - sh.loginAt < 15 * 60 * 1000) return false;
     var account = str(ext.username || ext.account).trim();
     var password = str(ext.password);
     if (!account || !password) return false;
-    loginTried = true;
     var c = await ensureConf(false);
-    var paths = ["/v1/users/login", "/v1/auth/login", "/v1/users/password-login"];
-    var bodies = [
-      { account: account, password: password },
-      { username: account, password: password },
-      { identifier: account, password: password }
+    var tries = [
+      { path: "/v1/users/login", body: { account: account, password: password } },
+      { path: "/v1/auth/login", body: { username: account, password: password } },
+      { path: "/v1/users/password-login", body: { identifier: account, password: password } }
     ];
-    for (var i = 0; i < paths.length; i++) {
-      for (var j = 0; j < bodies.length; j++) {
+    for (var i = 0; i < tries.length; i++) {
+      try {
+        var res = await call(host + tries[i].path, {
+          headers: signHeaders("POST", tries[i].path, c.key),
+          timeout: 6000, method: "POST", postType: "json", data: tries[i].body
+        });
+        var code = num(res.code);
+        if (code < 200 || code >= 300) continue;
+        if (sh.cookie) { sh.loginState = 1; sh.loginAt = Date.now(); return true; }
         try {
-          var res = await call(host + paths[i], {
-            headers: signHeaders("POST", paths[i], c.key),
-            timeout: 12000, method: "POST", postType: "json", data: bodies[j]
-          });
-          var code = num(res.code);
-          if (code < 200 || code >= 300) continue;
-          if (cookie) return true;
-          try {
-            var jj = JSON.parse(str(res.content));
-            var tok = str(jj.token || jj.access_token || jj.session ||
-                          (jj.data && (jj.data.token || jj.data.access_token)) ||
-                          (jj.user && jj.user.token));
-            if (tok) {
-              if (tok.indexOf("ums") === 0 || tok.indexOf(".") > 0) cookie = "ai_movie_session=" + tok;
-              else authToken = tok;
-              return true;
-            }
-          } catch (err) { /* 非 JSON 看 cookie */ }
-          if (cookie) return true;
-        } catch (err) { /* 试下一个 */ }
-      }
+          var jj = JSON.parse(str(res.content));
+          var tok = str(jj.token || jj.access_token || jj.session ||
+                        (jj.data && (jj.data.token || jj.data.access_token)) ||
+                        (jj.user && jj.user.token));
+          if (tok) {
+            if (tok.indexOf("ums") === 0 || tok.indexOf(".") > 0) sh.cookie = "ai_movie_session=" + tok;
+            else sh.authToken = tok;
+            sh.loginState = 1; sh.loginAt = Date.now();
+            return true;
+          }
+        } catch (err) { }
+        if (sh.cookie) { sh.loginState = 1; sh.loginAt = Date.now(); return true; }
+      } catch (err) { }
     }
+    sh.loginState = 2; sh.loginAt = Date.now();
     return loggedIn();
   }
 
   function apiGet(pathWithQuery) { return api("GET", pathWithQuery, null, false); }
-  function apiPost(pathWithQuery, body) { return api("POST", pathWithQuery, body || {}, false); }
+  function apiPost(pathWithQuery, body, timeout) { return api("POST", pathWithQuery, body || {}, false, timeout); }
 
   /* ── 卡片映射 */
 
@@ -701,7 +727,7 @@ function createSpider(site) {
     var outroFromEnd = num(preset.outro_from_end_seconds);
     for (var k = 0; k < eps.length; k++) {
       if (introEnd > 0 || outroFromEnd > 0) {
-        presetCache[eps[k].token] = { intro: introEnd, outro: outroFromEnd };
+        sh.presetCache[eps[k].token] = { intro: introEnd, outro: outroFromEnd };
       }
     }
 
@@ -782,17 +808,21 @@ function createSpider(site) {
 
   function lineRank(l, prefer) {
     var score = lineTier(l) * 1000;
+    // 起播速度优先：默认 1080P 先于 4K（4K 码率数倍、首帧与缓冲都慢；1080 不可达自动回退 4K，
+    // 筛选范围不变仍只留官方/专享 1080/4K）。ext.preferQuality="4k" 则 4K 先行。
     var q = lineQuality(l);
-    score -= q / 10;                                   // 4K > 1080P > 720P > 未标注
-    if (lineSource(l) === "official") score -= 20;     // 同清晰度官方先于专享
+    var prefer4k = /4k|2160/i.test(str(ext.preferQuality));
+    if (prefer4k) score += q >= 2160 ? 0 : q >= 1080 ? 30 : q >= 720 ? 60 : q >= 480 ? 90 : 120;
+    else score += q >= 1080 && q < 2160 ? 0 : q >= 2160 ? 30 : q >= 720 ? 60 : q >= 480 ? 90 : 120;
+    if (lineSource(l) === "official") score -= 20;
     var label = lineText(l);
     var prov = str(l.provider_id);
     if (prefer && (prov.indexOf(prefer) >= 0 || label.indexOf(prefer) >= 0)) score -= 100;
     var kind = str(l.url_kind);
-    if (kind === "m3u8") score += 0;                   // 直链少一次 resolve-line
-    else if (kind === "mp4") score += 1;
-    else if (isOfficialTicket(l)) score += 2;
-    else score += 3;
+    if (kind === "m3u8") score += 0;
+    else if (kind === "mp4") score += 5;
+    else if (isOfficialTicket(l)) score += 25;
+    else score += 30;
     if (l.selected === true) score -= 0.5;
     return score;
   }
@@ -823,10 +853,13 @@ function createSpider(site) {
   }
 
   async function resolveLine(ticket) {
-    var j = await apiPost("/v1/playback/resolve-line?" + qs({ view: "compact" }), { ticket: ticket });
+    var hit = sh.ticketCache[ticket];
+    if (hit && Date.now() - hit.at < 10 * 60 * 1000) return hit.url;
+    var j = await apiPost("/v1/playback/resolve-line?" + qs({ view: "compact" }), { ticket: ticket }, 6000);
     var line = j.line || {};
     var url = str(line.url);
     if (!url) throw new Error("resolve-line 返回空地址");
+    sh.ticketCache[ticket] = { url: url, at: Date.now() };
     return url;
   }
 
@@ -835,35 +868,40 @@ function createSpider(site) {
     return u.indexOf(".m3u8") >= 0 || u.indexOf("m3u8") >= 0;
   }
 
-  // 校验线路可达性：HLS 顺手算总时长（片尾跳过要用）；mp4 只取头部 1KB 试探
+  // 校验线路可达性：只取头部 16KB（Range）确认清单可达，不再整份 m3u8 下载一遍
+  // （播放器还要再下一次）；4s 短超时。代价：Range 被 CDN 遵守时拿不到总时长，
+  // 片尾跳过失效（片头跳过不受影响）；ext.verifyDuration=true 可恢复整份下载算时长。
   async function probeMedia(url) {
     var hls = isHls(url);
-    if (durCache[url] != null) return { ok: true, duration: durCache[url] };
+    if (sh.durCache[url] != null) return { ok: true, duration: sh.durCache[url] };
     var headers = { "User-Agent": UA, "Referer": host + "/" };
-    if (!hls) headers.Range = "bytes=0-1023";
+    if (!hls || ext.verifyDuration !== true) headers.Range = "bytes=0-16383";
     var res;
     try {
-      res = await call(url, { headers: headers, timeout: 12000 });
+      res = await call(url, { headers: headers, timeout: num(ext.probeTimeoutMs) || 4000 });
     } catch (err) {
       return { ok: false, duration: 0, why: "连接失败" };
     }
     var code = num(res.code);
     var txt = str(res.content);
     if (!code) return { ok: false, duration: 0, why: "无响应" + (res.error ? " " + str(res.error) : "") };
+    if (code === 416) return { ok: true, duration: 0 };
     if (code < 200 || code >= 400) return { ok: false, duration: 0, why: "HTTP " + code };
     var duration = 0;
     if (hls) {
       if (txt.indexOf("#EXTM3U") < 0) return { ok: false, duration: 0, why: "不是 HLS 清单" };
-      var re = /#EXTINF:\s*([0-9.]+)/g;
-      var m;
-      while ((m = re.exec(txt)) !== null) duration += num(m[1]);
-      durCache[url] = duration;
+      if (txt.indexOf("#EXT-X-ENDLIST") >= 0) {
+        var re = /#EXTINF:\s*([0-9.]+)/g;
+        var m;
+        while ((m = re.exec(txt)) !== null) duration += num(m[1]);
+        sh.durCache[url] = duration;
+      }
     }
     return { ok: true, duration: duration };
   }
 
   function buildSkips(token, url, duration) {
-    var pre = presetCache[token];
+    var pre = sh.presetCache[token];
     if (!pre || ext.skips === false) return null;
     var skips = [];
     if (pre.intro > 0 && ext.skipIntro !== false) {
@@ -888,10 +926,15 @@ function createSpider(site) {
     if (!cand.length) return ret({ parse: 0, msg: "所有线路都需要登录/付费（minimum_user_level > 0）" });
 
     var lastErr = "";
-    var unverified = null;   // 全部线路都没通过可达性校验时的兜底
+    var unverified = null;
     var verify = ext.verify !== false;
+    // 最多逐条校验 6 条（旧版 20 条×12s 最坏等 4 分钟）；超限直接用第一条未校验兜底起播。
+    var maxProbe = num(ext.maxProbeLines) > 0 ? Math.min(20, num(ext.maxProbeLines)) : 6;
+    var attempts = 0;
 
     for (var i = 0; i < cand.length; i++) {
+      if (attempts >= maxProbe) break;
+      attempts++;
       var l = cand[i];
       var url = str(l.url);
       try {
