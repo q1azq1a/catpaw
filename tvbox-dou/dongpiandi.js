@@ -7,9 +7,9 @@
 //    "ext":{"hosts":["https://dongpian10.com","https://dongpiandi.ai","https://dongpian6.com"],
 //           "username":"","password":"","cookie":"",
 //           "pageSize":20,"maxLines":20,"officialLines":20}}
-// 线路策略（2026-12-20 用户定版）：只显示官方线路，专享/采集不显示，
-// 海外线路（含海外4K）一律不显示；排序 4K 放前面、清晰度高/码率高的放前面。
-// 完全没有官方线路时才逐级放宽（官方其它清晰度→全部非海外可播），避免无源可播；
+// 线路策略（2026-12-20 用户修正）：官方+专享都显示，只过滤海外线路
+// （含海外4K）一律不显示，采集不显示；排序 4K 放前面、清晰度高/码率高的放前面。
+// 完全没有官方/专享线路时才逐级放宽（官方/专享其它清晰度→全部非海外可播），避免无源可播；
 // 海外线路任何层级都不放行。首页推荐按网站自带追剧周表(/updates)数据、
 // 按最新更新时间排序，周表接口不可用时回退最新目录(latest_catalog)同口径排序；
 // 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），共 100 条。
@@ -956,7 +956,7 @@ function createSpider(site) {
     }
 
     if (!eps.length) throw new Error("详情没有剧集（token 为空）@ " + base);
-    // 多播放源：用最后一集采样 line_options，只显示官方线路（去海外/专享/采集），4K/高码率在前
+    // 多播放源：用最后一集采样 line_options，官方+专享都显示（只去海外/采集），4K/高码率在前
     // （源名带清晰度），每源一份完整集数列表，电视可手动选源；采样失败回退单源。
     var sources = [];
     try {
@@ -1067,9 +1067,9 @@ function createSpider(site) {
   function lineTier(l) {
     if (isOverseasLine(l)) return 9;   // 海外：任何层级不放行、不显示
     var src = lineSource(l), q = lineQuality(l);
-    if (src === "official" && q >= 1080) return 0;   // 只显示官方 1080P/4K
-    if (src === "official") return 1;                // 官方其它/未标注清晰度（无 tier0 时放宽）
-    return 2;                                        // 专享/采集（完全无官方时才兜底）
+    if ((src === "official" || src === "exclusive") && q >= 1080) return 0;   // 官方+专享 1080P/4K 都显示
+    if (src === "official" || src === "exclusive") return 1;                // 官方/专享其它/未标注清晰度（无 tier0 时放宽）
+    return 2;                                        // 采集等（完全无官方/专享时才兜底）
   }
 
   function lineRank(l, prefer) {
@@ -1078,6 +1078,8 @@ function createSpider(site) {
     var score = lineTier(l) * 10000000;
     score -= lineQuality(l) * 1000;
     score -= Math.min(lineBitrate(l), 50000) / 10;
+    var src = lineSource(l);
+    score += src === "official" ? 0 : src === "exclusive" ? 2 : 4;   // 同档官方>专享
     var label = lineText(l);
     var prov = str(l.provider_id);
     if (prefer && (prov.indexOf(prefer) >= 0 || label.indexOf(prefer) >= 0)) score -= 100000;
@@ -1099,8 +1101,8 @@ function createSpider(site) {
       if (num(l.minimum_user_level) > 0 && !loggedIn() && !(selector && lineMatches(l, selector))) continue;
       cand.push(l);
     }
-    // 全量收集后分层：只留官方 1080P/4K（海外/专享/采集不显示）；
-    // 一条官方都没有时才放宽（官方其它清晰度→全部非海外），海外永不放行。
+    // 全量收集后分层：只留官方+专享 1080P/4K（只过滤海外，采集不显示）；
+    // 一条官方/专享都没有时才放宽（官方/专享其它清晰度→全部非海外），海外永不放行。
     cand = cand.filter(function (l) { return !isOverseasLine(l); });
     var bestTier = 2;
     for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
@@ -1115,14 +1117,14 @@ function createSpider(site) {
     for (var k = 0; k < cand.length && out.length < MAX_LINES; k++) {
       if (isOfficialTicket(cand[k]) && officialUsed >= OFFICIAL_LINES) continue;
       if (isOfficialTicket(cand[k])) officialUsed++;
-      cand[k]._dpdTier = bestTier;   // 0=官方1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
+      cand[k]._dpdTier = bestTier;   // 0=官方/专享1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
       out.push(cand[k]);
     }
     return out;
   }
 
 
-  /* ── 多播放源分组：详情页只把官方各线路列为独立源（去海外/专享/采集），电视可手动选源。
+  /* ── 多播放源分组：详情页把官方+专享各线路列为独立源（只去海外/采集），电视可手动选源。
      线路只在 resolve(集) 时才知道，详情用最后一集采样 line_options 分组；
      每源集 token 后缀 @@dpd@@<线路键>，play() 解析后把所选线路排最前。 */
   function lineKey(l) {
