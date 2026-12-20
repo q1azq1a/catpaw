@@ -15,8 +15,13 @@
 // 网站顺序不重排，最多 100 条；日历接口失败/无条目时兜底最新目录六类
 // 100 条，首页绝不空白（2026-12-20 真机主页空白修复）；
 // 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），最多 100 条。
-// 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类内也按当日追剧日历顺序
-// （该分类当日更新在前、保持日历顺序），不再按更新时间字段重排。
+// 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类内也按追剧日历
+// 多日倒序（今天在前、往前逐日、跨天去重），不再按更新时间字段重排。
+// TMDB 核实（ext.tmdbApiKey/tmdbToken/tmdbBase 选填，私有订阅里填）：
+// 日历里老资源仅清晰度更新也会占当日位，用 TMDB 最新集播出日/电影上映日
+// 判真更新，播出已久的降权排后；匹配不到不误杀、排中间段保持原序。
+// Rex 的 TMDB 是宿主 Widget.tmdb 代理（无 key），TVBox 无此通道，故走 ext 配置；
+// 未配置不发 TMDB 请求、顺序与旧版一致。
 // 电影卡片左下角角标(vod_remarks)显示评分（卡片有评分字段才显示，不编造）。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
 // 官方票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
@@ -195,7 +200,7 @@ function sharedFor(key) {
     cookie: "", authToken: "", loginState: 0, loginAt: 0,
     anonId: "", anonAt: 0, sessionRetryAt: 0, manualCookie: false,
     presetCache: {}, durCache: {}, ticketCache: {},
-    calendarDate: "", calendarEntries: null, homeCalendarEntries: null, calendarAt: 0
+    calendarDate: "", calendarEntries: null, homeCalendarEntries: null, calendarAt: 0, tmdbCache: {}
   };
   return SHARED[key];
 }
@@ -1051,9 +1056,125 @@ function createSpider(site) {
     }
     return out;
   }
+
+  /* ── TMDB 核实：老资源清晰度更新降权（用户 2026-12-20）
+     日历按站点更新周期排，老旧资源今天更新了清晰度也会进当日日历占前面。
+     用 TMDB 真实播出情况判读：剧集看 last_episode_to_air.air_date，
+     电影看 release_date。只核实「可疑」条目（年份非今年，或标签含资源/
+     清晰度更新类文案），今年新作直接算真更新，省请求（桥接不支持并发）。
+     分层稳定排序：真更新(0) > 未匹配/核实失败(1) > 老资源(2)，层内保持
+     日历原序。匹配不到不误杀。结果模块级缓存，首页与分类共用。 */
+  function tmdbCfg() {
+    if (ext.tmdbVerify === false) return null;
+    var key = str(ext.tmdbApiKey || ext.tmdbKey || ext.tmdb_api_key).trim();
+    var token = str(ext.tmdbToken || ext.tmdb_token).trim();
+    var base = str(ext.tmdbBase || ext.tmdbProxy || ext.tmdb_base).trim().replace(/\/+$/, "");
+    if (!key && !token && !base) return null;
+    return { key: key, token: token, base: base || "https://api.themoviedb.org/3" };
+  }
+  async function tmdbGet(cfg, path, params) {
+    params = params || {};
+    if (cfg.key) params.api_key = cfg.key;
+    var h = { "User-Agent": UA, "Accept": "application/json" };
+    if (cfg.token) h.Authorization = "Bearer " + cfg.token;
+    var res = await call(cfg.base + "/" + path + "?" + qs(params), { headers: h, timeout: 6000 });
+    var code = num(res.code);
+    if (code && (code < 200 || code >= 300)) throw new Error("TMDB HTTP " + code);
+    return JSON.parse(str(res.content));
+  }
+  function normTitle(s) {
+    return str(s).toLowerCase()
+      .replace(/[\s\-_:：·・~～!！?？,，.。'’"“”()（）\[\]【】]/g, "")
+      .replace(/第[一二三四五六七八九十\d]+[季部期]/g, "")
+      .replace(/(年番|剧场版|劇場版|动态漫|真人版)$/, "");
+  }
+  function tmdbSuspect(card, today) {
+    var label = str(card.latest_episode_label || card.remarks);
+    if (/资源更新|清晰度|画质|修复|重制|蓝光更新|4k更新/i.test(label)) return true;
+    var y = num(card.year);
+    return y > 0 && y < num(today.iso.slice(0, 4));
+  }
+  async function tmdbVerdict(cfg, card, entryDate, today) {
+    var media = cardKind(card) === "movie" ? "movie" : "tv";
+    var title = str(card.title || card.normalized_title);
+    var year = num(card.year);
+    var ck = media + "|" + normTitle(title) + "|" + year;
+    if (sh.tmdbCache[ck]) return sh.tmdbCache[ck];
+    var verdict = { tier: 1, why: "unmatched" };
+    try {
+      var params = { query: title, language: "zh-CN", page: "1" };
+      if (year) params[media === "movie" ? "primary_release_year" : "first_air_date_year"] = String(year);
+      var body = await tmdbGet(cfg, "search/" + media, params);
+      var nt = normTitle(title), best = null, bestScore = 0;
+      arr(body.results).forEach(function (r, idx) {
+        var score = 0;
+        [r.name, r.title, r.original_name, r.original_title].forEach(function (n) {
+          var nn = normTitle(n);
+          if (!nn || !nt) return;
+          if (nn === nt) score = Math.max(score, 100);
+          else if (nn.indexOf(nt) === 0 || nt.indexOf(nn) === 0) score = Math.max(score, 60);
+          else if (nn.indexOf(nt) >= 0 || nt.indexOf(nn) >= 0) score = Math.max(score, 30);
+        });
+        var ry = num(str(r.first_air_date || r.release_date).slice(0, 4));
+        if (year && ry === year) score += 10;
+        else if (year && ry && Math.abs(ry - year) > 2) score -= 20;
+        score -= idx * 0.01;
+        if (score > bestScore) { bestScore = score; best = r; }
+      });
+      if (best && bestScore >= 60) {
+        var detail = await tmdbGet(cfg, media + "/" + best.id, { language: "zh-CN" });
+        var firstAir = str(detail.first_air_date || detail.release_date ||
+          best.first_air_date || best.release_date);
+        var lastAir = media === "tv"
+          ? str(detail.last_episode_to_air && detail.last_episode_to_air.air_date) : "";
+        var ref = entryDate || today.iso;
+        var ageDays = function (iso) {
+          return Math.round((Date.parse(ref) - Date.parse(iso)) / 86400000);
+        };
+        if (media === "movie") {
+          if (firstAir) verdict = ageDays(firstAir) <= 120
+            ? { tier: 0, why: "movie-release " + firstAir }
+            : { tier: 2, why: "movie-old " + firstAir };
+        } else if (lastAir) {
+          // 最新集在日历日 21 天内播出 = 真更新；播出已久 = 老资源换清晰度
+          verdict = ageDays(lastAir) <= 21
+            ? { tier: 0, why: "last-ep " + lastAir }
+            : { tier: 2, why: "stale-last-ep " + lastAir };
+        } else if (firstAir && ageDays(firstAir) <= 120) {
+          verdict = { tier: 0, why: "new-series " + firstAir };
+        }
+        verdict.tmdbId = best.id;
+        verdict.lastAir = lastAir;
+        verdict.firstAir = firstAir;
+      }
+    } catch (err) { /* 核实失败按未匹配处理，不误杀 */ }
+    sh.tmdbCache[ck] = verdict;
+    return verdict;
+  }
+  // entries: [{card,dateKey}]，返回分层稳定排序后的新数组；未配置 TMDB 原样返回
+  async function tmdbDemote(entries) {
+    var cfg = tmdbCfg();
+    if (!cfg || !entries.length) return entries;
+    var today = shanghaiToday();
+    var budget = Math.min(60, num(ext.tmdbLimit) || 40);
+    var used = 0, decorated = [];
+    for (var i = 0; i < entries.length; i++) {
+      var x = entries[i], tier = 0;
+      if (tmdbSuspect(x.card, today)) {
+        if (used < budget) {
+          used++;
+          tier = (await tmdbVerdict(cfg, x.card, x.dateKey, today)).tier;
+        } else tier = 1;
+      }
+      decorated.push({ x: x, idx: i, tier: tier });
+    }
+    decorated.sort(function (a, b) { return a.tier - b.tier || a.idx - b.idx; });
+    return decorated.map(function (d) { return d.x; });
+  }
+
   async function homeVod() {
     var entries = await fetchHomeCalendar();
-    var list = entries ? entriesToList(homeEntriesFrom(entries)) : [];
+    var list = entries ? entriesToList(await tmdbDemote(homeEntriesFrom(entries))) : [];
     if (!list.length) list = await homeFallback();
     if (!list.length) throw new Error("首页无可用内容（追剧日历与最新目录均为空）");
     return ret({ list: list });
@@ -1102,19 +1223,21 @@ function createSpider(site) {
     var path = "/v1/browse/catalog?" + qs(params);
     var j = await apiGet(path);
     var cards = arr(j.cards);
-    // 各分类默认按当日追剧日历顺序（用户定版）：该分类当日更新在前、保持日历顺序，
-    // 不再按更新时间字段重排。第一页且无地区/年份/类型筛选时，把日历里该分类的
-    // 当日条目按日历序提到最前（目录页里没有的也补进来）；其余情况只在本页内
+    // 各分类默认按追剧日历多日倒序（用户定版，与首页同规则）：今天在前、
+    // 往前逐日、跨天去重，保持日历顺序，不再按更新时间字段重排。第一页且
+    // 无地区/年份/类型筛选时，把日历里该分类的多日条目按日历序提到最前
+    // （目录页里没有的也补进来，TMDB 核实老资源降权）；其余情况只在本页内
     // 按日历序稳定重排。日历抓不到时保持目录接口原序。
     if (tid !== "trend" && (!e.sort || e.sort === "latest")) {
-      var cal = await fetchTodayCalendar();
+      var cal = await fetchHomeCalendar();
       if (cal && cal.length) {
         var order = {};
         cal.forEach(function (x, idx) { order[str(x.card.id)] = idx; });
         if (page === 1 && !e.area && !e.year && !e.genre) {
+          var frontEntries = cal.filter(function (x) { return categoryMatch(x.card, tid); });
+          frontEntries = await tmdbDemote(frontEntries);
           var front = [], frontSeen = {};
-          cal.forEach(function (x) {
-            if (!categoryMatch(x.card, tid)) return;
+          frontEntries.forEach(function (x) {
             front.push(x.card); frontSeen[str(x.card.id)] = 1;
           });
           cards = front.concat(cards.filter(function (c) { return !frontSeen[str(c.id)]; }));
