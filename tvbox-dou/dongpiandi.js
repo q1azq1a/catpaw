@@ -10,9 +10,10 @@
 // 线路策略（2026-12-20 用户修正）：官方+专享都显示，只过滤海外线路
 // （含海外4K）一律不显示，采集不显示；排序 4K 放前面、清晰度高/码率高的放前面。
 // 完全没有官方/专享线路时才逐级放宽（官方/专享其它清晰度→全部非海外可播），避免无源可播；
-// 海外线路任何层级都不放行。首页推荐只取网站当日追剧日历(Asia/Shanghai 今天)
-// 的条目、保持网站当日顺序不重排，不足 100 条不跨日补；日历接口失败/当日无条目
-// 时兜底最新目录六类 100 条，首页绝不空白（2026-12-20 真机主页空白修复）；
+// 海外线路任何层级都不放行。首页推荐取网站追剧日历：今天在前、往前逐日
+// （周六/周五/周四…）依次排后，跨天按 id 去重只留最近一天，组序/组内保持
+// 网站顺序不重排，最多 100 条；日历接口失败/无条目时兜底最新目录六类
+// 100 条，首页绝不空白（2026-12-20 真机主页空白修复）；
 // 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），最多 100 条。
 // 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类内也按当日追剧日历顺序
 // （该分类当日更新在前、保持日历顺序），不再按更新时间字段重排。
@@ -194,7 +195,7 @@ function sharedFor(key) {
     cookie: "", authToken: "", loginState: 0, loginAt: 0,
     anonId: "", anonAt: 0, sessionRetryAt: 0, manualCookie: false,
     presetCache: {}, durCache: {}, ticketCache: {},
-    calendarDate: "", calendarEntries: null, calendarAt: 0
+    calendarDate: "", calendarEntries: null, homeCalendarEntries: null, calendarAt: 0
   };
   return SHARED[key];
 }
@@ -739,8 +740,9 @@ function createSpider(site) {
     return ret(result);
   }
 
-  // 首页更新推荐：只取网站当日追剧日历(Asia/Shanghai 今天)的条目，
-  // 保持网站当日顺序不重排（用户定版：最新更新时间重排是错的）。
+  // 首页更新推荐：网站追剧日历今天在前、往前逐日依次排后，跨天去重只留
+  // 最近一天，组序/组内保持网站顺序不重排（用户定版：最新更新时间重排是错的）。
+  // 分类仍只用当日条目对序，不受首页多日影响。
   // 真实接口（明文参考实现 guocheng1378/guoapp-ci provider_dongpiandi_calendar.go
   // 2026-10-25 站点真值核对）：GET /v1/watch-calendar 无参数，响应
   // {title:"追剧周表", categories:[{key,label}...], days:[{date,
@@ -775,6 +777,18 @@ function createSpider(site) {
     var t = Date.parse(s.replace(/\//g, "-"));
     return isFinite(t) ? shanghaiDateKey(t) : "";
   }
+  function isoAddDays(iso, n) {
+    var p = iso.split("-");
+    var d = new Date(Date.UTC(num(p[0]), num(p[1]) - 1, num(p[2]) + n));
+    return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") +
+      "-" + String(d.getUTCDate()).padStart(2, "0");
+  }
+  // 星期几 → 本周（周一→周日）对应日期：今天周日时周六=昨天、周五=前天；
+  // 今天周一时周日是本周末（未来），首页自然排除。
+  function weekdayIso(wd, today) {
+    var pos = function (x) { return x === 0 ? 7 : x; };
+    return isoAddDays(today.iso, pos(wd) - pos(today.weekday));
+  }
   var WEEKDAY_CN = { "日": 0, "天": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6 };
   // 节点(日历分组)日期判读：显式日期 / is_today 标记 / 星期几；无信息返回 null
   function nodeDateKey(node, today) {
@@ -789,9 +803,9 @@ function createSpider(site) {
       : node.day_of_week !== undefined ? node.day_of_week : node.week_day;
     if (wd !== undefined && wd !== null && wd !== "") {
       var n = num(wd);
-      if (str(wd).match(/^\d+$/)) return (n % 7) === today.weekday ? today.iso : "weekday-" + (n % 7);
+      if (str(wd).match(/^\d+$/)) return weekdayIso(n % 7, today);
       var m = str(wd).match(/(?:周|星期|礼拜)([日天一二三四五六])/);
-      if (m) return WEEKDAY_CN[m[1]] === today.weekday ? today.iso : "weekday-" + WEEKDAY_CN[m[1]];
+      if (m) return weekdayIso(WEEKDAY_CN[m[1]], today);
     }
     return null;
   }
@@ -834,20 +848,30 @@ function createSpider(site) {
     if (!c.remarks && item.latest_episode_label) c.remarks = str(item.latest_episode_label);
     return c;
   }
-  // 真实周表形态解析：只取 date=今天的那天，按站点 categories 顺序拼各组
-  // preview（组内保持站点热度序不重排），more_url 记下供扩条。
-  function watchCalendarToday(j, today) {
+  // 真实周表形态解析：onlyIso 给定只取那天（分类当日序/扩条），否则取
+  // 今天及往前各天、日期倒序（今天→昨天→前天…，未来天排除）。每天内按
+  // 站点 categories 顺序拼各组 preview（组内保持站点热度序不重排），
+  // 跨天按 id 去重只留最近一天，more_url 记下供扩条。
+  function watchCalendarEntries(j, today, onlyIso) {
     if (!j || !Array.isArray(j.days)) return null;
     var kindOrder = [];
     arr(j.categories).forEach(function (cat) {
       var key = str(cat && cat.key);
       if (key && key !== "all" && kindOrder.indexOf(key) < 0) kindOrder.push(key);
     });
+    var days = [];
+    j.days.forEach(function (day, idx) {
+      var iso = day && dateKeyOf(day.date);
+      if (!iso || iso > today.iso) return;
+      if (onlyIso && iso !== onlyIso) return;
+      days.push({ day: day, iso: iso, idx: idx });
+    });
+    days.sort(function (a, b) {
+      return a.iso < b.iso ? 1 : a.iso > b.iso ? -1 : a.idx - b.idx;
+    });
     var out = [], seen = {};
-    for (var d = 0; d < j.days.length; d++) {
-      var day = j.days[d];
-      if (!day || dateKeyOf(day.date) !== today.iso) continue;
-      var groups = day.groups || {};
+    days.forEach(function (d) {
+      var groups = d.day.groups || {};
       var keys = kindOrder.filter(function (k) { return groups[k]; });
       Object.keys(groups).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); });
       keys.forEach(function (kind) {
@@ -856,99 +880,144 @@ function createSpider(site) {
           var card = calendarCard(item, kind);
           if (!card || seen[card.id]) return;
           seen[card.id] = 1;
-          out.push({ card: card, dateKey: today.iso, groupKind: kind,
+          out.push({ card: card, dateKey: d.iso, groupKind: kind,
             moreUrl: str(g.more_url) });
         });
       });
-    }
+    });
     return out;
   }
-  // 当日日历条目（全类型、接口原序、按 id 去重）；首页再套白名单，分类按 id 对序
-  function todayEntries(j, today) {
-    var wc = watchCalendarToday(j, today);
+  // 日历条目（全类型、按 id 去重）：onlyIso 给定只取那天，否则今天及往前
+  // 逐日倒序；首页再套白名单，分类只用当日条目按 id 对序。
+  function calendarEntriesFor(j, today, onlyIso) {
+    var wc = watchCalendarEntries(j, today, onlyIso);
     if (wc) return wc;
     var raw = [];
     collectCards(j, null, today, raw, 0);
     var anyDated = false;
     for (var i = 0; i < raw.length; i++) if (raw[i].dateKey) anyDated = true;
+    var dated = raw.filter(function (x) {
+      if (!anyDated) return true;
+      if (!x.dateKey || x.dateKey > today.iso) return false;
+      return !onlyIso || x.dateKey === onlyIso;
+    });
+    if (!onlyIso) {
+      dated = dated.map(function (x, idx) { return { x: x, idx: idx }; })
+        .sort(function (a, b) {
+          var da = a.x.dateKey || "", db = b.x.dateKey || "";
+          return da < db ? 1 : da > db ? -1 : a.idx - b.idx;
+        })
+        .map(function (x) { return x.x; });
+    }
     var out = [], seen = {};
-    for (var k = 0; k < raw.length; k++) {
-      if (anyDated && raw[k].dateKey !== today.iso) continue;
-      var id = str(raw[k].card.id);
+    for (var k = 0; k < dated.length; k++) {
+      var id = str(dated[k].card.id);
       if (seen[id]) continue;
       seen[id] = 1;
-      out.push(raw[k]);
+      out.push(dated[k]);
     }
     return out;
   }
-  function homeEntries(j, today) {
-    var raw = todayEntries(j, today);
-    var anyKnown = false;
-    for (var i = 0; i < raw.length; i++) {
-      raw[i].kind = cardKind(raw[i].card);
-      if (raw[i].kind !== "unknown") anyKnown = true;
-    }
-    return raw.filter(function (x) {
-      return HOME_KINDS[x.kind] || (!anyKnown && x.kind === "unknown");
-    });   // 不重排，保持网站当日顺序
+  function todayEntries(j, today) {
+    return calendarEntriesFor(j, today, today.iso);
   }
-  // 当日日历只抓一次模块级缓存（成功 30 分钟、失败 10 分钟内不重试），
-  // 首页与各分类共用；抓不到返回 null，分类保持目录原序、首页走目录兜底。
+  function homeCalendarEntries(j, today) {
+    return calendarEntriesFor(j, today, null);
+  }
+  // 追剧日历只抓一次模块级缓存（成功 30 分钟、失败 10 分钟内不重试），
+  // 首页（今天及往前逐日）与各分类（只当日）共用同一份抓取；抓不到返回
+  // null，分类保持目录原序、首页走目录兜底。
   // preview 每组只有 6 条，跟各组 more_url（/v1/watch-calendar?kind=&weekday=）
-  // 扩到 20 条/组：more 响应同为周表形态时取其当日该组全量替换 preview 段，
-  // 形态不同则通用解析后按序补新条目；more 失败保留 preview，不拖垮首页。
+  // 扩到 20 条/组：按「日期+分组」逐桶扩，当日各组全扩（分类对序要用），
+  // 往前各天按序扩到首页白名单去重满 100 条为止，不多抓；more 响应同为
+  // 周表形态时取其该日该组全量替换 preview 段，形态不同则通用解析补新；
+  // more 失败保留 preview，不拖垮首页。
+  function homeWhitelistCount(entries) {
+    var seen = {}, n = 0;
+    homeEntriesFrom(entries).forEach(function (x) {
+      var id = str(x.card.id);
+      if (seen[id]) return;
+      seen[id] = 1;
+      n++;
+    });
+    return n;
+  }
   async function expandCalendarMore(entries, today) {
-    var moreByKind = {}, kindSeq = [];
+    var bucketSeq = [], buckets = {}, moreByBucket = {};
     entries.forEach(function (x) {
-      if (!x.groupKind) return;
-      if (kindSeq.indexOf(x.groupKind) < 0) kindSeq.push(x.groupKind);
-      if (x.moreUrl && !moreByKind[x.groupKind]) moreByKind[x.groupKind] = x.moreUrl;
+      var k = (x.dateKey || "") + "|" + (x.groupKind || "");
+      if (!buckets[k]) { buckets[k] = []; bucketSeq.push(k); }
+      buckets[k].push(x);
+      if (x.moreUrl && !moreByBucket[k]) moreByBucket[k] = x.moreUrl;
     });
-    var kinds = Object.keys(moreByKind);
-    if (!kinds.length) return entries;
-    var byKind = {};
-    entries.forEach(function (x) {
-      var k = x.groupKind || "";
-      (byKind[k] = byKind[k] || []).push(x);
-    });
-    for (var i = 0; i < kinds.length; i++) {
-      var kind = kinds[i], url = moreByKind[kind];
-      if (!/^\/v1\//.test(url)) continue;
+    function assemble() {
+      var out = [], seen = {};
+      bucketSeq.forEach(function (k) {
+        buckets[k].forEach(function (x) {
+          var id = str(x.card.id);
+          if (seen[id]) return;
+          seen[id] = 1;
+          out.push(x);
+        });
+      });
+      return out;
+    }
+    for (var i = 0; i < bucketSeq.length; i++) {
+      var key = bucketSeq[i], url = moreByBucket[key];
+      if (!url || !/^\/v1\//.test(url)) continue;
+      var first = buckets[key][0] || {};
+      var bucketDate = first.dateKey || today.iso;
+      var kind = first.groupKind || "";
+      if (bucketDate !== today.iso) {
+        if (kind && !HOME_KINDS[kind]) continue;   // 往前天只扩首页白名单组
+        if (homeWhitelistCount(assemble()) >= 100) break;
+      }
       try {
-        var more = todayEntries(await apiGet(url), today)
+        var more = calendarEntriesFor(await apiGet(url), today, bucketDate)
           .filter(function (x) { return !x.groupKind || x.groupKind === kind; });
-        if (more.length > (byKind[kind] || []).length) {
-          more.forEach(function (x) { x.groupKind = kind; });
-          byKind[kind] = more;
+        if (more.length > buckets[key].length) {
+          more.forEach(function (x) {
+            x.groupKind = kind;
+            if (!x.dateKey) x.dateKey = bucketDate;
+          });
+          buckets[key] = more;
         }
       } catch (err) { /* more 扩条失败保留 preview */ }
     }
-    var out = [], seen = {};
-    kindSeq.concat([""]).forEach(function (k) {
-      arr(byKind[k]).forEach(function (x) {
-        var id = str(x.card.id);
-        if (seen[id]) return;
-        seen[id] = 1;
-        out.push(x);
-      });
-    });
+    var out = assemble();
     return out.length ? out : entries;
   }
-  async function fetchTodayCalendar() {
+  async function fetchCalendar() {
     var today = shanghaiToday();
     if (sh.calendarDate === today.iso && sh.calendarAt &&
-        Date.now() - sh.calendarAt < (sh.calendarEntries ? 30 : 10) * 60 * 1000)
-      return sh.calendarEntries;
+        Date.now() - sh.calendarAt <
+          (sh.homeCalendarEntries || sh.calendarEntries ? 30 : 10) * 60 * 1000)
+      return { today: sh.calendarEntries, home: sh.homeCalendarEntries };
     try {
-      var entries = todayEntries(await apiGet("/v1/watch-calendar"), today);
-      if (entries.length) entries = await expandCalendarMore(entries, today);
-      if (entries.length) {
-        sh.calendarDate = today.iso; sh.calendarEntries = entries; sh.calendarAt = Date.now();
-        return entries;
+      var home = homeCalendarEntries(await apiGet("/v1/watch-calendar"), today);
+      if (home.length) home = await expandCalendarMore(home, today);
+      if (home.length) {
+        var todayEntriesOnly = home.filter(function (x) {
+          return !x.dateKey || x.dateKey === today.iso;
+        });
+        sh.calendarDate = today.iso;
+        sh.calendarEntries = todayEntriesOnly.length ? todayEntriesOnly : null;
+        sh.homeCalendarEntries = home;
+        sh.calendarAt = Date.now();
+        return { today: sh.calendarEntries, home: home };
       }
     } catch (err) { /* 日历接口不可用，首页走目录兜底、分类保持原序 */ }
-    sh.calendarDate = today.iso; sh.calendarEntries = null; sh.calendarAt = Date.now();
-    return null;
+    sh.calendarDate = today.iso;
+    sh.calendarEntries = null;
+    sh.homeCalendarEntries = null;
+    sh.calendarAt = Date.now();
+    return { today: null, home: null };
+  }
+  async function fetchTodayCalendar() {
+    return (await fetchCalendar()).today;
+  }
+  async function fetchHomeCalendar() {
+    return (await fetchCalendar()).home;
   }
   function entriesToList(entries) {
     var out = [], seen = {};
@@ -960,7 +1029,7 @@ function createSpider(site) {
     }
     return out;
   }
-  // 首页兜底：日历失败/当日无条目时回退最新目录，只留六类白名单、100 条，
+  // 首页兜底：日历失败/无条目时回退最新目录，只留六类白名单、100 条，
   // 保持目录接口原序（latest_catalog 本身即最新序），首页绝不空白。
   async function homeFallback() {
     var out = [], seen = {};
@@ -983,7 +1052,7 @@ function createSpider(site) {
     return out;
   }
   async function homeVod() {
-    var entries = await fetchTodayCalendar();
+    var entries = await fetchHomeCalendar();
     var list = entries ? entriesToList(homeEntriesFrom(entries)) : [];
     if (!list.length) list = await homeFallback();
     if (!list.length) throw new Error("首页无可用内容（追剧日历与最新目录均为空）");
