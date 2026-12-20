@@ -10,10 +10,11 @@
 // 线路策略（2026-12-20 用户修正）：官方+专享都显示，只过滤海外线路
 // （含海外4K）一律不显示，采集不显示；排序 4K 放前面、清晰度高/码率高的放前面。
 // 完全没有官方/专享线路时才逐级放宽（官方/专享其它清晰度→全部非海外可播），避免无源可播；
-// 海外线路任何层级都不放行。首页推荐按网站自带追剧周表(/updates)数据、
-// 按最新更新时间排序，周表接口不可用时回退最新目录(latest_catalog)同口径排序；
-// 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），共 100 条。
-// 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类默认按最新更新排序。
+// 海外线路任何层级都不放行。首页推荐只取网站当日追剧日历(Asia/Shanghai 今天)
+// 的条目、保持网站当日顺序不重排，不足 100 条不跨日/不拿最新目录补；
+// 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），最多 100 条。
+// 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类内也按当日追剧日历顺序
+// （该分类当日更新在前、保持日历顺序），不再按更新时间字段重排。
 // 电影卡片左下角角标(vod_remarks)显示评分（卡片有评分字段才显示，不编造）。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
 // 官方票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
@@ -191,7 +192,8 @@ function sharedFor(key) {
     host: "", hostPicked: false, confByHost: {}, htmlByHost: {},
     cookie: "", authToken: "", loginState: 0, loginAt: 0,
     anonId: "", anonAt: 0, sessionRetryAt: 0, manualCookie: false,
-    presetCache: {}, durCache: {}, ticketCache: {}
+    presetCache: {}, durCache: {}, ticketCache: {},
+    calendarDate: "", calendarEntries: null, calendarAt: 0
   };
   return SHARED[key];
 }
@@ -736,59 +738,141 @@ function createSpider(site) {
     return ret(result);
   }
 
-  // 首页更新推荐：按网站自带追剧周表(/updates 页)的数据、按最新更新时间排序。
-  // 沙箱域名 403 无法 live 核周表接口路径，按同源 /v1 命名惯例依次试候选接口，
-  // 通用解析 days/sections/items/cards 等形态、抽更新时间字段降序；
-  // 全部不可用时回退最新目录 intent=latest_catalog 并按卡片更新时间字段同口径排序，
-  // 保证首页永远是「最新更新在前」而不是推荐流。
-  function updateTimeOf(c, fallback) {
-    var fields = [c.updated_at, c.update_at, c.updatedAt, c.update_time, c.updated_time,
-      c.last_update_at, c.last_updated_at, c.publish_at, c.published_at, c.release_at,
-      c.date, c.day, c.update_date, c.air_date];
-    for (var i = 0; i < fields.length; i++) {
-      var v = fields[i];
-      if (v === undefined || v === null || v === "") continue;
-      var n = num(v);
-      if (n > 0) return n < 1e12 ? n * 1000 : n;   // 秒级时间戳归一到毫秒
-      var t = Date.parse(str(v).replace(/\//g, "-"));
-      if (isFinite(t)) return t;
-    }
-    return fallback || 0;
+  // 首页更新推荐：只取网站当日追剧日历(Asia/Shanghai 今天)的条目，
+  // 保持网站当日顺序不重排（用户定版：最新更新时间重排是错的）。
+  // 沙箱域名 403 无法 live 核日历接口路径，按同源 /v1 命名惯例依次试
+  // 当日/周表候选接口；周表形态只保留日期=今天的那组，卡片自带更新日期的
+  // 只保留今天的。不足 100 条不跨日补、不用最新目录补。
+  function shanghaiToday() {
+    var d = new Date(Date.now() + 8 * 3600 * 1000);   // UTC+8，不依赖设备时区
+    return {
+      iso: d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") +
+        "-" + String(d.getUTCDate()).padStart(2, "0"),
+      weekday: d.getUTCDay()   // 0=周日
+    };
   }
-  function collectCards(node, fallbackTime, out, depth) {
+  function shanghaiDateKey(ms) {
+    var d = new Date(ms + 8 * 3600 * 1000);
+    return d.getUTCFullYear() + "-" + String(d.getUTCMonth() + 1).padStart(2, "0") +
+      "-" + String(d.getUTCDate()).padStart(2, "0");
+  }
+  // 日期值归一成 YYYY-MM-DD；解析不了返回 ""
+  function dateKeyOf(v) {
+    if (v === undefined || v === null || v === "") return "";
+    var s = str(v).trim();
+    var m = s.match(/(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+    if (m) return m[1] + "-" + m[2].padStart(2, "0") + "-" + m[3].padStart(2, "0");
+    var n = num(v);
+    if (n > 0) return shanghaiDateKey(n < 1e12 ? n * 1000 : n);
+    var t = Date.parse(s.replace(/\//g, "-"));
+    return isFinite(t) ? shanghaiDateKey(t) : "";
+  }
+  var WEEKDAY_CN = { "日": 0, "天": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6 };
+  // 节点(日历分组)日期判读：显式日期 / is_today 标记 / 星期几；无信息返回 null
+  function nodeDateKey(node, today) {
+    var fields = [node.date, node.day, node.date_key, node.calendar_date,
+      node.update_date, node.air_date, node.schedule_date];
+    for (var i = 0; i < fields.length; i++) {
+      var k = dateKeyOf(fields[i]);
+      if (k) return k;
+    }
+    if (node.is_today === true || node.today === true || node.is_current === true) return today.iso;
+    var wd = node.weekday !== undefined ? node.weekday
+      : node.day_of_week !== undefined ? node.day_of_week : node.week_day;
+    if (wd !== undefined && wd !== null && wd !== "") {
+      var n = num(wd);
+      if (str(wd).match(/^\d+$/)) return (n % 7) === today.weekday ? today.iso : "weekday-" + (n % 7);
+      var m = str(wd).match(/(?:周|星期|礼拜)([日天一二三四五六])/);
+      if (m) return WEEKDAY_CN[m[1]] === today.weekday ? today.iso : "weekday-" + WEEKDAY_CN[m[1]];
+    }
+    return null;
+  }
+  // 按接口原序收集卡片；ctxDate 为所在日历分组的日期(优先于卡片自身更新日期，
+  // 网站把条目排进当日日历即算当日，哪怕卡片时间戳是昨晚)
+  function collectCards(node, ctxDate, today, out, depth) {
     if (!node || depth > 6) return;
     if (Array.isArray(node)) {
-      for (var i = 0; i < node.length; i++) collectCards(node[i], fallbackTime, out, depth + 1);
+      for (var i = 0; i < node.length; i++) collectCards(node[i], ctxDate, today, out, depth + 1);
       return;
     }
     if (typeof node !== "object") return;
     if (node.id && (node.title || node.normalized_title)) {
-      out.push({ card: node, t: updateTimeOf(node, fallbackTime) });
+      var own = dateKeyOf(node.updated_at || node.update_at || node.updatedAt ||
+        node.update_time || node.updated_time || node.last_update_at ||
+        node.last_updated_at || node.publish_at || node.published_at ||
+        node.date || node.update_date || node.air_date);
+      out.push({ card: node, dateKey: ctxDate || own || null });
       return;
     }
-    var t = updateTimeOf(node, fallbackTime);
+    var dk = nodeDateKey(node, today);
     var keys = ["days", "sections", "groups", "items", "cards", "list", "data", "results", "entries"];
     for (var k = 0; k < keys.length; k++) {
-      if (node[keys[k]]) collectCards(node[keys[k]], t, out, depth + 1);
+      if (node[keys[k]]) collectCards(node[keys[k]], dk || ctxDate, today, out, depth + 1);
     }
   }
   // 首页白名单：只显示电视剧/电影/国漫/日漫/纪录片/综艺，短剧/动态漫等不显示。
   // 整批卡片都没有类型信息时（接口不带类型字段）无法判读，整批保留避免首页空白；
   // 只要有卡片能判读，无类型信息的卡片按不在白名单处理。
   var HOME_KINDS = { series: 1, movie: 1, anime: 1, documentary: 1, variety: 1 };
-  function homeEntries(j) {
+  // 当日日历条目（全类型、接口原序、按 id 去重）；首页再套白名单，分类按 id 对序
+  function todayEntries(j, today) {
     var raw = [];
-    collectCards(j, 0, raw, 0);
+    collectCards(j, null, today, raw, 0);
+    var anyDated = false;
+    for (var i = 0; i < raw.length; i++) if (raw[i].dateKey) anyDated = true;
+    var out = [], seen = {};
+    for (var k = 0; k < raw.length; k++) {
+      if (anyDated && raw[k].dateKey !== today.iso) continue;
+      var id = str(raw[k].card.id);
+      if (seen[id]) continue;
+      seen[id] = 1;
+      out.push(raw[k]);
+    }
+    return out;
+  }
+  function homeEntries(j, today) {
+    var raw = todayEntries(j, today);
     var anyKnown = false;
     for (var i = 0; i < raw.length; i++) {
       raw[i].kind = cardKind(raw[i].card);
       if (raw[i].kind !== "unknown") anyKnown = true;
     }
-    var out = raw.filter(function (x) {
+    return raw.filter(function (x) {
       return HOME_KINDS[x.kind] || (!anyKnown && x.kind === "unknown");
-    });
-    out.sort(function (a, b) { return b.t - a.t; });   // 最新更新在前；无时间字段保持接口原序(稳定排序)
-    return out;
+    });   // 不重排，保持网站当日顺序
+  }
+  function calendarCandidates(today) {
+    return [
+      "/v1/updates/daily?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/calendar/daily?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/updates/today?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/calendar/today?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/updates/weekly?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/calendar/weekly?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/feed/updates?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/browse/updates?" + qs({ date: today.iso, limit: "100" }),
+      "/v1/updates?" + qs({ date: today.iso, limit: "100" })
+    ];
+  }
+  // 当日日历只抓一次模块级缓存（成功 30 分钟、失败 10 分钟内不重试候选接口），
+  // 首页与各分类共用；抓不到返回 null，调用方保持接口原序、不按时间重排
+  async function fetchTodayCalendar() {
+    var today = shanghaiToday();
+    if (sh.calendarDate === today.iso && sh.calendarAt &&
+        Date.now() - sh.calendarAt < (sh.calendarEntries ? 30 : 10) * 60 * 1000)
+      return sh.calendarEntries;
+    var candidates = calendarCandidates(today);
+    for (var i = 0; i < candidates.length; i++) {
+      try {
+        var entries = todayEntries(await apiGet(candidates[i]), today);
+        if (entries.length) {
+          sh.calendarDate = today.iso; sh.calendarEntries = entries; sh.calendarAt = Date.now();
+          return entries;
+        }
+      } catch (err) { /* 候选接口不存在/形态不对/当日无条目，试下一个 */ }
+    }
+    sh.calendarDate = today.iso; sh.calendarEntries = null; sh.calendarAt = Date.now();
+    return null;
   }
   function entriesToList(entries) {
     var out = [], seen = {};
@@ -801,52 +885,33 @@ function createSpider(site) {
     return out;
   }
   async function homeVod() {
-    var today = new Date();
-    var iso = today.getFullYear() + "-" +
-      String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
-    var candidates = [
-      "/v1/updates/weekly?" + qs({ date: iso, limit: "100" }),
-      "/v1/calendar/weekly?" + qs({ date: iso, limit: "100" }),
-      "/v1/feed/updates?" + qs({ date: iso, limit: "100" }),
-      "/v1/browse/updates?" + qs({ date: iso, limit: "100" }),
-      "/v1/updates?" + qs({ date: iso, limit: "100" })
-    ];
-    var entries = [];
-    for (var i = 0; i < candidates.length; i++) {
-      try {
-        entries = homeEntries(await apiGet(candidates[i]));
-        if (entries.length) break;
-      } catch (err) { /* 候选接口不存在/形态不对，试下一个 */ }
-    }
-    // 周表过滤后不足 100 条（或周表全不可用）时，用最新目录同口径补足：
-    // intent=latest_catalog 逐页拉（单页上限未知，按 60/页最多 3 页），合并去重再按更新时间降序
-    if (entriesToList(entries).length < 100) {
-      var seen = {};
-      entries.forEach(function (x) { seen[str(x.card.id)] = 1; });
-      for (var page = 1; page <= 3 && entriesToList(entries).length < 100; page++) {
-        var batch;
-        try {
-          batch = homeEntries(await apiGet("/v1/browse/catalog?" +
-            qs({ page: String(page), limit: "60", intent: "latest_catalog" })));
-        } catch (err) { break; }
-        if (!batch.length) break;
-        var added = 0;
-        for (var k = 0; k < batch.length; k++) {
-          if (seen[str(batch[k].card.id)]) continue;
-          seen[str(batch[k].card.id)] = 1;
-          entries.push(batch[k]);
-          added++;
-        }
-        if (!added) break;
-      }
-      entries.sort(function (a, b) { return b.t - a.t; });
-    }
-    var list = entriesToList(entries);
-    if (!list.length) throw new Error("首页更新推荐为空（周表与最新目录均无数据）");
+    var today = shanghaiToday();
+    var entries = await fetchTodayCalendar();
+    var list = entries ? entriesToList(homeEntriesFrom(entries)) : [];
+    if (!list.length) throw new Error("当日追剧日历为空（" + today.iso + " 无条目或日历接口不可用）");
     return ret({ list: list });
+  }
+  function homeEntriesFrom(entries) {
+    var anyKnown = false;
+    for (var i = 0; i < entries.length; i++) {
+      entries[i].kind = cardKind(entries[i].card);
+      if (entries[i].kind !== "unknown") anyKnown = true;
+    }
+    return entries.filter(function (x) {
+      return HOME_KINDS[x.kind] || (!anyKnown && x.kind === "unknown");
+    });
   }
 
   /* ── 分类列表 */
+
+  // 日历卡片是否属于该分类：content_kind 直等优先，其次类型文本判读
+  function categoryMatch(c, tid) {
+    if (str(c.content_kind) === tid) return true;
+    var t = cardText(c);
+    if (tid === "short_drama") return /short_drama|微短剧|短剧/.test(t);
+    if (tid === "sports") return /sports|体育/.test(t);
+    return cardKind(c) === tid;
+  }
 
   async function category(tid, pg, filter, extend) {
     var e = extend || {};
@@ -870,10 +935,33 @@ function createSpider(site) {
     var path = "/v1/browse/catalog?" + qs(params);
     var j = await apiGet(path);
     var cards = arr(j.cards);
-    // 各分类默认按最新更新排序：请求已带 intent=latest_catalog，
-    // 本页再按卡片更新时间字段降序兜底（无时间字段保持接口原序）
+    // 各分类默认按当日追剧日历顺序（用户定版）：该分类当日更新在前、保持日历顺序，
+    // 不再按更新时间字段重排。第一页且无地区/年份/类型筛选时，把日历里该分类的
+    // 当日条目按日历序提到最前（目录页里没有的也补进来）；其余情况只在本页内
+    // 按日历序稳定重排。日历抓不到时保持目录接口原序。
     if (tid !== "trend" && (!e.sort || e.sort === "latest")) {
-      cards = cards.slice().sort(function (a, b) { return updateTimeOf(b, 0) - updateTimeOf(a, 0); });
+      var cal = await fetchTodayCalendar();
+      if (cal && cal.length) {
+        var order = {};
+        cal.forEach(function (x, idx) { order[str(x.card.id)] = idx; });
+        if (page === 1 && !e.area && !e.year && !e.genre) {
+          var front = [], frontSeen = {};
+          cal.forEach(function (x) {
+            if (!categoryMatch(x.card, tid)) return;
+            front.push(x.card); frontSeen[str(x.card.id)] = 1;
+          });
+          cards = front.concat(cards.filter(function (c) { return !frontSeen[str(c.id)]; }));
+        } else {
+          cards = cards.map(function (c, idx) { return { c: c, idx: idx }; })
+            .sort(function (a, b) {
+              var oa = order[str(a.c.id)], ob = order[str(b.c.id)];
+              if (oa !== undefined && ob !== undefined) return oa - ob;
+              if (oa !== undefined) return -1;
+              if (ob !== undefined) return 1;
+              return a.idx - b.idx;
+            }).map(function (x) { return x.c; });
+        }
+      }
     }
     var list = toList(cards, tid);
     if (!list.length && page === 1) {
