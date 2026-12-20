@@ -12,6 +12,20 @@
             "timeout": 60
         },
         {
+            "key": "dongpiandi",
+            "name": "「直」懂片帝",
+            "type": 3,
+            "api": "https://raw.githubusercontent.com/z2004y/source/main/js/dongpian6.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "timeout": 60,
+            "ext": {
+                "host": "https://dongpian10.com",
+                "line": ""
+            }
+        },
+        {
             "key": "douban",
             "name": "「荐」豆瓣",
             "type": 3,
