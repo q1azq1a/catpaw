@@ -6,7 +6,9 @@
 //   {"key":"dongpiandi","name":"懂片帝","type":3,"api":"./dongpiandi.js",
 //    "ext":{"hosts":["https://dongpian10.com","https://dongpiandi.ai","https://dongpian6.com"],
 //           "username":"","password":"","cookie":"",
-//           "pageSize":20,"maxLines":6,"officialLines":3}}
+//           "pageSize":20,"maxLines":20,"officialLines":20}}
+// 线路策略：line_options 全量收集，只优先官方/专享的 1080P/4K（4K 在前）；
+// 无符合线路时才逐级放宽到官方/专享其它清晰度、再到全部可播线路，避免无源可播。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
 // 填 cookie 直接用登录态；只填账号密码则播放时尝试登录换 session；都不填匿名用采集线路。
 // 多域名：首次调用顺序短超时测速选最快（桥接不支持并发、并发会互相取消），失败自动切下一个。
@@ -22,8 +24,8 @@ var DEF_HOST = DEF_HOSTS[0];
 var UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36";
 var PAGE_LIMIT = 20;   // 列表每页
 var EP_PAGE = 120;     // 站点剧集接口单次上限（实测硬顶 120）
-var MAX_LINES = 6;     // 播放线路最多尝试几条（ext.maxLines）
-var OFFICIAL_LINES = 3; // 官方票据线路最多解析几条（ext.officialLines）
+var MAX_LINES = 20;     // 筛选后最多保留/尝试几条（ext.maxLines；全量收集后再截断）
+var OFFICIAL_LINES = 20; // 官方票据线路最多保留几条（ext.officialLines）
 
 var HDR_TS = "x-ai-movie-timestamp";
 var HDR_NONCE = "x-ai-movie-nonce";
@@ -199,9 +201,9 @@ function createSpider(site) {
     if (hs.length) { hosts = hs; host = hs[0]; }
     if (ext.cookie) cookie = normalizeCookie(ext.cookie);
     if (num(ext.pageSize) > 0) PAGE_LIMIT = Math.min(60, num(ext.pageSize));
-    if (num(ext.maxLines) > 0) MAX_LINES = Math.min(12, num(ext.maxLines));
+    if (num(ext.maxLines) > 0) MAX_LINES = Math.min(40, num(ext.maxLines));
     if (num(ext.officialLines) >= 0 && ext.officialLines !== undefined && ext.officialLines !== "")
-      OFFICIAL_LINES = Math.min(8, num(ext.officialLines));
+      OFFICIAL_LINES = Math.min(40, num(ext.officialLines));
     if (ext.json === false) RETURN_JSON = false;
   }
 
@@ -733,17 +735,63 @@ function createSpider(site) {
 
   /* ── 播放：resolve → 按 url_kind 决定是否需要 resolve-line */
 
+  // 线路名样本（站点评论/播放页）：「1080P-官方D」「专享4K-Y」「1080P-专享P」
+  // 「高清-官方B」「索尼资源」。来源与清晰度主要在 label/display_label 里，
+  // provider_id/quality/resolution 等字段有则一并判读，不靠单一字段。
+  function lineText(l) {
+    return [
+      l.label, l.display_label, l.provider_id, l.provider_name, l.name,
+      l.source, l.source_name, l.type, l.category, l.badge,
+      Array.isArray(l.tags) ? l.tags.join(" ") : l.tags
+    ].map(str).join(" ");
+  }
+  function isOfficialTicket(l) {
+    return str(l.url_kind) === "resolve_ticket" || str(l.url).indexOf("resolve://") === 0;
+  }
+  function lineSource(l) {   // "official" | "exclusive" | ""
+    var t = lineText(l).toLowerCase();
+    if (t.indexOf("专享") >= 0 || t.indexOf("exclusive") >= 0) return "exclusive";
+    if (t.indexOf("官方") >= 0 || t.indexOf("official") >= 0 || isOfficialTicket(l)) return "official";
+    return "";
+  }
+  function lineQuality(l) {  // 归一为纵向分辨率：2160/1080/720/480，0=未标注
+    var t = (lineText(l) + " " + [
+      l.quality, l.quality_label, l.resolution, l.clarity, l.definition,
+      l.height, l.video_height, l.width, l.video_width
+    ].map(str).join(" ")).toLowerCase();
+    var h = Math.max(num(l.height), num(l.video_height));
+    if (h >= 2000) return 2160;
+    if (h >= 1000) return 1080;
+    if (h >= 700) return 720;
+    if (h >= 400) return 480;
+    if (/(^|[^0-9])2160\s*p?([^0-9]|$)/.test(t) || /(^|[^a-z0-9])4\s*k([^a-z0-9]|$)/.test(t) ||
+        t.indexOf("uhd") >= 0 || t.indexOf("超高清") >= 0) return 2160;
+    if (/(^|[^0-9])1080\s*p?([^0-9]|$)/.test(t) || t.indexOf("fhd") >= 0 ||
+        t.indexOf("full hd") >= 0 || t.indexOf("fullhd") >= 0) return 1080;
+    if (/(^|[^0-9])720\s*p?([^0-9]|$)/.test(t)) return 720;
+    if (/(^|[^0-9])480\s*p?([^0-9]|$)/.test(t)) return 480;
+    // 「高清」在本站样本里与 1080P 分开标注（如高清-官方B），不冒充 1080。
+    return 0;
+  }
+  function lineTier(l) {
+    var src = lineSource(l), q = lineQuality(l);
+    if (src && q >= 1080) return 0;   // 官方/专享 1080P/4K：唯一优先层
+    if (src) return 1;                // 官方/专享其它/未标注清晰度
+    return 2;                         // 采集等其它来源
+  }
+
   function lineRank(l, prefer) {
-    var score = 0;
-    var label = str(l.label) + " " + str(l.display_label);
+    var score = lineTier(l) * 1000;
+    var q = lineQuality(l);
+    score -= q / 10;                                   // 4K > 1080P > 720P > 未标注
+    if (lineSource(l) === "official") score -= 20;     // 同清晰度官方先于专享
+    var label = lineText(l);
     var prov = str(l.provider_id);
     if (prefer && (prov.indexOf(prefer) >= 0 || label.indexOf(prefer) >= 0)) score -= 100;
     var kind = str(l.url_kind);
-    var official = kind === "resolve_ticket" || str(l.url).indexOf("resolve://") === 0;
-    if (official && loggedIn()) score -= 10;   // 登录后官方高清优先
-    if (kind === "m3u8") score += 0;
+    if (kind === "m3u8") score += 0;                   // 直链少一次 resolve-line
     else if (kind === "mp4") score += 1;
-    else if (official) score += 2;
+    else if (isOfficialTicket(l)) score += 2;
     else score += 3;
     if (l.selected === true) score -= 0.5;
     return score;
@@ -754,17 +802,21 @@ function createSpider(site) {
     var cand = [];
     for (var i = 0; i < lines.length; i++) {
       var l = lines[i];
-      if (num(l.minimum_user_level) > 0 && !loggedIn()) continue;   // 未登录跳过要登录/付费的线路
       if (!str(l.url)) continue;
+      if (num(l.minimum_user_level) > 0 && !loggedIn()) continue;   // 未登录跳过要登录/付费的线路
       cand.push(l);
     }
+    // 全量收集后分层：有官方/专享 1080P/4K 就只留这一层，不混入低清/采集；
+    // 一条都没有时才放宽一层（官方/专享其它清晰度），再没有才用全部可播线路。
+    var bestTier = 2;
+    for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
+    cand = cand.filter(function (l) { return lineTier(l) === bestTier; });
     cand.sort(function (a, b) { return lineRank(a, prefer) - lineRank(b, prefer); });
     var out = [], officialUsed = 0;
     for (var k = 0; k < cand.length && out.length < MAX_LINES; k++) {
-      var isOfficial = str(cand[k].url_kind) === "resolve_ticket" ||
-                       str(cand[k].url).indexOf("resolve://") === 0;
-      if (isOfficial && officialUsed >= OFFICIAL_LINES) continue;
-      if (isOfficial) officialUsed++;
+      if (isOfficialTicket(cand[k]) && officialUsed >= OFFICIAL_LINES) continue;
+      if (isOfficialTicket(cand[k])) officialUsed++;
+      cand[k]._dpdTier = bestTier;   // 0=官方/专享1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
       out.push(cand[k]);
     }
     return out;

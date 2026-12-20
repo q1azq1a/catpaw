@@ -26,8 +26,8 @@
                 "password": "",
                 "cookie": "",
                 "pageSize": 20,
-                "maxLines": 6,
-                "officialLines": 3,
+                "maxLines": 20,
+                "officialLines": 20,
                 "line": ""
             }
         },
