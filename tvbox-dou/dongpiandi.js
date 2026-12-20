@@ -6,13 +6,14 @@
 //   {"key":"dongpiandi","name":"懂片帝","type":3,"api":"./dongpiandi.js",
 //    "ext":{"hosts":["https://dongpian10.com","https://dongpiandi.ai","https://dongpian6.com"],
 //           "username":"","password":"","cookie":"",
-//           "pageSize":20,"maxLines":20,"officialLines":20,"preferQuality":"1080"}}
-// 线路策略：line_options 全量收集，只优先官方/专享的 1080P/4K；
-// 起播默认 1080P 先行（带宽约为 4K 的 1/3~1/4、首帧快，1080 不可达自动回退 4K），
-// ext.preferQuality 填 "4k" 则 4K 先行。
-// 无符合线路时才逐级放宽到官方/专享其它清晰度、再到全部可播线路，避免无源可播。
+//           "pageSize":20,"maxLines":20,"officialLines":20}}
+// 线路策略（2026-12-20 用户定版）：只显示官方线路，专享/采集不显示，
+// 海外线路（含海外4K）一律不显示；排序 4K 放前面、清晰度高/码率高的放前面。
+// 完全没有官方线路时才逐级放宽（官方其它清晰度→全部非海外可播），避免无源可播；
+// 海外线路任何层级都不放行。首页推荐按网站自带追剧周表(/updates)数据、
+// 按最新更新时间排序，周表接口不可用时回退最新目录(latest_catalog)同口径排序。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
-// 官方/专享票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
+// 官方票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
 // playback_user_session_required）。会话来源按序：手动 cookie → 账号密码登录
 // (POST /v1/users/password/login) → 匿名游客会话 (POST /v1/users/anonymous，
 // 游客配额也可换票)。账号登录失败自动降级游客会话，不再因登录接口问题整集黑屏。
@@ -671,23 +672,70 @@ function createSpider(site) {
     return ret(result);
   }
 
-  async function homeVod() {
-    try {
-      var j = await apiGet("/v1/feed/home?" + qs({ scope: "public", mode: "page", sections: 6, cards: 12 }));
-      var secs = arr(j.sections);
-      var cards = [];
-      for (var i = 0; i < secs.length; i++) {
-        var cs = arr(secs[i].cards);
-        for (var k = 0; k < cs.length; k++) cards.push(cs[k]);
-      }
-      var list = toList(cards);
-      if (list.length) return ret({ list: list });
-      throw new Error("feed 返回 0 条");
-    } catch (err) {
-      // 推荐流是锦上添花：失败就用「大家都在看」垫上，不让首页空白
-      var c = await category("trend", 1, false, {});
-      return ret({ list: c.list });
+  // 首页更新推荐：按网站自带追剧周表(/updates 页)的数据、按最新更新时间排序。
+  // 沙箱域名 403 无法 live 核周表接口路径，按同源 /v1 命名惯例依次试候选接口，
+  // 通用解析 days/sections/items/cards 等形态、抽更新时间字段降序；
+  // 全部不可用时回退最新目录 intent=latest_catalog 并按卡片更新时间字段同口径排序，
+  // 保证首页永远是「最新更新在前」而不是推荐流。
+  function updateTimeOf(c, fallback) {
+    var fields = [c.updated_at, c.update_at, c.updatedAt, c.update_time, c.updated_time,
+      c.last_update_at, c.last_updated_at, c.publish_at, c.published_at, c.release_at,
+      c.date, c.day, c.update_date, c.air_date];
+    for (var i = 0; i < fields.length; i++) {
+      var v = fields[i];
+      if (v === undefined || v === null || v === "") continue;
+      var n = num(v);
+      if (n > 0) return n < 1e12 ? n * 1000 : n;   // 秒级时间戳归一到毫秒
+      var t = Date.parse(str(v).replace(/\//g, "-"));
+      if (isFinite(t)) return t;
     }
+    return fallback || 0;
+  }
+  function collectCards(node, fallbackTime, out, depth) {
+    if (!node || depth > 6) return;
+    if (Array.isArray(node)) {
+      for (var i = 0; i < node.length; i++) collectCards(node[i], fallbackTime, out, depth + 1);
+      return;
+    }
+    if (typeof node !== "object") return;
+    if (node.id && (node.title || node.normalized_title)) {
+      out.push({ card: node, t: updateTimeOf(node, fallbackTime) });
+      return;
+    }
+    var t = updateTimeOf(node, fallbackTime);
+    var keys = ["days", "sections", "groups", "items", "cards", "list", "data", "results", "entries"];
+    for (var k = 0; k < keys.length; k++) {
+      if (node[keys[k]]) collectCards(node[keys[k]], t, out, depth + 1);
+    }
+  }
+  function sortedCards(j) {
+    var raw = [];
+    collectCards(j, 0, raw, 0);
+    raw.sort(function (a, b) { return b.t - a.t; });   // 最新更新在前；无时间字段保持接口原序(稳定排序)
+    return toList(raw.map(function (x) { return x.card; })).slice(0, 60);
+  }
+  async function homeVod() {
+    var today = new Date();
+    var iso = today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
+    var candidates = [
+      "/v1/updates/weekly?" + qs({ date: iso, limit: "60" }),
+      "/v1/calendar/weekly?" + qs({ date: iso, limit: "60" }),
+      "/v1/feed/updates?" + qs({ date: iso, limit: "60" }),
+      "/v1/browse/updates?" + qs({ date: iso, limit: "60" }),
+      "/v1/updates?" + qs({ date: iso, limit: "60" })
+    ];
+    for (var i = 0; i < candidates.length; i++) {
+      try {
+        var list = sortedCards(await apiGet(candidates[i]));
+        if (list.length) return ret({ list: list });
+      } catch (err) { /* 候选接口不存在/形态不对，试下一个 */ }
+    }
+    // 回退：最新目录（与分类「最新」同口径 intent=latest_catalog），按更新时间降序
+    var j = await apiGet("/v1/browse/catalog?" + qs({ page: "1", limit: "60", intent: "latest_catalog" }));
+    var list2 = sortedCards(j);
+    if (!list2.length) throw new Error("首页更新推荐为空（周表与最新目录均无数据）");
+    return ret({ list: list2 });
   }
 
   /* ── 分类列表 */
@@ -794,7 +842,7 @@ function createSpider(site) {
     }
 
     if (!eps.length) throw new Error("详情没有剧集（token 为空）@ " + base);
-    // 多播放源：用最后一集采样 line_options，官方/专享 1080P/4K 各线路独立成源
+    // 多播放源：用最后一集采样 line_options，只显示官方线路（去海外/专享/采集），4K/高码率在前
     // （源名带清晰度），每源一份完整集数列表，电视可手动选源；采样失败回退单源。
     var sources = [];
     try {
@@ -864,6 +912,24 @@ function createSpider(site) {
     if (t.indexOf("官方") >= 0 || t.indexOf("official") >= 0 || isOfficialTicket(l)) return "official";
     return "";
   }
+  function isOverseasLine(l) {   // 海外线路不显示（含海外4K）
+    var t = (lineText(l) + " " + str(l.region) + " " + str(l.area) + " " + str(l.line_region)).toLowerCase();
+    return t.indexOf("海外") >= 0 || t.indexOf("overseas") >= 0 ||
+           t.indexOf("foreign") >= 0 || /(^|[^a-z])global([^a-z]|$)/.test(t);
+  }
+  function lineBitrate(l) {   // 归一 kbps：字段优先，标签里「12Mbps/8000kbps/码率12M」兜底
+    var fields = [l.bitrate, l.bit_rate, l.bandwidth, l.rate_kbps, l.kbps, l.mbps, l.rate];
+    for (var i = 0; i < fields.length; i++) {
+      var n = num(fields[i]);
+      if (n > 0) return n < 100 ? n * 1000 : n;   // <100 视为 Mbps
+    }
+    var t = (lineText(l) + " " + str(l.bitrate_label)).toLowerCase();
+    var m = t.match(/([0-9]+(?:\.[0-9]+)?)\s*(mbps|m\s*码|码率\s*[:：]?\s*([0-9]+(?:\.[0-9]+)?)\s*m)/);
+    if (m) return num(m[1] || m[3]) * 1000;
+    m = t.match(/([0-9]+(?:\.[0-9]+)?)\s*kbps/);
+    if (m) return num(m[1]);
+    return 0;
+  }
   function lineQuality(l) {  // 归一为纵向分辨率：2160/1080/720/480，0=未标注
     var t = (lineText(l) + " " + [
       l.quality, l.quality_label, l.resolution, l.clarity, l.definition,
@@ -884,24 +950,22 @@ function createSpider(site) {
     return 0;
   }
   function lineTier(l) {
+    if (isOverseasLine(l)) return 9;   // 海外：任何层级不放行、不显示
     var src = lineSource(l), q = lineQuality(l);
-    if (src && q >= 1080) return 0;   // 官方/专享 1080P/4K：唯一优先层
-    if (src) return 1;                // 官方/专享其它/未标注清晰度
-    return 2;                         // 采集等其它来源
+    if (src === "official" && q >= 1080) return 0;   // 只显示官方 1080P/4K
+    if (src === "official") return 1;                // 官方其它/未标注清晰度（无 tier0 时放宽）
+    return 2;                                        // 专享/采集（完全无官方时才兜底）
   }
 
   function lineRank(l, prefer) {
-    var score = lineTier(l) * 1000;
-    // 起播速度优先：默认 1080P 先于 4K（4K 码率数倍、首帧与缓冲都慢；1080 不可达自动回退 4K，
-    // 筛选范围不变仍只留官方/专享 1080/4K）。ext.preferQuality="4k" 则 4K 先行。
-    var q = lineQuality(l);
-    var prefer4k = /4k|2160/i.test(str(ext.preferQuality));
-    if (prefer4k) score += q >= 2160 ? 0 : q >= 1080 ? 30 : q >= 720 ? 60 : q >= 480 ? 90 : 120;
-    else score += q >= 1080 && q < 2160 ? 0 : q >= 2160 ? 30 : q >= 720 ? 60 : q >= 480 ? 90 : 120;
-    if (lineSource(l) === "official") score -= 20;
+    // 数值越小越靠前：层级 → 清晰度高在前(4K>1080>720) → 码率高在前 →
+    // ext.line 指定 → 直链优先于票据(少一次 resolve) → 站点 selected。
+    var score = lineTier(l) * 10000000;
+    score -= lineQuality(l) * 1000;
+    score -= Math.min(lineBitrate(l), 50000) / 10;
     var label = lineText(l);
     var prov = str(l.provider_id);
-    if (prefer && (prov.indexOf(prefer) >= 0 || label.indexOf(prefer) >= 0)) score -= 100;
+    if (prefer && (prov.indexOf(prefer) >= 0 || label.indexOf(prefer) >= 0)) score -= 100000;
     var kind = str(l.url_kind);
     if (kind === "m3u8") score += 0;
     else if (kind === "mp4") score += 5;
@@ -920,8 +984,9 @@ function createSpider(site) {
       if (num(l.minimum_user_level) > 0 && !loggedIn() && !(selector && lineMatches(l, selector))) continue;
       cand.push(l);
     }
-    // 全量收集后分层：有官方/专享 1080P/4K 就只留这一层，不混入低清/采集；
-    // 一条都没有时才放宽一层（官方/专享其它清晰度），再没有才用全部可播线路。
+    // 全量收集后分层：只留官方 1080P/4K（海外/专享/采集不显示）；
+    // 一条官方都没有时才放宽（官方其它清晰度→全部非海外），海外永不放行。
+    cand = cand.filter(function (l) { return !isOverseasLine(l); });
     var bestTier = 2;
     for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
     cand = cand.filter(function (l) { return lineTier(l) === bestTier; });
@@ -935,14 +1000,14 @@ function createSpider(site) {
     for (var k = 0; k < cand.length && out.length < MAX_LINES; k++) {
       if (isOfficialTicket(cand[k]) && officialUsed >= OFFICIAL_LINES) continue;
       if (isOfficialTicket(cand[k])) officialUsed++;
-      cand[k]._dpdTier = bestTier;   // 0=官方/专享1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
+      cand[k]._dpdTier = bestTier;   // 0=官方1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
       out.push(cand[k]);
     }
     return out;
   }
 
 
-  /* ── 多播放源分组：详情页把官方/专享各线路列为独立源，电视可手动选源。
+  /* ── 多播放源分组：详情页只把官方各线路列为独立源（去海外/专享/采集），电视可手动选源。
      线路只在 resolve(集) 时才知道，详情用最后一集采样 line_options 分组；
      每源集 token 后缀 @@dpd@@<线路键>，play() 解析后把所选线路排最前。 */
   function lineKey(l) {
@@ -970,6 +1035,7 @@ function createSpider(site) {
     for (var i = 0; i < lines.length; i++) {
       if (str(lines[i].url)) cand.push(lines[i]);
     }
+    cand = cand.filter(function (l) { return !isOverseasLine(l); });
     if (!cand.length) return [];
     var bestTier = 2;
     for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
