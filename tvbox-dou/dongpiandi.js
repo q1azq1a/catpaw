@@ -12,7 +12,10 @@
 // ext.preferQuality 填 "4k" 则 4K 先行。
 // 无符合线路时才逐级放宽到官方/专享其它清晰度、再到全部可播线路，避免无源可播。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
-// 填 cookie 直接用登录态；只填账号密码则播放时尝试登录换 session；都不填匿名用采集线路。
+// 官方/专享票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
+// playback_user_session_required）。会话来源按序：手动 cookie → 账号密码登录
+// (POST /v1/users/password/login) → 匿名游客会话 (POST /v1/users/anonymous，
+// 游客配额也可换票)。账号登录失败自动降级游客会话，不再因登录接口问题整集黑屏。
 // 多域名：首次顺序测速（桥接不支持并发、并发会互相取消），首选域名够快就不再测其余；
 // 选定域名/签名密钥/登录态/票据解析结果在模块级缓存，跨集、跨实例复用，不重复测速登录。
 //
@@ -183,6 +186,7 @@ function sharedFor(key) {
   if (!SHARED[key]) SHARED[key] = {
     host: "", hostPicked: false, confByHost: {}, htmlByHost: {},
     cookie: "", authToken: "", loginState: 0, loginAt: 0,
+    anonId: "", anonAt: 0, sessionRetryAt: 0, manualCookie: false,
     presetCache: {}, durCache: {}, ticketCache: {}
   };
   return SHARED[key];
@@ -200,6 +204,15 @@ function createSpider(site) {
   var conf = null;
   var sh = sharedFor("default");
 
+  // ext 字段名兼容：订阅占位是 username/password，参考实现用 account/password，
+  // 用户手填时两种都可能出现，全部认。
+  function accountOf() {
+    return str(ext.username || ext.account || ext.user || ext.email || ext.phone).trim();
+  }
+  function passwordOf() {
+    return str(ext.password || ext.pass || ext.pwd);
+  }
+
   function init(e) {
     if (!e) return;
     if (typeof e === "string") {
@@ -213,10 +226,10 @@ function createSpider(site) {
     hs = hs.map(function (h) { return str(h).trim().replace(/\/+$/, ""); })
            .filter(function (h) { return /^https?:\/\//i.test(h); });
     if (hs.length) { hosts = hs; host = hs[0]; }
-    var acct = str(ext.username || ext.account).trim();
-    sh = sharedFor(hosts.join("|") + "#" + acct + "#" + fingerprint(str(ext.password)) + "#" + fingerprint(str(ext.cookie)));
+    var acct = accountOf();
+    sh = sharedFor(hosts.join("|") + "#" + acct + "#" + fingerprint(passwordOf()) + "#" + fingerprint(str(ext.cookie)));
     if (sh.host && hosts.indexOf(sh.host) >= 0) host = sh.host;
-    if (ext.cookie) sh.cookie = normalizeCookie(ext.cookie);
+    if (ext.cookie) { sh.cookie = normalizeCookie(ext.cookie); sh.manualCookie = true; }
     if (num(ext.pageSize) > 0) PAGE_LIMIT = Math.min(60, num(ext.pageSize));
     if (num(ext.maxLines) > 0) MAX_LINES = Math.min(40, num(ext.maxLines));
     if (num(ext.officialLines) >= 0 && ext.officialLines !== undefined && ext.officialLines !== "")
@@ -417,6 +430,7 @@ function createSpider(site) {
     if (body !== undefined && body !== null) {
       options.method = "POST";
       options.postType = "json";
+      options.headers["Content-Type"] = "application/json";
       options.data = body;
     } else if (method === "POST") {
       options.method = "POST";
@@ -426,9 +440,23 @@ function createSpider(site) {
     var res = await call(url, options);
     var code = num(res.code);
     if (code === 401 && !retried) {
-      // 签名密钥被站点轮换 → 重抓一次 bundle 再试一次
-      await ensureConf(true);
-      return apiOnce(method, pathWithQuery, body, true, timeout);
+      var raw = str(res.content);
+      if (/playback_user_session_required|login_required|User session is required|登录后播放/.test(raw)) {
+        // 会话缺失/失效（官方票据换票的典型 401）：清掉旧会话、重建
+        // （账号登录优先、游客会话兜底）后重试一次。旧版把这类 401 当签名
+        // 密钥轮换、重抓 bundle 后仍不带 cookie 重试，必然再 401。
+        // 30 秒内只强制重建一次，避免多条线路逐条触发登录/游客注册风控。
+        if (Date.now() - sh.sessionRetryAt > 30 * 1000) {
+          sh.sessionRetryAt = Date.now();
+          sh.cookie = ""; sh.authToken = ""; sh.loginState = 0;
+          try { await ensureSession(true); } catch (err) { }
+          if (loggedIn()) return apiOnce(method, pathWithQuery, body, true, timeout);
+        }
+      } else {
+        // 签名密钥被站点轮换 → 重抓一次 bundle 再试一次
+        await ensureConf(true);
+        return apiOnce(method, pathWithQuery, body, true, timeout);
+      }
     }
     if (code && (code < 200 || code >= 300)) throw new Error(errText(res, pathWithQuery));
     var txt = str(res.content);
@@ -456,48 +484,82 @@ function createSpider(site) {
     throw lastErr;
   }
 
-  // 账号密码登录（选填）：换 ai_movie_session / token；接口为同族 /v1 约定，未真机验证，
-  // 失败不阻断匿名播放。手动 cookie 优先，填了 cookie 不再走账号登录。
-  // 旧版 3 路径×3 字段名=9 次×12s 全串行、每集重试，是起播慢的大头；现只试 3 个
-  // 路径/字段名对角组合、6s 超时，结果模块级缓存（失败负缓存 15 分钟，跨集不重试）。
-  async function ensureLogin() {
-    if (loggedIn()) return true;
-    if (sh.loginState === 2 && Date.now() - sh.loginAt < 15 * 60 * 1000) return false;
-    var account = str(ext.username || ext.account).trim();
-    var password = str(ext.password);
-    if (!account || !password) return false;
+  // 会话建立（官方/专享票据 resolve-line 必须带 ai_movie_session，否则 401
+  // playback_user_session_required）。真实接口（明文参考实现核对）：
+  //   账号登录 POST /v1/users/password/login {account,password}
+  //   游客会话 POST /v1/users/anonymous {anonymous_id:"web_<hex>"}
+  //     → 201 + Set-Cookie ai_movie_session=ums_…，响应体另有 session_token；
+  //     官方线路按游客配额计费，有游客会话即可换票。
+  // 旧版猜的 /v1/users/login、/v1/auth/login、/v1/users/password-login 全错，
+  // 且无游客兜底，账号填了也永远拿不到会话。
+  // 顺序：手动 cookie（init 已装）→ 账号登录 → 游客会话；账号失败降级游客。
+  // 结果模块级缓存；全失败负缓存 15 分钟，force（401 后重建）绕过负缓存。
+  function captureSessionToken(j) {
+    if (!j || typeof j !== "object") return "";
+    var tok = str(j.session_token || j.sessionToken || j.token || j.access_token ||
+                  j.session || j.ai_movie_session || j.cookie);
+    if (!tok) {
+      var subs = [j.data, j.user, j.session_info, j.result];
+      for (var i = 0; i < subs.length; i++) {
+        tok = captureSessionToken(subs[i]);
+        if (tok) break;
+      }
+    }
+    if (tok) {
+      var m = tok.match(/ai_movie_session=([^;\s]+)/);
+      sh.cookie = "ai_movie_session=" + (m ? m[1] : tok.trim());
+    }
+    return tok;
+  }
+
+  async function sessionPost(path, body) {
     var c = await ensureConf(false);
-    var tries = [
-      { path: "/v1/users/login", body: { account: account, password: password } },
-      { path: "/v1/auth/login", body: { username: account, password: password } },
-      { path: "/v1/users/password-login", body: { identifier: account, password: password } }
-    ];
-    for (var i = 0; i < tries.length; i++) {
+    var headers = signHeaders("POST", path, c.key);
+    headers["Content-Type"] = "application/json";
+    var res = await call(host + path, {
+      headers: headers, timeout: 8000, method: "POST", postType: "json", data: body
+    });
+    var code = num(res.code);
+    if (code < 200 || code >= 300) return false;
+    var j = null;
+    try { j = JSON.parse(str(res.content)); } catch (err) { }
+    if (j && (j.error || /^(4|5)\d\d$/.test(str(j.statusCode || j.code)))) return false;
+    captureSessionToken(j);   // Set-Cookie 已由 call() 捕获，这里补响应体 session_token
+    return true;
+  }
+
+  async function ensureSession(force) {
+    if (loggedIn() && !force) return true;
+    if (!force && sh.loginState === 2 && Date.now() - sh.loginAt < 15 * 60 * 1000) return false;
+    var account = accountOf(), password = passwordOf();
+    // 1) 账号密码登录（配额高于游客）。2xx 但没捕获到会话（桥接藏 Set-Cookie
+    //    且响应体无 token）时继续走游客，拿到自己能持有、能显式带上的 cookie。
+    if (account && password) {
       try {
-        var res = await call(host + tries[i].path, {
-          headers: signHeaders("POST", tries[i].path, c.key),
-          timeout: 6000, method: "POST", postType: "json", data: tries[i].body
-        });
-        var code = num(res.code);
-        if (code < 200 || code >= 300) continue;
-        if (sh.cookie) { sh.loginState = 1; sh.loginAt = Date.now(); return true; }
-        try {
-          var jj = JSON.parse(str(res.content));
-          var tok = str(jj.token || jj.access_token || jj.session ||
-                        (jj.data && (jj.data.token || jj.data.access_token)) ||
-                        (jj.user && jj.user.token));
-          if (tok) {
-            if (tok.indexOf("ums") === 0 || tok.indexOf(".") > 0) sh.cookie = "ai_movie_session=" + tok;
-            else sh.authToken = tok;
-            sh.loginState = 1; sh.loginAt = Date.now();
-            return true;
-          }
-        } catch (err) { }
-        if (sh.cookie) { sh.loginState = 1; sh.loginAt = Date.now(); return true; }
+        if (await sessionPost("/v1/users/password/login", { account: account, password: password }) && loggedIn()) {
+          sh.loginState = 1; sh.loginAt = Date.now();
+          return true;
+        }
       } catch (err) { }
     }
+    // 2) 匿名游客会话兜底。20 秒内不重复注册防风控；force（401 重建）绕过。
+    if (force || Date.now() - sh.anonAt > 20 * 1000) {
+      sh.anonAt = Date.now();
+      if (!sh.anonId) sh.anonId = "web_" + randomHex(16);
+      try {
+        if (await sessionPost("/v1/users/anonymous", { anonymous_id: sh.anonId })) {
+          sh.loginState = 1; sh.loginAt = Date.now();
+          // 2xx 即服务端已种会话；即使桥接藏了 Set-Cookie、响应体也没 token，
+          // 桥接 cookie jar 也可能已持有，放行让 resolve-line 实测（401 会再重建）。
+          return true;
+        }
+      } catch (err) { }
+    } else if (loggedIn()) {
+      return true;
+    }
+    if (loggedIn()) { sh.loginState = 1; sh.loginAt = Date.now(); return true; }
     sh.loginState = 2; sh.loginAt = Date.now();
-    return loggedIn();
+    return false;
   }
 
   function apiGet(pathWithQuery) { return api("GET", pathWithQuery, null, false); }
@@ -731,11 +793,33 @@ function createSpider(site) {
       }
     }
 
-    var playFrom = "懂片帝";
-    var pieces = [];
-    for (k = 0; k < eps.length; k++) pieces.push(eps[k].name + "$" + eps[k].token);
-    var playUrl = pieces.join("#");
-    if (!playUrl) throw new Error("详情没有剧集（token 为空）@ " + base);
+    if (!eps.length) throw new Error("详情没有剧集（token 为空）@ " + base);
+    // 多播放源：用最后一集采样 line_options，官方/专享 1080P/4K 各线路独立成源
+    // （源名带清晰度），每源一份完整集数列表，电视可手动选源；采样失败回退单源。
+    var sources = [];
+    try {
+      try { await ensureSession(false); } catch (err) { }
+      var sample = await apiGet("/v1/playback/resolve/" + encodeURIComponent(eps[eps.length - 1].token));
+      sources = sourceLines(arr(sample.line_options));
+    } catch (err) { sources = []; }
+    var playFrom, playUrl;
+    if (sources.length) {
+      var fromParts = [], urlParts = [];
+      for (var si = 0; si < sources.length; si++) {
+        fromParts.push(sources[si].name);
+        var pieces2 = [];
+        for (k = 0; k < eps.length; k++)
+          pieces2.push(eps[k].name + "$" + eps[k].token + "@@dpd@@" + encodeURIComponent(sources[si].key));
+        urlParts.push(pieces2.join("#"));
+      }
+      playFrom = fromParts.join("$$$");
+      playUrl = urlParts.join("$$$");
+    } else {
+      playFrom = "懂片帝";
+      var pieces = [];
+      for (k = 0; k < eps.length; k++) pieces.push(eps[k].name + "$" + eps[k].token);
+      playUrl = pieces.join("#");
+    }
 
     var genres = arr(j.genres).join(" ");
     var actors = arr(j.actors).join(" ");
@@ -827,13 +911,13 @@ function createSpider(site) {
     return score;
   }
 
-  function pickLines(lines) {
+  function pickLines(lines, selector) {
     var prefer = str(ext.line);
     var cand = [];
     for (var i = 0; i < lines.length; i++) {
       var l = lines[i];
       if (!str(l.url)) continue;
-      if (num(l.minimum_user_level) > 0 && !loggedIn()) continue;   // 未登录跳过要登录/付费的线路
+      if (num(l.minimum_user_level) > 0 && !loggedIn() && !(selector && lineMatches(l, selector))) continue;
       cand.push(l);
     }
     // 全量收集后分层：有官方/专享 1080P/4K 就只留这一层，不混入低清/采集；
@@ -842,12 +926,64 @@ function createSpider(site) {
     for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
     cand = cand.filter(function (l) { return lineTier(l) === bestTier; });
     cand.sort(function (a, b) { return lineRank(a, prefer) - lineRank(b, prefer); });
+    if (selector) {
+      // 电视手动选源：所选线路排最前，其余同层线路作回退（选源不等于锁死一条）。
+      var sel = cand.filter(function (l) { return lineMatches(l, selector); });
+      if (sel.length) cand = sel.concat(cand.filter(function (l) { return !lineMatches(l, selector); }));
+    }
     var out = [], officialUsed = 0;
     for (var k = 0; k < cand.length && out.length < MAX_LINES; k++) {
       if (isOfficialTicket(cand[k]) && officialUsed >= OFFICIAL_LINES) continue;
       if (isOfficialTicket(cand[k])) officialUsed++;
       cand[k]._dpdTier = bestTier;   // 0=官方/专享1080/4K，1/2=放宽兜底（成功响应不能带 msg 标注）
       out.push(cand[k]);
+    }
+    return out;
+  }
+
+
+  /* ── 多播放源分组：详情页把官方/专享各线路列为独立源，电视可手动选源。
+     线路只在 resolve(集) 时才知道，详情用最后一集采样 line_options 分组；
+     每源集 token 后缀 @@dpd@@<线路键>，play() 解析后把所选线路排最前。 */
+  function lineKey(l) {
+    return str(l.provider_id || l.label || l.display_label || l.provider_name).trim();
+  }
+  function lineMatches(l, selector) {
+    var sel = str(selector).trim();
+    if (!sel) return false;
+    return lineKey(l) === sel || str(l.label).trim() === sel ||
+           str(l.display_label).trim() === sel || sourceName(l) === sel;
+  }
+  function sourceName(l) {
+    var name = str(l.display_label || l.label || l.provider_name || l.provider_id).trim();
+    var q = lineQuality(l);
+    var qLabel = q >= 2160 ? "4K" : q >= 1080 ? "1080P" : q >= 720 ? "720P" : q >= 480 ? "480P" : "";
+    if (qLabel && name.toLowerCase().indexOf(qLabel.toLowerCase()) < 0 &&
+        !(q >= 2160 && /2160/.test(name))) {
+      var src = lineSource(l) === "official" ? "官方" : lineSource(l) === "exclusive" ? "专享" : "";
+      name = qLabel + (src ? "-" + src : "") + (name ? " " + name : "");
+    }
+    return safeName(name).replace(/\$+/g, "＄") || "懂片帝";
+  }
+  function sourceLines(lines) {
+    var cand = [];
+    for (var i = 0; i < lines.length; i++) {
+      if (str(lines[i].url)) cand.push(lines[i]);
+    }
+    if (!cand.length) return [];
+    var bestTier = 2;
+    for (i = 0; i < cand.length; i++) bestTier = Math.min(bestTier, lineTier(cand[i]));
+    cand = cand.filter(function (l) { return lineTier(l) === bestTier; });
+    cand.sort(function (a, b) { return lineRank(a, str(ext.line)) - lineRank(b, str(ext.line)); });
+    var out = [], seenKey = {}, seenName = {};
+    for (var k = 0; k < cand.length && out.length < MAX_LINES; k++) {
+      var key = lineKey(cand[k]);
+      if (!key || seenKey[key]) continue;
+      seenKey[key] = 1;
+      var name = sourceName(cand[k]);
+      if (seenName[name]) name = name + " " + key;   // 同名源加 provider 区分
+      seenName[name] = 1;
+      out.push({ key: key, name: name, line: cand[k] });
     }
     return out;
   }
@@ -916,13 +1052,22 @@ function createSpider(site) {
   async function play(flag, id, vipFlags) {
     var token = str(id).trim();
     if (!token) return ret({ parse: 0, msg: "缺少播放 token" });
-    try { await ensureLogin(); } catch (err) { /* 登录失败走匿名线路 */ }
+    // 多源选择器：详情集 token 后缀 @@dpd@@<线路键>；无后缀时用 flag（源名）匹配。
+    var selector = "";
+    var sep = token.lastIndexOf("@@dpd@@");
+    if (sep > 0) {
+      try { selector = decodeURIComponent(token.slice(sep + 7)); } catch (err) { selector = token.slice(sep + 7); }
+      token = token.slice(0, sep);
+    } else if (flag && str(flag).trim() !== "懂片帝") {
+      selector = str(flag).trim();
+    }
+    try { await ensureSession(false); } catch (err) { /* 会话建立失败走采集线路 */ }
     var path = "/v1/playback/resolve/" + encodeURIComponent(token);
     var j = await apiGet(path);
     var lines = arr(j.line_options);
     if (!lines.length) return ret({ parse: 0, msg: "该集没有可用线路（line_options 为空）" });
 
-    var cand = pickLines(lines);
+    var cand = pickLines(lines, selector);
     if (!cand.length) return ret({ parse: 0, msg: "所有线路都需要登录/付费（minimum_user_level > 0）" });
 
     var lastErr = "";
