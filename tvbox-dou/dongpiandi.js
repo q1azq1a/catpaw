@@ -11,7 +11,10 @@
 // 海外线路（含海外4K）一律不显示；排序 4K 放前面、清晰度高/码率高的放前面。
 // 完全没有官方线路时才逐级放宽（官方其它清晰度→全部非海外可播），避免无源可播；
 // 海外线路任何层级都不放行。首页推荐按网站自带追剧周表(/updates)数据、
-// 按最新更新时间排序，周表接口不可用时回退最新目录(latest_catalog)同口径排序。
+// 按最新更新时间排序，周表接口不可用时回退最新目录(latest_catalog)同口径排序；
+// 首页只显示电视剧/电影/国漫/日漫/纪录片/综艺（短剧/动态漫等不显示），共 100 条。
+// 分类顺序：动漫第一、电视剧第二、短剧在体育前面；各分类默认按最新更新排序。
+// 电影卡片左下角角标(vod_remarks)显示评分（卡片有评分字段才显示，不编造）。
 // 账号(手机/邮箱)/密码/手动Cookie 均选填、只留空占位由用户在订阅里填：
 // 官方票据线路 resolve-line 必须带 ai_movie_session 会话（否则 401
 // playback_user_session_required）。会话来源按序：手动 cookie → 账号密码登录
@@ -568,25 +571,85 @@ function createSpider(site) {
 
   /* ── 卡片映射 */
 
-  function toVod(c) {
+  // 卡片类型判读（首页白名单/电影角标共用）：字段名未 live 核，按常见字段+标签判读。
+  // 返回 movie/series/anime/documentary/variety（白名单）、exclude（明确排除）、
+  // unknown（无类型信息）。国漫/日漫同属 anime，靠地区/标签区分，海外动漫排除。
+  function cardText(c) {
+    var parts = [];
+    var fields = [c.content_kind, c.kind, c.type, c.category, c.content_type, c.media_type,
+      c.type_name, c.category_name, c.area, c.region, c.country, c.origin_country, c.language];
+    for (var i = 0; i < fields.length; i++) if (fields[i]) parts.push(str(fields[i]));
+    var lists = [c.genres, c.genre, c.tags, c.labels, c.categories];
+    for (var j = 0; j < lists.length; j++) {
+      var v = lists[j];
+      if (Array.isArray(v)) {
+        for (var k = 0; k < v.length; k++) {
+          var it = v[k];
+          parts.push(typeof it === "object" && it ? str(it.name || it.label || it.title) : str(it));
+        }
+      } else if (v) parts.push(str(v));
+    }
+    return parts.join(" ").toLowerCase();
+  }
+  function cardKind(c) {
+    var t = cardText(c);
+    if (!t) return "unknown";
+    // 明确排除优先：短剧/动态漫/体育等不在首页白名单
+    if (/short_drama|short drama|微短剧|短剧|动态漫|动态漫画|dynamic_comic|motion_comic|motion comic|sports|体育/.test(t)) return "exclude";
+    if (/documentary|纪录片|紀錄片/.test(t)) return "documentary";
+    if (/variety|综艺|綜藝|真人秀/.test(t)) return "variety";
+    if (/anime|animation|动漫|動漫|动画|動畫|国漫|日漫|番剧|番劇/.test(t)) {
+      if (/国漫|国产动漫|中国动漫|日漫|日本动漫/.test(t)) return "anime";
+      // 地区明确是中/日以外（欧美/韩漫等）不算国漫日漫，排除；无地区信息保留
+      var area = str(c.area || c.region || c.country || c.origin_country);
+      if (area && !/中国|大陆|国产|日本|内地|香港|台湾/.test(area)) return "exclude";
+      return "anime";
+    }
+    if (/movie|film|电影|電影|影片/.test(t)) return "movie";
+    if (/series|tv_drama|电视剧|電視劇|剧集|劇集|连续剧/.test(t)) return "series";
+    return "unknown";
+  }
+  // 电影评分：常见字段判读，0~10 直接用、10~100 按百分制折算；无有效评分返回 ""
+  function ratingOf(c) {
+    var fields = [c.rating, c.score, c.douban_rating, c.douban_score, c.vote_average,
+      c.rating_score, c.imdb_rating, c.rate, c.rating_value];
+    for (var i = 0; i < fields.length; i++) {
+      var v = fields[i];
+      if (v === undefined || v === null || v === "") continue;
+      var n = typeof v === "number" ? v : parseFloat(str(v));
+      if (!isFinite(n) || n <= 0) continue;
+      if (n > 10 && n <= 100) n = n / 10;
+      if (n > 10) continue;
+      return "★" + (Math.round(n * 10) / 10).toFixed(1);
+    }
+    return "";
+  }
+
+  function toVod(c, kindHint) {
     if (!c || !c.id) return null;
-    return {
+    var kind = cardKind(c);
+    var isMovie = kind === "movie" || (kind === "unknown" && kindHint === "movie");
+    var rating = isMovie ? ratingOf(c) : "";
+    var vod = {
       vod_id: str(c.id),
       vod_name: str(c.title || c.normalized_title),
       vod_pic: str(c.poster_url || c.carousel_url || c.backdrop_url),
-      vod_remarks: str(c.remarks),
+      // 电影左下角角标显示评分；无评分字段不编造，回退原 remarks
+      vod_remarks: rating || str(c.remarks),
       vod_year: c.year ? str(c.year) : "",
       vod_area: str(c.area),
       type_name: KIND_LABEL[str(c.content_kind)] || str(c.content_kind),
       vod_content: ""
     };
+    if (rating) vod.vod_score = rating.slice(1);
+    return vod;
   }
 
-  function toList(cards) {
+  function toList(cards, kindHint) {
     var out = [];
     var seen = {};
     for (var i = 0; i < cards.length; i++) {
-      var v = toVod(cards[i]);
+      var v = toVod(cards[i], kindHint);
       if (!v || seen[v.vod_id]) continue;
       seen[v.vod_id] = 1;
       out.push(v);
@@ -640,12 +703,13 @@ function createSpider(site) {
   }
 
   function home(filter) {
+    // 分类顺序（用户定版）：动漫第一、电视剧第二、短剧在体育前面，其余相对顺序不动
     var classList = [
+      { type_id: "anime", type_name: "动漫" },
+      { type_id: "series", type_name: "电视剧" },
       { type_id: "trend", type_name: "大家都在看" },
       { type_id: "movie", type_name: "电影" },
-      { type_id: "series", type_name: "电视剧" },
       { type_id: "short_drama", type_name: "短剧" },
-      { type_id: "anime", type_name: "动漫" },
       { type_id: "variety", type_name: "综艺" },
       { type_id: "documentary", type_name: "纪录片" },
       { type_id: "sports", type_name: "体育" }
@@ -708,34 +772,78 @@ function createSpider(site) {
       if (node[keys[k]]) collectCards(node[keys[k]], t, out, depth + 1);
     }
   }
-  function sortedCards(j) {
+  // 首页白名单：只显示电视剧/电影/国漫/日漫/纪录片/综艺，短剧/动态漫等不显示。
+  // 整批卡片都没有类型信息时（接口不带类型字段）无法判读，整批保留避免首页空白；
+  // 只要有卡片能判读，无类型信息的卡片按不在白名单处理。
+  var HOME_KINDS = { series: 1, movie: 1, anime: 1, documentary: 1, variety: 1 };
+  function homeEntries(j) {
     var raw = [];
     collectCards(j, 0, raw, 0);
-    raw.sort(function (a, b) { return b.t - a.t; });   // 最新更新在前；无时间字段保持接口原序(稳定排序)
-    return toList(raw.map(function (x) { return x.card; })).slice(0, 60);
+    var anyKnown = false;
+    for (var i = 0; i < raw.length; i++) {
+      raw[i].kind = cardKind(raw[i].card);
+      if (raw[i].kind !== "unknown") anyKnown = true;
+    }
+    var out = raw.filter(function (x) {
+      return HOME_KINDS[x.kind] || (!anyKnown && x.kind === "unknown");
+    });
+    out.sort(function (a, b) { return b.t - a.t; });   // 最新更新在前；无时间字段保持接口原序(稳定排序)
+    return out;
+  }
+  function entriesToList(entries) {
+    var out = [], seen = {};
+    for (var i = 0; i < entries.length && out.length < 100; i++) {
+      var v = toVod(entries[i].card);
+      if (!v || seen[v.vod_id]) continue;
+      seen[v.vod_id] = 1;
+      out.push(v);
+    }
+    return out;
   }
   async function homeVod() {
     var today = new Date();
     var iso = today.getFullYear() + "-" +
       String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
     var candidates = [
-      "/v1/updates/weekly?" + qs({ date: iso, limit: "60" }),
-      "/v1/calendar/weekly?" + qs({ date: iso, limit: "60" }),
-      "/v1/feed/updates?" + qs({ date: iso, limit: "60" }),
-      "/v1/browse/updates?" + qs({ date: iso, limit: "60" }),
-      "/v1/updates?" + qs({ date: iso, limit: "60" })
+      "/v1/updates/weekly?" + qs({ date: iso, limit: "100" }),
+      "/v1/calendar/weekly?" + qs({ date: iso, limit: "100" }),
+      "/v1/feed/updates?" + qs({ date: iso, limit: "100" }),
+      "/v1/browse/updates?" + qs({ date: iso, limit: "100" }),
+      "/v1/updates?" + qs({ date: iso, limit: "100" })
     ];
+    var entries = [];
     for (var i = 0; i < candidates.length; i++) {
       try {
-        var list = sortedCards(await apiGet(candidates[i]));
-        if (list.length) return ret({ list: list });
+        entries = homeEntries(await apiGet(candidates[i]));
+        if (entries.length) break;
       } catch (err) { /* 候选接口不存在/形态不对，试下一个 */ }
     }
-    // 回退：最新目录（与分类「最新」同口径 intent=latest_catalog），按更新时间降序
-    var j = await apiGet("/v1/browse/catalog?" + qs({ page: "1", limit: "60", intent: "latest_catalog" }));
-    var list2 = sortedCards(j);
-    if (!list2.length) throw new Error("首页更新推荐为空（周表与最新目录均无数据）");
-    return ret({ list: list2 });
+    // 周表过滤后不足 100 条（或周表全不可用）时，用最新目录同口径补足：
+    // intent=latest_catalog 逐页拉（单页上限未知，按 60/页最多 3 页），合并去重再按更新时间降序
+    if (entriesToList(entries).length < 100) {
+      var seen = {};
+      entries.forEach(function (x) { seen[str(x.card.id)] = 1; });
+      for (var page = 1; page <= 3 && entriesToList(entries).length < 100; page++) {
+        var batch;
+        try {
+          batch = homeEntries(await apiGet("/v1/browse/catalog?" +
+            qs({ page: String(page), limit: "60", intent: "latest_catalog" })));
+        } catch (err) { break; }
+        if (!batch.length) break;
+        var added = 0;
+        for (var k = 0; k < batch.length; k++) {
+          if (seen[str(batch[k].card.id)]) continue;
+          seen[str(batch[k].card.id)] = 1;
+          entries.push(batch[k]);
+          added++;
+        }
+        if (!added) break;
+      }
+      entries.sort(function (a, b) { return b.t - a.t; });
+    }
+    var list = entriesToList(entries);
+    if (!list.length) throw new Error("首页更新推荐为空（周表与最新目录均无数据）");
+    return ret({ list: list });
   }
 
   /* ── 分类列表 */
@@ -761,7 +869,13 @@ function createSpider(site) {
 
     var path = "/v1/browse/catalog?" + qs(params);
     var j = await apiGet(path);
-    var list = toList(arr(j.cards));
+    var cards = arr(j.cards);
+    // 各分类默认按最新更新排序：请求已带 intent=latest_catalog，
+    // 本页再按卡片更新时间字段降序兜底（无时间字段保持接口原序）
+    if (tid !== "trend" && (!e.sort || e.sort === "latest")) {
+      cards = cards.slice().sort(function (a, b) { return updateTimeOf(b, 0) - updateTimeOf(a, 0); });
+    }
+    var list = toList(cards, tid);
     if (!list.length && page === 1) {
       var st = arr(j.source_statuses);
       for (var i = 0; i < st.length; i++) {
@@ -878,7 +992,8 @@ function createSpider(site) {
         vod_id: vid,
         vod_name: str(j.title || j.normalized_title),
         vod_pic: str(j.poster_url || j.backdrop_url),
-        vod_remarks: str(j.remarks || j.episode_progress_text),
+        vod_remarks: (cardKind(j) === "movie" && ratingOf(j)) || str(j.remarks || j.episode_progress_text),
+        vod_score: ratingOf(j) ? ratingOf(j).slice(1) : "",
         vod_year: j.year ? str(j.year) : "",
         vod_area: str(j.area),
         type_name: KIND_LABEL[str(j.content_kind)] || str(j.content_kind),
