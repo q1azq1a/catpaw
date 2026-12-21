@@ -1098,7 +1098,11 @@ function createSpider(site) {
     var media = cardKind(card) === "movie" ? "movie" : "tv";
     var title = str(card.title || card.normalized_title);
     var year = num(card.year);
-    var ck = media + "|" + normTitle(title) + "|" + year;
+    // 缓存键带日历日+今天：判定是相对日历日算的，跨天同一部剧真更新了
+    // 必须重核，不能让昨天的老资源判定在模块存活期间一直压着它；
+    // 同一天内首页与分类同条目仍共用缓存，不重复请求。
+    var ck = media + "|" + normTitle(title) + "|" + year + "|" +
+      (entryDate || today.iso) + "|" + today.iso;
     if (sh.tmdbCache[ck]) return sh.tmdbCache[ck];
     var verdict = { tier: 1, why: "unmatched" };
     try {
