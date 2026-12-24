@@ -9,11 +9,11 @@
       "author": "q1azq1a",
       "description": "懂片帝视频源：更新推荐、分类浏览、搜索与播放，只留官方与4K线路（REXENC 加密版）",
       "icon": "",
-      "id": "rex.dongpiandi",
+      "id": "rex.dongpiandi.danf",
       "requiredVersion": "0.1.0",
       "title": "懂片帝",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.dongpiandi.102.js",
-      "version": "1.0.2"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.dongpiandi.103.js",
+      "version": "1.0.3"
     }
   ]
 }
