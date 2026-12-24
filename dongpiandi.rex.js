@@ -1,4 +1,4 @@
-// 懂片帝 (dongpiandi) — Rex 明文模块 v1.0.1
+// 懂片帝 (dongpiandi) — Rex 明文模块 v1.0.2
 // 移植自 TVBox 版 ~/workspace/tvbox-dou/dongpiandi.js 已验证逻辑：
 // 多域名测速/失败切换、bundle 提取 HMAC 签名密钥、账号登录失败降级游客、
 // 追剧日历多日倒序去重、分类顺序、首页六类白名单。
@@ -11,11 +11,11 @@
 var WidgetMetadata = {
 id: "rex.dongpiandi",
 title: "懂片帝",
-version: "1.0.1",
+version: "1.0.2",
 requiredVersion: "0.1.0",
 contentType: "video",
 detailCacheDuration: 600,
-description: "懂片帝视频源：更新推荐、动漫/电视剧/电影等分类、搜索与播放。只留官方与4K线路，海外与采集不显示。（v1.0.1 镜像并行测速选最快）",
+description: "懂片帝视频源：更新推荐、动漫/电视剧/电影等分类、搜索与播放。只留官方与4K线路，海外与采集不显示。（v1.0.2 修登录请求体字段）",
 author: "q1azq1a",
 globalParams: [
 {name: "account", title: "懂片帝账号（手机/邮箱，选填）", type: "input"},
@@ -289,7 +289,9 @@ async function httpReq(url, options) {
         headers: options.headers || baseHeaders(),
         timeout: options.timeout || 12
     };
-    if (options.body !== undefined && options.body !== null) req.body = options.body;
+    // Rex Widget.http.request 请求体字段是 data（见官方 shim post 实现），
+    // 传 body 会被宿主忽略发空请求体，登录/游客双双 HTTP 400（v1.0.1 真机故障）。
+    if (options.body !== undefined && options.body !== null) req.data = options.body;
     if (options.decodable === false) req.decodable = false;
     var r = await Widget.http.request(req);
     captureSetCookie(r && r.headers);
@@ -486,6 +488,14 @@ function captureSessionToken(j) {
     return tok;
 }
 async function sessionPost(path, body) {
+    var lastErr = null;
+    for (var attempt = 0; attempt < Math.min(4, HOSTS.length); attempt++) {
+        try { return await sessionPostOnce(path, body); }
+        catch (err) { lastErr = err; if (attempt < Math.min(4, HOSTS.length) - 1) rotateHost(); }
+    }
+    throw lastErr;
+}
+async function sessionPostOnce(path, body) {
     var key = await ensureKey(false);
     var headers = signHeaders("POST", path, key);
     headers["Content-Type"] = "application/json";
