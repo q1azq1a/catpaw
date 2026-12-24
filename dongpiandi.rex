@@ -12,8 +12,8 @@
       "id": "rex.dongpiandi.danf",
       "requiredVersion": "0.1.0",
       "title": "懂片帝",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.dongpiandi.103.js",
-      "version": "1.0.3"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.dongpiandi.104.js",
+      "version": "1.0.4"
     }
   ]
 }
