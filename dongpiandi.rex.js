@@ -1,4 +1,4 @@
-// 懂片帝 (dongpiandi) — Rex 明文模块 v1.0.0
+// 懂片帝 (dongpiandi) — Rex 明文模块 v1.0.1
 // 移植自 TVBox 版 ~/workspace/tvbox-dou/dongpiandi.js 已验证逻辑：
 // 多域名测速/失败切换、bundle 提取 HMAC 签名密钥、账号登录失败降级游客、
 // 追剧日历多日倒序去重、分类顺序、首页六类白名单。
@@ -11,11 +11,11 @@
 var WidgetMetadata = {
 id: "rex.dongpiandi",
 title: "懂片帝",
-version: "1.0.0",
+version: "1.0.1",
 requiredVersion: "0.1.0",
 contentType: "video",
 detailCacheDuration: 600,
-description: "懂片帝视频源：更新推荐、动漫/电视剧/电影等分类、搜索与播放。只留官方与4K线路，海外与采集不显示。（v1.0.0 首发）",
+description: "懂片帝视频源：更新推荐、动漫/电视剧/电影等分类、搜索与播放。只留官方与4K线路，海外与采集不显示。（v1.0.1 镜像并行测速选最快）",
 author: "q1azq1a",
 globalParams: [
 {name: "account", title: "懂片帝账号（手机/邮箱，选填）", type: "input"},
@@ -79,7 +79,15 @@ params: [
 };
 
 // ===== 常量 =====
-var HOSTS = ["https://dongpian10.com", "https://dongpiandi.ai", "https://dongpian6.com"];
+// 镜像清单：前三个为 TV 版已验证域名；其余为公开检索实证的编号镜像
+// （dongpian1/2/9/13/17/26/27、ai.dongpian20，2026-12-24 检索）。
+// 启动并行测速全部镜像，选当前网络（广东直连）可达且最快者，缓存 24 小时。
+var HOSTS = [
+"https://dongpian10.com", "https://dongpiandi.ai", "https://dongpian6.com",
+"https://dongpian1.com", "https://dongpian2.com", "https://dongpian9.com",
+"https://dongpian13.com", "https://dongpian17.com", "https://ai.dongpian20.com",
+"https://dongpian26.com", "https://dongpian27.com"
+];
 var UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36";
 var PAGE_LIMIT = 40;
 var EP_PAGE = 120;
@@ -292,34 +300,57 @@ async function getText(url, timeout) {
     return typeof r.data === "string" ? r.data : str(r.data);
 }
 
-// 多域名测速：有缓存域名直接用；冷启动顺序探测，首选 ≤900ms 即采用。
+// 镜像并行测速：全部镜像同时轻量探测首页（3 秒超时），校验是懂片帝站点
+// （含 /assets/ bundle 或站名）后按耗时排序，选最快为主域名并缓存排名
+// 24 小时；有缓存直接用最快者不测速、不拖首屏，失败按排名切次快。
+async function probeHost(host) {
+    var t0 = Date.now();
+    try {
+        var html = await getText(host + "/", 3);
+        var ms = Date.now() - t0;
+        if (html && (html.indexOf("/assets/") >= 0 || html.indexOf("懂片帝") >= 0)) {
+            return {host: host, ms: ms, html: html};
+        }
+    } catch (e) { /* 不可达/超时 */ }
+    return null;
+}
 async function pickHost(force) {
     if (!force) {
-        var cached = cacheGet("host", 7 * 24 * 3600 * 1000);
-        if (cached && HOSTS.indexOf(cached) >= 0) { S.host = cached; return S.host; }
-        if (S.host) return S.host;
+        var ranking = cacheGet("hostRanking", 24 * 3600 * 1000);
+        if (ranking && ranking.length && HOSTS.indexOf(ranking[0].host) >= 0) {
+            S.host = ranking[0].host;
+            return S.host;
+        }
+        if (S.host && cacheGet("host", 24 * 3600 * 1000)) return S.host;
     }
-    var best = "", bestMs = Infinity, bestHtml = "";
-    for (var i = 0; i < HOSTS.length; i++) {
-        var t0 = Date.now();
-        try {
-            var html = await getText(HOSTS[i] + "/", 3);
-            var ms = Date.now() - t0;
-            if (html && ms < bestMs) { best = HOSTS[i]; bestMs = ms; bestHtml = html; }
-            if (ms <= 900) break;
-        } catch (e) { /* 试下一个域名 */ }
+    var results = await Promise.all(HOSTS.map(probeHost));
+    var ok = results.filter(Boolean).sort(function (a, b) { return a.ms - b.ms; });
+    if (ok.length) {
+        S.host = ok[0].host;
+        cacheSet("hostRanking", ok.map(function (r) { return {host: r.host, ms: r.ms}; }));
+        cacheSet("html:" + S.host, ok[0].html);
+    } else {
+        S.host = HOSTS[0];
     }
-    S.host = best || HOSTS[0];
     cacheSet("host", S.host);
-    if (bestHtml) cacheSet("html:" + S.host, bestHtml);
     return S.host;
 }
 function rotateHost() {
-    var i = HOSTS.indexOf(S.host);
-    S.host = HOSTS[(i + 1) % HOSTS.length];
+    var ranking = cacheGet("hostRanking", 24 * 3600 * 1000) || [];
+    var order = ranking.map(function (r) { return r.host; });
+    HOSTS.forEach(function (h) { if (order.indexOf(h) < 0) order.push(h); });
+    var i = order.indexOf(S.host);
+    S.host = order[(i + 1) % order.length];
     S.key = "";
     cacheSet("host", S.host);
     return S.host;
+}
+function hostRankingText() {
+    var ranking = cacheGet("hostRanking", 24 * 3600 * 1000) || [];
+    if (!ranking.length) return S.host ? "当前域名 " + S.host.replace("https://", "") : "";
+    return "域名测速：" + ranking.slice(0, 3).map(function (r) {
+        return r.host.replace("https://", "") + " " + r.ms + "ms";
+    }).join(" · ");
 }
 
 // 签名密钥：运行时从站点 bundle 提取，storage 缓存 7 天，不落源码。
@@ -420,14 +451,14 @@ async function apiOnce(method, pathWithQuery, body, retried, timeout) {
 }
 async function api(method, pathWithQuery, body, timeout) {
     var lastErr = null;
-    for (var i = 0; i < HOSTS.length; i++) {
+    for (var i = 0; i < Math.min(4, HOSTS.length); i++) {
         try {
             return await apiOnce(method, pathWithQuery, body, false, timeout);
         } catch (err) {
             lastErr = err;
             var code = httpCodeOf(err);
             // 业务 4xx（除 403）换域名没用；网络/403/5xx 切域名
-            if ((code >= 400 && code < 500 && code !== 403) || i === HOSTS.length - 1) throw err;
+            if ((code >= 400 && code < 500 && code !== 403) || i === Math.min(4, HOSTS.length) - 1) throw err;
             rotateHost();
         }
     }
@@ -842,7 +873,7 @@ async function loadLoginStatus(params) {
         type: "url",
         link: "dpd:login-status",
         title: icon + " · " + st.message,
-        subtitle: "账号密码在模块设置里填写；改完回来点这里重新校验",
+        subtitle: hostRankingText() || "账号密码在模块设置里填写；改完回来点这里重新校验",
         description: st.message,
         mediaType: "tv"
     }];
