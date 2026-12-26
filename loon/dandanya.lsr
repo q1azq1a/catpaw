@@ -1,0 +1,17 @@
+# 蛋蛋鸭 Rex 模块直连规则（作者：廿二日 v1.0.17）
+# 导入 Loon 后策略选 DIRECT
+DOMAIN-SUFFIX,kankanya.pro
+DOMAIN-SUFFIX,dandanya.pro
+DOMAIN-SUFFIX,dandanya.fun
+DOMAIN-SUFFIX,dandanya.me
+DOMAIN-SUFFIX,dandanya.vip
+DOMAIN-SUFFIX,doubanic.com
+DOMAIN-SUFFIX,zshtys888.com
+DOMAIN-SUFFIX,cmecloud.cn
+DOMAIN-SUFFIX,toutiaovod.com
+DOMAIN-KEYWORD,ffzy
+DOMAIN-KEYWORD,lzcdn
+DOMAIN-KEYWORD,cdnlz
+DOMAIN-KEYWORD,yzzy
+DOMAIN-KEYWORD,fengbao
+DOMAIN-KEYWORD,ddbbffcdn
