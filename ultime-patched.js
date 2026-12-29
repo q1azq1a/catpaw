@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.9",
+    version: "1.4.10",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1373,7 +1373,11 @@ const UltimeInfo = {
       if (!v.ended && typeof v.airCur !== "number") return null;
       if (!v.ended && v.airCur < -1) return null; // 请求失败标记不算有效缓存，下次重试
       const age = Date.now() - (Number(v.ts) || 0);
-      const ttl = v.ended ? 30 * 86400000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000);
+      // 总数滞后自愈（2026-12-30，与影视榜单同修）：未完结且 cur>=total>0 时
+      // 总集数大概率滞后于已播集数，护栏不发总集数 tag 只显当前集数；
+      // 此状态只缓存 1 小时到期重取，正常连载 12 小时/完结 30 天不变。
+      const laggingTotal = !v.ended && Number(v.cur) > 0 && Number(v.total) > 0 && Number(v.cur) >= Number(v.total);
+      const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 3600000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
       return age >= 0 && age < ttl ? v : null;
     } catch (e) { return null; }
   },

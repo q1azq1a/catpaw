@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.21",
+  version: "1.3.22",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5806,7 +5806,17 @@ const __ysEpisodeInfo = {
     if (!v.ended && typeof v.airCur !== "number") return null;
     if (!v.ended && v.airCur < -1) return null;
     const age = Date.now() - (Number(v.ts) || 0);
-    const ttl = v.ended ? 30 * 86400000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000);
+    // 总数滞后自愈（2026-12-30 豆瓣热榜 Harry Potter 只显 2、明日乐园只显 10，
+    // TMDB 行同剧 2/8、10/18）：新剧开播初期 TMDB detail 的总集数三口径常只跟到
+    // 已播集数（total==cur 且有下一集排期），applyToItem 护栏不发总集数 tag 防
+    // 模板误判全集，角标只剩当前集数；此状态再按 12 小时缓存会把缺总数冻住，
+    // 而其它模块缓存较新时已显 cur/total，两行就此分叉。滞后状态只缓存 1 小时
+    // （与热榜入口 cacheDuration 3600、动漫共和国自愈节流同口径），到期强制
+    // 重取 detail，TMDB 总数补齐后自动恢复 cur/total；1 小时内仍走缓存防连刷。
+    // 旧版已写入的滞后缓存 ts 超过 1 小时即被此规则判过期，升级后首刷自愈，
+    // 无需升缓存键。正常连载（total>cur）12 小时、完结 30 天口径不变。
+    const laggingTotal = !v.ended && Number(v.cur) > 0 && Number(v.total) > 0 && Number(v.cur) >= Number(v.total);
+    const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 3600000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
     return age >= 0 && age < ttl ? v : null;
   },
   write(id, info) {
