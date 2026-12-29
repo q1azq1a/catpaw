@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.23",
+  version: "1.3.24",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6033,7 +6033,7 @@ const __ysEpisodeInfo = {
     gt = gt.replace(/(^|[•·,，、\s]+)S\d{1,2}:(?:全\d+|\d+-\d+)(?=$|[•·,，、\s])/gi, "$1").replace(/[•·,，、\s]+$/, "").trim();
     // 与已验证链路（动漫共和国/平台剧场）同形：genreTitle 用逗号分隔，评分一位小数
     gt = gt.replace(/[•·]/g, ",");
-    const sep = /[,，]/.test(gt) ? "," : (/\s/.test(gt) ? " " : ",");
+    const sep = ","; // 模板 splitTags 不切空格，空格分隔会丢总集数 tag（2026-12-30 豆瓣行角标只显当前集数根因）
     const rating = Number(item.rating);
     if (isFinite(rating) && rating > 0) item.rating = Math.round(rating * 10) / 10;
     if (isFinite(rating) && rating > 0 && gt.indexOf("★") < 0) gt = gt ? gt + sep + "★" + rating.toFixed(1) : "★" + rating.toFixed(1);
