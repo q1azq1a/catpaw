@@ -32,3 +32,16 @@ DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,runwayml.com
+# Meta / Facebook 全家桶
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,oculus.com
