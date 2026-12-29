@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.24",
+  version: "1.3.25",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1231,8 +1231,7 @@ async function fetchTmdbGenres() {
 
 function getTmdbGenreTitles(genreIds, mediaType) {
     const genres = tmdbGenresCache?.[mediaType] || {};
-    const topThreeIds = genreIds.slice(0, 3); 
-    return topThreeIds
+    return genreIds // 类型全量（2026-12-30 用户定：副标题全部类型显示，过长模板省略号截断）
         .map(id => genres[id]?.trim() || `\u672a\u77e5\u7c7b\u578b(${id})`)
         .filter(Boolean)
         .join('•');
@@ -1280,8 +1279,7 @@ function getDoubanGenreTitles(genres, itemType) {
         return "";
     }
     
-    const topThreeGenres = genreArray.slice(0, 3);
-    return topThreeGenres.join(' ');
+    return genreArray.join('•'); // 类型全量且统一 • 分隔（空格分隔模板切不出多类型）
 }
 
 function extractGenresFromText(text) {

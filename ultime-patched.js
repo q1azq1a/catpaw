@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.11",
+    version: "1.4.12",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -288,7 +288,7 @@ const GLOBAL_GENRE_MAP_ALL = {
 function getGlobalGenreText(ids) {
     if (!ids || !Array.isArray(ids)) return "影视";
     const genres = ids.map(id => GLOBAL_GENRE_MAP_ALL[id]).filter(Boolean);
-    return genres.length > 0 ? genres.slice(0, 2).join(" / ") : "影视";
+    return genres.length > 0 ? genres.join(" / ") : "影视";
 }
 
 // 统一 UI 卡片构建工厂
@@ -384,7 +384,7 @@ const MOVIE_GENRE_MAP = {
 function movie_getGenreText(ids) {
     if (!ids || !Array.isArray(ids)) return "电影";
     const genres = ids.map(id => MOVIE_GENRE_MAP[id]).filter(Boolean);
-    return genres.length > 0 ? genres.slice(0, 2).join(" / ") : "电影";
+    return genres.length > 0 ? genres.join(" / ") : "电影";
 }
 function movie_buildItem(item) {
     if (!item) return null;
@@ -946,7 +946,7 @@ const GENRE_MAP = {
 function getGenreText(ids) {
     if (!ids || !Array.isArray(ids)) return "动画";
     const genres = ids.filter(id => id !== 16).map(id => GENRE_MAP[id]).filter(Boolean);
-    return genres.length > 0 ? genres.slice(0, 2).join(" / ") : "动画";
+    return genres.length > 0 ? genres.join(" / ") : "动画";
 }
 
 function parseDate(dateStr) {
