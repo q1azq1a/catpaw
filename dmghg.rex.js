@@ -10,63 +10,63 @@
 // 参数名 sortBy, 未知值回落 addtime (旧版 sort 保存值不得再读, 见 loadList)。
 // cacheDuration 取值 (v2.2.3 按性能实测调优; 指南语义为「结果缓存秒数」, 默认 86400):
 // 旧值 600 使相隔 >10 分钟的打开全是冷启动 (上游 20+ 请求 + TMDB 冷解析, 真机约 10 秒)。
-// 频道列表=1800 (addtime 序 30 分钟内变化有限); search=3600 (旧为默认 86400, 新番入库太慢);
+// 频道列表=3600 (2026-12-29 用户口径: 动漫共和国更新每小时); search=3600 (旧为默认 86400, 新番入库太慢);
 // loadResource=300 (重复点播同一集走缓存, 播放 URL 实测约 29 分钟仍返回 206, 5 分钟陈旧安全);
 // detailCacheDuration=600 (默认 60, 详情分集 10 分钟内基本不变)。
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.22",
+    version: "2.2.23",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
     description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.20：国漫 native 轮播原生条目；播出角标）",
     author: "dmghg",
     modules: [
-        {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "21"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "native", title: "原生渲染（轮播）", type: "enumeration", value: "off", enumOptions: [{title: "关（角标富集）", value: "off"}, {title: "开（原版轮播）", value: "on"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch20", title: "日漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch20", title: "日漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "20"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch22", title: "剧场", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch22", title: "剧场", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "22"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch23", title: "美漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch23", title: "美漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "23"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch25", title: "特摄", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch25", title: "特摄", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "25"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch32", title: "少儿", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch32", title: "少儿", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "32"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch26", title: "动态漫", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch26", title: "动态漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "26"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]},
-        {id: "ch27", title: "猜你想看", functionName: "loadList", type: "video", cacheDuration: 1800, params: [
+        {id: "ch27", title: "猜你想看", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "27"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
             {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},

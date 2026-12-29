@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.20",
+  version: "1.3.21",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -78,7 +78,7 @@ WidgetMetadata = {
         description: "高分电影或剧集 (按用户评分排序)",
         requiresWebView: false,
         functionName: "tmdbTopRated",
-        cacheDuration: 3600,
+        cacheDuration: 604800,
         params: [
             { 
                 name: "type", 
@@ -592,7 +592,7 @@ WidgetMetadata = {
       description: "豆瓣评分最高的 250 部电影",
       requiresWebView: false,
       functionName: "loadDoubanItemsFromApi",
-      cacheDuration: 3600,
+      cacheDuration: 604800,
       params: [
         { name: "url", 
           title: "🔗 列表地址", 
@@ -714,7 +714,7 @@ WidgetMetadata = {
       description: "IMDb 用户评分最高的 250 部电影",
       requiresWebView: false,
       functionName: "loadImdbCardItems",
-      cacheDuration: 3600,
+      cacheDuration: 604800,
       params: [
         { name: "url", 
           title: "🔗 列表地址", 
@@ -729,7 +729,7 @@ WidgetMetadata = {
       description: "IMDb 用户评分最高的 250 部剧集",
       requiresWebView: false,
       functionName: "loadImdbCardItems",
-      cacheDuration: 3600,
+      cacheDuration: 604800,
       params: [
         { name: "url", 
           title: "🔗 列表地址", 
@@ -778,7 +778,7 @@ WidgetMetadata = {
     description: "按年份、季度/全年、标签、分类、题材、地区、受众等浏览动画排行，并可按作品名筛选",
     requiresWebView: false,
     functionName: "fetchAirtimeRanking_bg",
-    cacheDuration: 3600,
+    cacheDuration: 604800,
     params: [
         { 
             name: "type", 

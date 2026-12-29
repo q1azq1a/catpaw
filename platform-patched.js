@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.16",
+  version: "2.2.17",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -18,7 +18,7 @@ WidgetMetadata = {
       description: "豆瓣實時熱門影劇綜",
       functionName: "loadDouban",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "channel",
@@ -71,7 +71,7 @@ WidgetMetadata = {
       description: "豆瓣實時熱門，简介替换为该条目的豆瓣热评",
       functionName: "loadDoubanComments",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "channel",
@@ -184,7 +184,7 @@ WidgetMetadata = {
       description: "網路平臺劇場榜單",
       functionName: "loadTheater",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "brand",
@@ -250,7 +250,7 @@ WidgetMetadata = {
       description: "Bangumi 實時熱榜",
       functionName: "loadBangumi",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "genre",
@@ -297,7 +297,7 @@ WidgetMetadata = {
       description: "最新芒果TV熱播劇集與綜藝",
       functionName: "loadMangoTV",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "sort_by",
@@ -450,7 +450,7 @@ WidgetMetadata = {
       functionName: "loadQqTeaserMerged",
       type: "video",
       // 数据每天 11:30 更新；芒果现场抓取较慢，保持 12 小时缓存，需要时由用户手动清理。
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "channel",
@@ -507,7 +507,7 @@ WidgetMetadata = {
       description: "每日全網劇集、動漫、綜藝與電影榜單",
       functionName: "loadGuduo",
       type: "video",
-      cacheDuration: 21600,
+      cacheDuration: 3600,
       params: [
         {
           name: "category",
@@ -550,7 +550,7 @@ WidgetMetadata = {
       description: "全球影剧类别榜单（TMDB discover，角标补丁版：补总集数/评分/当前集数）",
       functionName: "loadGenreRank",
       type: "video",
-      cacheDuration: 43200,
+      cacheDuration: 3600,
       params: [
         {
           name: "sort_by",
