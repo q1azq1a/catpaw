@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.8",
+    version: "1.4.9",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -446,8 +446,12 @@ async function fetchGenreRankData(mediaType, genre, region, sort_rule, page) {
         if (mediaType === "movie") queryParams["primary_release_date.lte"] = maxDate; else queryParams["first_air_date.lte"] = maxDate;
     }
     try {
-        const res = await Widget.tmdb.get(`/discover/${mediaType}`, { params: queryParams });
-        return (res.results || []).map(item => {
+        const p0 = Math.max(1, parseInt(page, 10) || 1);
+        const [resA, resB] = await Promise.all([
+            Widget.tmdb.get(`/discover/${mediaType}`, { params: { ...queryParams, page: p0 * 2 - 1 } }),
+            Widget.tmdb.get(`/discover/${mediaType}`, { params: { ...queryParams, page: p0 * 2 } })
+        ]);
+        return [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(item => {
             const date = item.release_date || item.first_air_date || "";
             return {
                 id: String(item.id), tmdbId: parseInt(item.id), type: "tmdb", mediaType: mediaType, title: item.title || item.name,
@@ -482,7 +486,7 @@ async function loadGenreRank(params = {}) {
             else if (sort_rule === "time") return new Date(b._date) - new Date(a._date);
             else return b.rating - a.rating;
         });
-        items = items.slice(0, 20);
+        items = items.slice(0, 40);
         if (items.length === 0) return page === 1 ? [{ id: "empty", type: "text", title: "未找到符合条件" }] : [];
         return items;
     } else {
@@ -528,8 +532,11 @@ async function loadVarietyShows(params = {}) {
     }
 
     try {
-        const res = await Widget.tmdb.get("/discover/tv", { params: queryParams });
-        const items = res.results || [];
+        const [resA, resB] = await Promise.all([
+            Widget.tmdb.get("/discover/tv", { params: { ...queryParams, page: page * 2 - 1 } }),
+            Widget.tmdb.get("/discover/tv", { params: { ...queryParams, page: page * 2 } })
+        ]);
+        const items = [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i);
         if (items.length === 0) return page === 1 ? [{ id: "empty", type: "text", title: "暂无综艺数据" }] : [];
         return items.map(item => {
             const date = item.release_date || item.first_air_date || "";
@@ -681,23 +688,23 @@ async function loadImdbList(category, mediaType, page) {
         if (category.startsWith("china_")) {
             const isTv = category === "china_tv";
             const endpoint = isTv ? "tv" : "movie";
-            const res = await Widget.tmdb.get(`/discover/${endpoint}`, { params: { language: "zh-CN", page: page, sort_by: "popularity.desc", with_original_language: "zh", "vote_count.gte": 2 } });
-            items = (res.results || []).map(i => buildImdbItem(i, endpoint));
+            const [resA, resB] = await Promise.all([1, 2].map(k => Widget.tmdb.get(`/discover/${endpoint}`, { params: { language: "zh-CN", page: page * 2 - 2 + k, sort_by: "popularity.desc", with_original_language: "zh", "vote_count.gte": 2 } })));
+            items = [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(i => buildImdbItem(i, endpoint));
             return items;
         }
         if (category.startsWith("trending_")) {
             const timeWindow = category === "trending_day" ? "day" : "week";
-            const res = await Widget.tmdb.get(`/trending/${mediaType}/${timeWindow}`, { params: { language: "zh-CN", page: page } });
-            items = (res.results || []).map(i => buildImdbItem(i));
+            const [resA, resB] = await Promise.all([1, 2].map(k => Widget.tmdb.get(`/trending/${mediaType}/${timeWindow}`, { params: { language: "zh-CN", page: page * 2 - 2 + k } })));
+            items = [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(i => buildImdbItem(i));
         } else {
             if (mediaType === "all") {
                 const [resM, resT] = await Promise.all([ Widget.tmdb.get(`/movie/${category}`, { params: { language: "zh-CN", page: page } }), Widget.tmdb.get(`/tv/${category}`, { params: { language: "zh-CN", page: page } }) ]);
                 const movies = (resM.results || []).map(i => buildImdbItem(i, "movie"));
                 const tvs = (resT.results || []).map(i => buildImdbItem(i, "tv"));
-                items = [...movies, ...tvs].sort((a, b) => { if (category === "top_rated") return b._rating - a._rating; return 0; }).slice(0, 20);
+                items = [...movies, ...tvs].sort((a, b) => { if (category === "top_rated") return b._rating - a._rating; return 0; }).slice(0, 40);
             } else {
-                const res = await Widget.tmdb.get(`/${mediaType}/${category}`, { params: { language: "zh-CN", page: page } });
-                items = (res.results || []).map(i => buildImdbItem(i, mediaType));
+                const [resA, resB] = await Promise.all([1, 2].map(k => Widget.tmdb.get(`/${mediaType}/${category}`, { params: { language: "zh-CN", page: page * 2 - 2 + k } })));
+                items = [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(i => buildImdbItem(i, mediaType));
             }
         }
         return items;
@@ -1045,7 +1052,7 @@ async function loadBangumiCalendar(params = {}) {
         const dayData = (res.data || []).find(d => d.weekday && d.weekday.id === targetDayId);
         if (!dayData) return [];
 
-        const pageSize = 20;
+        const pageSize = 40;
         const pageItems = dayData.items.slice((page - 1) * pageSize, page * pageSize);
 
         const promises = pageItems.map(async (item) => {
@@ -1090,7 +1097,7 @@ async function fetchRecentHot(params = {}) {
 
         // 分页支持
         const page = parseInt(params.page || "1", 10);
-        const pageSize = 20;
+        const pageSize = 40;
         const start = (page - 1) * pageSize;
         const pageItems = hotList.slice(start, start + pageSize);
 
@@ -1183,7 +1190,7 @@ async function loadBilibiliRank(params = {}) {
         const res = await Widget.http.get(url, { headers: { "User-Agent": "Mozilla/5.0", "Referer": "https://www.bilibili.com/" } });
         const data = res.data || {};
         const fullList = data.result?.list || data.data?.list || [];
-        const pageSize = 20;
+        const pageSize = 40;
         const slicedList = fullList.slice((page - 1) * pageSize, page * pageSize);
 
         const promises = slicedList.map(async (item) => {

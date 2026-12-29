@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.19",
+  version: "1.3.20",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -599,7 +599,7 @@ WidgetMetadata = {
           type: "constant", 
           value: "https://m.douban.com/rexxar/api/v2/subject_collection/movie_top250/items" },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     // --- 探索发现 ---
@@ -679,7 +679,7 @@ WidgetMetadata = {
           ]
         },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     {
@@ -705,7 +705,7 @@ WidgetMetadata = {
           value: "tv"
         },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     // =============IMDB模块=============
@@ -721,7 +721,7 @@ WidgetMetadata = {
           type: "constant", 
           value: "https://www.imdb.com/chart/top/?ref_=nv_mv_250" },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     {
@@ -736,7 +736,7 @@ WidgetMetadata = {
           type: "constant", 
           value: "https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250" },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     {
@@ -759,7 +759,7 @@ WidgetMetadata = {
           ]
         },
         { name: "page", title: "页码", type: "page", startPage: 1 },
-        { name: "limit", title: "🔢 每页数量", type: "constant", value: "20" }
+        { name: "limit", title: "🔢 每页数量", type: "constant", value: "40" }
       ]
     },
     // =============BGM模块=============
@@ -1342,7 +1342,7 @@ function formatItemDescription(item) {
 
 function calculatePagination(params) {
     let page = parseInt(params.page) || 1;
-    const limit = parseInt(params.limit) || 20;
+    const limit = parseInt(params.limit) || 40;
     
     if (typeof params.start !== 'undefined') {
         page = Math.floor(parseInt(params.start) / limit) + 1;
@@ -1386,10 +1386,14 @@ function parseDoubanAppDispatchUrl(url) {
 
 // ================TMDB功能函数===============
 async function fetchTmdbData(api, params) {
-    const [data, genres] = await Promise.all([
-        Widget.tmdb.get(api, { params: params }),
+    // TMDB 一页20条: 双页合并凑40 (首页行左拉约40, 2026-12-29)
+    const p0 = Math.max(1, parseInt(params && params.page, 10) || 1);
+    const [dataA, dataB, genres] = await Promise.all([
+        Widget.tmdb.get(api, { params: { ...params, page: p0 * 2 - 1 } }),
+        Widget.tmdb.get(api, { params: { ...params, page: p0 * 2 } }),
         fetchTmdbGenres()
     ]);
+    const data = { results: [...(dataA.results || []), ...(dataB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i) };
 
     const filteredResults = data.results
         .filter((item) => {
@@ -1438,20 +1442,22 @@ async function loadTmdbTrendingData() {
     }
 }
 
+// TMDB 一页20条: 双页合并凑40 (首页行左拉约40, 2026-12-29)
+async function ysTmdb2(api, params, page) {
+  const p0 = Math.max(1, parseInt(page, 10) || 1);
+  const [a, b] = await Promise.all([
+    Widget.tmdb.get(api, { params: { ...params, page: p0 * 2 - 1 } }),
+    Widget.tmdb.get(api, { params: { ...params, page: p0 * 2 } })
+  ]);
+  return { results: [...(a.results || []), ...(b.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i) };
+}
 async function __ysOrig_loadTodayHotTV(params) {
   const page = parseInt(params.page) || 1;
   const region = params.sort_by || '';
   
   if (region) {
     const [data, genres] = await Promise.all([
-      Widget.tmdb.get(`/discover/tv`, { 
-        params: { 
-          language: params.language || 'zh-CN',
-          page: page,
-          with_origin_country: region,
-          sort_by: 'popularity.desc'
-        } 
-      }),
+      ysTmdb2(`/discover/tv`, { language: params.language || 'zh-CN', with_origin_country: region, sort_by: 'popularity.desc' }, page),
       fetchTmdbGenres()
     ]);
     
@@ -1479,7 +1485,7 @@ async function __ysOrig_loadTodayHotTV(params) {
       const allTvItems = data.today_tv || [];
       
       const tvItems = [];
-      for (let i = 0; i < allTvItems.length && tvItems.length < 20; i++) {
+      for (let i = 0; i < allTvItems.length && tvItems.length < 40; i++) {
         const item = allTvItems[i];
         if (item.type === 'tv' && item.poster_url) {
           tvItems.push({
@@ -1503,12 +1509,7 @@ async function __ysOrig_loadTodayHotTV(params) {
   }
   
   const [data, genres] = await Promise.all([
-    Widget.tmdb.get(`/trending/tv/day`, { 
-      params: { 
-        language: params.language || 'zh-CN',
-        page: page
-      } 
-    }),
+    ysTmdb2(`/trending/tv/day`, { language: params.language || 'zh-CN' }, page),
     fetchTmdbGenres()
   ]);
   
@@ -1536,14 +1537,7 @@ async function __ysOrig_loadTodayHotMovies(params) {
   
   if (region) {
     const [data, genres] = await Promise.all([
-      Widget.tmdb.get(`/discover/movie`, { 
-        params: { 
-          language: params.language || 'zh-CN',
-          page: page,
-          with_origin_country: region,
-          sort_by: 'popularity.desc'
-        } 
-      }),
+      ysTmdb2(`/discover/movie`, { language: params.language || 'zh-CN', with_origin_country: region, sort_by: 'popularity.desc' }, page),
       fetchTmdbGenres()
     ]);
     
@@ -1571,7 +1565,7 @@ async function __ysOrig_loadTodayHotMovies(params) {
       const allMovieItems = data.today_movies || [];
       
       const movieItems = [];
-      for (let i = 0; i < allMovieItems.length && movieItems.length < 20; i++) {
+      for (let i = 0; i < allMovieItems.length && movieItems.length < 40; i++) {
         const item = allMovieItems[i];
         if (item.type === 'movie' && item.poster_url) {
           movieItems.push({
@@ -1595,12 +1589,7 @@ async function __ysOrig_loadTodayHotMovies(params) {
   }
   
   const [data, genres] = await Promise.all([
-    Widget.tmdb.get(`/trending/movie/day`, { 
-      params: { 
-        language: params.language || 'zh-CN',
-        page: page
-      } 
-    }),
+    ysTmdb2(`/trending/movie/day`, { language: params.language || 'zh-CN' }, page),
     fetchTmdbGenres()
   ]);
   
@@ -3372,7 +3361,7 @@ async function loadEnhancedItemsFromApi(params = {}) {
 async function loadEnhancedSubjectCollection(params = {}) {
     const listId = params.url.match(/subject_collection\/(\w+)/)?.[1];
     const page = params.page || 1;
-    const count = 20;
+    const count = 40;
     const start = (page - 1) * count;
     
     let pageUrl = `https://m.douban.com/rexxar/api/v2/subject_collection/${listId}/items?start=${start}&count=${count}&updated_at&items_only=1&type_tag&for_mobile=1`;

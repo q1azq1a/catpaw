@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.21",
+    version: "2.2.22",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -91,7 +91,7 @@ var WidgetMetadata = {
 
 // ===== 常量 =====
 var BASE = "http://bkbfdm.cenmo.fun";
-var PAGE_SIZE = 24;
+var PAGE_SIZE = 40; // 首页行左拉约40个 (2026-12-29用户要求); 上游limit=40实测可用
 var AUTH_KEY = "ziISjqkXPsGUMRNGyWigxDGtJbfTdcGv";
 var AUTH_IV = "WonrnVkxeIxDcFbv";
 var RSA_N_HEX = "bdb1e04c2ec2e43729b1cec63c366d0f967da905e884e6f9743bf2b760319059cc3454ac4c5aefb30ff98e405010da311651c936e0ff9bcb22b4d593f1e08612db4eab0223aa14df2cbd3c692790787c0eb63d61e33b7839a1a9933279552d8c478c016c06ec77dfa2996181be1778b67c641294af31d166f05bb4a2458b52cb36f3a1aca6c5cf4394f4bbec321332fb71f7bda9f1364e5b008d988055ac958828f89ee543d224c4418b873a2abe39f3f56f822ce77aefc91140c8dee0bdfb7133d38c6a2a31a9d588cb570640e6c1ac5eac2566d85be351933ce97b8cf91498b29cff8bace433dfabb99834b1e8b4ab63052ea093d1f63f166f012bcab2791d";
@@ -1359,7 +1359,7 @@ var TMDB_META_REFRESH_MS = 30 * 24 * 3600 * 1000;
 var TMDB_TOTAL_REFRESH_MS = 24 * 3600 * 1000;
 var TMDB_DETAIL_RETRY_MS = 3600 * 1000;
 var TMDB_RESOLVE_BUDGET_MS = 2500;
-var TMDB_RESOLVE_BATCH = 24;
+var TMDB_RESOLVE_BATCH = 40; // 与PAGE_SIZE对齐一波并行, 避免第二批超2500ms预算降级
 var TMDB_MATCH_VERSION = 4;
 function tmdbCacheRead(key) {
     if (!storageAvailable()) return null;
@@ -1460,7 +1460,7 @@ async function resolveTmdb(items, budgetMs, airing, native) {
     // 解析不能以 setTimeout 为前提: 有则软超时竞速, 无则直接 await (TMDB 经 Rex 代理, 调用有界)。
     if (queryKeys.length && tmdbAvailable()) {
         var results = {};
-        // 每批 24 个并行 (一页 24 条一波查完), 批间检查预算: 预算耗尽后剩余标题直接降级 url 型 (不写负缓存)
+        // 每批 40 个并行 (一页 40 条一波查完), 批间检查预算: 预算耗尽后剩余标题直接降级 url 型 (不写负缓存)
         for (var b = 0; b < queryKeys.length; b += TMDB_RESOLVE_BATCH) {
             var batch = queryKeys.slice(b, b + TMDB_RESOLVE_BATCH);
             await Promise.all(batch.map(function (key) {

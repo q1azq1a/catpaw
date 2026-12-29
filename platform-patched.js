@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.15",
+  version: "2.2.16",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -684,7 +684,7 @@ const Utils = {
     });
   },
 
-  paginate(list, pageNum, pageSize = 24) {
+  paginate(list, pageNum, pageSize = 40) {
     if (!list || !Array.isArray(list)) return [];
     const p = parseInt(pageNum) || 1;
     const start = (p - 1) * pageSize;
@@ -2194,7 +2194,7 @@ async function loadFlixPatrol(params = {}) {
     seen.add(key);
     unique.push(item);
   }
-  const pageItems = Utils.paginate(unique, params.page, 24);
+  const pageItems = Utils.paginate(unique, params.page, 40);
   if (params.airing !== "on") return Utils.toVideoItems(pageItems);
   const airingItems = pageItems.map(raw => {
     const mediaType = raw.mediaType === "movie" ? "movie" : "tv";
@@ -2586,8 +2586,13 @@ async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
     if (mediaType === "movie") params["primary_release_date.lte"] = max;
     else params["first_air_date.lte"] = max;
   }
-  const res = await TmdbInfo.tmdbGet("discover/" + mediaType, params);
-  const results = (res && Array.isArray(res.results)) ? res.results : [];
+  // TMDB discover 一页20条: 双页合并凑40 (首页行左拉约40, 2026-12-29)
+  const p0 = Math.max(1, parseInt(page, 10) || 1);
+  const [resA, resB] = await Promise.all([
+    TmdbInfo.tmdbGet("discover/" + mediaType, { ...params, page: p0 * 2 - 1 }),
+    TmdbInfo.tmdbGet("discover/" + mediaType, { ...params, page: p0 * 2 })
+  ]);
+  const results = [...((resA && resA.results) || []), ...((resB && resB.results) || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i);
   return results.map(item => {
     const date = item.release_date || item.first_air_date || "";
     const id = Math.floor(Number(item.id)) || 0;
@@ -2626,7 +2631,7 @@ async function loadGenreRank(params = {}) {
       items.sort((a, b) => sortRule === "time" ? (new Date(b._date) - new Date(a._date))
         : sortRule === "rating" ? ((b.rating || 0) - (a.rating || 0))
         : (b._popularity - a._popularity));
-      items = items.slice(0, 20);
+      items = items.slice(0, 40);
     } else if (mediaType === "movie" || mediaType === "tv") {
       items = await fetchGenreRank(mediaType, genre, region, sortRule, page);
     } else {
