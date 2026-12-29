@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.20",
+    version: "2.2.21",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -1043,11 +1043,92 @@ function tmdbTotalEpisodes(info) {
 function tmdbFinishedFlag(info) {
     return /^(Ended|Canceled|Cancelled)$/i.test(String((info && info.status) || ""));
 }
+// 最新季角标 tag（2026-12-29 用户定：角标/进度按最新季，S05 3/12）。
+// continu 只有累计集数、无季信息：季数据取 TMDB detail seasons/last/next，
+// 累计集数换算季内集数；标题带第X季时优先按标题季号（上游按季拆条目时
+// continu 是季内集数）。单季不发 tag（保持 3/12）；对不上不发、回退全剧口径。
+function tmdbSeasonPairs(info) {
+    var out = [];
+    (Array.isArray(info && info.seasons) ? info.seasons : []).forEach(function (x) {
+        var sn = Math.floor(Number(x && x.season_number)) || 0;
+        var c = Math.floor(Number(x && x.episode_count)) || 0;
+        if (sn >= 1 && c > 0) out.push([sn, c]);
+    });
+    return out.sort(function (a, b) { return a[0] - b[0]; });
+}
+function tmdbSeasonFields(info) {
+    var last = info && info.last_episode_to_air, next = info && info.next_episode_to_air;
+    var lastSeason = Math.floor(Number(last && last.season_number)) || 0;
+    var lastEp = Math.floor(Number(last && last.episode_number)) || 0;
+    // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集日取 seasons 该季 air_date，
+    // 缺失退 last_episode_to_air（仅季首集）；连载每集更新不算新季。
+    var seasonPremiere = "";
+    if (lastSeason >= 2) {
+        (Array.isArray(info && info.seasons) ? info.seasons : []).forEach(function (x) {
+            if (Math.floor(Number(x && x.season_number)) === lastSeason && /^\d{4}-\d{2}-\d{2}$/.test(String((x && x.air_date) || ""))) seasonPremiere = String(x.air_date);
+        });
+        if (!seasonPremiere && lastEp === 1 && last && /^\d{4}-\d{2}-\d{2}$/.test(String(last.air_date || ""))) seasonPremiere = String(last.air_date);
+    }
+    return {
+        seasons: tmdbSeasonPairs(info),
+        lastSeason: lastSeason,
+        nextSeason: Math.floor(Number(next && next.season_number)) || 0,
+        nextEp: Math.floor(Number(next && next.episode_number)) || 0,
+        seasonPremiere: seasonPremiere
+    };
+}
+function newSeasonPremiereDate(m) {
+    var d = String((m && m.seasonPremiere) || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return "";
+    var p = d.split("-");
+    var rel = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    var now8 = new Date(Date.now() + 8 * 3600 * 1000);
+    var today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
+    var diff = Math.round((today - rel) / 86400000);
+    return diff >= 0 && diff <= 5 ? d : "";
+}
+function titleSeasonNumber(title) {
+    var t = String(title || "");
+    var m = t.match(/第\s*(\d{1,2})\s*季/) || t.match(/Season\s*(\d{1,2})/i) || t.match(/\bS(\d{1,2})\b/i);
+    if (m) return Number(m[1]) || 0;
+    var cn = {"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"七":7,"八":8,"九":9,"十":10};
+    m = t.match(/第([一二三四五六七八九十])季/);
+    return m ? cn[m[1]] : 0;
+}
+function seasonBadgeTag(m, epN, ended, title) {
+    var seasons = (Array.isArray(m && m.seasons) ? m.seasons : []).filter(function (p) { return p[0] > 0 && p[1] > 0; });
+    if (seasons.length < 2 || !(epN > 0)) return "";
+    var byS = {}; seasons.forEach(function (p) { byS[p[0]] = p[1]; });
+    var prior = function (sn) { return seasons.filter(function (p) { return p[0] < sn; }).reduce(function (a, p) { return a + p[1]; }, 0); };
+    var pad = function (n) { return String(n).padStart(2, "0"); };
+    var tSeason = titleSeasonNumber(title);
+    if (ended) {
+        var ES = tSeason >= 2 ? tSeason : (m.lastSeason > 0 ? m.lastSeason : seasons[seasons.length - 1][0]);
+        return byS[ES] && ES >= 2 ? "S" + pad(ES) + ":全" + byS[ES] : "";
+    }
+    if (m.nextSeason > 0 && m.nextEp === 1 && m.lastSeason >= 2 && m.lastSeason < m.nextSeason && byS[m.lastSeason]) {
+        return "S" + pad(m.lastSeason) + ":全" + byS[m.lastSeason];
+    }
+    var S = 0, sc = 0;
+    if (tSeason >= 2 && byS[tSeason] && epN <= byS[tSeason]) { S = tSeason; sc = epN; }
+    else if (m.lastSeason > 0 && byS[m.lastSeason]) { S = m.lastSeason; sc = epN - prior(S); }
+    if (!(sc >= 1 && sc <= byS[S])) {
+        var acc = 0; S = 0; sc = 0;
+        for (var i = 0; i < seasons.length; i++) { if (epN <= acc + seasons[i][1]) { S = seasons[i][0]; sc = epN - acc; break; } acc += seasons[i][1]; }
+    }
+    if (S < 2 || !(sc >= 1) || sc > byS[S]) return "";
+    if (sc === byS[S]) {
+        if (m.nextSeason === S) return "";
+        return "S" + pad(S) + ":全" + byS[S];
+    }
+    return "S" + pad(S) + ":" + sc + "-" + byS[S];
+}
 async function enrichTmdbMatch(r) {
     if (!r || !(Number(r.id) > 0)) return r;
     var m = {};
     for (var k in r) m[k] = r[k];
     m.totalEpisodes = 0; m.finished = false; m.hasNext = false; m.hasNextKnown = false;
+    m.seasons = []; m.lastSeason = 0; m.nextSeason = 0; m.nextEp = 0; m.seasonPremiere = "";
     m._detailOk = false; m._attemptedDetail = true; m._detailFresh = false;
     try {
         var info = await Widget.tmdb.get("tv/" + r.id, {params: {language: "zh-CN"}});
@@ -1056,6 +1137,8 @@ async function enrichTmdbMatch(r) {
             m.finished = tmdbFinishedFlag(info);
             m.hasNext = !!(info.next_episode_to_air);
             m.hasNextKnown = true;
+            var sf1 = tmdbSeasonFields(info);
+            m.seasons = sf1.seasons; m.lastSeason = sf1.lastSeason; m.nextSeason = sf1.nextSeason; m.nextEp = sf1.nextEp; m.seasonPremiere = sf1.seasonPremiere;
             m._detailOk = true;
             m._detailFresh = true;
         }
@@ -1081,6 +1164,8 @@ async function refreshTmdbDetailOnly(fb) {
         m.finished = tmdbFinishedFlag(info);
         m.hasNext = !!(info.next_episode_to_air);
         m.hasNextKnown = true;
+        var sf2 = tmdbSeasonFields(info);
+        m.seasons = sf2.seasons; m.lastSeason = sf2.lastSeason; m.nextSeason = sf2.nextSeason; m.nextEp = sf2.nextEp; m.seasonPremiere = sf2.seasonPremiere;
         m._detailOk = true; m._attemptedDetail = true; m._detailFresh = true;
         return m;
     } catch (e) { return null; }
@@ -1197,6 +1282,8 @@ function buildTmdbItem(base, m, airing) {
         var lines = [];
         if (epText) lines.push(epText);
         if (item.releaseDate) lines.push("首播：" + item.releaseDate);
+        var nsDate = newSeasonPremiereDate(m);
+        if (nsDate) lines.push("新季：" + nsDate);
         if (badge && !badge.ended) {
             var airLine = nextAirLine(badge.schedule, badge.episode);
             if (airLine) lines.push(airLine);
@@ -1224,6 +1311,8 @@ function buildTmdbItem(base, m, airing) {
         // v2.2.13 总集数 tag 放末尾: 不占 makka11 meta 前三, 供角标模板拼「当前/总集数」
         // v2.2.14 发射护栏见上 (失效总数不发, 防模板拼出假「全N集」)
         if (emitTotal) gtParts.push("总" + totalEps + "集");
+        var stag = seasonBadgeTag(m, epN, effEnded, base.title);
+        if (stag) gtParts.push(stag);
         if (gtParts.length) item.genreTitle = gtParts.join(",");
     } else {
         if (desc) item.description = desc.length > 300 ? desc.slice(0, 300) : desc;
@@ -1295,6 +1384,11 @@ function tmdbCacheWrite(key, m) {
                 rating: typeof m.vote_average === "number" ? m.vote_average : 0,
                 overview: String(m.overview || "").slice(0, 300),
                 totalEpisodes: Math.floor(Number(m.totalEpisodes) || 0),
+                seasons: Array.isArray(m.seasons) ? m.seasons : [],
+                lastSeason: Math.floor(Number(m.lastSeason) || 0),
+                nextSeason: Math.floor(Number(m.nextSeason) || 0),
+                nextEp: Math.floor(Number(m.nextEp) || 0),
+                seasonPremiere: String(m.seasonPremiere || ""),
                 finished: !!m.finished,
                 hasNext: !!m.hasNext,
                 detailTs: m._detailOk ? Date.now() : (Number(m.detailTs) || 0),
@@ -1307,7 +1401,7 @@ function tmdbCacheWrite(key, m) {
 }
 function cachedToMatch(c) {
     var detailTs = Number(c.detailTs) || Number(c.ts) || 0;
-    return {id: c.id, poster_path: c.posterPath || "", backdrop_path: c.backdropPath || "", first_air_date: c.firstAirDate || "", vote_average: c.rating || 0, overview: c.overview || "", totalEpisodes: Math.floor(Number(c.totalEpisodes) || 0), finished: !!c.finished, hasNext: c.hasNext === true, hasNextKnown: typeof c.hasNext === "boolean", detailTs: detailTs, detailTryTs: Number(c.detailTryTs) || 0, _detailFresh: detailTs > 0 && (Date.now() - detailTs) < TMDB_TOTAL_REFRESH_MS};
+    return {id: c.id, poster_path: c.posterPath || "", backdrop_path: c.backdropPath || "", first_air_date: c.firstAirDate || "", vote_average: c.rating || 0, overview: c.overview || "", totalEpisodes: Math.floor(Number(c.totalEpisodes) || 0), seasons: Array.isArray(c.seasons) ? c.seasons : [], lastSeason: Math.floor(Number(c.lastSeason) || 0), nextSeason: Math.floor(Number(c.nextSeason) || 0), nextEp: Math.floor(Number(c.nextEp) || 0), seasonPremiere: String(c.seasonPremiere || ""), finished: !!c.finished, hasNext: c.hasNext === true, hasNextKnown: typeof c.hasNext === "boolean", detailTs: detailTs, detailTryTs: Number(c.detailTryTs) || 0, _detailFresh: detailTs > 0 && (Date.now() - detailTs) < TMDB_TOTAL_REFRESH_MS};
 }
 // 输入 mapItem 产出的 url 型条目数组, 返回同序数组 (命中换 TMDB 绑定条目, 未命中原样;
 // airing=true 时绑定条目为角标 url 形态、未命中条目同样补 durationText 角标)。
@@ -1335,6 +1429,7 @@ async function resolveTmdb(items, budgetMs, airing, native) {
                 // v2.2.13: 总集数缺字段 (旧结构) 立即刷新补齐; 总集数为 0 (detail 曾失败
                 // 或 TMDB 暂无) 按 7 天周期重试, 不等 30 天元数据周期
                 if (typeof c.totalEpisodes !== "number") needRefresh = true;
+                if (!Array.isArray(c.seasons)) needRefresh = true; // 最新季角标字段补齐（旧缓存无 seasons）
                 else if (!(Number(c.totalEpisodes) > 0) && age >= TMDB_RATING_ZERO_REFRESH_MS) needRefresh = true;
                 // v2.2.14 总集数新鲜度: 未完结剧 detail 超 24 小时刷新总数 (总数随播出
                 // 上调); 当前集数已达到/超过缓存总数且 continu 未完结时强制自愈重取
@@ -1396,6 +1491,13 @@ async function resolveTmdb(items, budgetMs, airing, native) {
                     if (Number(p.fallback.totalEpisodes) > 0) {
                         p.match.totalEpisodes = p.fallback.totalEpisodes;
                         p.match.finished = !!p.fallback.finished;
+                    }
+                    if (Array.isArray(p.fallback.seasons) && p.fallback.seasons.length && !(Array.isArray(p.match.seasons) && p.match.seasons.length)) {
+                        p.match.seasons = p.fallback.seasons;
+                        p.match.lastSeason = p.fallback.lastSeason || 0;
+                        p.match.nextSeason = p.fallback.nextSeason || 0;
+                        p.match.nextEp = p.fallback.nextEp || 0;
+                        p.match.seasonPremiere = p.fallback.seasonPremiere || "";
                     }
                     p.match.hasNext = !!p.fallback.hasNext;
                     p.match.hasNextKnown = !!p.fallback.hasNextKnown;
@@ -1682,6 +1784,8 @@ async function loadAiringDetail(mediaType, tmdbId, upstreamId) {
             if (cc && cc.id === Number(tmdbId)) {
                 var mm = cachedToMatch(cc);
                 mm.totalEpisodes = tmdbTotalEpisodes(info);
+                var sf3 = tmdbSeasonFields(info);
+                mm.seasons = sf3.seasons; mm.lastSeason = sf3.lastSeason; mm.nextSeason = sf3.nextSeason; mm.nextEp = sf3.nextEp; mm.seasonPremiere = sf3.seasonPremiere;
                 mm.finished = tmdbFinishedFlag(info);
                 mm.hasNext = !!(info.next_episode_to_air);
                 mm.hasNextKnown = true;

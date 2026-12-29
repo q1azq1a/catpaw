@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.17",
+  version: "1.3.19",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -38,6 +38,12 @@ WidgetMetadata = {
           value: "" 
         },
         { name: "language", title: "语言", type: "language", value: "zh-CN" },
+        {
+          // 轮播 banner 行专用：开时只返裸 tmdb 身份，宿主原生渲染
+          // logo 特效标题图/背景/多源评分（EXPERIENCE 14.12）；关时走角标富集
+          name: "native", title: "原生渲染（轮播）", type: "enumeration", value: "off",
+          enumOptions: [ { title: "关（角标富集）", value: "off" }, { title: "开（原版轮播）", value: "on" } ]
+        },
         { name: "page", title: "页码", type: "page", startPage: 1 }
       ]
     },
@@ -5778,8 +5784,8 @@ const __ysEpisodeInfo = {
   _sem: 0,
   _queue: [],
   _inflight: {},
-  empty() { return { total: 0, cur: 0, airCur: -1, ended: false, hasNext: false, failed: false, seasons: [], firstAir: "", genreIds: [], poster: "", backdrop: "" }; },
-  key(id) { return "yingshi-ep:v2:" + id; },
+  empty() { return { total: 0, cur: 0, airCur: -1, ended: false, hasNext: false, failed: false, seasons: [], firstAir: "", genreIds: [], poster: "", backdrop: "", lastSeason: 0, lastEp: 0, nextSeason: 0, nextEp: 0, seasonPremiere: "" }; },
+  key(id) { return "yingshi-ep:v4:" + id; }, // v4: 新增 seasonPremiere（新季 NEW 红点）
   airKey(id, season) { return "yingshi-air:v1:" + id + ":" + season; },
   async _acquire() {
     if (this._sem < 6) { this._sem++; return; }
@@ -5883,7 +5889,22 @@ const __ysEpisodeInfo = {
     const seasonSum = info.seasons.reduce(function (sum, pair) { return sum + pair[1]; }, 0);
     const last = d.last_episode_to_air;
     let lastCum = 0;
-    if (last && Number(last.season_number) > 0 && Number(last.episode_number) > 0) lastCum = this.cumulative(info.seasons, Number(last.season_number), Number(last.episode_number));
+    if (last && Number(last.season_number) > 0 && Number(last.episode_number) > 0) {
+      info.lastSeason = Math.floor(Number(last.season_number));
+      info.lastEp = Math.floor(Number(last.episode_number));
+      lastCum = this.cumulative(info.seasons, info.lastSeason, info.lastEp);
+    }
+    const next = d.next_episode_to_air;
+    if (next && Number(next.season_number) > 0 && Number(next.episode_number) > 0) {
+      info.nextSeason = Math.floor(Number(next.season_number));
+      info.nextEp = Math.floor(Number(next.episode_number));
+    }
+    if (info.lastSeason >= 2) {
+      const srow = (Array.isArray(d.seasons) ? d.seasons : []).find(function (x) { return Math.floor(Number(x && x.season_number)) === info.lastSeason; });
+      const sad = String((srow && srow.air_date) || "");
+      if (/^\d{4}-\d{2}-\d{2}$/.test(sad)) info.seasonPremiere = sad;
+      else if (info.lastEp === 1 && last && /^\d{4}-\d{2}-\d{2}$/.test(String(last.air_date || ""))) info.seasonPremiere = String(last.air_date);
+    }
     // 总集数三口径取大：number_of_episodes 本身会滞后（武神主宰 702 vs 分季求和 720）
     info.total = Math.max(Math.floor(Number(d.number_of_episodes)) || 0, seasonSum, lastCum);
     info.hasNext = !!(d.next_episode_to_air && Number(d.next_episode_to_air.episode_number) > 0);
@@ -5899,6 +5920,55 @@ const __ysEpisodeInfo = {
     }
     if (info.airCur !== -2 && !info.failed) this.write(id, info);
     return info;
+  },
+
+  // 最新季角标 tag（2026-12-29 用户定：角标/进度按最新季，S05 3/12）：
+  // genreTitle 末尾追加 S05:3-12 / 季完结 S05:全12（不含 /，防模板切分 tag）。
+  // 单季剧不发（保持 3/12）；cur 为全剧累计集数，按 seasons 换算季内集数；
+  // 季集数对不上（TMDB 季数据滞后/占位）不发，模板回退全剧口径。
+
+  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-5 天（UTC+8）
+  // 也算 NEW，description 插「新季：YYYY-MM-DD」行供模板红点判定；只在窗口内
+  // 发射，旧模板不解析该行、零副作用。季首集日取 seasons 该季 air_date，
+  // 缺失时退 last_episode_to_air（仅当其为季首集 episode_number=1），
+  // 连载中每集更新不亮、不扩大口径。
+  newSeasonDate(info) {
+    const d = String((info && info.seasonPremiere) || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return "";
+    const p = d.split("-");
+    const rel = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    const now8 = new Date(Date.now() + 8 * 3600 * 1000);
+    const today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
+    const diff = Math.round((today - rel) / 86400000);
+    return diff >= 0 && diff <= 5 ? d : "";
+  },
+  seasonTag(info, cur, ended) {
+    const seasons = (info.seasons || []).filter(p => p[0] > 0 && p[1] > 0).sort((a, b) => a[0] - b[0]);
+    if (seasons.length < 2 || !(cur > 0)) return "";
+    const byS = {}; seasons.forEach(p => { byS[p[0]] = p[1]; });
+    const prior = s => seasons.filter(p => p[0] < s).reduce((a, p) => a + p[1], 0);
+    const pad = n => String(n).padStart(2, "0");
+    if (ended) {
+      const S = info.lastSeason > 0 ? info.lastSeason : seasons[seasons.length - 1][0];
+      return byS[S] && S >= 2 ? "S" + pad(S) + ":全" + byS[S] : "";
+    }
+    // 本季已播完、下一季首集已排期：显本季全N，不显 S06 0/12
+    if (info.nextSeason > 0 && info.nextEp === 1 && info.lastSeason >= 2 && info.lastSeason < info.nextSeason && byS[info.lastSeason]) {
+      return "S" + pad(info.lastSeason) + ":全" + byS[info.lastSeason];
+    }
+    let S = 0, sc = 0;
+    if (info.lastSeason > 0 && byS[info.lastSeason]) { S = info.lastSeason; sc = cur - prior(S); }
+    if (!(sc >= 1 && sc <= byS[S])) {
+      let acc = 0; S = 0; sc = 0;
+      for (const p of seasons) { if (cur <= acc + p[1]) { S = p[0]; sc = cur - acc; break; } acc += p[1]; }
+    }
+    if (S < 2 || !(sc >= 1) || sc > byS[S]) return "";
+    if (sc === byS[S]) {
+      // 季末集但下一集仍在本季 = 季集数滞后，不冒充季完结
+      if (info.nextSeason === S) return "";
+      return "S" + pad(S) + ":全" + byS[S];
+    }
+    return "S" + pad(S) + ":" + sc + "-" + byS[S];
   },
   tvIdOf(item) {
     if (!item || typeof item !== "object") return 0;
@@ -5944,11 +6014,20 @@ const __ysEpisodeInfo = {
       lines.splice(at, 0, "首播：" + rdFull2);
       item.description = lines.join("\n");
     }
+    const nsDate = this.newSeasonDate(info);
+    if (nsDate && !/新季[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(item.description || ""))) {
+      const nlines = String(item.description || "") ? String(item.description).split("\n") : [];
+      let at2 = nlines.findIndex(function (l) { return /首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(l); });
+      at2 = at2 >= 0 ? at2 + 1 : (nlines.length && /^(?:更新至\d+集|全\d+集|共\d+集)$/.test(nlines[0].trim()) ? 1 : 0);
+      nlines.splice(at2, 0, "新季：" + nsDate);
+      item.description = nlines.join("\n");
+    }
     let gt = String(item.genreTitle || "");
     if (!gt.replace(/★[\d.]+/g, "").trim() && Array.isArray(info.genreIds) && info.genreIds.length) {
       gt = info.genreIds.map(function (id) { return mapTmdbGenreIdToChineseName(id); }).filter(Boolean).join("•");
     }
     gt = gt.replace(/(^|[•·,，、\s]+)总\d+集(?=$|[•·,，、\s])/g, "$1").replace(/[•·,，、\s]+$/, "").trim();
+    gt = gt.replace(/(^|[•·,，、\s]+)S\d{1,2}:(?:全\d+|\d+-\d+)(?=$|[•·,，、\s])/gi, "$1").replace(/[•·,，、\s]+$/, "").trim();
     // 与已验证链路（动漫共和国/平台剧场）同形：genreTitle 用逗号分隔，评分一位小数
     gt = gt.replace(/[•·]/g, ",");
     const sep = /[,，]/.test(gt) ? "," : (/\s/.test(gt) ? " " : ",");
@@ -5956,6 +6035,8 @@ const __ysEpisodeInfo = {
     if (isFinite(rating) && rating > 0) item.rating = Math.round(rating * 10) / 10;
     if (isFinite(rating) && rating > 0 && gt.indexOf("★") < 0) gt = gt ? gt + sep + "★" + rating.toFixed(1) : "★" + rating.toFixed(1);
     if (displayTotal > 0) gt = gt ? gt + sep + "总" + displayTotal + "集" : "总" + displayTotal + "集";
+    const stag = this.seasonTag(info, cur, ended);
+    if (stag) gt = gt ? gt + sep + stag : stag;
     if (gt) item.genreTitle = gt;
     // Rex 宿主会以 TMDB 元数据覆盖 tmdb 型条目的自定义字段，durationText/总集数 tag
     // 到不了首页模板；转 url 型自带字段，loadDetail 再还原 tmdb 条目进原生详情页。
@@ -6192,7 +6273,21 @@ async function __ysDateEnrich(items) {
   return items;
 }
 async function __ysWrapEntry(orig, params, fallbackKind) { return __ysApplySubtitle(await __ysDateEnrich(await __ysEpisodeInfo.apply(await orig(params))), fallbackKind); }
-async function loadTodayHotTV(params) { return __ysWrapEntry(__ysOrig_loadTodayHotTV, params || {}, "tv"); }
+async function loadTodayHotTV(params) {
+  params = params || {};
+  // native=on（首页轮播 banner 行，EXPERIENCE 14.12）：不富集转 url 型，
+  // 只返裸 tmdb 身份 {id:"tv.<id>", type:"tmdb"}，宿主原生渲染 logo 特效
+  // 标题图/背景/多源评分；无有效 TMDB id 的条目直接过滤（本入口源头即
+  // TMDB，正常全有 id，过滤只兜异常数据，不编造身份）。
+  if (params.native === "on") {
+    const items = await __ysOrig_loadTodayHotTV(params);
+    return (Array.isArray(items) ? items : []).map(function (it) {
+      const id = Math.floor(Number(it && it.id)) || 0;
+      return id > 0 ? { id: "tv." + id, type: "tmdb" } : null;
+    }).filter(Boolean);
+  }
+  return __ysWrapEntry(__ysOrig_loadTodayHotTV, params, "tv");
+}
 async function loadTodayHotMovies(params) { return __ysWrapEntry(__ysOrig_loadTodayHotMovies, params || {}, "movie"); }
 async function tmdbTopRated(params) { return __ysWrapEntry(__ysOrig_tmdbTopRated, params || {}); }
 async function tmdbUpcomingMovies(params) { return __ysWrapEntry(__ysOrig_tmdbUpcomingMovies, params || {}, "movie"); }

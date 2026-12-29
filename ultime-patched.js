@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.7",
+    version: "1.4.8",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1325,9 +1325,9 @@ function pickTitledBackdrop(images) {
 }
 
 const UltimeInfo = {
-  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "", title: "", overview: "" }; },
+  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "", title: "", overview: "", lastSeason: 0, lastEp: 0, nextSeason: 0, nextEp: 0, seasonPremiere: "" }; },
   // 缓存键升 v1（本补丁首版）；连载 12 小时/完结 30 天/无总集数 7 天，与平台补丁同 TTL
-  key(mediaType, id) { return "ultimeinfo:v3:" + mediaType + ":" + id; },
+  key(mediaType, id) { return "ultimeinfo:v5:" + mediaType + ":" + id; }, // v5: 新增 seasonPremiere（新季 NEW 红点）
   _sem: 0,
   _queue: [],
   _inflight: {},
@@ -1454,7 +1454,20 @@ const UltimeInfo = {
       info.vote = Number(d.vote_average) || 0;
       const last = d.last_episode_to_air;
       if (last && Number(last.season_number) > 0 && Number(last.episode_number) > 0) {
-        info.cur = this.cumulative(info.seasons, Number(last.season_number), Number(last.episode_number));
+        info.lastSeason = Math.floor(Number(last.season_number));
+        info.lastEp = Math.floor(Number(last.episode_number));
+        info.cur = this.cumulative(info.seasons, info.lastSeason, info.lastEp);
+      }
+      const next = d.next_episode_to_air;
+      if (next && Number(next.season_number) > 0 && Number(next.episode_number) > 0) {
+        info.nextSeason = Math.floor(Number(next.season_number));
+        info.nextEp = Math.floor(Number(next.episode_number));
+      }
+      if (info.lastSeason >= 2) {
+        const srow = (Array.isArray(d.seasons) ? d.seasons : []).find(x => Math.floor(Number(x && x.season_number)) === info.lastSeason);
+        const sad = String((srow && srow.air_date) || "");
+        if (/^\d{4}-\d{2}-\d{2}$/.test(sad)) info.seasonPremiere = sad;
+        else if (info.lastEp === 1 && last && /^\d{4}-\d{2}-\d{2}$/.test(String(last.air_date || ""))) info.seasonPremiere = String(last.air_date);
       }
       // 总集数三口径取大（与动漫共和国 v2.2.14 / 平台补丁 v2.2.7 同口径）：
       // number_of_episodes 对长寿剧会滞后于 seasons 集数与 last_episode_to_air
@@ -1480,6 +1493,55 @@ const UltimeInfo = {
     if (info.airCur !== -2) this.write(mediaType, id, info);
     return info;
   },
+
+  // 最新季角标 tag（2026-12-29 用户定：角标/进度按最新季，S05 3/12）：
+  // genreTitle 末尾追加 S05:3-12 / 季完结 S05:全12（不含 /，防模板切分 tag）。
+  // 单季剧不发（保持 3/12）；cur 为全剧累计集数，按 seasons 换算季内集数；
+  // 季集数对不上（TMDB 季数据滞后/占位）不发，模板回退全剧口径。
+
+  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-5 天（UTC+8）
+  // 也算 NEW，description 插「新季：YYYY-MM-DD」行供模板红点判定；只在窗口内
+  // 发射，旧模板不解析该行、零副作用。季首集日取 seasons 该季 air_date，
+  // 缺失时退 last_episode_to_air（仅当其为季首集 episode_number=1），
+  // 连载中每集更新不亮、不扩大口径。
+  newSeasonDate(info) {
+    const d = String((info && info.seasonPremiere) || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return "";
+    const p = d.split("-");
+    const rel = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    const now8 = new Date(Date.now() + 8 * 3600 * 1000);
+    const today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
+    const diff = Math.round((today - rel) / 86400000);
+    return diff >= 0 && diff <= 5 ? d : "";
+  },
+  seasonTag(info, cur, ended) {
+    const seasons = (info.seasons || []).filter(p => p[0] > 0 && p[1] > 0).sort((a, b) => a[0] - b[0]);
+    if (seasons.length < 2 || !(cur > 0)) return "";
+    const byS = {}; seasons.forEach(p => { byS[p[0]] = p[1]; });
+    const prior = s => seasons.filter(p => p[0] < s).reduce((a, p) => a + p[1], 0);
+    const pad = n => String(n).padStart(2, "0");
+    if (ended) {
+      const S = info.lastSeason > 0 ? info.lastSeason : seasons[seasons.length - 1][0];
+      return byS[S] && S >= 2 ? "S" + pad(S) + ":全" + byS[S] : "";
+    }
+    // 本季已播完、下一季首集已排期：显本季全N，不显 S06 0/12
+    if (info.nextSeason > 0 && info.nextEp === 1 && info.lastSeason >= 2 && info.lastSeason < info.nextSeason && byS[info.lastSeason]) {
+      return "S" + pad(info.lastSeason) + ":全" + byS[info.lastSeason];
+    }
+    let S = 0, sc = 0;
+    if (info.lastSeason > 0 && byS[info.lastSeason]) { S = info.lastSeason; sc = cur - prior(S); }
+    if (!(sc >= 1 && sc <= byS[S])) {
+      let acc = 0; S = 0; sc = 0;
+      for (const p of seasons) { if (cur <= acc + p[1]) { S = p[0]; sc = cur - acc; break; } acc += p[1]; }
+    }
+    if (S < 2 || !(sc >= 1) || sc > byS[S]) return "";
+    if (sc === byS[S]) {
+      // 季末集但下一集仍在本季 = 季集数滞后，不冒充季完结
+      if (info.nextSeason === S) return "";
+      return "S" + pad(S) + ":全" + byS[S];
+    }
+    return "S" + pad(S) + ":" + sc + "-" + byS[S];
+  },
   // 裸 tmdb 身份 -> url 型富集条目（字段白名单，见 13.11：剥离 tmdbId 等身份字段，
   // 身份只编码进 link；description 首行同步集数文本，供模板首行通道兜底）
   buildItem(mediaType, id, info) {
@@ -1488,6 +1550,7 @@ const UltimeInfo = {
     let dur = "";
     let epSeg = ""; // 列表页副标题用短集数段（不带「集」字，与 durationText 药丸口径不同，见下）
     let emitTotal = false;
+    let stag = "";
     const total = info.total > 0 ? info.total : 0;
     if (mediaType === "tv") {
       let cur = 0;
@@ -1504,9 +1567,11 @@ const UltimeInfo = {
       else if (cur > 0 && total > 0) { dur = "更新至" + cur + "集"; epSeg = total > 100 ? String(cur) : cur + "/" + total; }
       else if (cur > 0) { dur = "更新至" + cur + "集"; epSeg = String(cur); }
       else if (total > 0) { dur = "共" + total + "集"; epSeg = total > 100 ? "" : String(total); }
+      stag = this.seasonTag(info, cur, ended);
     }
     if (rating > 0) gt = gt ? gt + " / ★" + rating.toFixed(1) : "★" + rating.toFixed(1);
     if (mediaType === "tv" && emitTotal) gt = gt ? gt + " / 总" + total + "集" : "总" + total + "集";
+    if (mediaType === "tv" && stag) gt = gt ? gt + " / " + stag : stag;
     // 列表页副标题新口径（用户 2026-12-11 23:55 定、23:58 补过百规则）：
     // 剧集「YYYY-MM·集数段 ★评分」（年月与集数段用 · 无空格隔开，评分前单个空格，
     // 有评分才 append）；集数段：连载「当前/总」不带「集」字、完结「全总」（2026-12-12 14:00 用户定：完结副标题全N不带集）、
@@ -1535,7 +1600,7 @@ const UltimeInfo = {
       type: "url",
       mediaType: mediaType,
       title: info.title,
-      description: [dur, dateStr ? "首播：" + dateStr : "", info.overview || ""].filter(Boolean).join("\n"),
+      description: [dur, dateStr ? "首播：" + dateStr : "", mediaType === "tv" && this.newSeasonDate(info) ? "新季：" + this.newSeasonDate(info) : "", info.overview || ""].filter(Boolean).join("\n"),
       genreTitle: gt,
       releaseDate: info.firstAir,
       posterPath: info.poster,
