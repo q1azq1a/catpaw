@@ -1,0 +1,4 @@
+# YouTube 视频源直连规则
+# 视频数据走 googlevideo.com 直连，控制流量仍走代理
+# 导入 Loon 后策略选 DIRECT，并确保此规则排在 YouTube 代理规则之前
+DOMAIN-SUFFIX,googlevideo.com
