@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.23",
+    version: "2.2.24",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -1357,7 +1357,7 @@ var TMDB_META_REFRESH_MS = 30 * 24 * 3600 * 1000;
 // 当前集数达到/超过缓存 total 且未完结时强制自愈重取 (不等 24 小时); detail 尝试
 // 失败后 1 小时内不重试 (detailTryTs 节流, 防 TMDB 故障时每开列表都重试)。
 var TMDB_TOTAL_REFRESH_MS = 24 * 3600 * 1000;
-var TMDB_DETAIL_RETRY_MS = 3600 * 1000;
+var TMDB_DETAIL_RETRY_MS = 900 * 1000; // 2026-12-30 集数滞后优化: 自愈重试节流 1h->15min
 var TMDB_RESOLVE_BUDGET_MS = 2500;
 var TMDB_RESOLVE_BATCH = 40; // 与PAGE_SIZE对齐一波并行, 避免第二批超2500ms预算降级
 var TMDB_MATCH_VERSION = 4;

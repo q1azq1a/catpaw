@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.18",
+  version: "2.2.19",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1353,7 +1353,7 @@ const TmdbInfo = {
       // 总集数大概率滞后于已播集数，护栏不发总集数 tag 只显当前集数；
       // 此状态只缓存 1 小时到期重取，正常连载 12 小时/完结 30 天不变。
       const laggingTotal = !v.ended && Number(v.cur) > 0 && Number(v.total) > 0 && Number(v.cur) >= Number(v.total);
-      const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 3600000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
+      const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 900000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
       return age >= 0 && age < ttl ? v : null;
     } catch (e) { return null; }
   },
@@ -1403,6 +1403,9 @@ const TmdbInfo = {
     const today = this.todayStr();
     let n = 0;
     for (const d of dates) if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d <= today) n++;
+    // 第四口径（2026-12-30 集数滞后优化）：最新季分集列表长度含未播集，
+    // TMDB seasons.episode_count/number_of_episodes 滞后时靠它补总集数，零额外请求
+    info.plannedTotal = prior + dates.length;
     return prior + n;
   },
   // 同 id 并发去重：首页多行/多频道同时富集同一部剧时只发一次请求、共享同一结果，
@@ -1460,6 +1463,7 @@ const TmdbInfo = {
       info.firstAir = String(d.first_air_date || d.release_date || "");
       if (!info.ended) {
         try { info.airCur = await this.fetchAir(id, info); } catch (e) { info.airCur = -2; }
+        if (Number(info.plannedTotal) > 0) { info.maintained = Math.max(info.maintained || 0, info.plannedTotal); info.total = Math.max(info.total || 0, info.plannedTotal); }
       }
     } catch (e) {
       return info;

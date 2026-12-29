@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.10",
+    version: "1.4.11",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1377,7 +1377,7 @@ const UltimeInfo = {
       // 总集数大概率滞后于已播集数，护栏不发总集数 tag 只显当前集数；
       // 此状态只缓存 1 小时到期重取，正常连载 12 小时/完结 30 天不变。
       const laggingTotal = !v.ended && Number(v.cur) > 0 && Number(v.total) > 0 && Number(v.cur) >= Number(v.total);
-      const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 3600000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
+      const ttl = v.ended ? 30 * 86400000 : (laggingTotal ? 900000 : (Number(v.total) > 0 ? 12 * 3600000 : 7 * 86400000));
       return age >= 0 && age < ttl ? v : null;
     } catch (e) { return null; }
   },
@@ -1427,6 +1427,9 @@ const UltimeInfo = {
     const today = this.todayStr();
     let n = 0;
     for (const d of dates) if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d <= today) n++;
+    // 第四口径（2026-12-30 集数滞后优化）：最新季分集列表长度含未播集，
+    // TMDB seasons.episode_count/number_of_episodes 滞后时靠它补总集数，零额外请求
+    info.plannedTotal = prior + dates.length;
     return prior + n;
   },
   // 同 id 并发去重：首页多行同时富集同一部剧时只发一次请求、共享同一结果
@@ -1496,6 +1499,7 @@ const UltimeInfo = {
       info.overview = String(d.overview || "");
       if (!info.ended) {
         try { info.airCur = await this.fetchAir(id, info); } catch (e) { info.airCur = -2; }
+        if (Number(info.plannedTotal) > 0) { info.maintained = Math.max(info.maintained || 0, info.plannedTotal); info.total = Math.max(info.total || 0, info.plannedTotal); }
       }
     } catch (e) {
       return info;
