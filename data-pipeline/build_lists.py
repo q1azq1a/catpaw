@@ -95,7 +95,8 @@ def http_get(url: str, *, timeout: int = 25, retries: int = 2,
 
 
 def http_get_json(url: str, **kw) -> dict:
-    raw = http_get(url, headers={"Accept": "application/json"}, **kw)
+    headers = {"Accept": "application/json", **(kw.pop("headers", None) or {})}
+    raw = http_get(url, headers=headers, **kw)
     try:
         return json.loads(raw.decode("utf-8"))
     except Exception as e:

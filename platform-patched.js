@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集）",
   author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.19",
+  version: "2.2.20",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -638,15 +638,20 @@ const Utils = {
   emptyTips: [{ id: "empty", type: "text", title: "⚠️ 加载失败", description: "请检查网络连线" }],
 
   async fetch(filename) {
-    const url = `https://raw.githubusercontent.com/MakkaPakka518/List/refs/heads/main/data/${filename}`;
-    try {
-      const resp = await Widget.http.get(url, { decodable: true });
-      if (!resp?.data) return this.emptyTips;
-      return typeof resp.data === "string" ? JSON.parse(resp.data) : resp.data;
-    } catch (e) {
-      console.error(`[Error] ${url}: ${e.message}`);
-      return this.emptyTips;
+    const urls = [
+      `https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/${filename}`,
+      `https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/${filename}`
+    ];
+    for (const url of urls) {
+      try {
+        const resp = await Widget.http.get(url, { decodable: true });
+        if (!resp?.data) continue;
+        return typeof resp.data === "string" ? JSON.parse(resp.data) : resp.data;
+      } catch (e) {
+        console.error(`[Error] ${url}: ${e.message}`);
+      }
     }
+    return this.emptyTips;
   },
 
   // 完全纯本地的同步排序逻辑，速度极快

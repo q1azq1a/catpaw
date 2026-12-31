@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分）",
     author: "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-    version: "1.4.12",
+    version: "1.4.13",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1084,11 +1084,20 @@ async function loadBangumiCalendar(params = {}) {
 // 🚀🚀🚀 全新：接入专属 JSON 抓取源 (Bangumi 近期热门)
 // =========================================================================
 async function fetchRecentHot(params = {}) {
-    const url = "https://raw.githubusercontent.com/MakkaPakka518/List/refs/heads/main/data/bangumi-hot.json";
+    const urls = [
+        "https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/bangumi-hot.json",
+        "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/bangumi-hot.json"
+    ];
 
     try {
-        const res = await Widget.http.get(url);
-        const data = res.data || {};
+        let data = {};
+        for (const url of urls) {
+            try {
+                const res = await Widget.http.get(url);
+                data = typeof res.data === "string" ? JSON.parse(res.data) : (res.data || {});
+                if (data.hot_anime?.length) break;
+            } catch (e) { /* 切镜像 */ }
+        }
         const hotList = data.hot_anime || [];
 
         if (hotList.length === 0) {

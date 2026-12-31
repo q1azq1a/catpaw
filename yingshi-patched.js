@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
   author: "阿米诺斯",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.25",
+  version: "1.3.27",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -772,6 +772,14 @@ WidgetMetadata = {
     params: [
         { name: "page", title: "页码", type: "page", startPage: 1 }
     ]
+},
+{
+    title: "Bangumi 近期注目动画",
+    description: "二次元近期趋势（官方 trending 数据，补 TMDB 集数角标）",
+    requiresWebView: false,
+    functionName: "fetchBangumiTrending_bg",
+    cacheDuration: 3600,
+    params: []
 },
 {
     title: "Bangumi 动画总排行",
@@ -5390,6 +5398,30 @@ async function __ysOrig_fetchRecentHot_bg(params = {}) {
     catch (error) { console.error(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [模式] fetchRecentHot_bg(页码:${page}) 发生顶层错误:`, error.message); return []; }
 }
 
+// 二次元近期趋势：包装官方 rex.bangumi trending 静态 JSON（条目带 TMDB id），
+// 原样映射后走 __ysWrapEntry 富集补集数 tag/副标题（v1.3.26，用户 2026-12-31 要求集数角标）
+async function __ysOrig_fetchBangumiTrending_bg(params = {}) {
+    try {
+        const resp = await Widget.http.get("https://assets.rexnow.tv/scripts/datas/rex/anime/latest_bangumi_trending.json");
+        const list = resp && Array.isArray(resp.data) ? resp.data : [];
+        return list.filter(function (a) { return a && a.bangumi_name && a.tmdb_info && a.tmdb_info.id; }).map(function (a) {
+            const t = a.tmdb_info;
+            return {
+                id: t.id,
+                type: "tmdb",
+                title: a.bangumi_name,
+                description: t.description || "",
+                releaseDate: t.releaseDate || "",
+                backdropPath: t.backdropPath || "",
+                posterPath: t.posterPath || "",
+                rating: t.rating || 0,
+                mediaType: t.mediaType || "tv",
+                genreTitle: t.genreTitle || ""
+            };
+        });
+    } catch (e) { console.error("[模式] fetchBangumiTrending_bg 失败:", e && e.message); return []; }
+}
+
 async function __ysOrig_fetchAirtimeRanking_bg(params = {}) { 
     const category = CONSTANTS_bg.MEDIA_TYPES.ANIME; 
     
@@ -6301,6 +6333,7 @@ async function loadDoubanRecommendMovies(params) { return __ysWrapEntry(__ysOrig
 async function loadDoubanRecommendShows(params) { return __ysWrapEntry(__ysOrig_loadDoubanRecommendShows, params || {}, "tv"); }
 async function loadImdbCardItems(params) { return __ysWrapEntry(__ysOrig_loadImdbCardItems, params || {}); }
 async function fetchRecentHot_bg(params) { return __ysWrapEntry(__ysOrig_fetchRecentHot_bg, params || {}); }
+async function fetchBangumiTrending_bg(params) { return __ysWrapEntry(__ysOrig_fetchBangumiTrending_bg, params || {}, "tv"); }
 async function fetchAirtimeRanking_bg(params) { return __ysWrapEntry(__ysOrig_fetchAirtimeRanking_bg, params || {}); }
 async function fetchDailyCalendarApi_bg(params) { return __ysWrapEntry(__ysOrig_fetchDailyCalendarApi_bg, params || {}); }
 async function fetchBangumiTagPage_bg(params) { return __ysWrapEntry(__ysOrig_fetchBangumiTagPage_bg, params || {}); }
