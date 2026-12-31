@@ -2,15 +2,15 @@
 // @name         影视聚合查询组件
 // @version      1.3.6
 // @description  聚合查询豆瓣/TMDB/IMDB/BGM影视数据
-// @author       阿米诺斯
+// @author       Danf
 // =============UserScript=============
 WidgetMetadata = {
   id: "rex.yingshi.patched",
   title: "影视榜单（修复版）",
-  description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标）",
-  author: "阿米诺斯",
+  description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
+  author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.27",
+  version: "1.3.28",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1430,24 +1430,6 @@ async function fetchTmdbData(api, params) {
     return filterBlockedItems(filteredResults);
 }
 
-async function loadTmdbTrendingData() {
-    try {
-        const response = await Widget.http.get("https://widgets-xd.vercel.app/data/TMDB_Trending.json", {
-            headers: {
-                'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.1 Safari/605.1.15'
-            }
-        });
-        return response.data;
-    } catch (error) {
-        try {
-            const fallbackResponse = await Widget.http.get("https://widgets-xd.vercel.app/data/TMDB_Trending.json");
-            return fallbackResponse.data;
-        } catch (fallbackError) {
-            throw fallbackError;
-        }
-    }
-}
-
 // TMDB 一页20条: 双页合并凑40 (首页行左拉约40, 2026-12-29)
 async function ysTmdb2(api, params, page) {
   const p0 = Math.max(1, parseInt(page, 10) || 1);
@@ -1457,6 +1439,9 @@ async function ysTmdb2(api, params, page) {
   ]);
   return { results: [...(a.results || []), ...(b.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i) };
 }
+// TMDB 热门剧集/电影：直连宿主 Widget.tmdb trending/{tv,movie}/day（双页凑40），
+// 不再借原作者 widgets-xd.vercel.app 的 TMDB_Trending.json 预抓管道
+// （2026-12-31 核查该 JSON 已 404，线上实际已走此直连路径，删除零行为变化）。
 async function __ysOrig_loadTodayHotTV(params) {
   const page = parseInt(params.page) || 1;
   const region = params.sort_by || '';
@@ -1483,35 +1468,6 @@ async function __ysOrig_loadTodayHotTV(params) {
       }));
     
     return filterBlockedItems(items);
-  }
-  
-  if (page === 1) {
-    try {
-      const data = await loadTmdbTrendingData();
-      const allTvItems = data.today_tv || [];
-      
-      const tvItems = [];
-      for (let i = 0; i < allTvItems.length && tvItems.length < 40; i++) {
-        const item = allTvItems[i];
-        if (item.type === 'tv' && item.poster_url) {
-          tvItems.push({
-            id: item.id.toString(),
-            type: "tmdb",
-            title: item.title,
-            genreTitle: item.genreTitle,
-            rating: item.rating,
-            description: item.overview,
-            releaseDate: item.release_date,
-            posterPath: item.poster_url,
-            backdropPath: item.title_backdrop,
-            mediaType: 'tv'
-          });
-        }
-      }
-      
-      return filterBlockedItems(tvItems);
-    } catch (error) {
-    }
   }
   
   const [data, genres] = await Promise.all([
@@ -1563,35 +1519,6 @@ async function __ysOrig_loadTodayHotMovies(params) {
       }));
     
     return filterBlockedItems(items);
-  }
-  
-  if (page === 1) {
-    try {
-      const data = await loadTmdbTrendingData();
-      const allMovieItems = data.today_movies || [];
-      
-      const movieItems = [];
-      for (let i = 0; i < allMovieItems.length && movieItems.length < 40; i++) {
-        const item = allMovieItems[i];
-        if (item.type === 'movie' && item.poster_url) {
-          movieItems.push({
-            id: item.id.toString(),
-            type: "tmdb",
-            title: item.title,
-            genreTitle: item.genreTitle,
-            rating: item.rating,
-            description: item.overview,
-            releaseDate: item.release_date,
-            posterPath: item.poster_url,
-            backdropPath: item.title_backdrop,
-            mediaType: 'movie'
-          });
-        }
-      }
-      
-      return filterBlockedItems(movieItems);
-    } catch (error) {
-    }
   }
   
   const [data, genres] = await Promise.all([
