@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:28:45+08:00",
+ "generated_at": "2027-01-01T00:57:12+08:00",
  "source": "douban-public (self-built pipeline)",
  "items": [
   {
@@ -51,6 +51,22 @@
    "region": "哥伦比亚网络"
   },
   {
+   "title": "老派新兽医 第2季",
+   "mediaType": "tv",
+   "tmdbId": 243200,
+   "id": 243200,
+   "doubanId": "37935336",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情,喜剧",
+   "rating": 6.7,
+   "doubanRating": 0.0,
+   "posterPath": "/wbqUd9tEF3ggUOt4388hBOQaVOR.jpg",
+   "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+   "description": "在乡村兽医事业陷入困境之后，Antón 终于迎来了新的机会。位于圣地亚哥-德孔波斯特拉的 Kawanda Urban 宠物业务重新点燃了他的希望，而刚取得动物行为学相关资格的侄女 Uxía 也加入了这项事业。\n在新任经理 Mike 的协助下，他们推出宠物葬礼服务，意外地为虚构小镇 Topomorto 带来繁荣。然而，生意越是兴旺，隐藏在成功背后的秘密就越发令人不安。\n当动物成为生意、情感与生活方式的交汇点，Antón 与 Uxía 也将再次面对传统经验与现代观念的碰撞。在笑料不断的日常之下，这场关于动物、家庭与乡村生存的故事，正走向新的转折。",
+   "episodeText": "",
+   "region": "西班牙"
+  },
+  {
    "title": "双胞胎",
    "mediaType": "tv",
    "tmdbId": 46046,
@@ -81,22 +97,6 @@
    "description": "Kemal（Oktay Kaynarca）多年来在伊斯坦布尔埃米诺努区（Eminönü）做搬运工，与师傅Derviş及一群搬运工伙伴一起谋生。然而，他如今平凡生活的背后，始终背负着过去以“Harputlu Kemal”之名活动时犯下的重大罪孽。\n一次突如其来的死亡事件，将Kemal重新拖回曾经试图逃离的黑暗世界。与此同时，靠在各类娱乐场所唱歌维持生计的Hayat（Fahriye Evcen）也与他相遇。两人试图共同赎罪，却不得不面对从Kemal过去走来的Egemen（Caner Cindoruk）。Egemen企图利用伊斯坦布尔不同城区之间的利益冲突建立自己的势力王国。\n故事围绕罪责、赎罪、复仇与爱情展开，展现伊斯坦布尔从传统商馆到现代商务大楼、从普通劳动者到财富与权力争夺者之间的冲突。另有Tekin与Hilal、Esfender与Melez两组人物线。剧情依据电视台官方介绍整理。",
    "episodeText": "",
    "region": "土耳其"
-  },
-  {
-   "title": "老派新兽医 第2季",
-   "mediaType": "tv",
-   "tmdbId": 243200,
-   "id": 243200,
-   "doubanId": "37935336",
-   "releaseDate": "2027-01-01",
-   "genreTitle": "剧情,喜剧",
-   "rating": 6.7,
-   "doubanRating": 0.0,
-   "posterPath": "/wbqUd9tEF3ggUOt4388hBOQaVOR.jpg",
-   "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
-   "description": "在乡村兽医事业陷入困境之后，Antón 终于迎来了新的机会。位于圣地亚哥-德孔波斯特拉的 Kawanda Urban 宠物业务重新点燃了他的希望，而刚取得动物行为学相关资格的侄女 Uxía 也加入了这项事业。\n在新任经理 Mike 的协助下，他们推出宠物葬礼服务，意外地为虚构小镇 Topomorto 带来繁荣。然而，生意越是兴旺，隐藏在成功背后的秘密就越发令人不安。\n当动物成为生意、情感与生活方式的交汇点，Antón 与 Uxía 也将再次面对传统经验与现代观念的碰撞。在笑料不断的日常之下，这场关于动物、家庭与乡村生存的故事，正走向新的转折。",
-   "episodeText": "",
-   "region": "西班牙"
   },
   {
    "title": "福斯特医生 第三季",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:45:10+08:00",
+ "generated_at": "2027-01-01T01:14:57+08:00",
  "source": "mgtv pianku pcweb v3",
  "tv": [
   {
@@ -452,6 +452,21 @@
    "rating": 0
   },
   {
+   "id": 339488,
+   "tmdbId": 339488,
+   "mediaType": "tv",
+   "title": "佳佳的花园",
+   "description": "《佳佳的花园》是靳梦佳为自己、也为同路人打造的一座城市之外的“精神自留地”。每期她邀请一位女性同行者来到花园，以“轻劳作+深对谈”的沉浸形式，在泥土与植物的包裹下，卸下心防，自然交心。从身体感知到心灵共鸣，传递真实、松弛、不完美的治愈力量，陪伴当代女性找到属于自己的生长节奏。",
+   "genreTitle": "播客",
+   "releaseDate": "2026-10-02",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
+   "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.3023
+  },
+  {
    "mediaType": "tv",
    "title": "甜蜜的任务 2027",
    "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
@@ -473,21 +488,6 @@
    "rating": 9.5,
    "voteCount": 4,
    "popularity": 33.9866
-  },
-  {
-   "id": 339488,
-   "tmdbId": 339488,
-   "mediaType": "tv",
-   "title": "佳佳的花园",
-   "description": "《佳佳的花园》是靳梦佳为自己、也为同路人打造的一座城市之外的“精神自留地”。每期她邀请一位女性同行者来到花园，以“轻劳作+深对谈”的沉浸形式，在泥土与植物的包裹下，卸下心防，自然交心。从身体感知到心灵共鸣，传递真实、松弛、不完美的治愈力量，陪伴当代女性找到属于自己的生长节奏。",
-   "genreTitle": "播客",
-   "releaseDate": "2026-10-02",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
-   "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.3023
   },
   {
    "mediaType": "tv",
@@ -611,21 +611,6 @@
    "popularity": 1.6373
   },
   {
-   "id": 346346,
-   "tmdbId": 346346,
-   "mediaType": "tv",
-   "title": "老有意思群友会",
-   "description": "《老有意思群友会》打造线下真实群聊的世界观，邀请歌手吴克群化身群主，搭配4位艺人担任群管理，集结6位热爱生活、单身且乐于社交的“新老人”嘉宾，一同奔赴海南岛开启热带旅行。没有强配对压力，可遇知己，也可奔赴心动，在一路同行的相处中，完成一场自在松弛的线下社交局。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-16",
-   "lastUpdateDate": "2026-12-30",
-   "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
-   "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.8216
-  },
-  {
    "id": 345379,
    "tmdbId": 345379,
    "mediaType": "tv",
@@ -640,18 +625,19 @@
    "popularity": 0.5702
   },
   {
-   "id": 347388,
-   "tmdbId": 347388,
+   "id": 346346,
+   "tmdbId": 346346,
    "mediaType": "tv",
-   "title": "把我唱给你听",
-   "description": "《把我唱给你听》是一档发生在小酒馆里的“人生节点+音乐”访谈微综艺。太一作为酒馆攒局人，每期邀约一组飞行嘉宾推门入座，听嘉宾讲述人生中几个重要时刻，并用2-3首歌把故事唱出来。节目以“一个故事，一首歌”为核心，在微醺夜色中完成故事、音乐与情绪的相遇。",
-   "genreTitle": "真人秀, 脱口秀",
-   "releaseDate": "2026-12-29",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/7ov5qqNCjKCx8qlkfFBoLfRseEo.jpg",
+   "title": "老有意思群友会",
+   "description": "《老有意思群友会》打造线下真实群聊的世界观，邀请歌手吴克群化身群主，搭配4位艺人担任群管理，集结6位热爱生活、单身且乐于社交的“新老人”嘉宾，一同奔赴海南岛开启热带旅行。没有强配对压力，可遇知己，也可奔赴心动，在一路同行的相处中，完成一场自在松弛的线下社交局。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-16",
+   "lastUpdateDate": "2026-12-30",
+   "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
+   "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
    "rating": 0.0,
    "voteCount": 0,
-   "popularity": 0.5653
+   "popularity": 0.8216
   },
   {
    "id": 344323,
@@ -669,20 +655,18 @@
    "popularity": 4.0726
   },
   {
+   "id": 347388,
+   "tmdbId": 347388,
    "mediaType": "tv",
-   "title": "佩你健康",
-   "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
-   "genreTitle": "播客",
-   "lastUpdateDate": "2026-12-29",
-   "rating": 0
-  },
-  {
-   "mediaType": "tv",
-   "title": "手信集·重庆篇",
-   "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
-   "genreTitle": "真人秀, 情感",
-   "lastUpdateDate": "2026-12-29",
-   "rating": 0
+   "title": "把我唱给你听",
+   "description": "《把我唱给你听》是一档发生在小酒馆里的“人生节点+音乐”访谈微综艺。太一作为酒馆攒局人，每期邀约一组飞行嘉宾推门入座，听嘉宾讲述人生中几个重要时刻，并用2-3首歌把故事唱出来。节目以“一个故事，一首歌”为核心，在微醺夜色中完成故事、音乐与情绪的相遇。",
+   "genreTitle": "真人秀, 脱口秀",
+   "releaseDate": "2026-12-29",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/7ov5qqNCjKCx8qlkfFBoLfRseEo.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.5653
   },
   {
    "id": 81123,
@@ -701,26 +685,27 @@
   },
   {
    "mediaType": "tv",
+   "title": "佩你健康",
+   "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
+   "genreTitle": "播客",
+   "lastUpdateDate": "2026-12-29",
+   "rating": 0
+  },
+  {
+   "mediaType": "tv",
+   "title": "手信集·重庆篇",
+   "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
+   "genreTitle": "真人秀, 情感",
+   "lastUpdateDate": "2026-12-29",
+   "rating": 0
+  },
+  {
+   "mediaType": "tv",
    "title": "热力新舞台",
    "description": "《热力新舞台》节目每期邀请三组艺人参演，聚焦“歌手打歌无门”的行业痛点，为有才华、有粉丝基础的宝藏音乐人提供曝光与成长通路，记录音乐人从小舞台走向万人演唱会的破圈之路。",
    "genreTitle": "音乐",
    "lastUpdateDate": "2026-12-30",
    "rating": 0
-  },
-  {
-   "id": 342259,
-   "tmdbId": 342259,
-   "mediaType": "tv",
-   "title": "旷野地图加载中",
-   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-19",
-   "lastUpdateDate": "2026-12-29",
-   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
-   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 2.6364
   },
   {
    "id": 343957,
@@ -736,6 +721,21 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 1.683
+  },
+  {
+   "id": 342259,
+   "tmdbId": 342259,
+   "mediaType": "tv",
+   "title": "旷野地图加载中",
+   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-19",
+   "lastUpdateDate": "2026-12-29",
+   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
+   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 2.6364
   },
   {
    "mediaType": "tv",
@@ -762,18 +762,18 @@
   },
   {
    "mediaType": "tv",
-   "title": "声生不息·天涯共此时 舞台",
-   "description": "《声生不息·天涯共此时》的官方衍生节目，汇聚最完整精彩的舞台表演，为观众呈现独一无二的视听盛宴。",
-   "genreTitle": "音乐",
-   "lastUpdateDate": "2026-12-26",
-   "rating": 0
-  },
-  {
-   "mediaType": "tv",
    "title": "背后2",
    "description": "《背后2》是一档实验性深度访谈节目，以“自成光”为精神内核，聚焦“光环之下、镜头之外”，开启一场不设防的对话。挖掘嘉宾面对人生时展现的内在力量，用一场心灵访谈，成为当代年轻人的专属能量场。",
    "genreTitle": "访谈",
    "lastUpdateDate": "2026-12-30",
+   "rating": 0
+  },
+  {
+   "mediaType": "tv",
+   "title": "声生不息·天涯共此时 舞台",
+   "description": "《声生不息·天涯共此时》的官方衍生节目，汇聚最完整精彩的舞台表演，为观众呈现独一无二的视听盛宴。",
+   "genreTitle": "音乐",
+   "lastUpdateDate": "2026-12-26",
    "rating": 0
   },
   {

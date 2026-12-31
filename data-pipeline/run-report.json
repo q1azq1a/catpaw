@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T00:45:10+08:00",
+ "run_at": "2027-01-01T01:14:57+08:00",
  "tmdb_enabled": true,
  "products": {
   "mgtv-hot.json": {
@@ -13,7 +13,7 @@
      "matched_ratio": 0.5
     }
    },
-   "generated_at": "2027-01-01T00:45:10+08:00",
+   "generated_at": "2027-01-01T01:14:57+08:00",
    "status": "written",
    "reason": "ok",
    "bytes": 51629
@@ -30,17 +30,17 @@
     },
     "variety": {
      "count": 79,
-     "matched_ratio": 0.418
+     "matched_ratio": 0.405
     },
     "anime": {
      "count": 120,
      "matched_ratio": 0.383
     }
    },
-   "generated_at": "2027-01-01T00:45:35+08:00",
+   "generated_at": "2027-01-01T01:15:14+08:00",
    "status": "written",
    "reason": "ok",
-   "bytes": 165329
+   "bytes": 165280
   },
   "theater-data.json": {
    "stats": {
@@ -60,16 +60,16 @@
     "萤火单元": 0,
     "迷雾剧场": 9
    },
-   "generated_at": "2027-01-01T00:45:35+08:00",
+   "generated_at": "2027-01-01T01:15:14+08:00",
    "status": "written",
    "reason": "ok",
    "bytes": 26295
   }
  },
  "tmdb_stats": {
-  "cache_hit": 84,
-  "searched": 382,
-  "matched": 220,
-  "unmatched": 246
+  "cache_hit": 457,
+  "searched": 9,
+  "matched": 219,
+  "unmatched": 247
  }
 }
