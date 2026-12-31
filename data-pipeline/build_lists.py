@@ -1,0 +1,697 @@
+#!/usr/bin/env python3
+"""自建榜单数据管线：骨朵热榜 / 巴哈姆特动画疯月榜 / Bangumi trends。
+
+背景：Danf Rex 平台补丁此前借用第三方预抓 JSON（guduo-hot.json、
+anigamer-hot.json、anigamer-status.json、bangumi-hot.json）。本脚本从各
+榜单的公开页面/接口自行抓取，产出字段兼容现模块（platform-patched.js 的
+loadGuduo / loadAniGamer / loadBangumi、ultime-patched.js 的
+fetchRecentHot）的同名 JSON，托管到自有仓库后把模块的数据基地址换过去
+即可，不再依赖他人仓库。
+
+数据源（均为公开页面，未登录、无付费墙后内容）：
+  - 骨朵：https://d2.guduomedia.com/ 页面自身调用的 /api/days、/api/rank
+    （官方页面公开展示前 20 名，本脚本只取 limit=20，不绕过展示上限）。
+  - 动画疯：https://ani.gamer.com.tw/animeList.php?sort=2（月人气）/
+    sort=1（年份），robots.txt 未禁止该路径。部分机房 IP 会被站点 WAF
+    以 403 拦截——此时保留上一版文件并写 anigamer-status.json 说明原因，
+    与现模块 loadAniGamer 的失败处理约定一致。
+  - Bangumi：https://bgm.tv/anime/browser?sort=trends（近期注目/trends）。
+
+TMDB 前置匹配：环境变量 TMDB_API_KEY（v3 key）或 TMDB_ACCESS_TOKEN
+（v4 read token）任一存在时，逐条搜索 TMDB 回填 tmdbId/posterPath/
+backdropPath/rating/genreTitle/releaseDate/description；无 key 时跳过，
+tmdbId 为 null、源字段（sourceTitle/sourceId/sourceUrl/sourceCover/heat
+等）完整保留，补上 key 重跑即可匹配。注意现模块 toVideoItem 会丢弃
+无 tmdbId 的条目，所以生产环境（GitHub Actions / NAS 定时任务）必须
+配 TMDB key，榜单才在 Rex 里可见。匹配结果缓存到 data/tmdb-cache.json。
+
+失败保留上一版：任一源抓取/校验失败时不覆盖已有 JSON（内容与 mtime
+都不动），只更新 data/pipeline-status.json（动画疯另有
+anigamer-status.json）。骨朵按分类粒度兜底：单个分类失败时该分类沿用
+上一版、其余分类照常更新。首次运行且某源失败时不生成伪造的榜单文件，
+只写状态文件（模块据此走 status.reason 报错路径）。
+
+用法：
+  python3 build_lists.py                 # 三源全跑，输出到 ./data
+  python3 build_lists.py --only guduo,bangumi
+  TMDB_API_KEY=xxxx python3 build_lists.py --out /path/to/data
+退出码：全部成功 0；任一源失败（已保留上一版）1，方便定时任务告警。
+仅用标准库，Python 3.9+。
+"""
+
+from __future__ import annotations
+
+import argparse
+import html as html_lib
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+TZ = timezone(timedelta(hours=8), "Asia/Shanghai")
+USER_AGENT = "danf-rex-data-pipeline/1.0 (+https://github.com/q1azq1a/catpaw)"
+REQUEST_DELAY = 0.8  # 秒，串行请求间隔，对源站友好
+
+
+def now_iso() -> str:
+    return datetime.now(TZ).isoformat(timespec="seconds")
+
+
+# ---------------------------------------------------------------- HTTP ----
+class FetchError(RuntimeError):
+    pass
+
+
+def http_get(url: str, *, timeout: int = 25, retries: int = 2,
+             headers: dict | None = None) -> bytes:
+    last: Exception | None = None
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, headers={
+            "User-Agent": USER_AGENT,
+            "Accept-Language": "zh-CN,zh-TW;q=0.9,zh;q=0.8",
+            **(headers or {}),
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            last = FetchError(f"HTTP {e.code} {url}")
+            if e.code in (403, 404, 410):  # 重试无意义（WAF 拦截/不存在）
+                break
+            wait = min(float(e.headers.get("Retry-After") or 0) or 2 ** attempt, 30)
+        except Exception as e:  # URLError / 超时 / 连接重置
+            last = FetchError(f"{type(e).__name__}: {e} ({url})")
+            wait = 2 ** attempt
+        if attempt < retries:
+            time.sleep(wait)
+    raise last if last else FetchError(url)
+
+
+def http_get_json(url: str, **kw) -> dict:
+    raw = http_get(url, headers={"Accept": "application/json"}, **kw)
+    try:
+        return json.loads(raw.decode("utf-8"))
+    except Exception as e:
+        raise FetchError(f"JSON 解析失败 {url}: {e}") from e
+
+
+def http_get_text(url: str, **kw) -> str:
+    return http_get(url, **kw).decode("utf-8", "ignore")
+
+
+# ------------------------------------------------------------ 文件写入 ----
+def atomic_write_json(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n",
+                   encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def load_previous(path: Path) -> dict | None:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+# ------------------------------------------------------------ TMDB 匹配 ----
+TMDB_GENRES = {
+    28: "动作", 12: "冒险", 16: "动画", 35: "喜剧", 80: "犯罪",
+    99: "纪录", 18: "剧情", 10751: "家庭", 14: "奇幻", 36: "历史",
+    27: "恐怖", 10402: "音乐", 9648: "悬疑", 10749: "爱情",
+    878: "科幻", 10770: "电视电影", 53: "惊悚", 10752: "战争",
+    37: "西部", 10759: "动作冒险", 10762: "儿童", 10763: "新闻",
+    10764: "真人秀", 10765: "科幻奇幻", 10766: "肥皂剧",
+    10767: "脱口秀", 10768: "战争政治",
+}
+
+_SEASON_RE = re.compile(
+    r"(第[一二三四五六七八九十百\d]+[季章期部]|Season\s*\d+|S\d{1,2}\b|年番|"
+    r"Part\s*\d+|完结篇|最终季)", re.I)
+
+
+def clean_title(title: str) -> str:
+    """去掉季数/年番等后缀，提高 TMDB 搜索命中（原名另作变体保留）。"""
+    t = _SEASON_RE.sub("", title or "")
+    t = re.sub(r"[【\[（(].*?[】\]）)]\s*$", "", t)
+    return re.sub(r"\s+", " ", t).strip(" -·：:")
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKC", s or "").lower()
+    return re.sub(r"[\s\-·：:，,。．.！!？?~～「」『』《》〈〉()（）\[\]【】'\"’‘“”/\\|]+", "", s)
+
+
+class TmdbMatcher:
+    """有 key 才启用；匹配缓存落盘，未命中 7 天内不重复查。"""
+
+    def __init__(self, cache_path: Path, *, rematch: bool = False):
+        self.api_key = os.environ.get("TMDB_API_KEY", "").strip()
+        self.token = os.environ.get("TMDB_ACCESS_TOKEN", "").strip()
+        self.enabled = bool(self.api_key or self.token)
+        self.rematch = rematch
+        self.cache_path = cache_path
+        self.cache: dict = load_previous(cache_path) or {}
+        self.stats = {"matched": 0, "cached": 0, "unmatched": 0, "skipped": 0}
+
+    def _search(self, media_type: str, query: str, year: str | None) -> list:
+        params = {"query": query, "language": "zh-CN",
+                  "include_adult": "false", "page": "1"}
+        if year:
+            params["first_air_date_year" if media_type == "tv" else "year"] = year
+        if self.api_key:
+            params["api_key"] = self.api_key
+        url = (f"https://api.themoviedb.org/3/search/{media_type}?"
+               + urllib.parse.urlencode(params))
+        headers = {"Authorization": f"Bearer {self.token}"} if self.token else {}
+        data = http_get_json(url, headers=headers)
+        return data.get("results") or []
+
+    def _score(self, cand: dict, variants: list[str], year: str | None) -> float:
+        names = [cand.get("name") or cand.get("title") or "",
+                 cand.get("original_name") or cand.get("original_title") or ""]
+        score = 0.0
+        for v in variants:
+            nv = _norm(v)
+            if not nv:
+                continue
+            for n in names:
+                nn = _norm(n)
+                if not nn:
+                    continue
+                if nv == nn:
+                    score = max(score, 100)
+                elif nv in nn or nn in nv:
+                    score = max(score, 70)
+        date = cand.get("first_air_date") or cand.get("release_date") or ""
+        if year and date[:4] == year:
+            score += 15
+        elif year and date[:4].isdigit() and abs(int(date[:4]) - int(year)) <= 1:
+            score += 5
+        score += min(float(cand.get("popularity") or 0), 50) / 50
+        return score
+
+    def match(self, item: dict) -> dict:
+        """就地回填 item 的 TMDB 字段；无 key/未命中时保持源字段。"""
+        if not self.enabled:
+            self.stats["skipped"] += 1
+            return item
+        media_type = item.get("mediaType") or "tv"
+        title = item.get("sourceTitle") or item.get("title") or ""
+        year = (item.get("releaseDate") or "")[:4] or None
+        if year and not year.isdigit():
+            year = None
+        cache_key = f"{media_type}|{_norm(title)}|{year or ''}"
+        hit = self.cache.get(cache_key)
+        if hit and not self.rematch:
+            if hit.get("tmdbId"):
+                self._apply(item, hit)
+                self.stats["cached"] += 1
+                return item
+            try:
+                fresh = datetime.fromisoformat(hit.get("checked_at") or "") \
+                    > datetime.now(TZ) - timedelta(days=7)
+            except ValueError:
+                fresh = False
+            if fresh:
+                self.stats["unmatched"] += 1
+                return item
+        variants = []
+        for v in (title, clean_title(title), item.get("originalTitle") or "",
+                  clean_title(item.get("originalTitle") or "")):
+            if v and v not in variants:
+                variants.append(v)
+        types = [media_type, "movie" if media_type == "tv" else "tv"]
+        best, best_score, best_type = None, 0.0, media_type
+        try:
+            for mt in types:
+                for query in variants[:2]:
+                    for use_year in ((year, None) if year else (None,)):
+                        for cand in self._search(mt, query, use_year)[:10]:
+                            s = self._score(cand, variants, year)
+                            if s > best_score:
+                                best, best_score, best_type = cand, s, mt
+                        if best_score >= 100:
+                            break
+                    if best_score >= 100:
+                        break
+                if best_score >= 85:
+                    break
+                time.sleep(REQUEST_DELAY / 2)
+        except FetchError:
+            self.stats["unmatched"] += 1
+            return item
+        if best and best_score >= 70:
+            record = {
+                "tmdbId": best.get("id"),
+                "mediaType": best_type,
+                "tmdbTitle": best.get("name") or best.get("title") or "",
+                "releaseDate": best.get("first_air_date") or best.get("release_date") or "",
+                "posterPath": best.get("poster_path") or "",
+                "backdropPath": best.get("backdrop_path") or "",
+                "rating": best.get("vote_average") or None,
+                "voteCount": best.get("vote_count") or None,
+                "popularity": best.get("popularity") or None,
+                "genreTitle": ",".join(
+                    TMDB_GENRES[g] for g in (best.get("genre_ids") or [])
+                    if g in TMDB_GENRES),
+                "description": best.get("overview") or "",
+                "checked_at": now_iso(),
+            }
+            self.cache[cache_key] = record
+            self._apply(item, record)
+            self.stats["matched"] += 1
+        else:
+            self.cache[cache_key] = {"tmdbId": None, "checked_at": now_iso()}
+            self.stats["unmatched"] += 1
+        return item
+
+    @staticmethod
+    def _apply(item: dict, rec: dict) -> None:
+        item["tmdbId"] = rec.get("tmdbId")
+        item["id"] = rec.get("tmdbId")
+        item["mediaType"] = rec.get("mediaType") or item.get("mediaType") or "tv"
+        if rec.get("tmdbTitle"):
+            item["tmdbTitle"] = rec["tmdbTitle"]
+            item["title"] = rec["tmdbTitle"]
+        if not item.get("releaseDate") and rec.get("releaseDate"):
+            item["releaseDate"] = rec["releaseDate"]
+        item["posterPath"] = rec.get("posterPath") or ""
+        item["backdropPath"] = rec.get("backdropPath") or ""
+        if rec.get("rating"):
+            item["rating"] = rec["rating"]
+        if rec.get("voteCount"):
+            item["voteCount"] = rec["voteCount"]
+        if rec.get("genreTitle"):
+            item["genreTitle"] = rec["genreTitle"]
+        if rec.get("description") and not item.get("description"):
+            item["description"] = rec["description"]
+            item["overview"] = rec["description"]
+
+    def save_cache(self) -> None:
+        if self.enabled:
+            atomic_write_json(self.cache_path, self.cache)
+
+
+def base_item(*, rank: int, title: str, media_type: str) -> dict:
+    """与现模块消费字段对齐的条目骨架（见文件头说明）。"""
+    return {
+        "rank": rank,
+        "id": None,
+        "tmdbId": None,
+        "title": title,
+        "sourceTitle": title,
+        "mediaType": media_type,
+        "releaseDate": "",
+        "genreTitle": "",
+        "description": "",
+        "overview": "",
+        "posterPath": "",
+        "backdropPath": "",
+        "rating": None,
+        "voteCount": None,
+        "popularity": None,
+    }
+
+
+# ---------------------------------------------------------------- 骨朵 ----
+# 模块 category 参数值 -> (骨朵 category, sub, mediaType)
+GUDUO_CATEGORIES = {
+    "剧集": ("DRAMA", "ALL", "tv"),
+    "动漫": ("ANIME", "ALL", "tv"),
+    "综艺": ("VARIETY", "ALL", "tv"),
+    "电影": ("MOVIE", "NETWORK_MOVIE", "movie"),
+}
+GUDUO_BASE = "https://d2.guduomedia.com"
+
+
+def fetch_guduo_category(cat: str, sub: str) -> tuple[str, list[dict]]:
+    days = http_get_json(
+        f"{GUDUO_BASE}/api/days?category={cat}&sub={sub}&type=DAILY")
+    day = days.get("max")
+    if not day:
+        raise FetchError(f"骨朵 {cat} 无可用日期")
+    time.sleep(REQUEST_DELAY)
+    rank = http_get_json(
+        f"{GUDUO_BASE}/api/rank?day={day}&category={cat}&sub={sub}"
+        f"&type=DAILY&limit=20")  # 官方页面公开展示前 20，不取更多
+    rows = rank.get("rows") or []
+    if len(rows) < 10:
+        raise FetchError(f"骨朵 {cat} 仅返回 {len(rows)} 条，疑似异常")
+    return day, rows
+
+
+def build_guduo(matcher: TmdbMatcher, previous: dict | None) -> dict:
+    categories: dict[str, list] = {}
+    days: dict[str, str] = {}
+    errors: dict[str, str] = {}
+    for label, (cat, sub, media_type) in GUDUO_CATEGORIES.items():
+        try:
+            day, rows = fetch_guduo_category(cat, sub)
+        except FetchError as e:
+            errors[label] = str(e)
+            prev_items = (previous or {}).get("categories", {}).get(label)
+            if prev_items:
+                categories[label] = prev_items  # 单分类失败沿用上一版
+                days[label] = (previous or {}).get("days", {}).get(label, "")
+            continue
+        days[label] = day
+        items = []
+        for i, row in enumerate(rows, 1):
+            title = (row.get("exact_name") or row.get("display_name") or "").strip()
+            if not title:
+                continue
+            item = base_item(rank=i, title=title, media_type=media_type)
+            item.update({
+                "displayTitle": (row.get("display_name") or title).strip(),
+                "releaseDate": row.get("release_date") or "",
+                "genreTitle": label,
+                "description": f"骨朵全网热度 {row.get('gdi')} · {row.get('platforms') or ''}".strip(" ·"),
+                "popularity": row.get("gdi"),
+                "heat": row.get("gdi"),
+                "gdi": row.get("gdi"),
+                "gdiRise": row.get("gdi_rise"),
+                "platforms": row.get("platforms") or "",
+                "sourceId": row.get("project_id"),
+                "sourceCover": row.get("cover_img") or "",
+                "source": "guduo",
+            })
+            items.append(matcher.match(item))
+            time.sleep(REQUEST_DELAY / 2)
+        categories[label] = items
+    if not categories:
+        raise FetchError("骨朵四类全部失败：" + "; ".join(errors.values()))
+    return {
+        "generated_at": now_iso(),
+        "source": "骨朵数据 d2.guduomedia.com 公开热度指数排行榜（前20）",
+        "days": days,
+        "category_errors": errors,
+        "categories": categories,
+    }
+
+
+# -------------------------------------------------------------- Bangumi ----
+BGM_BASE = "https://bgm.tv"
+
+
+def parse_bangumi_trends(page_html: str) -> list[dict]:
+    """解析 bgm.tv/anime/browser?sort=trends 的 browserItemList。"""
+    items = []
+    for sid, body in re.findall(
+            r'<li id="item_(\d+)" class="item[^"]*"\s*>(.*?)</li>',
+            page_html, re.S):
+        title_m = re.search(
+            r'<h3>.*?<a href="/subject/\d+" class="l">(.*?)</a>'
+            r'(?:\s*<small class="grey">(.*?)</small>)?', body, re.S)
+        if not title_m:
+            continue
+        title = html_lib.unescape(
+            re.sub(r"<[^>]+>", "", title_m.group(1))).strip()
+        original = html_lib.unescape(
+            re.sub(r"<[^>]+>", "", title_m.group(2) or "")).strip()
+        cover_m = re.search(r'<img src="([^"]+)" class="cover"', body)
+        cover = cover_m.group(1) if cover_m else ""
+        if cover.startswith("//"):
+            cover = "https:" + cover
+        info_m = re.search(r'<p class="info tip">(.*?)</p>', body, re.S)
+        info = html_lib.unescape(
+            re.sub(r"<[^>]+>", " ", info_m.group(1) if info_m else ""))
+        date_m = re.search(r"(\d{4})年(\d{1,2})月(\d{1,2})日", info)
+        release = (f"{date_m.group(1)}-{int(date_m.group(2)):02d}-"
+                   f"{int(date_m.group(3)):02d}") if date_m else ""
+        eps_m = re.search(r"(\d+)\s*话", info)
+        rate_m = re.search(
+            r'<small class="fade">([\d.]+)</small>\s*'
+            r'<span class="tip_j">\((\d+)人评分\)</span>', body)
+        rank_m = re.search(
+            r'<span class="rank"><small>Rank </small>(\d+)</span>', body)
+        items.append({
+            "sourceId": int(sid),
+            "title": title,
+            "originalTitle": original,
+            "sourceCover": cover,
+            "releaseDate": release,
+            "episodeText": f"共{eps_m.group(1)}话" if eps_m else "",
+            "bgmRating": float(rate_m.group(1)) if rate_m else None,
+            "bgmVotes": int(rate_m.group(2)) if rate_m else None,
+            "bgmRank": int(rank_m.group(1)) if rank_m else None,
+        })
+    return items
+
+
+def build_bangumi(matcher: TmdbMatcher, pages: int) -> dict:
+    raw_items: list[dict] = []
+    seen: set[int] = set()
+    for page in range(1, pages + 1):
+        url = f"{BGM_BASE}/anime/browser?sort=trends&page={page}"
+        parsed = parse_bangumi_trends(http_get_text(url))
+        if page == 1 and len(parsed) < 10:
+            raise FetchError(
+                f"Bangumi trends 首页仅解析到 {len(parsed)} 条，页面结构可能已变")
+        for it in parsed:
+            if it["sourceId"] not in seen:
+                seen.add(it["sourceId"])
+                raw_items.append(it)
+        if page < pages:
+            time.sleep(REQUEST_DELAY)
+    items = []
+    for i, raw in enumerate(raw_items, 1):
+        media_type = "movie" if re.search(r"剧场版|劇場版|映画", raw["title"]) else "tv"
+        item = base_item(rank=i, title=raw["title"], media_type=media_type)
+        item.update({
+            "originalTitle": raw["originalTitle"],
+            "releaseDate": raw["releaseDate"],
+            "genreTitle": "动画",
+            "rating": raw["bgmRating"],       # TMDB 命中后会被 TMDB 分覆盖
+            "voteCount": raw["bgmVotes"],
+            "popularity": raw["bgmVotes"],    # trends 热度代理，供 sort_type=trending
+            "episodeText": raw["episodeText"],
+            "bgmRating": raw["bgmRating"],
+            "bgmRank": raw["bgmRank"],
+            "sourceId": raw["sourceId"],
+            "sourceUrl": f"{BGM_BASE}/subject/{raw['sourceId']}",
+            "sourceCover": raw["sourceCover"],
+            "source": "bangumi",
+        })
+        items.append(matcher.match(item))
+        time.sleep(REQUEST_DELAY / 2)
+    return {
+        "generated_at": now_iso(),
+        "source": "Bangumi bgm.tv/anime/browser?sort=trends（近期注目）",
+        "hot_anime": items,
+        "items": items,  # loadBangumi 兼容 hot_anime / items 两键
+    }
+
+
+# ------------------------------------------------------------ 动画疯 ----
+ANIGAMER_BASE = "https://ani.gamer.com.tw"
+# 与现模块 loadAniGamer 的筛选枚举一致（繁体原文）
+ANIGAMER_FILTERS = {
+    "tags": ["動作", "冒險", "奇幻", "異世界", "科幻", "校園", "喜劇",
+             "戀愛", "懸疑", "運動", "特攝", "BL", "GL"],
+    "categories": ["電影", "OVA", "雙語", "泡麵番", "真人演出"],
+    "targets": ["闔家觀賞", "付費會員", "年齡限制"],
+}
+
+
+def parse_anigamer_list(page_html: str) -> list[dict]:
+    """解析 animeList.php 卡片（a.theme-list-main / .theme-name）。
+
+    站点结构若变化导致解析为空，上层会判失败并保留上一版 + 写 status，
+    不会把空榜单覆盖出去。
+    """
+    items = []
+    cards = re.findall(
+        r'<a[^>]+class="[^"]*theme-list-main[^"]*"[^>]+'
+        r'href="([^"]*animeRef\.php\?sn=(\d+)[^"]*)"[^>]*>(.*?)</a>',
+        page_html, re.S)
+    if not cards:  # href 在 class 之前的写法兜底
+        cards = [(m.group(1), m.group(2), m.group(3)) for m in re.finditer(
+            r'<a[^>]+href="([^"]*animeRef\.php\?sn=(\d+)[^"]*)"[^>]+'
+            r'class="[^"]*theme-list-main[^"]*"[^>]*>(.*?)</a>',
+            page_html, re.S)]
+    for href, sn, body in cards:
+        name_m = re.search(r'class="[^"]*theme-name[^"]*"[^>]*>(.*?)</', body, re.S)
+        if not name_m:
+            continue
+        title = html_lib.unescape(
+            re.sub(r"<[^>]+>", "", name_m.group(1))).strip()
+        if not title:
+            continue
+        img_m = re.search(r'<img[^>]+(?:data-src|src)="([^"]+)"', body)
+        text = html_lib.unescape(re.sub(r"<[^>]+>", " ", body))
+        year_m = re.search(r"(?:年份[:：]?\s*)?(20\d{2})", text)
+        views_m = re.search(r"([\d,.]+)\s*(萬|万)?\s*(?:次觀看|觀看|人氣)", text)
+        views = None
+        if views_m:
+            views = float(views_m.group(1).replace(",", ""))
+            if views_m.group(2):
+                views *= 10000
+        labels = [v for vals in ANIGAMER_FILTERS.values() for v in vals
+                  if v in text]
+        items.append({
+            "sourceId": int(sn),
+            "title": title,
+            "sourceUrl": urllib.parse.urljoin(ANIGAMER_BASE + "/", href),
+            "sourceCover": img_m.group(1) if img_m else "",
+            "releaseDate": f"{year_m.group(1)}-01-01" if year_m else "",
+            "year": year_m.group(1) if year_m else "",
+            "views": views,
+            "labels": labels,
+        })
+    return items
+
+
+def _anigamer_items(raw_items: list[dict], matcher: TmdbMatcher,
+                    start_rank: int = 1) -> list[dict]:
+    items = []
+    for i, raw in enumerate(raw_items, start_rank):
+        media_type = "movie" if "電影" in raw["labels"] else "tv"
+        item = base_item(rank=i, title=raw["title"], media_type=media_type)
+        item.update({
+            "releaseDate": raw["releaseDate"],
+            "genreTitle": ",".join(raw["labels"]),
+            "popularity": raw["views"],
+            "labels": raw["labels"],
+            "sourceId": raw["sourceId"],
+            "sourceUrl": raw["sourceUrl"],
+            "sourceCover": raw["sourceCover"],
+            "source": "anigamer",
+        })
+        items.append(matcher.match(item))
+    return items
+
+
+def build_anigamer(matcher: TmdbMatcher, pages: int) -> dict:
+    """lists.monthly/yearly 各 pages 页；filters 由月榜全量池按卡片标签
+    本地派生（每组最多 3 页，与模块 pageLimit 一致），不猜站点筛选 ID。"""
+    lists: dict[str, dict[str, list]] = {}
+    page_size = 24
+    for sort_name, sort_val in (("monthly", 2), ("yearly", 1)):
+        lists[sort_name] = {}
+        for page in range(1, pages + 1):
+            url = f"{ANIGAMER_BASE}/animeList.php?sort={sort_val}&page={page}"
+            parsed = parse_anigamer_list(http_get_text(url))
+            if page == 1 and len(parsed) < 10:
+                raise FetchError(
+                    f"动画疯 {sort_name} 首页仅解析到 {len(parsed)} 条"
+                    "（站点拦截或结构变化）")
+            if sort_name == "monthly" and page == 1:
+                page_size = len(parsed) or page_size
+            lists[sort_name][str(page)] = _anigamer_items(
+                parsed, matcher, start_rank=(page - 1) * page_size + 1)
+            time.sleep(REQUEST_DELAY)
+    matched_pool = [it for p in range(1, pages + 1)
+                    for it in lists["monthly"][str(p)]]
+    filters: dict = {"monthly": {}}
+    for group, values in ANIGAMER_FILTERS.items():
+        filters["monthly"][group] = {}
+        for value in values:
+            pool = [it for it in matched_pool
+                    if value in (it.get("labels") or [])]
+            filters["monthly"][group][value] = {
+                str(p + 1): pool[p * page_size:(p + 1) * page_size]
+                for p in range(3)
+            }
+    return {
+        "generated_at": now_iso(),
+        "source": "巴哈姆特动画疯 ani.gamer.com.tw/animeList.php（sort=2 月人气 / sort=1 年份）",
+        "lists": lists,
+        "filters": filters,
+    }
+
+
+# ---------------------------------------------------------------- 主流程 ----
+SOURCES = ("guduo", "bangumi", "anigamer")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="骨朵/动画疯/Bangumi 自建榜单管线")
+    ap.add_argument("--only", default=",".join(SOURCES),
+                    help="逗号分隔：guduo,bangumi,anigamer")
+    ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
+                    help="输出目录（默认脚本同级 data/）")
+    ap.add_argument("--bangumi-pages", type=int, default=5,
+                    help="Bangumi trends 页数（24 条/页，默认 5 页=120 条）")
+    ap.add_argument("--anigamer-pages", type=int, default=5,
+                    help="动画疯每榜页数（模块上限 5 页）")
+    ap.add_argument("--rematch", action="store_true",
+                    help="忽略 TMDB 缓存重新匹配")
+    args = ap.parse_args(argv)
+
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    only = [s.strip() for s in args.only.split(",") if s.strip() in SOURCES]
+    matcher = TmdbMatcher(out / "tmdb-cache.json", rematch=args.rematch)
+    print(f"TMDB 匹配：{'已启用' if matcher.enabled else '未配置 key，跳过（tmdbId 为空）'}")
+
+    status: dict = {"generated_at": now_iso(), "sources": {}}
+    failures = 0
+
+    def run(name: str, filename: str, builder, count_fn) -> None:
+        nonlocal failures
+        path = out / filename
+        previous = load_previous(path)
+        try:
+            payload = builder(previous)
+            atomic_write_json(path, payload)
+            status["sources"][name] = {
+                "ok": True, "generated_at": payload["generated_at"],
+                "count": count_fn(payload), "file": filename}
+            print(f"[{name}] OK {count_fn(payload)} -> {path}")
+        except Exception as e:
+            failures += 1
+            retained = previous is not None
+            status["sources"][name] = {
+                "ok": False, "reason": str(e),
+                "retained_previous": retained,
+                "previous_generated_at": (previous or {}).get("generated_at"),
+                "file": filename}
+            print(f"[{name}] 失败：{e}（{'保留上一版' if retained else '无上一版，未生成文件'}）",
+                  file=sys.stderr)
+            if name == "anigamer":
+                atomic_write_json(out / "anigamer-status.json", {
+                    "ok": False, "reason": str(e),
+                    "generated_at": now_iso(),
+                    "retained_previous": retained,
+                    "previous_generated_at": (previous or {}).get("generated_at"),
+                })
+
+    if "guduo" in only:
+        run("guduo", "guduo-hot.json",
+            lambda prev: build_guduo(matcher, prev),
+            lambda p: {k: len(v) for k, v in p["categories"].items()})
+    if "bangumi" in only:
+        run("bangumi", "bangumi-hot.json",
+            lambda prev: build_bangumi(matcher, args.bangumi_pages),
+            lambda p: len(p["hot_anime"]))
+    if "anigamer" in only:
+        def _anigamer(prev):
+            payload = build_anigamer(matcher, args.anigamer_pages)
+            atomic_write_json(out / "anigamer-status.json", {
+                "ok": True, "generated_at": payload["generated_at"],
+                "count": {k: sum(len(v) for v in pages.values())
+                          for k, pages in payload["lists"].items()},
+            })
+            return payload
+        run("anigamer", "anigamer-hot.json", _anigamer,
+            lambda p: {k: sum(len(v) for v in pages.values())
+                       for k, pages in p["lists"].items()})
+
+    matcher.save_cache()
+    status["tmdb"] = {"enabled": matcher.enabled, **matcher.stats}
+    atomic_write_json(out / "pipeline-status.json", status)
+    print(f"TMDB 统计：{matcher.stats}")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

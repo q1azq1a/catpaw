@@ -1,0 +1,1 @@
+{"_meta":{"字段":"{title, source, teaser(看点短句), tags:[], episodeText(如 更新至12集), year, releaseDate, lastUpdateDate}","说明":"腾讯视频(qq)/优酷(yk) 无稳定公开列表接口时的手工补充入口：往对应频道填条目，管线会做 TMDB 匹配并与爱奇艺/芒果/B站条目去重合并。source 填 qq 或 yk。"},"channels":{"anime":[],"movie":[],"tv":[],"variety":[]}}

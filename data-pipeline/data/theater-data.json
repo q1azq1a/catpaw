@@ -1,0 +1,199 @@
+{
+ "generated_at": "2026-12-31T22:50:41+08:00",
+ "source": "config/theaters.json seeds + TMDB enrich",
+ "X剧场": {
+  "aired": [
+   {
+    "mediaType": "tv",
+    "title": "漫长的季节",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "黑土无言",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "棋士",
+    "rating": 0
+   }
+  ],
+  "upcoming": []
+ },
+ "十分剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "大家剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "小逗剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "微尘剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "恋恋剧场": {
+  "aired": [
+   {
+    "mediaType": "tv",
+    "title": "苍兰诀",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "卿卿日常",
+    "rating": 0
+   }
+  ],
+  "upcoming": []
+ },
+ "悬疑剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "板凳单元": {
+  "aired": [],
+  "upcoming": []
+ },
+ "横屏短剧": {
+  "aired": [],
+  "upcoming": []
+ },
+ "正午阳光": {
+  "aired": [
+   {
+    "mediaType": "tv",
+    "title": "琅琊榜",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "伪装者",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "欢乐颂",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "知否知否应是绿肥红瘦",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "大江大河",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "山海情",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "县委大院",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "凡人歌",
+    "rating": 0
+   }
+  ],
+  "upcoming": []
+ },
+ "玛卡巴卡的悬疑剧": {
+  "aired": [],
+  "upcoming": []
+ },
+ "生花剧场": {
+  "aired": [],
+  "upcoming": []
+ },
+ "白夜剧场": {
+  "aired": [
+   {
+    "mediaType": "tv",
+    "title": "白夜追凶",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "边水往事",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "雪迷宫",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "白夜破晓",
+    "rating": 0
+   }
+  ],
+  "upcoming": []
+ },
+ "萤火单元": {
+  "aired": [],
+  "upcoming": []
+ },
+ "迷雾剧场": {
+  "aired": [
+   {
+    "mediaType": "tv",
+    "title": "无证之罪",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "隐秘的角落",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "沉默的真相",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "八角亭谜雾",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "谁是凶手",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "淘金",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "回响",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "平原上的摩西",
+    "rating": 0
+   },
+   {
+    "mediaType": "tv",
+    "title": "错位",
+    "rating": 0
+   }
+  ],
+  "upcoming": []
+ }
+}

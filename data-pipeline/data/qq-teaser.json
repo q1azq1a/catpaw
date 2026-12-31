@@ -1,0 +1,5265 @@
+{
+ "generated_at": "2026-12-31T22:50:41+08:00",
+ "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
+ "channels": {
+  "tv": [
+   {
+    "source": "iq",
+    "cid": "iq4404391857653801",
+    "title": "听银",
+    "displayTitle": "听银",
+    "teaser": "官鸿赵晴乱世定山河",
+    "tags": [
+     "言情",
+     "古装"
+    ],
+    "episodeText": "更新至8集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2832146796149801",
+    "title": "心诉",
+    "displayTitle": "心诉",
+    "teaser": "辩非胜负 诉为人心",
+    "tags": [
+     "罪案",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1435576055314001",
+    "title": "不羡鸳鸯只羡仙",
+    "displayTitle": "不羡鸳鸯只羡仙",
+    "teaser": "修仙不正经越斗越动心",
+    "tags": [
+     "言情",
+     "剧情"
+    ],
+    "episodeText": "更新至8集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934246",
+    "title": "孤勇者",
+    "displayTitle": "孤勇者",
+    "teaser": "红军钟海樵头部负伤失忆。",
+    "tags": [
+     "内地",
+     "年代",
+     "悬疑",
+     "普通话",
+     "现代",
+     "谍战"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-09",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0,
+    "alsoOn": [
+     "iq",
+     "mgtv"
+    ]
+   },
+   {
+    "source": "iq",
+    "cid": "iq5585179985456401",
+    "title": "云初令",
+    "displayTitle": "云初令",
+    "teaser": "虞书欣张云龙复仇爽斗",
+    "tags": [
+     "古装"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-15",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5921287475640201",
+    "title": "广州风云",
+    "displayTitle": "广州风云",
+    "teaser": "民族精神的形与魂",
+    "tags": [
+     "古装"
+    ],
+    "episodeText": "全36集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4309736287628101",
+    "title": "美人攻心计",
+    "displayTitle": "美人攻心计",
+    "teaser": "就在宋枝雅罪行败露即将伏法。",
+    "tags": [
+     "言情",
+     "古装"
+    ],
+    "episodeText": "全17集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg932312",
+    "title": "绽放吧，厂花",
+    "displayTitle": "绽放吧，厂花",
+    "teaser": "她凭借过人机械天赋搞技术革新。",
+    "tags": [
+     "内地",
+     "剧情",
+     "普通话",
+     "言情"
+    ],
+    "episodeText": "全17集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-10",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0,
+    "alsoOn": [
+     "iq",
+     "mgtv"
+    ]
+   },
+   {
+    "source": "iq",
+    "cid": "iq2692569938660101",
+    "title": "误入君心",
+    "displayTitle": "误入君心",
+    "teaser": "死对头穿成帝妃互宠",
+    "tags": [
+     "汉唐",
+     "清装",
+     "宋元"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2516093452169701",
+    "title": "两个她",
+    "displayTitle": "两个她",
+    "teaser": "罪案撕开夜场隐秘",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-16",
+    "lastUpdateDate": "2026-12-16",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7458237239848001",
+    "title": "双妆缘",
+    "displayTitle": "双妆缘",
+    "teaser": "二人合力以实证洗清两家十年冤仇。",
+    "tags": [
+     "汉唐",
+     "清装",
+     "宋元"
+    ],
+    "episodeText": "全21集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-28",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5630101272939301",
+    "title": "麻衣少年行",
+    "displayTitle": "麻衣少年行",
+    "teaser": "麻衣遗孤炼绝学复仇",
+    "tags": [
+     "奇幻",
+     "汉唐",
+     "清装"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3688859921507001",
+    "title": "新聊斋婴宁狐笑倾心",
+    "displayTitle": "新聊斋婴宁狐笑倾心",
+    "teaser": "一笑倾心 以血续情",
+    "tags": [
+     "汉唐",
+     "清装",
+     "宋元"
+    ],
+    "episodeText": "全21集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-15",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4482201944868001",
+    "title": "命悬一生",
+    "displayTitle": "命悬一生",
+    "teaser": "黄轩李庚希换命求生",
+    "tags": [
+     "悬疑",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全16集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-10-15",
+    "lastUpdateDate": "2025-10-15",
+    "rating": 8.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq2532938934955701",
+    "title": "仙台有树",
+    "displayTitle": "仙台有树",
+    "teaser": "邓为向涵之师徒换乘",
+    "tags": [
+     "言情",
+     "古装"
+    ],
+    "episodeText": "全40集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-02-18",
+    "lastUpdateDate": "2025-02-18",
+    "rating": 8.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq2850596610644801",
+    "title": "底线",
+    "displayTitle": "底线",
+    "teaser": "一线法官捍卫司法",
+    "tags": [
+     "青春",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全40集",
+    "year": "2022",
+    "mediaType": "tv",
+    "releaseDate": "2022-10-10",
+    "lastUpdateDate": "2022-10-10",
+    "rating": 8.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq8121628395884401",
+    "title": "隐锋",
+    "displayTitle": "隐锋",
+    "teaser": "历经上线牺牲、失联的痛苦迷茫后。",
+    "tags": [],
+    "episodeText": "全37集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-11-28",
+    "lastUpdateDate": "2025-11-28",
+    "rating": 7.8
+   },
+   {
+    "source": "iq",
+    "cid": "iq90018201",
+    "title": "人间正道是沧桑",
+    "displayTitle": "人间正道是沧桑",
+    "teaser": "革命历史恢宏史诗",
+    "tags": [
+     "军旅",
+     "普通话",
+     "历史"
+    ],
+    "episodeText": "全50集",
+    "year": "2009",
+    "mediaType": "tv",
+    "releaseDate": "2009-01-01",
+    "lastUpdateDate": "2009-01-01",
+    "rating": 9.1
+   },
+   {
+    "source": "iq",
+    "cid": "iq203278201",
+    "title": "最好的我们",
+    "displayTitle": "最好的我们",
+    "teaser": "你想要的青春都在这里",
+    "tags": [
+     "青春",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全24集",
+    "year": "2016",
+    "mediaType": "tv",
+    "releaseDate": "2016-06-15",
+    "lastUpdateDate": "2016-06-15",
+    "rating": 9.2
+   },
+   {
+    "source": "iq",
+    "cid": "iq3757044018545201",
+    "title": "人生若如初见",
+    "displayTitle": "人生若如初见",
+    "teaser": "回望百年前时代的转角",
+    "tags": [
+     "民国",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全40集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-05-26",
+    "lastUpdateDate": "2025-05-26",
+    "rating": 8.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq100230301",
+    "title": "神断狄仁杰",
+    "displayTitle": "神断狄仁杰",
+    "teaser": "第一神探再断奇案",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "古装"
+    ],
+    "episodeText": "全44集",
+    "year": "2010",
+    "mediaType": "tv",
+    "releaseDate": "2010-01-01",
+    "lastUpdateDate": "2010-01-01",
+    "rating": 7.9
+   },
+   {
+    "source": "iq",
+    "cid": "iq240656001",
+    "title": "特战荣耀",
+    "displayTitle": "特战荣耀",
+    "teaser": "杨洋演绎硬核军旅故事",
+    "tags": [
+     "军旅",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全45集",
+    "year": "2022",
+    "mediaType": "tv",
+    "releaseDate": "2022-04-22",
+    "lastUpdateDate": "2022-04-22",
+    "rating": 8.2
+   },
+   {
+    "source": "iq",
+    "cid": "iq202232701",
+    "title": "我心灿烂",
+    "displayTitle": "我心灿烂",
+    "teaser": "三十年悲欢离合",
+    "tags": [
+     "家庭",
+     "农村",
+     "普通话"
+    ],
+    "episodeText": "全37集",
+    "year": "2017",
+    "mediaType": "tv",
+    "releaseDate": "2017-09-26",
+    "lastUpdateDate": "2017-09-26",
+    "rating": 7.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq6701794845453601",
+    "title": "乌云之上",
+    "displayTitle": "乌云之上",
+    "teaser": "孙俪罗晋探碎尸案真相",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全17集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-04-02",
+    "lastUpdateDate": "2025-04-02",
+    "rating": 7.9
+   },
+   {
+    "source": "iq",
+    "cid": "iq1571142083563601",
+    "title": "乔家大院",
+    "displayTitle": "乔家大院",
+    "teaser": "一代传奇 弃文从商",
+    "tags": [
+     "普通话",
+     "古装",
+     "内地"
+    ],
+    "episodeText": "全45集",
+    "year": "2023",
+    "mediaType": "tv",
+    "releaseDate": "2023-12-21",
+    "lastUpdateDate": "2023-12-21",
+    "rating": 7.8
+   },
+   {
+    "source": "iq",
+    "cid": "iq202251201",
+    "title": "团圆饭",
+    "displayTitle": "团圆饭",
+    "teaser": "舌尖上的百味亲情",
+    "tags": [
+     "家庭",
+     "普通话",
+     "言情"
+    ],
+    "episodeText": "全45集",
+    "year": "2014",
+    "mediaType": "tv",
+    "releaseDate": "2014-12-04",
+    "lastUpdateDate": "2014-12-04",
+    "rating": 7.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq202229501",
+    "title": "五号特工组",
+    "displayTitle": "五号特工组",
+    "teaser": "中国版加里森敢死队",
+    "tags": [
+     "军旅",
+     "悬疑",
+     "普通话"
+    ],
+    "episodeText": "全30集",
+    "year": "2014",
+    "mediaType": "tv",
+    "releaseDate": "2014-11-11",
+    "lastUpdateDate": "2014-11-11",
+    "rating": 8.4
+   },
+   {
+    "source": "iq",
+    "cid": "iq90156001",
+    "title": "铁齿铜牙纪晓岚",
+    "displayTitle": "铁齿铜牙纪晓岚",
+    "teaser": "铁三角再续书生传奇",
+    "tags": [
+     "怀旧",
+     "普通话",
+     "古装"
+    ],
+    "episodeText": "全43集",
+    "year": "2002",
+    "mediaType": "tv",
+    "releaseDate": "2002-01-01",
+    "lastUpdateDate": "2002-01-01",
+    "rating": 8.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq1424345733434701",
+    "title": "绝密较量",
+    "displayTitle": "绝密较量",
+    "teaser": "谍影对弈 无间迷局",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全28集",
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-05-15",
+    "lastUpdateDate": "2025-05-15",
+    "rating": 7.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq204920201",
+    "title": "铁道游击队",
+    "displayTitle": "铁道游击队",
+    "teaser": "对敌斗争的传奇故事",
+    "tags": [
+     "军旅",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全35集",
+    "year": "2006",
+    "mediaType": "tv",
+    "releaseDate": "2006-01-01",
+    "lastUpdateDate": "2006-01-01",
+    "rating": 7.9
+   },
+   {
+    "source": "iq",
+    "cid": "iq6020756040755001",
+    "title": "向风而行",
+    "displayTitle": "向风而行",
+    "teaser": "双A搭档逐梦蓝天",
+    "tags": [
+     "普通话",
+     "言情",
+     "内地"
+    ],
+    "episodeText": "全39集",
+    "year": "2023",
+    "mediaType": "tv",
+    "releaseDate": "2023-01-11",
+    "lastUpdateDate": "2023-01-11",
+    "rating": 8.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq200981001",
+    "title": "战旗",
+    "displayTitle": "战旗",
+    "teaser": "斗智斗勇的抗日传奇",
+    "tags": [
+     "战争",
+     "内地",
+     "英雄人物"
+    ],
+    "episodeText": "全43集",
+    "year": "2012",
+    "mediaType": "tv",
+    "releaseDate": "2012-11-16",
+    "lastUpdateDate": "2012-11-16",
+    "rating": 7.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5752832647623401",
+    "title": "执行法官",
+    "displayTitle": "执行法官",
+    "teaser": "罗晋杨子姗并肩作战",
+    "tags": [],
+    "episodeText": "全40集",
+    "year": "2024",
+    "mediaType": "tv",
+    "releaseDate": "2024-07-10",
+    "lastUpdateDate": "2024-07-10",
+    "rating": 7.4
+   },
+   {
+    "source": "iq",
+    "cid": "iq8413616764445301",
+    "title": "孤战迷城",
+    "displayTitle": "孤战迷城",
+    "teaser": "黄景瑜辛芷蕾谍战交锋",
+    "tags": [
+     "军旅",
+     "战争",
+     "谍战"
+    ],
+    "episodeText": "全40集",
+    "year": "2024",
+    "mediaType": "tv",
+    "releaseDate": "2024-07-18",
+    "lastUpdateDate": "2024-07-18",
+    "rating": 7.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq202218601",
+    "title": "神圣使命",
+    "displayTitle": "神圣使命",
+    "teaser": "张嘉译化身刑侦神探",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全24集",
+    "year": "2014",
+    "mediaType": "tv",
+    "releaseDate": "2014-11-18",
+    "lastUpdateDate": "2014-11-18",
+    "rating": 7.7
+   },
+   {
+    "source": "iq",
+    "cid": "iq202229101",
+    "title": "神雕侠侣黄晓明版",
+    "displayTitle": "神雕侠侣黄晓明版",
+    "teaser": "刘亦菲演绎小龙女",
+    "tags": [
+     "普通话",
+     "言情",
+     "武侠"
+    ],
+    "episodeText": "全41集",
+    "year": "2014",
+    "mediaType": "tv",
+    "releaseDate": "2014-12-05",
+    "lastUpdateDate": "2014-12-05",
+    "rating": 8.4
+   },
+   {
+    "source": "iq",
+    "cid": "iq90122701",
+    "title": "乾隆王朝",
+    "displayTitle": "乾隆王朝",
+    "teaser": "和珅变身政治家",
+    "tags": [
+     "普通话",
+     "言情",
+     "历史"
+    ],
+    "episodeText": "全40集",
+    "year": "2002",
+    "mediaType": "tv",
+    "releaseDate": "2002-01-01",
+    "lastUpdateDate": "2002-01-01",
+    "rating": 7.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq90156801",
+    "title": "新包青天",
+    "displayTitle": "新包青天",
+    "teaser": "包大人办案与时俱进",
+    "tags": [
+     "宋元",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全61集",
+    "year": "2008",
+    "mediaType": "tv",
+    "releaseDate": "2008-01-01",
+    "lastUpdateDate": "2008-01-01",
+    "rating": 7.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq1950566529525701",
+    "title": "公诉",
+    "displayTitle": "公诉",
+    "teaser": "跨国追踪打击网络犯罪",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "普通话"
+    ],
+    "episodeText": "全40集",
+    "year": "2023",
+    "mediaType": "tv",
+    "releaseDate": "2023-06-19",
+    "lastUpdateDate": "2023-06-19",
+    "rating": 8.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq202735401",
+    "title": "花千骨",
+    "displayTitle": "花千骨",
+    "teaser": "白子画一心守护花千骨",
+    "tags": [
+     "普通话",
+     "言情",
+     "古装"
+    ],
+    "episodeText": "全50集",
+    "year": "2015",
+    "mediaType": "tv",
+    "releaseDate": "2015-09-07",
+    "lastUpdateDate": "2015-09-07",
+    "rating": 8.5
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906384",
+    "title": "无常录",
+    "displayTitle": "无常录",
+    "teaser": "才唤醒他的阴阳天眼与镇妖之力。",
+    "tags": [
+     "古装",
+     "奇幻"
+    ],
+    "episodeText": "更新至20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg932179",
+    "title": "怒火觉醒",
+    "displayTitle": "怒火觉醒",
+    "teaser": "沈佳林夏闺蜜2人毕业赴海岛旅游。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg893964",
+    "title": "她的引力",
+    "displayTitle": "她的引力",
+    "teaser": "直到她因醉酒将七位前任拉群求复合。",
+    "tags": [
+     "爱情"
+    ],
+    "episodeText": "更新至25集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930639",
+    "title": "拾遗",
+    "displayTitle": "拾遗",
+    "teaser": "借执念古物回溯时空、收集魂光。",
+    "tags": [
+     "爱情"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931039",
+    "title": "顶层智囊团",
+    "displayTitle": "顶层智囊团",
+    "teaser": "濒临倒闭的商业策划公司员工走光。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全27集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906338",
+    "title": "同行相轻",
+    "displayTitle": "同行相轻",
+    "teaser": "她是擅长把自己包装成“猎物”。",
+    "tags": [
+     "都市"
+    ],
+    "episodeText": "全13集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927208",
+    "title": "暗渡",
+    "displayTitle": "暗渡",
+    "teaser": "由渡江战役真实历史改编。",
+    "tags": [
+     "战争"
+    ],
+    "episodeText": "全57集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-14",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931046",
+    "title": "互换后皇帝替我争宠",
+    "displayTitle": "互换后皇帝替我争宠",
+    "teaser": "雷雨夜换魂、朝堂翻案、后宫斗法。",
+    "tags": [
+     "古装",
+     "穿越"
+    ],
+    "episodeText": "全60集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-19",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930606",
+    "title": "东安馔事录",
+    "displayTitle": "东安馔事录",
+    "teaser": "崔贞莉",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全45集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930613",
+    "title": "老戏台",
+    "displayTitle": "老戏台",
+    "teaser": "一个关于非遗文化祁剧的故事。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全34集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-19",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928821",
+    "title": "天灾第十年跟我去种田",
+    "displayTitle": "天灾第十年跟我去种田",
+    "teaser": "晖三基地的夏青搬了十年砖。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg929773",
+    "title": "月隐传说",
+    "displayTitle": "月隐传说",
+    "teaser": "江湖小骗子白洛落入南宫浩圈套。",
+    "tags": [
+     "古装",
+     "奇幻"
+    ],
+    "episodeText": "全21集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928707",
+    "title": "绑定仙侠剧本，我靠剧透改命",
+    "displayTitle": "绑定仙侠剧本，我靠剧透改命",
+    "teaser": "利用积攒的积分和墨衍的力量。",
+    "tags": [
+     "仙侠"
+    ],
+    "episodeText": "全60集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg920395",
+    "title": "冒牌王妃",
+    "displayTitle": "冒牌王妃",
+    "teaser": "被错认成王妃白素素入南宫王府。",
+    "tags": [
+     "古装"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927919",
+    "title": "追捕",
+    "displayTitle": "追捕",
+    "teaser": "故事塑造了赵树涛、肖玲等民警形象。",
+    "tags": [
+     "犯罪",
+     "警匪"
+    ],
+    "episodeText": "全28集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg926374",
+    "title": "你好，我是警察",
+    "displayTitle": "你好，我是警察",
+    "teaser": "携手处理各类基层纠纷案件。",
+    "tags": [
+     "都市",
+     "剧情"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg912602",
+    "title": "不夜港",
+    "displayTitle": "不夜港",
+    "teaser": "经历生死考验与缱绻柔情后。",
+    "tags": [
+     "言情",
+     "都市"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927912",
+    "title": "仙尊，您的功德到账了",
+    "displayTitle": "仙尊，您的功德到账了",
+    "teaser": "需在三个月内赚取十万功德。",
+    "tags": [
+     "仙侠"
+    ],
+    "episodeText": "全60集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922713",
+    "title": "仙家",
+    "displayTitle": "仙家",
+    "teaser": "在神妖混杂的世界中踏出自己的仙途。",
+    "tags": [
+     "奇幻",
+     "悬疑"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg921372",
+    "title": "武姬",
+    "displayTitle": "武姬",
+    "teaser": "神机营总管沈苍以谋逆罪血洗墨家。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全65集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922769",
+    "title": "我替陛下上朝，陛下替我打工",
+    "displayTitle": "我替陛下上朝，陛下替我打工",
+    "teaser": "一场古今身份错位的爆笑宫斗喜剧。",
+    "tags": [
+     "古装",
+     "喜剧",
+     "穿越"
+    ],
+    "episodeText": "全60集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg923266",
+    "title": "知音难觅",
+    "displayTitle": "知音难觅",
+    "teaser": "各自都发现了自身存在的问题。",
+    "tags": [
+     "爱情",
+     "都市",
+     "青春",
+     "喜剧"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg921419",
+    "title": "浮华烬",
+    "displayTitle": "浮华烬",
+    "teaser": "百乐门舞女沈晚晴为家族灭门案复仇。",
+    "tags": [
+     "年代",
+     "剧情"
+    ],
+    "episodeText": "全60集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg915677",
+    "title": "凤驭北疆",
+    "displayTitle": "凤驭北疆",
+    "teaser": "在朝堂纷争与北境乱世之中。",
+    "tags": [
+     "古装"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg919355",
+    "title": "天命·成凰",
+    "displayTitle": "天命·成凰",
+    "teaser": "遭楚王霍临烨与侧妃苏韵柔迫害殒命。",
+    "tags": [
+     "芒果出品",
+     "古装",
+     "爱情"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg915787",
+    "title": "我心安处是桃源",
+    "displayTitle": "我心安处是桃源",
+    "teaser": "她慢慢放下了压得喘不过气的过往。",
+    "tags": [
+     "芒果出品",
+     "都市",
+     "爱情"
+    ],
+    "episodeText": "全27集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg909291",
+    "title": "御灵娘子",
+    "displayTitle": "御灵娘子",
+    "teaser": "从此开启了双人马甲的婚后生活。",
+    "tags": [
+     "古装"
+    ],
+    "episodeText": "全35集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg915167",
+    "title": "四时有信 浮光秋色",
+    "displayTitle": "四时有信 浮光秋色",
+    "teaser": "以三个纪实故事。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全6集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg915823",
+    "title": "谈话到此结束",
+    "displayTitle": "谈话到此结束",
+    "teaser": "终将腐败分子绳之以法。",
+    "tags": [
+     "反腐",
+     "剧情"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918394",
+    "title": "老梁",
+    "displayTitle": "老梁",
+    "teaser": "做人也要挺好脊梁、正己守道的道理。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918377",
+    "title": "不负青山",
+    "displayTitle": "不负青山",
+    "teaser": "龚攀",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918374",
+    "title": "碑问",
+    "displayTitle": "碑问",
+    "teaser": "剧情讲述旁支少年彭弘海随父入司城。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全3集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-08",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918372",
+    "title": "井事",
+    "displayTitle": "井事",
+    "teaser": "缓解村民生产生活用水的燃眉之急。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918370",
+    "title": "两张清单",
+    "displayTitle": "两张清单",
+    "teaser": "返乡企业家陈俊宇为完成父亲心愿。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全3集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918348",
+    "title": "一支钢笔",
+    "displayTitle": "一支钢笔",
+    "teaser": "老同学何秋果为帮丈夫企业逃避审查。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全1集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-08",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918329",
+    "title": "一树清风绕古城",
+    "displayTitle": "一树清风绕古城",
+    "teaser": "本剧以陶侃在武冈为官为故事主线。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全1集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-08",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918311",
+    "title": "高腔清韵",
+    "displayTitle": "高腔清韵",
+    "teaser": "老艺人向德山深耕常德高腔数十年。",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918310",
+    "title": "芯正",
+    "displayTitle": "芯正",
+    "teaser": "纪检监察干部从台账数据中挖出猫腻。",
+    "tags": [
+     "反腐"
+    ],
+    "episodeText": "全2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-10-28",
+    "rating": 0
+   }
+  ],
+  "movie": [
+   {
+    "source": "iq",
+    "cid": "iq5310037102161200",
+    "title": "阿凡达：火与烬",
+    "displayTitle": "阿凡达：火与烬",
+    "teaser": "史诗级科幻视效",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-12-19",
+    "lastUpdateDate": "2025-12-19",
+    "rating": 8.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq6445903943855000",
+    "title": "无名火之歃血同盟",
+    "displayTitle": "无名火之歃血同盟",
+    "teaser": "安志杰伍允龙燃爆对决",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 8.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq2711019755997800",
+    "title": "三国：争洛阳",
+    "displayTitle": "三国：争洛阳",
+    "teaser": "三英混战吕布",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-07-10",
+    "lastUpdateDate": "2026-07-10",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5322069590536500",
+    "title": "欢迎来龙餐馆",
+    "displayTitle": "欢迎来龙餐馆",
+    "teaser": "沈腾开店笑料百出",
+    "tags": [
+     "喜剧",
+     "战争"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-08-11",
+    "lastUpdateDate": "2026-08-11",
+    "rating": 9.2
+   },
+   {
+    "source": "iq",
+    "cid": "iq6897523315425700",
+    "title": "奥德赛",
+    "displayTitle": "奥德赛",
+    "teaser": "诺兰打造荷马史诗巨制",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-07-17",
+    "lastUpdateDate": "2026-07-17",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7513586686238400",
+    "title": "八仙！",
+    "displayTitle": "八仙！",
+    "teaser": "草台班子集结笑闹仙关",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-07-18",
+    "lastUpdateDate": "2026-07-18",
+    "rating": 9.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5837862231336300",
+    "title": "沙海密藏",
+    "displayTitle": "沙海密藏",
+    "teaser": "沙海寻宝生死迷局",
+    "tags": [
+     "动作",
+     "犯罪"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2446305027287400",
+    "title": "唐人街狂花",
+    "displayTitle": "唐人街狂花",
+    "teaser": "性感特工复仇追凶",
+    "tags": [
+     "动作",
+     "犯罪"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6797252583814800",
+    "title": "疯狂动物城2",
+    "displayTitle": "疯狂动物城2",
+    "teaser": "狐兔搭档破惊天大案",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-11-26",
+    "lastUpdateDate": "2025-11-26",
+    "rating": 9.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq453380300",
+    "title": "过年好",
+    "displayTitle": "过年好",
+    "teaser": "赵本山大鹏爆笑贺岁",
+    "tags": [
+     "普通话",
+     "喜剧",
+     "家庭"
+    ],
+    "year": "2016",
+    "mediaType": "movie",
+    "releaseDate": "2016-02-01",
+    "lastUpdateDate": "2016-02-01",
+    "rating": 7.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq5512985063038900",
+    "title": "井下之物",
+    "displayTitle": "井下之物",
+    "teaser": "黑水异兽破土来袭",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7059560817300900",
+    "title": "云边孤桥",
+    "displayTitle": "云边孤桥",
+    "teaser": "被拐少女智斗村民出逃",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-20",
+    "lastUpdateDate": "2026-12-20",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8181790838232400",
+    "title": "飞鲨",
+    "displayTitle": "飞鲨",
+    "teaser": "远古变异巨鲨来袭",
+    "tags": [
+     "动作"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-21",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2167151312089500",
+    "title": "像风一样自由",
+    "displayTitle": "像风一样自由",
+    "teaser": "李乃文化身贵族喜剧人",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-11-27",
+    "lastUpdateDate": "2026-11-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3891807881974200",
+    "title": "逃狱兄弟2",
+    "displayTitle": "逃狱兄弟2",
+    "teaser": "谭耀文吴卓羲监狱风云",
+    "tags": [
+     "香港地区",
+     "普通话",
+     "粤语"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "releaseDate": "2021-12-24",
+    "lastUpdateDate": "2021-12-24",
+    "rating": 6.8
+   },
+   {
+    "source": "iq",
+    "cid": "iq733623000",
+    "title": "侠盗联盟",
+    "displayTitle": "侠盗联盟",
+    "teaser": "刘德华跨国盗宝",
+    "tags": [
+     "香港地区",
+     "动作",
+     "普通话"
+    ],
+    "year": "2017",
+    "mediaType": "movie",
+    "releaseDate": "2017-08-11",
+    "lastUpdateDate": "2017-08-11",
+    "rating": 7.7
+   },
+   {
+    "source": "iq",
+    "cid": "iq5783314953705300",
+    "title": "洗冤除暴大提刑",
+    "displayTitle": "洗冤除暴大提刑",
+    "teaser": "知州手撕官匪黑幕",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2366890608365400",
+    "title": "青蛇轮回",
+    "displayTitle": "青蛇轮回",
+    "teaser": "青白双蛇为夺金丹反目",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1158828839133800",
+    "title": "扫毒行动",
+    "displayTitle": "扫毒行动",
+    "teaser": "缉毒英雄绝杀毒枭",
+    "tags": [
+     "动作",
+     "普通话",
+     "犯罪"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "releaseDate": "2022-09-25",
+    "lastUpdateDate": "2022-09-25",
+    "rating": 7.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1429960898178900",
+    "title": "铁达妮的号",
+    "displayTitle": "铁达妮的号",
+    "teaser": "黄才伦演绎荒诞人生",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-22",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1613656874449600",
+    "title": "奇门密探",
+    "displayTitle": "奇门密探",
+    "teaser": "晶女郎爆笑追凶",
+    "tags": [
+     "普通话",
+     "喜剧",
+     "华语"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "releaseDate": "2021-11-13",
+    "lastUpdateDate": "2021-11-13",
+    "rating": 5.7
+   },
+   {
+    "source": "iq",
+    "cid": "iq2212072597021100",
+    "title": "药王天棺·重启",
+    "displayTitle": "药王天棺·重启",
+    "teaser": "古墓夺宝对战毒兽",
+    "tags": [
+     "魔幻",
+     "动作",
+     "普通话"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "releaseDate": "2022-03-28",
+    "lastUpdateDate": "2022-03-28",
+    "rating": 6.2
+   },
+   {
+    "source": "iq",
+    "cid": "iq6506868547117100",
+    "title": "熊出没·年年有熊",
+    "displayTitle": "熊出没·年年有熊",
+    "teaser": "熊强欢乐高燃闯年关",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-02-17",
+    "lastUpdateDate": "2026-02-17",
+    "rating": 7.7
+   },
+   {
+    "source": "iq",
+    "cid": "iq3680838266847500",
+    "title": "三川镇秘事",
+    "displayTitle": "三川镇秘事",
+    "teaser": "水怪索命连环凶杀案",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-19",
+    "lastUpdateDate": "2026-12-19",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1366589794512000",
+    "title": "用武之地",
+    "displayTitle": "用武之地",
+    "teaser": "肖央郑恺绝地逃生",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-12-31",
+    "lastUpdateDate": "2025-12-31",
+    "rating": 8.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq5780908456164700",
+    "title": "我叫白小飞·黑小飞觉醒",
+    "displayTitle": "我叫白小飞·黑小飞觉醒",
+    "teaser": "白小飞对决黑小飞",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-28",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4919382334205100",
+    "title": "震耳欲聋",
+    "displayTitle": "震耳欲聋",
+    "teaser": "檀健次破聋人诈骗局",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-10-04",
+    "lastUpdateDate": "2025-10-04",
+    "rating": 8.7
+   },
+   {
+    "source": "iq",
+    "cid": "iq3698485914351800",
+    "title": "内幕",
+    "displayTitle": "内幕",
+    "teaser": "四大影帝揭秘慈善黑幕",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-12-06",
+    "lastUpdateDate": "2025-12-06",
+    "rating": 7.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq3907049035032000",
+    "title": "逆行战场",
+    "displayTitle": "逆行战场",
+    "teaser": "烽火援朝逆行出征",
+    "tags": [
+     "战争"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-07-18",
+    "lastUpdateDate": "2026-07-18",
+    "rating": 7.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq5093452324280200",
+    "title": "老江湖",
+    "displayTitle": "老江湖",
+    "teaser": "梁家辉于谦双雄对决",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-09-25",
+    "lastUpdateDate": "2026-09-25",
+    "rating": 6.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq8137671715444800",
+    "title": "蛟龙行动",
+    "displayTitle": "蛟龙行动",
+    "teaser": "红海行动续作军事大片",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-08-30",
+    "lastUpdateDate": "2025-08-30",
+    "rating": 8.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq6774791941426400",
+    "title": "卯时大婚1",
+    "displayTitle": "卯时大婚1",
+    "teaser": "婚庆总裁成冥婚新娘",
+    "tags": [
+     "惊悚",
+     "悬疑"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8493031187139000",
+    "title": "押运风暴",
+    "displayTitle": "押运风暴",
+    "teaser": "韩栋化身神枪手抢金库",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-10",
+    "lastUpdateDate": "2026-12-10",
+    "rating": 6.2
+   },
+   {
+    "source": "iq",
+    "cid": "iq4587285674638400",
+    "title": "蛇窝",
+    "displayTitle": "蛇窝",
+    "teaser": "巨蟒血洗探险小队",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-02",
+    "lastUpdateDate": "2026-12-02",
+    "rating": 6.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq3944750830431200",
+    "title": "疾速保镖",
+    "displayTitle": "疾速保镖",
+    "teaser": "生化武器引发三方血战",
+    "tags": [
+     "动作",
+     "犯罪",
+     "泰国"
+    ],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-10-29",
+    "lastUpdateDate": "2026-10-29",
+    "rating": 8.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5954978444056300",
+    "title": "情感价值",
+    "displayTitle": "情感价值",
+    "teaser": "戛纳奥斯卡双料大奖",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-04-17",
+    "lastUpdateDate": "2026-04-17",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4169357266645800",
+    "title": "奇遇",
+    "displayTitle": "奇遇",
+    "teaser": "骨质疏松贾冰闯青春期",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-08-08",
+    "lastUpdateDate": "2025-08-08",
+    "rating": 8.3
+   },
+   {
+    "source": "iq",
+    "cid": "iq5179284069130900",
+    "title": "匿杀",
+    "displayTitle": "匿杀",
+    "teaser": "彭昱畅张钧甯联手缉凶",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-12-31",
+    "lastUpdateDate": "2025-12-31",
+    "rating": 8.1
+   },
+   {
+    "source": "iq",
+    "cid": "iq5432768476916400",
+    "title": "运钞大劫案",
+    "displayTitle": "运钞大劫案",
+    "teaser": "包贝尔自制武器复仇",
+    "tags": [
+     "动作",
+     "犯罪"
+    ],
+    "year": "2025",
+    "mediaType": "movie",
+    "releaseDate": "2025-12-05",
+    "lastUpdateDate": "2025-12-05",
+    "rating": 7.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq8701594307549600",
+    "title": "床下有人4",
+    "displayTitle": "床下有人4",
+    "teaser": "探寻古宅诡事的秘密",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-08",
+    "lastUpdateDate": "2026-12-08",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg725900",
+    "title": "我在八零年代做村晚",
+    "displayTitle": "我在八零年代做村晚",
+    "teaser": "通过切身实地的与村民们共同生活。",
+    "tags": [
+     "青春",
+     "爱情",
+     "喜剧"
+    ],
+    "year": "2025",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg658052",
+    "title": "好好生活",
+    "displayTitle": "好好生活",
+    "teaser": "吴忧领证当天因为车祸放了男友鸽子。",
+    "tags": [
+     "青春",
+     "爱情"
+    ],
+    "year": "2024",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg645883",
+    "title": "覆流年",
+    "displayTitle": "覆流年",
+    "teaser": "那个立在船头尚未成为魔鬼的负心人。",
+    "tags": [
+     "爱情",
+     "古装"
+    ],
+    "year": "2024",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg639214",
+    "title": "我在他乡挺好的",
+    "displayTitle": "我在他乡挺好的",
+    "teaser": "无论是焦虑不安还是泰然处之。",
+    "tags": [
+     "爱情",
+     "剧情"
+    ],
+    "year": "2024",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg625841",
+    "title": "大宋少年志2",
+    "displayTitle": "大宋少年志2",
+    "teaser": "在经历了一次次生死相关的任务后。",
+    "tags": [
+     "武侠",
+     "剧情"
+    ],
+    "year": "2024",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg622040",
+    "title": "江照黎明",
+    "displayTitle": "江照黎明",
+    "teaser": "完成了一场完美的自我拯救的故事。",
+    "tags": [
+     "爱情",
+     "剧情"
+    ],
+    "year": "2024",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg614293",
+    "title": "以爱为营",
+    "displayTitle": "以爱为营",
+    "teaser": "该剧根据翘摇的小说《错撩》改编。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-19",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg580597",
+    "title": "MAX别这样 电影版",
+    "displayTitle": "MAX别这样 电影版",
+    "teaser": "开启全方位无死角的贴心照顾。",
+    "tags": [
+     "喜剧",
+     "爱情",
+     "科幻"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-18",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg575031",
+    "title": "无法抗拒的恋爱 电影版",
+    "displayTitle": "无法抗拒的恋爱 电影版",
+    "teaser": "夏天天的公司总裁秦至才是完美女婿。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-18",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg567984",
+    "title": "我迟到了那么多年 电影版",
+    "displayTitle": "我迟到了那么多年 电影版",
+    "teaser": "妈妈就发出要再婚的重磅宣言。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-18",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg559798",
+    "title": "本宫今天不加班 电影版",
+    "displayTitle": "本宫今天不加班 电影版",
+    "teaser": "何姣姣决定利用何明月的后宫计谋。",
+    "tags": [
+     "喜剧"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-17",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg556100",
+    "title": "朝九晚六的热恋 电影版",
+    "displayTitle": "朝九晚六的热恋 电影版",
+    "teaser": "也终令她重新开始审视这段感情。",
+    "tags": [
+     "剧情",
+     "爱情"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-17",
+    "rating": 0,
+    "alsoOn": [
+     "mgtv"
+    ]
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg553960",
+    "title": "夫人，大可不必 电影版",
+    "displayTitle": "夫人，大可不必 电影版",
+    "teaser": "被骠骑将军“一锅端”后抓入将军府。",
+    "tags": [
+     "爱情",
+     "古装"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-17",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg543889",
+    "title": "明月祭君心 电影版",
+    "displayTitle": "明月祭君心 电影版",
+    "teaser": "靖国皇后竟险些遭遇刺杀。",
+    "tags": [
+     "爱情",
+     "古装"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-16",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg542239",
+    "title": "郡主万福 电影版",
+    "displayTitle": "郡主万福 电影版",
+    "teaser": "北垣皇室有一个不为人知的秘密。",
+    "tags": [
+     "古装",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0,
+    "alsoOn": [
+     "mgtv"
+    ]
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg542236",
+    "title": "从结婚开始恋爱",
+    "displayTitle": "从结婚开始恋爱",
+    "teaser": "她带着上天的“馈赠”重新踏上故土。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg542237",
+    "title": "贺先生的恋恋不忘",
+    "displayTitle": "贺先生的恋恋不忘",
+    "teaser": "由相识到相爱的故事。",
+    "tags": [
+     "剧情",
+     "喜剧",
+     "爱情"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg541951",
+    "title": "钦天异闻录 电影版",
+    "displayTitle": "钦天异闻录 电影版",
+    "teaser": "危机暗藏，钦天监出击。",
+    "tags": [
+     "古装",
+     "武侠"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg537400",
+    "title": "平凡者的冒险",
+    "displayTitle": "平凡者的冒险",
+    "teaser": "讲述了都市与小镇。",
+    "tags": [
+     "喜剧"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg536992",
+    "title": "不可思议的爱情",
+    "displayTitle": "不可思议的爱情",
+    "teaser": "卧底到和歌总裁许诺身边。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg535309",
+    "title": "无法攻略的女人 电影版",
+    "displayTitle": "无法攻略的女人 电影版",
+    "teaser": "父亲的死被合伙人赵文东伪装成自杀。",
+    "tags": [
+     "剧情",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0,
+    "alsoOn": [
+     "mgtv"
+    ]
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg536158",
+    "title": "族长的赘婿 电影版",
+    "displayTitle": "族长的赘婿 电影版",
+    "teaser": "同时感受到天地之间有钱换不来真心。",
+    "tags": [
+     "爱情",
+     "喜剧"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg535518",
+    "title": "暗格里的秘密",
+    "displayTitle": "暗格里的秘密",
+    "teaser": "陪伴彼此度过青春路上的低谷与迷茫。",
+    "tags": [
+     "爱情",
+     "青春"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg535514",
+    "title": "别想打扰我学习",
+    "displayTitle": "别想打扰我学习",
+    "teaser": "和一群全是特长生的同学同班。",
+    "tags": [
+     "青春",
+     "爱情"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg529656",
+    "title": "无法触碰的她 电影版",
+    "displayTitle": "无法触碰的她 电影版",
+    "teaser": "让所有做过错事的人都受到惩罚。",
+    "tags": [
+     "剧情",
+     "爱情"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg524678",
+    "title": "恋爱指南我指北 电影版",
+    "displayTitle": "恋爱指南我指北 电影版",
+    "teaser": "当高冷霸总变身温柔暖男。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2021",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg519236",
+    "title": "虚颜 电影版",
+    "displayTitle": "虚颜 电影版",
+    "teaser": "纯爱画师换脸替嫁反遇旧时心上人。",
+    "tags": [
+     "爱情",
+     "古装",
+     "悬疑"
+    ],
+    "year": "2023",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg509428",
+    "title": "寒枝折不断 电影版",
+    "displayTitle": "寒枝折不断 电影版",
+    "teaser": "散播失落千年血珊瑚在他手中的谣言。",
+    "tags": [
+     "古装",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-14",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg509398",
+    "title": "爱恋告急 电影版",
+    "displayTitle": "爱恋告急 电影版",
+    "teaser": "木茜除了欣喜更多是不知所措。",
+    "tags": [
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-14",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg511888",
+    "title": "兄长大人，解约吧！ 电影版",
+    "displayTitle": "兄长大人，解约吧！ 电影版",
+    "teaser": "与美妆商号老板冷耀祖签订协议。",
+    "tags": [
+     "古装",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-14",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg506530",
+    "title": "谎言使用法则 电影版",
+    "displayTitle": "谎言使用法则 电影版",
+    "teaser": "不久苏念陷入同时爱上两个人的困境。",
+    "tags": [
+     "剧情",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-14",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg482495",
+    "title": "为你千千万万遍 电影版",
+    "displayTitle": "为你千千万万遍 电影版",
+    "teaser": "泽远用她留下的那台相机穿越时空。",
+    "tags": [
+     "剧情",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-13",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg470129",
+    "title": "念念无明 电影版",
+    "displayTitle": "念念无明 电影版",
+    "teaser": "然而大婚之日两人却纷纷离开。",
+    "tags": [
+     "武侠",
+     "古装",
+     "剧情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg465609",
+    "title": "攻略陛下100次",
+    "displayTitle": "攻略陛下100次",
+    "teaser": "此时游戏榜第一的大神北月空降。",
+    "tags": [
+     "爱情",
+     "喜剧"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg463237",
+    "title": "我的百变皇后",
+    "displayTitle": "我的百变皇后",
+    "teaser": "闺蜜雨桐与超男试图搭救林嫣嫣。",
+    "tags": [
+     "古装",
+     "爱情"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg460304",
+    "title": "双面太子妃",
+    "displayTitle": "双面太子妃",
+    "teaser": "沈微微被卡在游戏bug中不得下线。",
+    "tags": [
+     "青春",
+     "奇幻",
+     "古装"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-12",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg461226",
+    "title": "金小气家族：花城热恋 电影版",
+    "displayTitle": "金小气家族：花城热恋 电影版",
+    "teaser": "钱金金十里红妆追求严家公子严耀玉。",
+    "tags": [
+     "爱情",
+     "古装"
+    ],
+    "year": "2022",
+    "mediaType": "movie",
+    "lastUpdateDate": "2026-12-11",
+    "rating": 0
+   }
+  ],
+  "variety": [
+   {
+    "source": "iq",
+    "cid": "iq7796751227581001",
+    "title": "2027科学跨年之夜",
+    "displayTitle": "2027科学跨年之夜",
+    "teaser": "2027科学跨年之夜",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2402185901794201",
+    "title": "2026长春冰雪之夜",
+    "displayTitle": "2026长春冰雪之夜",
+    "teaser": "冰雪之夜已然就位",
+    "tags": [
+     "内地",
+     "晚会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6066479494088501",
+    "title": "沿着边境看中国",
+    "displayTitle": "沿着边境看中国",
+    "teaser": "深挖鲜活边疆故事",
+    "tags": [
+     "内地",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1489321167114201",
+    "title": "中国瓷·世界行",
+    "displayTitle": "中国瓷·世界行",
+    "teaser": "当代陶瓷艺术海外巡展",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5236237841708401",
+    "title": "嗨放派·生存对战季",
+    "displayTitle": "嗨放派·生存对战季",
+    "teaser": "荒野生存经营比拼",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-12-29",
+    "lastUpdateDate": "2025-12-29",
+    "rating": 8.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq6050436177122501",
+    "title": "男生女生向前冲",
+    "displayTitle": "男生女生向前冲",
+    "teaser": "2025全民健身榜样节目",
+    "tags": [
+     "内地",
+     "搞笑",
+     "普通话",
+     "游戏",
+     "真人秀",
+     "竞技"
+    ],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 7.4,
+    "alsoOn": [
+     "iq"
+    ]
+   },
+   {
+    "source": "iq",
+    "cid": "iq8449714227608501",
+    "title": "第二十五届汉语桥世界大学生中文比赛",
+    "displayTitle": "第二十五届汉语桥世界大学生中文比赛",
+    "teaser": "天下一家领略文化",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2810488318275601",
+    "title": "阅见山海",
+    "displayTitle": "阅见山海",
+    "teaser": "助力全民阅读走深走实",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2530532437426601",
+    "title": "浪花一朵朵",
+    "displayTitle": "浪花一朵朵",
+    "teaser": "记录柴山岛日常生活",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4412413516131301",
+    "title": "2026爱奇艺尖叫之夜",
+    "displayTitle": "2026爱奇艺尖叫之夜",
+    "teaser": "共赴桃厂年度尖叫盛会",
+    "tags": [
+     "普通话",
+     "内地",
+     "爱奇艺出品"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-05",
+    "lastUpdateDate": "2026-12-05",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq202185101",
+    "title": "跑男来了",
+    "displayTitle": "跑男来了",
+    "teaser": "跑男来了第1季",
+    "tags": [
+     "普通话",
+     "其它",
+     "搞笑"
+    ],
+    "year": "2015",
+    "mediaType": "tv",
+    "releaseDate": "2015-01-16",
+    "lastUpdateDate": "2015-01-16",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3541261405515101",
+    "title": "我们的爸爸",
+    "displayTitle": "我们的爸爸",
+    "teaser": "新时代奶爸花式带娃",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-04-21",
+    "lastUpdateDate": "2025-04-21",
+    "rating": 8.0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1656171663429701",
+    "title": "趁热打铁",
+    "displayTitle": "趁热打铁",
+    "teaser": "少年沉浸式打铁试炼",
+    "tags": [
+     "内地",
+     "爱奇艺出品"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2342825629070101",
+    "title": "万物声生",
+    "displayTitle": "万物声生",
+    "teaser": "深入民族原创音乐会",
+    "tags": [
+     "内地",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2123834352642201",
+    "title": "浪花一朵朵s1-相约后海",
+    "displayTitle": "浪花一朵朵s1-相约后海",
+    "teaser": "美女帅哥囧途冒险游记",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6093753132908301",
+    "title": "1年1度惊喜大会",
+    "displayTitle": "1年1度惊喜大会",
+    "teaser": "用轻松趣味的剧情传递好物优惠信息。",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-11-05",
+    "lastUpdateDate": "2026-11-05",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8484207359052401",
+    "title": "第35届电视剧“飞天奖”、第29届电视文艺“星光奖”颁奖典礼",
+    "displayTitle": "第35届电视剧“飞天奖”、第29届电视文艺“星光奖”颁奖典礼",
+    "teaser": "第35届飞天奖颁奖礼",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-10-09",
+    "lastUpdateDate": "2026-10-09",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8073498445021201",
+    "title": "相传新声",
+    "displayTitle": "相传新声",
+    "teaser": "聆听北京城的古韵新声",
+    "tags": [],
+    "year": "2024",
+    "mediaType": "tv",
+    "releaseDate": "2024-12-04",
+    "lastUpdateDate": "2024-12-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6099368293830901",
+    "title": "繁花来了",
+    "displayTitle": "繁花来了",
+    "teaser": "繁花原班陪你嗨翻蛇年",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-02-04",
+    "lastUpdateDate": "2025-02-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4652261104580201",
+    "title": "新民族舞大会",
+    "displayTitle": "新民族舞大会",
+    "teaser": "民族舞的焕新之旅",
+    "tags": [],
+    "year": "2024",
+    "mediaType": "tv",
+    "releaseDate": "2024-10-12",
+    "lastUpdateDate": "2024-10-12",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3368795748262301",
+    "title": "非你莫属2026",
+    "displayTitle": "非你莫属2026",
+    "teaser": "首档真人秀招聘节目",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq207528601",
+    "title": "Baby Time",
+    "displayTitle": "Baby Time",
+    "teaser": "独家Baby小故事",
+    "tags": [
+     "普通话",
+     "搞笑",
+     "真人秀"
+    ],
+    "year": "2017",
+    "mediaType": "tv",
+    "releaseDate": "2017-07-14",
+    "lastUpdateDate": "2017-07-14",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq202493101",
+    "title": "奔跑吧兄弟春节",
+    "displayTitle": "奔跑吧兄弟春节",
+    "teaser": "奔跑吧兄弟春节特辑",
+    "tags": [
+     "普通话",
+     "内地",
+     "真人秀"
+    ],
+    "year": "2015",
+    "mediaType": "tv",
+    "releaseDate": "2015-02-24",
+    "lastUpdateDate": "2015-02-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8245964102277901",
+    "title": "今夜喜友秀",
+    "displayTitle": "今夜喜友秀",
+    "teaser": "大张伟付航深夜喜剧秀",
+    "tags": [
+     "内地",
+     "脱口秀",
+     "爱奇艺出品"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-04-25",
+    "lastUpdateDate": "2026-04-25",
+    "rating": 7.9
+   },
+   {
+    "source": "iq",
+    "cid": "iq7139777398309401",
+    "title": "清醒吧恋爱佬",
+    "displayTitle": "清醒吧恋爱佬",
+    "teaser": "真诚交友清醒恋爱",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-18",
+    "lastUpdateDate": "2026-12-18",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6644038904421101",
+    "title": "三餐四季",
+    "displayTitle": "三餐四季",
+    "teaser": "三餐烟火暖四季皆安然",
+    "tags": [
+     "内地",
+     "真人秀",
+     "访谈"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-06-20",
+    "lastUpdateDate": "2026-06-20",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6039205855260701",
+    "title": "健康四重奏",
+    "displayTitle": "健康四重奏",
+    "teaser": "感悟健康的意义",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-08-12",
+    "lastUpdateDate": "2026-08-12",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4305725458377501",
+    "title": "短剧X家族",
+    "displayTitle": "短剧X家族",
+    "teaser": "短剧人快闪俱乐部",
+    "tags": [
+     "内地",
+     "真人秀",
+     "游戏"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-07-17",
+    "lastUpdateDate": "2026-07-17",
+    "rating": 8.9
+   },
+   {
+    "source": "iq",
+    "cid": "iq4029780406780301",
+    "title": "五星耀中华",
+    "displayTitle": "五星耀中华",
+    "teaser": "百人闯关夺五星擂主",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3822019452224601",
+    "title": "我们去农村吧",
+    "displayTitle": "我们去农村吧",
+    "teaser": "真实体验乡土人情",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7913065275481701",
+    "title": "2025爱奇艺尖叫之夜",
+    "displayTitle": "2025爱奇艺尖叫之夜",
+    "teaser": "它是一场以温暖为情、用致敬之心…",
+    "tags": [
+     "内地",
+     "爱奇艺出品",
+     "晚会"
+    ],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-12-06",
+    "lastUpdateDate": "2025-12-06",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2622781509900901",
+    "title": "户外成长计划",
+    "displayTitle": "户外成长计划",
+    "teaser": "一起向世界出发～",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-08-04",
+    "lastUpdateDate": "2026-08-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2415020555346901",
+    "title": "2026中央广播电视总台网络春晚",
+    "displayTitle": "2026中央广播电视总台网络春晚",
+    "teaser": "开新链接一触激发",
+    "tags": [
+     "晚会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-02-10",
+    "lastUpdateDate": "2026-02-10",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg936003",
+    "title": "甜蜜的任务 2027",
+    "displayTitle": "甜蜜的任务 2027",
+    "teaser": "轻体量艺人见面陪伴综艺",
+    "tags": [
+     "访谈",
+     "芒果出品"
+    ],
+    "year": "2027",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg910415",
+    "title": "佳佳的花园",
+    "displayTitle": "佳佳的花园",
+    "teaser": "女性治愈陪伴视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922060",
+    "title": "女子推理社",
+    "displayTitle": "女子推理社",
+    "teaser": "女性视角解读事件背后",
+    "tags": [
+     "芒果出品",
+     "推理"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918293",
+    "title": "声生不息·天涯共此时",
+    "displayTitle": "声生不息·天涯共此时",
+    "teaser": "音乐文化交流节目",
+    "tags": [
+     "音乐",
+     "文化"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922465",
+    "title": "那些年你们追过的我们",
+    "displayTitle": "那些年你们追过的我们",
+    "teaser": "艺人寻访系列",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg914227",
+    "title": "后会友期",
+    "displayTitle": "后会友期",
+    "teaser": "友情治愈纪实类真人秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930640",
+    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "teaser": "2026-2027跨年演唱会",
+    "tags": [
+     "芒果出品",
+     "演唱会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg915166",
+    "title": "爱的修学旅行",
+    "displayTitle": "爱的修学旅行",
+    "teaser": "亲密关系成长创新真人秀",
+    "tags": [
+     "情感",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934335",
+    "title": "京东陪你看跨晚",
+    "displayTitle": "京东陪你看跨晚",
+    "teaser": "沉浸式超长跨年陪看",
+    "tags": [
+     "晚会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg910665",
+    "title": "剧里有我们",
+    "displayTitle": "剧里有我们",
+    "teaser": "《剧里有我们》是一档从电视剧出发。",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg913872",
+    "title": "快乐老家",
+    "displayTitle": "快乐老家",
+    "teaser": "老友团再次集结",
+    "tags": [
+     "明星",
+     "旅游",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg913972",
+    "title": "当家爸爸的聚会",
+    "displayTitle": "当家爸爸的聚会",
+    "teaser": "记录家庭温暖群像",
+    "tags": [
+     "亲子",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg872155",
+    "title": "马栏花花便利店",
+    "displayTitle": "马栏花花便利店",
+    "teaser": "花花合伙人抒写都市人生百态",
+    "tags": [
+     "明星",
+     "生活",
+     "芒果出品"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928981",
+    "title": "单程博弈法",
+    "displayTitle": "单程博弈法",
+    "teaser": "真实青年社交实验场",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931929",
+    "title": "老有意思群友会",
+    "displayTitle": "老有意思群友会",
+    "teaser": "完成一场自在松弛的线下社交局。",
+    "tags": [
+     "旅游",
+     "明星"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927203",
+    "title": "先出发再说",
+    "displayTitle": "先出发再说",
+    "teaser": "花少姐弟三人组开启随机旅行",
+    "tags": [
+     "真人秀",
+     "旅游"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg935024",
+    "title": "把我唱给你听",
+    "displayTitle": "把我唱给你听",
+    "teaser": "一个故事一首歌",
+    "tags": [
+     "访谈",
+     "音乐"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931730",
+    "title": "手信集·重庆篇",
+    "displayTitle": "手信集·重庆篇",
+    "teaser": "只属于两个人的十二个心动瞬间",
+    "tags": [
+     "真人秀",
+     "情感"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927615",
+    "title": "佩你健康",
+    "displayTitle": "佩你健康",
+    "teaser": "中青年女性专属健康类视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg929769",
+    "title": "地球之极·侣行",
+    "displayTitle": "地球之极·侣行",
+    "teaser": "科技革新与社会结构的多维图景",
+    "tags": [
+     "芒果出品",
+     "旅游",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg935251",
+    "title": "热力新舞台",
+    "displayTitle": "热力新舞台",
+    "teaser": "记录音乐人的破圈之路",
+    "tags": [
+     "音乐"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg822501",
+    "title": "你好，星期六 2026",
+    "displayTitle": "你好，星期六 2026",
+    "teaser": "棚内周播趣味艺能综艺秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg926355",
+    "title": "好好生活",
+    "displayTitle": "好好生活",
+    "teaser": "探索好好生活的N种方式",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918510",
+    "title": "旷野地图加载中",
+    "displayTitle": "旷野地图加载中",
+    "teaser": "户外旅行游戏真人秀",
+    "tags": [
+     "旅游",
+     "明星",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg923068",
+    "title": "名侦探学院",
+    "displayTitle": "名侦探学院",
+    "teaser": "大型创新益智互动节目",
+    "tags": [
+     "真人秀",
+     "益智",
+     "明星",
+     "芒果出品",
+     "推理"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg924926",
+    "title": "声生不息·天涯共此时 舞台",
+    "displayTitle": "声生不息·天涯共此时 舞台",
+    "teaser": "为观众呈现独一无二的视听盛宴",
+    "tags": [
+     "音乐"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg902732",
+    "title": "背后2",
+    "displayTitle": "背后2",
+    "teaser": "在路过的人生里照见背后的自己",
+    "tags": [
+     "访谈"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg905413",
+    "title": "乐book之·中场未竟",
+    "displayTitle": "乐book之·中场未竟",
+    "teaser": "以及在不确定里继续生活的方式。",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934239",
+    "title": "创投新势力",
+    "displayTitle": "创投新势力",
+    "teaser": "银行个性化定制节目",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg916176",
+    "title": "后会友期 沉浸版",
+    "displayTitle": "后会友期 沉浸版",
+    "teaser": "沉浸式感受真实的友情困局",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg893106",
+    "title": "花儿与少年2026",
+    "displayTitle": "花儿与少年2026",
+    "teaser": "游学文化互动直播节目",
+    "tags": [
+     "芒果出品",
+     "真人秀",
+     "文化"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg908442",
+    "title": "国宝寻音",
+    "displayTitle": "国宝寻音",
+    "teaser": "文物文旅音乐真人秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931060",
+    "title": "等你下班",
+    "displayTitle": "等你下班",
+    "teaser": "城市人文纪实综艺",
+    "tags": [
+     "纪实",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg899395",
+    "title": "我家那闺女2026",
+    "displayTitle": "我家那闺女2026",
+    "teaser": "女性成长励志观察真人秀",
+    "tags": [
+     "明星",
+     "真人秀",
+     "芒果出品"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg919077",
+    "title": "自然公开课",
+    "displayTitle": "自然公开课",
+    "teaser": "全新的自然探索之旅",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928042",
+    "title": "好一个出道发布会 无损全景声",
+    "displayTitle": "好一个出道发布会 无损全景声",
+    "teaser": "推理社出道发布会无损全景声",
+    "tags": [
+     "推理"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928086",
+    "title": "好一个出道发布会 限定企划",
+    "displayTitle": "好一个出道发布会 限定企划",
+    "teaser": "侦探们褪去推理身份后的别样魅力",
+    "tags": [
+     "推理"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-15",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg912960",
+    "title": "有你的恋歌",
+    "displayTitle": "有你的恋歌",
+    "teaser": "音乐社交同好恋综",
+    "tags": [
+     "真人秀",
+     "情感"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-18",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906486",
+    "title": "六人定律",
+    "displayTitle": "六人定律",
+    "teaser": "二十二岛主的视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg892774",
+    "title": "家乡美食大赛",
+    "displayTitle": "家乡美食大赛",
+    "teaser": "展现中华美食的烟火气息",
+    "tags": [
+     "美食",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   }
+  ],
+  "anime": [
+   {
+    "source": "iq",
+    "cid": "iq6841371702969601",
+    "title": "开心锤锤Story：高塔登神",
+    "displayTitle": "开心锤锤Story：高塔登神",
+    "teaser": "凡人登塔智斗成神",
+    "tags": [
+     "18以上",
+     "14-17",
+     "热血"
+    ],
+    "episodeText": "更新至24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8953474379960301",
+    "title": "闽都侠仙传之靖姑",
+    "displayTitle": "闽都侠仙传之靖姑",
+    "teaser": "靖姑扶危济厄佑闽都！",
+    "tags": [],
+    "episodeText": "更新至2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq202861101",
+    "title": "航海王",
+    "displayTitle": "航海王",
+    "teaser": "草帽路飞伟大冒险",
+    "tags": [
+     "日本",
+     "冒险",
+     "励志"
+    ],
+    "episodeText": "更新至1180集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-09-21",
+    "lastUpdateDate": "2026-09-21",
+    "rating": 9.5
+   },
+   {
+    "source": "iq",
+    "cid": "iq5305224104606401",
+    "title": "大主宰",
+    "displayTitle": "大主宰",
+    "teaser": "问鼎大千 吾为主宰",
+    "tags": [
+     "冒险",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至105集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-22",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 7.6
+   },
+   {
+    "source": "iq",
+    "cid": "iq8837962497879001",
+    "title": "逆天邪神",
+    "displayTitle": "逆天邪神",
+    "teaser": "燃魂执剑 不负红颜",
+    "tags": [
+     "冒险",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至70集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 8.4
+   },
+   {
+    "source": "iq",
+    "cid": "iq5273939636547001",
+    "title": "万相之王",
+    "displayTitle": "万相之王",
+    "teaser": "神州大陆大夏国五大府之一的洛岚府。",
+    "tags": [
+     "中国大陆",
+     "TV版",
+     "18以上"
+    ],
+    "episodeText": "更新至3集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq232511601",
+    "title": "开心锤锤",
+    "displayTitle": "开心锤锤",
+    "teaser": "专注原创搞笑短视频!",
+    "tags": [
+     "合家欢",
+     "校园",
+     "搞笑"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8939837560550601",
+    "title": "大宋少年行",
+    "displayTitle": "大宋少年行",
+    "teaser": "兄弟情义激荡家国情怀",
+    "tags": [],
+    "episodeText": "更新至8集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8298907048238201",
+    "title": "无限回档，小师叔被我逼疯了",
+    "displayTitle": "无限回档，小师叔被我逼疯了",
+    "teaser": "二人联手追查青丘魔气线索。",
+    "tags": [],
+    "episodeText": "更新至10集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-28",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8039807479429701",
+    "title": "太后她画风不对",
+    "displayTitle": "太后她画风不对",
+    "teaser": "母子同心护朝",
+    "tags": [],
+    "episodeText": "更新至44集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5360573548115901",
+    "title": "规则之内，他另有解法",
+    "displayTitle": "规则之内，他另有解法",
+    "teaser": "踏诡而行掌乾坤",
+    "tags": [],
+    "episodeText": "更新至24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5326080416661801",
+    "title": "荒岛求生：海难见真相",
+    "displayTitle": "荒岛求生：海难见真相",
+    "teaser": "荒岛携手造船梦",
+    "tags": [],
+    "episodeText": "更新至19集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4267221497699101",
+    "title": "豌豆射手推万界",
+    "displayTitle": "豌豆射手推万界",
+    "teaser": "植物军团热血守护人族",
+    "tags": [],
+    "episodeText": "更新至26集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6608743607134901",
+    "title": "熊胖味醒",
+    "displayTitle": "熊胖味醒",
+    "teaser": "遇见白虎兽人齐凛带领的小队。",
+    "tags": [],
+    "episodeText": "全15集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3536448410445101",
+    "title": "霍去病",
+    "displayTitle": "霍去病",
+    "teaser": "曾经桀骜张扬的少年慢慢沉淀蜕变。",
+    "tags": [],
+    "episodeText": "更新至2集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2216885590977501",
+    "title": "超甜校园日常",
+    "displayTitle": "超甜校园日常",
+    "teaser": "小狗八的搞笑校园日常生活",
+    "tags": [],
+    "episodeText": "更新至16集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1500551488982101",
+    "title": "吞噬进化：平头哥的草原铁律",
+    "displayTitle": "吞噬进化：平头哥的草原铁律",
+    "teaser": "帮弱小解围、护同伴周全。",
+    "tags": [],
+    "episodeText": "更新至19集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2683746114337701",
+    "title": "咕嘎的山海小田园",
+    "displayTitle": "咕嘎的山海小田园",
+    "teaser": "开启奇妙田园奇遇",
+    "tags": [],
+    "episodeText": "更新至6集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1816604832974301",
+    "title": "豌豆射手沙雕剧场",
+    "displayTitle": "豌豆射手沙雕剧场",
+    "teaser": "上演一场场令人捧腹的趣味较量。",
+    "tags": [],
+    "episodeText": "更新至5集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8035796650193301",
+    "title": "弯弯车队：把月亮开回家",
+    "displayTitle": "弯弯车队：把月亮开回家",
+    "teaser": "刚拿下练习赛第一的小兔跳跳傻眼了。",
+    "tags": [],
+    "episodeText": "全25集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6149904742250901",
+    "title": "神兽牧场",
+    "displayTitle": "神兽牧场",
+    "teaser": "戴面具的不速之客盯上了这座牧场。",
+    "tags": [],
+    "episodeText": "全16集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5804973427740901",
+    "title": "太空安全号：迷雾中的捣蛋者",
+    "displayTitle": "太空安全号：迷雾中的捣蛋者",
+    "teaser": "深空补给站\"安全号\"常驻6名船员。",
+    "tags": [],
+    "episodeText": "更新至3集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5353354055482801",
+    "title": "音符精灵总动员",
+    "displayTitle": "音符精灵总动员",
+    "teaser": "欢迎来到音符精灵的欢乐世界",
+    "tags": [],
+    "episodeText": "更新至24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2914769878475301",
+    "title": "怪谈副本：我的另类通关法",
+    "displayTitle": "怪谈副本：我的另类通关法",
+    "teaser": "从新手副本到多人超市等高难度副本。",
+    "tags": [],
+    "episodeText": "全42集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4228717537006001",
+    "title": "咕咕嘎嘎身体小探险",
+    "displayTitle": "咕咕嘎嘎身体小探险",
+    "teaser": "学会自己照顾自己",
+    "tags": [
+     "冒险",
+     "美食",
+     "18以上"
+    ],
+    "episodeText": "更新至328集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-10-20",
+    "lastUpdateDate": "2026-10-20",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8745713425406601",
+    "title": "光之国M78笑不停",
+    "displayTitle": "光之国M78笑不停",
+    "teaser": "M78 欢乐不停歇",
+    "tags": [],
+    "episodeText": "更新至46集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-07",
+    "lastUpdateDate": "2026-12-07",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5920485309808301",
+    "title": "我的御兽全是灭绝生物",
+    "displayTitle": "我的御兽全是灭绝生物",
+    "teaser": "觉醒御兽力召唤灭绝神兽",
+    "tags": [],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-22",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3136167652436801",
+    "title": "光之国小英雄传说",
+    "displayTitle": "光之国小英雄传说",
+    "teaser": "光之国小英雄传说",
+    "tags": [],
+    "episodeText": "更新至70集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-11-01",
+    "lastUpdateDate": "2026-11-01",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3679233931335501",
+    "title": "奶茶女佣逆袭记",
+    "displayTitle": "奶茶女佣逆袭记",
+    "teaser": "奶茶女佣意外卷入豪门纷争",
+    "tags": [],
+    "episodeText": "更新至12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-04",
+    "lastUpdateDate": "2026-12-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6950466258252201",
+    "title": "小小消防警长",
+    "displayTitle": "小小消防警长",
+    "teaser": "一部关于消防安全的剧",
+    "tags": [
+     "冒险",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至174集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-10-26",
+    "lastUpdateDate": "2026-10-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4523914568957201",
+    "title": "麦克卡车运输记",
+    "displayTitle": "麦克卡车运输记",
+    "teaser": "轰隆隆 —— 麦克的卡车出发啦。",
+    "tags": [],
+    "episodeText": "更新至144集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-09-25",
+    "lastUpdateDate": "2026-09-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8593301914344701",
+    "title": "末世地下霸主：醒狮",
+    "displayTitle": "末世地下霸主：醒狮",
+    "teaser": "少年含冤觉醒逆袭末世",
+    "tags": [
+     "18以上",
+     "14-17",
+     "热血"
+    ],
+    "episodeText": "更新至26集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8387145291483401",
+    "title": "咕咕嘎嘎闯关特工",
+    "displayTitle": "咕咕嘎嘎闯关特工",
+    "teaser": "咕嘎和Doro收到一份限时任务。",
+    "tags": [],
+    "episodeText": "更新至1集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-28",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7369196830754101",
+    "title": "相亲姻缘赐我北斗功",
+    "displayTitle": "相亲姻缘赐我北斗功",
+    "teaser": "相亲局觉醒神功都市破局",
+    "tags": [],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-23",
+    "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7064373808628601",
+    "title": "她的山海",
+    "displayTitle": "她的山海",
+    "teaser": "程见月被男友沈知衡哄骗剃光头发。",
+    "tags": [],
+    "episodeText": "更新至12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5739195828227901",
+    "title": "光暗双生绯月神座",
+    "displayTitle": "光暗双生绯月神座",
+    "teaser": "随着叛神噬影吞噬神格、瓦解圣殿。",
+    "tags": [],
+    "episodeText": "更新至15集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4703599718849001",
+    "title": "森林求生，谁囤得过一只仓鼠",
+    "displayTitle": "森林求生，谁囤得过一只仓鼠",
+    "teaser": "星霜迈着小短腿四处寻宝、疯狂囤货。",
+    "tags": [],
+    "episodeText": "更新至25集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-28",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4105183996463401",
+    "title": "两界逢生，山野少女谋生计",
+    "displayTitle": "两界逢生，山野少女谋生计",
+    "teaser": "孤女带弟妹靠巧手撑起山野生计",
+    "tags": [],
+    "episodeText": "更新至15集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3108894013619601",
+    "title": "虾闹时刻",
+    "displayTitle": "虾闹时刻",
+    "teaser": "亲姐妹间的瞎闹日常",
+    "tags": [
+     "搞笑",
+     "日常",
+     "18以上"
+    ],
+    "episodeText": "更新至12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2341221297371601",
+    "title": "神域灾厄：诸厄皆囚",
+    "displayTitle": "神域灾厄：诸厄皆囚",
+    "teaser": "神域灾厄：诸厄皆囚",
+    "tags": [],
+    "episodeText": "更新至35集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-21",
+    "lastUpdateDate": "2026-12-21",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg926036",
+    "title": "命火尽时我归来",
+    "displayTitle": "命火尽时我归来",
+    "teaser": "以家族秘术强行抽取她的灵气与本源。",
+    "tags": [
+     "剧情",
+     "玄幻"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922464",
+    "title": "举报成凰",
+    "displayTitle": "举报成凰",
+    "teaser": "转身向帝位走去",
+    "tags": [
+     "魔幻"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg927030",
+    "title": "晚风遇知远",
+    "displayTitle": "晚风遇知远",
+    "teaser": "我的教授司机",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg890470",
+    "title": "我怎么会嫁给一个反派",
+    "displayTitle": "我怎么会嫁给一个反派",
+    "teaser": "修仙废柴云知意被迫替嫁魔尊谢无妄。",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "全50集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg896161",
+    "title": "我靠模拟人生抽词条无敌了",
+    "displayTitle": "我靠模拟人生抽词条无敌了",
+    "teaser": "陆欢借模拟器携鼎斩魔守护人族",
+    "tags": [
+     "玄幻"
+    ],
+    "episodeText": "全90集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934577",
+    "title": "天命烬，凤龙生",
+    "displayTitle": "天命烬，凤龙生",
+    "teaser": "被仙尊凌玄领进同一座小院。",
+    "tags": [
+     "玄幻"
+    ],
+    "episodeText": "全22集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906274",
+    "title": "搜神",
+    "displayTitle": "搜神",
+    "teaser": "改编自干宝小说《搜神记》",
+    "tags": [
+     "冒险",
+     "魔幻"
+    ],
+    "episodeText": "更新至9集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg935256",
+    "title": "女将归来",
+    "displayTitle": "女将归来",
+    "teaser": "在一次次对抗邪龙九子的战斗中。",
+    "tags": [
+     "玄幻"
+    ],
+    "episodeText": "更新至4集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934094",
+    "title": "神巡记",
+    "displayTitle": "神巡记",
+    "teaser": "公元2099年。",
+    "tags": [
+     "科幻"
+    ],
+    "episodeText": "更新至4集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930589",
+    "title": "山河共君行",
+    "displayTitle": "山河共君行",
+    "teaser": "王府kpi操作手册",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全37集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg892079",
+    "title": "三嫁公主",
+    "displayTitle": "三嫁公主",
+    "teaser": "青梅竹马、少年将军、神秘国师。",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "全50集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg926978",
+    "title": "极乐幻奇谭",
+    "displayTitle": "极乐幻奇谭",
+    "teaser": "神都逆命之战",
+    "tags": [
+     "科幻"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg926977",
+    "title": "机甲女团",
+    "displayTitle": "机甲女团",
+    "teaser": "双界回响",
+    "tags": [
+     "科幻"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg819371",
+    "title": "某天成为大反派的妹妹",
+    "displayTitle": "某天成为大反派的妹妹",
+    "teaser": "我的三个哥哥都是大反派",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全104集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg865364",
+    "title": "青云灵渊记",
+    "displayTitle": "青云灵渊记",
+    "teaser": "狐族少女和尊主相伴成长",
+    "tags": [
+     "玄幻",
+     "冒险"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg859254",
+    "title": "公主今天保护欲满满",
+    "displayTitle": "公主今天保护欲满满",
+    "teaser": "关于我差点引发末日这件事",
+    "tags": [
+     "魔幻",
+     "恋爱"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg776992",
+    "title": "萌妃自救改命计划",
+    "displayTitle": "萌妃自救改命计划",
+    "teaser": "萌妃与暴君间的拉扯",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "更新至55集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg824637",
+    "title": "汤直志异",
+    "displayTitle": "汤直志异",
+    "teaser": "书生汤直和他的精怪朋友们",
+    "tags": [
+     "恋爱",
+     "冒险",
+     "玄幻"
+    ],
+    "episodeText": "全26集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg815729",
+    "title": "赶考去咯，小黑豹！",
+    "displayTitle": "赶考去咯，小黑豹！",
+    "teaser": "元气野丫头与她的陪读小黑豹",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "全90集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg866242",
+    "title": "老祖别睡了，宗门要靠你封神",
+    "displayTitle": "老祖别睡了，宗门要靠你封神",
+    "teaser": "一觉醒来发现成为宗门老祖",
+    "tags": [
+     "恋爱",
+     "玄幻"
+    ],
+    "episodeText": "全50集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906333",
+    "title": "幻音少女",
+    "displayTitle": "幻音少女",
+    "teaser": "歌唱的真谛",
+    "tags": [
+     "剧情",
+     "校园"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg836190",
+    "title": "女神蒙上眼之白夜南城",
+    "displayTitle": "女神蒙上眼之白夜南城",
+    "teaser": "女王的法庭",
+    "tags": [
+     "剧情",
+     "恋爱"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg733684",
+    "title": "反派公主今天也在修罗场翻车",
+    "displayTitle": "反派公主今天也在修罗场翻车",
+    "teaser": "反派公主由我来守护",
+    "tags": [
+     "恋爱",
+     "魔幻"
+    ],
+    "episodeText": "全60集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg687437",
+    "title": "折腰",
+    "displayTitle": "折腰",
+    "teaser": "大女主重生复仇",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "全60集",
+    "year": "2024",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg831804",
+    "title": "锦瑟无端",
+    "displayTitle": "锦瑟无端",
+    "teaser": "千年狐妖入世寻真相",
+    "tags": [
+     "恋爱",
+     "冒险"
+    ],
+    "episodeText": "9期",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg914225",
+    "title": "琥珀之城2033",
+    "displayTitle": "琥珀之城2033",
+    "teaser": "白鸽之城",
+    "tags": [
+     "科幻"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg920556",
+    "title": "灵韵少女",
+    "displayTitle": "灵韵少女",
+    "teaser": "星遥集齐灵韵、觉醒灵韵天女。",
+    "tags": [
+     "神话",
+     "魔幻"
+    ],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg833396",
+    "title": "穿书攻略之凤倾九阙",
+    "displayTitle": "穿书攻略之凤倾九阙",
+    "teaser": "巧厨娘穿书逆袭打脸渣男",
+    "tags": [
+     "恋爱",
+     "冒险"
+    ],
+    "episodeText": "10期",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg833395",
+    "title": "华丽转身，公主逆袭时",
+    "displayTitle": "华丽转身，公主逆袭时",
+    "teaser": "海星小公主深宫逆袭",
+    "tags": [
+     "青春",
+     "冒险",
+     "魔幻"
+    ],
+    "episodeText": "7期",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg822888",
+    "title": "玉茗茶骨：攻略计划",
+    "displayTitle": "玉茗茶骨：攻略计划",
+    "teaser": "荣善宝选婿遇危机",
+    "tags": [
+     "剧情"
+    ],
+    "episodeText": "全30集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-28",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg814928",
+    "title": "许你星河入梦",
+    "displayTitle": "许你星河入梦",
+    "teaser": "三千世界大梦浮生",
+    "tags": [
+     "恋爱",
+     "冒险",
+     "玄幻"
+    ],
+    "episodeText": "全50集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg745746",
+    "title": "人鱼恋爱指南",
+    "displayTitle": "人鱼恋爱指南",
+    "teaser": "被抓进动物园参观、变态实验室解剖。",
+    "tags": [
+     "恋爱",
+     "青春",
+     "魔幻"
+    ],
+    "episodeText": "全30集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg661920",
+    "title": "糟糕，我亲手培养了大反派！",
+    "displayTitle": "糟糕，我亲手培养了大反派！",
+    "teaser": "捡来的狼被我养成了大狗狗？",
+    "tags": [
+     "恋爱",
+     "魔幻",
+     "青春",
+     "冒险"
+    ],
+    "episodeText": "全60集",
+    "year": "2024",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg777800",
+    "title": "玲珑骰",
+    "displayTitle": "玲珑骰",
+    "teaser": "被退婚后我去打怪升级了",
+    "tags": [
+     "恋爱",
+     "冒险"
+    ],
+    "episodeText": "全20集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg736919",
+    "title": "虐文女主觉醒后",
+    "displayTitle": "虐文女主觉醒后",
+    "teaser": "虐文女主翻身把渣虐",
+    "tags": [
+     "恋爱",
+     "魔幻"
+    ],
+    "episodeText": "全30集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg768436",
+    "title": "锦绣天香",
+    "displayTitle": "锦绣天香",
+    "teaser": "曾沁园要为自己争一个未来",
+    "tags": [
+     "恋爱"
+    ],
+    "episodeText": "全20集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg334821",
+    "title": "某天成为王的女儿",
+    "displayTitle": "某天成为王的女儿",
+    "teaser": "少女误闯魔法世界变公主",
+    "tags": [
+     "魔幻"
+    ],
+    "episodeText": "全252集",
+    "year": "2019",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg752364",
+    "title": "U探泰拉",
+    "displayTitle": "U探泰拉",
+    "teaser": "尤里卡游历泰拉大地",
+    "tags": [
+     "搞笑"
+    ],
+    "episodeText": "全8集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg713339",
+    "title": "叶罗丽月灵石",
+    "displayTitle": "叶罗丽月灵石",
+    "teaser": "辛灵带领孩子一起怀揣勇气与希望。",
+    "tags": [
+     "青春",
+     "魔幻",
+     "冒险",
+     "经典"
+    ],
+    "episodeText": "全23集",
+    "year": "2025",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg706766",
+    "title": "刺杀女皇陛下",
+    "displayTitle": "刺杀女皇陛下",
+    "teaser": "转生的少年",
+    "tags": [
+     "玄幻",
+     "恋爱"
+    ],
+    "episodeText": "全30集",
+    "year": "2024",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "bili",
+    "cid": "bili28747",
+    "title": "凡人修仙传",
+    "displayTitle": "凡人修仙传",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至206话",
+    "mediaType": "tv",
+    "rating": 9.7
+   },
+   {
+    "source": "bili",
+    "cid": "bili45969",
+    "title": "牧神记",
+    "displayTitle": "牧神记",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至115话",
+    "mediaType": "tv",
+    "rating": 9.6
+   },
+   {
+    "source": "bili",
+    "cid": "bili118958",
+    "title": "第一序列",
+    "displayTitle": "第一序列",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至4话",
+    "mediaType": "tv",
+    "rating": 9.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili358613",
+    "title": "三体短篇集：平行之境",
+    "displayTitle": "三体短篇集：平行之境",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至3话",
+    "mediaType": "tv",
+    "rating": 9.7
+   },
+   {
+    "source": "bili",
+    "cid": "bili84438",
+    "title": "凹凸世界·新生",
+    "displayTitle": "凹凸世界·新生",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至7话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili1733",
+    "title": "罗小黑战记",
+    "displayTitle": "罗小黑战记",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "mediaType": "tv",
+    "rating": 9.9
+   },
+   {
+    "source": "bili",
+    "cid": "bili119021",
+    "title": "镇魂街",
+    "displayTitle": "镇魂街",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至4话",
+    "mediaType": "tv",
+    "rating": 9.1
+   },
+   {
+    "source": "bili",
+    "cid": "bili6402",
+    "title": "一人之下",
+    "displayTitle": "一人之下",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全24话",
+    "mediaType": "tv",
+    "rating": 9.5
+   },
+   {
+    "source": "bili",
+    "cid": "bili26015",
+    "title": "王者？别闹！",
+    "displayTitle": "王者？别闹！",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至90话",
+    "mediaType": "tv",
+    "rating": 9.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili46585",
+    "title": "灵笼",
+    "displayTitle": "灵笼",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili35213",
+    "title": "永生",
+    "displayTitle": "永生",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至82话",
+    "mediaType": "tv",
+    "rating": 8.6
+   },
+   {
+    "source": "bili",
+    "cid": "bili39947",
+    "title": "有兽焉",
+    "displayTitle": "有兽焉",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全72话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili73957",
+    "title": "记忆管理局",
+    "displayTitle": "记忆管理局",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全7话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili1700",
+    "title": "王牌御史",
+    "displayTitle": "王牌御史",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全39话",
+    "mediaType": "tv",
+    "rating": 9.4
+   },
+   {
+    "source": "bili",
+    "cid": "bili26257",
+    "title": "三体",
+    "displayTitle": "三体",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全15话",
+    "mediaType": "tv",
+    "rating": 8.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili24298",
+    "title": "非人哉",
+    "displayTitle": "非人哉",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全96话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili48315",
+    "title": "伍六七之记忆碎片",
+    "displayTitle": "伍六七之记忆碎片",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全10话",
+    "mediaType": "tv",
+    "rating": 7.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili105212",
+    "title": "时光代理人",
+    "displayTitle": "时光代理人",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 8.6
+   },
+   {
+    "source": "bili",
+    "cid": "bili2543",
+    "title": "狐妖小红娘",
+    "displayTitle": "狐妖小红娘",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全100话",
+    "mediaType": "tv",
+    "rating": 9.5
+   },
+   {
+    "source": "bili",
+    "cid": "bili33323",
+    "title": "雾山五行",
+    "displayTitle": "雾山五行",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全7话",
+    "mediaType": "tv",
+    "rating": 9.9
+   },
+   {
+    "source": "bili",
+    "cid": "bili28763",
+    "title": "天官赐福",
+    "displayTitle": "天官赐福",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 8.9
+   },
+   {
+    "source": "bili",
+    "cid": "bili661",
+    "title": "十万个冷笑话",
+    "displayTitle": "十万个冷笑话",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全13话",
+    "mediaType": "tv",
+    "rating": 9.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili28758",
+    "title": "猫之茗",
+    "displayTitle": "猫之茗",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全40话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili5885",
+    "title": "京剧猫",
+    "displayTitle": "京剧猫",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全60话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili48518",
+    "title": "宗门里除了我都是卧底",
+    "displayTitle": "宗门里除了我都是卧底",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全152话",
+    "mediaType": "tv",
+    "rating": 0
+   },
+   {
+    "source": "bili",
+    "cid": "bili45962",
+    "title": "将夜",
+    "displayTitle": "将夜",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全19话",
+    "mediaType": "tv",
+    "rating": 9.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili26196",
+    "title": "我家大师兄是个反派",
+    "displayTitle": "我家大师兄是个反派",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全13话",
+    "mediaType": "tv",
+    "rating": 9.0
+   },
+   {
+    "source": "bili",
+    "cid": "bili32321",
+    "title": "大理寺日志",
+    "displayTitle": "大理寺日志",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili1689",
+    "title": "那年那兔那些事儿",
+    "displayTitle": "那年那兔那些事儿",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 9.7
+   },
+   {
+    "source": "bili",
+    "cid": "bili46632",
+    "title": "西游记",
+    "displayTitle": "西游记",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全52话",
+    "mediaType": "tv",
+    "rating": 9.8
+   },
+   {
+    "source": "bili",
+    "cid": "bili43554",
+    "title": "凸变英雄X",
+    "displayTitle": "凸变英雄X",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全24话",
+    "mediaType": "tv",
+    "rating": 9.5
+   },
+   {
+    "source": "bili",
+    "cid": "bili91792",
+    "title": "国产动画季度导视",
+    "displayTitle": "国产动画季度导视",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "mediaType": "tv",
+    "rating": 0
+   },
+   {
+    "source": "bili",
+    "cid": "bili25469",
+    "title": "如果历史是一群喵 1-3季",
+    "displayTitle": "如果历史是一群喵 1-3季",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全38话",
+    "mediaType": "tv",
+    "rating": 9.7
+   },
+   {
+    "source": "bili",
+    "cid": "bili5366",
+    "title": "虹猫蓝兔七侠传",
+    "displayTitle": "虹猫蓝兔七侠传",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全108话",
+    "mediaType": "tv",
+    "rating": 9.9
+   },
+   {
+    "source": "bili",
+    "cid": "bili97550",
+    "title": "虫小绿历史为什么之穿越篇",
+    "displayTitle": "虫小绿历史为什么之穿越篇",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "更新至102话",
+    "mediaType": "tv",
+    "rating": 0
+   },
+   {
+    "source": "bili",
+    "cid": "bili26193",
+    "title": "百妖谱",
+    "displayTitle": "百妖谱",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "mediaType": "tv",
+    "rating": 9.4
+   },
+   {
+    "source": "bili",
+    "cid": "bili26194",
+    "title": "仙王的日常生活",
+    "displayTitle": "仙王的日常生活",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全15话",
+    "mediaType": "tv",
+    "rating": 4.7
+   },
+   {
+    "source": "bili",
+    "cid": "bili284458",
+    "title": "和平精英：地铁逃生",
+    "displayTitle": "和平精英：地铁逃生",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全8话",
+    "mediaType": "tv",
+    "rating": 9.2
+   },
+   {
+    "source": "bili",
+    "cid": "bili73976",
+    "title": "中国奇谭2",
+    "displayTitle": "中国奇谭2",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全9话",
+    "mediaType": "tv",
+    "rating": 8.6
+   },
+   {
+    "source": "bili",
+    "cid": "bili662",
+    "title": "尸兄",
+    "displayTitle": "尸兄",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全41话",
+    "mediaType": "tv",
+    "rating": 9.2
+   }
+  ]
+ }
+}
