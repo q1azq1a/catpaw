@@ -1,0 +1,75 @@
+{
+ "run_at": "2027-01-01T00:45:10+08:00",
+ "tmdb_enabled": true,
+ "products": {
+  "mgtv-hot.json": {
+   "stats": {
+    "tv": {
+     "count": 40,
+     "matched_ratio": 0.3
+    },
+    "show": {
+     "count": 40,
+     "matched_ratio": 0.5
+    }
+   },
+   "generated_at": "2027-01-01T00:45:10+08:00",
+   "status": "written",
+   "reason": "ok",
+   "bytes": 51629
+  },
+  "qq-teaser.json": {
+   "stats": {
+    "tv": {
+     "count": 78,
+     "matched_ratio": 0.513
+    },
+    "movie": {
+     "count": 77,
+     "matched_ratio": 0.532
+    },
+    "variety": {
+     "count": 79,
+     "matched_ratio": 0.418
+    },
+    "anime": {
+     "count": 120,
+     "matched_ratio": 0.383
+    }
+   },
+   "generated_at": "2027-01-01T00:45:35+08:00",
+   "status": "written",
+   "reason": "ok",
+   "bytes": 165329
+  },
+  "theater-data.json": {
+   "stats": {
+    "X剧场": 3,
+    "十分剧场": 0,
+    "大家剧场": 0,
+    "小逗剧场": 0,
+    "微尘剧场": 0,
+    "恋恋剧场": 2,
+    "悬疑剧场": 0,
+    "板凳单元": 0,
+    "横屏短剧": 0,
+    "正午阳光": 8,
+    "玛卡巴卡的悬疑剧": 0,
+    "生花剧场": 0,
+    "白夜剧场": 4,
+    "萤火单元": 0,
+    "迷雾剧场": 9
+   },
+   "generated_at": "2027-01-01T00:45:35+08:00",
+   "status": "written",
+   "reason": "ok",
+   "bytes": 26295
+  }
+ },
+ "tmdb_stats": {
+  "cache_hit": 84,
+  "searched": 382,
+  "matched": 220,
+  "unmatched": 246
+ }
+}

@@ -1,22 +1,49 @@
 {
- "generated_at": "2026-12-31T22:50:41+08:00",
+ "generated_at": "2027-01-01T00:45:35+08:00",
  "source": "config/theaters.json seeds + TMDB enrich",
  "X剧场": {
   "aired": [
    {
-    "mediaType": "tv",
-    "title": "漫长的季节",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "黑土无言",
-    "rating": 0
-   },
-   {
+    "id": 258490,
+    "tmdbId": 258490,
     "mediaType": "tv",
     "title": "棋士",
-    "rating": 0
+    "description": "《棋士》主要探讨了世纪初剧烈社会变革下⼈的状态和选择。以世纪初的南方城市为背景，讲述了一个普通的围棋老师崔业（王宝强 饰）因一场意外卷入罪案，逐步走向犯罪，被身为警察的哥哥崔伟（陈明昊 饰）穷追不舍，兄弟二人黑白殊途的故事。",
+    "genreTitle": "悬疑, 犯罪",
+    "releaseDate": "2025-03-25",
+    "posterPath": "/1Q16z9yXH9tlCq6yz5Td65wsfob.jpg",
+    "backdropPath": "/zTfV8rTIeZmtEciQI7HJxOyKYoB.jpg",
+    "rating": 7.2,
+    "voteCount": 21,
+    "popularity": 12.7308
+   },
+   {
+    "id": 236616,
+    "tmdbId": 236616,
+    "mediaType": "tv",
+    "title": "黑土无言",
+    "description": "当兵出身的关宇心思缜密、作风严谨、身心素质极硬，破获大案小案无数，从一个淳朴、生猛的小白刑警一路成长为睿智老道且破案经验丰富的澜河县刑警队大队长。荣升刑警队长的关宇身体状况却每况愈下，1223大案案发后关宇临危受命。在时间压力，上级压力,痛失亲人和战友的情况下，罪恶的黑手仍然深藏冰河之下，面对这脉络交错牵连甚多的案件，关宇能否手中高举正义之光、希望之火能融化冰封的澜河...",
+    "genreTitle": "悬疑, 犯罪",
+    "releaseDate": "2024-01-10",
+    "posterPath": "/rE1pPrUop9zdGTnaK72DX1lJlxW.jpg",
+    "backdropPath": "/tUCHEWuO8QtJ26tgnIOnHBinVwl.jpg",
+    "rating": 7.2,
+    "voteCount": 4,
+    "popularity": 8.9269
+   },
+   {
+    "id": 225008,
+    "tmdbId": 225008,
+    "mediaType": "tv",
+    "title": "漫长的季节",
+    "description": "小城桦林，出租司机王响做梦也没想到，他还有机会遇到一个他此生最想遇到，又最怕遇到的人。是仇人还是故人？遇到了就得有交代，给自己，也给儿子。 彼时，火车司机王响意气风发，开的了二十挂的钢铁巨兽却管不好鸡毛蒜皮的三口小家，工厂摇摇欲坠，危机处处紧逼。 一包身份未明的碎尸像一块石头砸在桦林的水面上，也砸在王响的头脑里，这片涟漪一荡就是20年，荡到秋叶泛黄，从未停歇。 迷失的父亲，死亡的恋人、重逢的老友，因一个未解的谜题被困在三个不同的时代里，只为追寻一个跨越了过去、现在、未来的真相，当谜底揭开时，时空融为一体，在漫长的季节里只剩命运的挽歌。",
+    "genreTitle": "犯罪, 剧情, 悬疑",
+    "releaseDate": "2023-04-22",
+    "posterPath": "/tJLiKDYdfMskFkJXV1HnaQAdpGf.jpg",
+    "backdropPath": "/uaSyTpaECG7nXcDSkFWLw70mDX.jpg",
+    "rating": 8.9,
+    "voteCount": 122,
+    "popularity": 77.1639
    }
   ],
   "upcoming": []
@@ -40,14 +67,32 @@
  "恋恋剧场": {
   "aired": [
    {
-    "mediaType": "tv",
-    "title": "苍兰诀",
-    "rating": 0
-   },
-   {
+    "id": 214172,
+    "tmdbId": 214172,
     "mediaType": "tv",
     "title": "卿卿日常",
-    "rating": 0
+    "description": "因为一场联姻擢选，来自天南海北的女孩们齐聚新川。韬光养晦的新川六少主尹峥，与只想努力落选、在老家安逸度日的李薇意外结缘，共同开启了一段状况百出却又相映成趣的新生活。随着尹峥开府、上朝，二人逐渐口味相投、心意相通，携手共度三餐四季，并与其他性格命运各异的兄弟姐妹们相伴成长，一起书写着新川大家庭的温暖日常。",
+    "genreTitle": "喜剧, 剧情",
+    "releaseDate": "2022-11-10",
+    "posterPath": "/m6fbbZQ7NvkFCG8jvls5f5nl2Lf.jpg",
+    "backdropPath": "/ytMqU90MI12y8YHS4tqtFGYIWMl.jpg",
+    "rating": 7.1,
+    "voteCount": 30,
+    "popularity": 18.9323
+   },
+   {
+    "id": 130368,
+    "tmdbId": 130368,
+    "mediaType": "tv",
+    "title": "苍兰诀",
+    "description": "魄心族神女被魔尊东方青苍灭族，万年后重生成天界低阶仙女小兰花，无意间复活了困于昊天塔的灭族仇人魔尊。为获得自由，这次东方青苍要牺牲小兰花的神女之魂解开身上咒术封印，在此过程中，这个断情绝爱的大魔头却爱上了温顺可爱小精怪……",
+    "genreTitle": "剧情, 科幻奇幻",
+    "releaseDate": "2022-08-07",
+    "posterPath": "/wZp8xcADdOZ0FK6FEEtrKXjjdKJ.jpg",
+    "backdropPath": "/pECcUE53TjkrR2VsAgF7JICzH7k.jpg",
+    "rating": 8.2,
+    "voteCount": 191,
+    "popularity": 24.0214
    }
   ],
   "upcoming": []
@@ -67,44 +112,116 @@
  "正午阳光": {
   "aired": [
    {
-    "mediaType": "tv",
-    "title": "琅琊榜",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "伪装者",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "欢乐颂",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "知否知否应是绿肥红瘦",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "大江大河",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "山海情",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "县委大院",
-    "rating": 0
-   },
-   {
+    "id": 248736,
+    "tmdbId": 248736,
     "mediaType": "tv",
     "title": "凡人歌",
-    "rating": 0
+    "description": "当了五年全职主妇的沈琳遭遇丈夫那伟失业，夫妻双双无业，二胎嗷嗷待哺，房贷月月逼近，沈琳回归职场之路也频频碰壁之后，沈琳选择摆摊卖卤货实现再就业；名校毕业的沈磊在单位档案科工作，岁月静好，与世无争，妻子却因他安于现状与之离婚，沈磊信念崩塌，辞去工作，躲进终南山隐居；百万年薪的程序员那隽因高强度工作患了惊恐症，为怕失业拼命掩饰，让以及时行乐为人生态度的女友李晓悦难以理解，彼此相爱的两人渐行渐远。面对各自的人生窘境，他们不控诉不自怜，直面内心，共渡人生危机。",
+    "genreTitle": "剧情, 喜剧",
+    "releaseDate": "2024-08-31",
+    "posterPath": "/28PeO9lryQvabyopAeV47tXXAY0.jpg",
+    "backdropPath": "/cXBcaTOqUGX5dT3Ij2cfzdUdHck.jpg",
+    "rating": 7.2,
+    "voteCount": 6,
+    "popularity": 12.9961
+   },
+   {
+    "id": 210747,
+    "tmdbId": 210747,
+    "mediaType": "tv",
+    "title": "县委大院",
+    "description": "《县委大院》是献礼党的“二十大”的一项重要作品。讲述了梅晓歌和他在新旧县委大院里先后两任同事们在新时代之大趋势、大变革之下，顺势而为一路前行，艰苦奋斗，纵横上下实现理想的故事。反应了新时期党员干部敢担当、能作为的精神风貌，以潜移默化、共情共融的方式唱响时代最强音。剧中展现了广袤的中国大地之上最基层的干部，是普通又不凡的人，也是可爱的人。赞扬了新时期党员干部的砥砺奋进和党性修养，饱含人文关怀和价值思考。同时构建情感共同体，以基于现实基石的基层工作人员的故事，传递现实意义和时代价值。以高度的艺术感染力唱响时代主旋律。",
+    "genreTitle": "剧情",
+    "releaseDate": "2022-12-07",
+    "posterPath": "/8EMAJf52nAWzYqVadcQCA1OOIgo.jpg",
+    "backdropPath": "/6aLSiRHfvUL81wwv9ahS4qKG4sy.jpg",
+    "rating": 7.6,
+    "voteCount": 10,
+    "popularity": 12.5216
+   },
+   {
+    "id": 116586,
+    "tmdbId": 116586,
+    "mediaType": "tv",
+    "title": "山海情",
+    "description": "上世纪90年代，从宁夏贫瘠甲天下的西海固地区搬迁到玉泉营地区的移民们，从无到有地建设着他们的新家园，村干部马得福（黄轩 饰）操心着通电、灌溉用水等桩桩件件的问题，他足够努力，却不自信未来什么时候来。直到国家新的扶贫政策出台，福建对宁夏的扶贫事业进行对口援助，并建立了合作样板闽宁村，陈金山（郭京飞 饰）、凌一农（黄觉 饰）等一批优秀的福建干部、技术人员为闽宁镇洒下奋斗的汗水，帮助得福找到了未来的方向，白麦苗（黄尧 饰）、马得宝（白宇帆 饰）、李水花（热依扎 饰）等村里的年轻人也通过劳务输入、发展庭院经济等收获了自信。在发展的过程中，传统与现代，物质文明与精神文明，寻根与断根等问题不断突显，对于马喊水（张嘉益 饰）、白校长（祖峰 饰）、李大有（尤勇智 饰）这些上一辈的人们而言，挑战和转变也在不断发生着。从西海固走出的人们没有忘记他们的初心，他们没有断根，而是把根扎在了这片更肥沃的地方，互相扶持着走上了康庄大道。",
+    "genreTitle": "剧情",
+    "releaseDate": "2021-01-12",
+    "posterPath": "/tIYxfWYe9hM6HPHFsxaUGnuX6uy.jpg",
+    "backdropPath": "/eJGzjNsoe90thYysFNPAU115Xel.jpg",
+    "rating": 8.5,
+    "voteCount": 12,
+    "popularity": 13.6198
+   },
+   {
+    "id": 81502,
+    "tmdbId": 81502,
+    "mediaType": "tv",
+    "title": "知否知否应是绿肥红瘦",
+    "description": "盛家六姑娘盛明兰从小聪颖貌美，却遭遇嫡母不慈、姐妹难缠、父亲不重视、生母被害去世的困境。她藏起聪慧，掩埋锋芒，忍辱负重在逆境成长，在万般打压之下依然自立自强，终历尽艰难为母报仇。在这一过程中，盛明兰结识了宁远侯府二公子顾廷烨。顾廷烨帮过盛明兰，也刻薄地对待过盛明兰，他见过盛明兰软弱表皮下的聪慧锐利，也见过她刚强性格中的脆弱孤单，对她早已倾心。朝廷风云变幻，在顾廷烨的拥戴下，赵家旁支宗室子弟被立为太子，顾廷烨拿着勤王诏书，大破反贼，而后拥立新帝，成为新朝第一功臣。而后，顾廷烨略施巧计娶了盛明兰为妻。盛明兰婚后管家业、整侯府、铲奸佞，夫妻二人解除误会建立了深厚的感情，最终盛明兰与丈夫一同协助明君巩固政权，二人也收获了美满的人生。",
+    "genreTitle": "剧情, 家庭",
+    "releaseDate": "2018-12-23",
+    "posterPath": "/5R1YSPffQWEOwlXVAwxPYUmRH4z.jpg",
+    "backdropPath": "/qcahv2NiwpNcr2eRytSzbMkHHri.jpg",
+    "rating": 7.7,
+    "voteCount": 46,
+    "popularity": 23.6104
+   },
+   {
+    "id": 84856,
+    "tmdbId": 84856,
+    "mediaType": "tv",
+    "title": "大江大河",
+    "description": "1993年6月，东海化工与洛达公司的跨国合作正在如火如荼地推进，而促成东海合资的关键人物宋运辉，正在各方面都比不上东海的彭阳农药厂带着工人们搞工艺改革。经历了东海到彭阳巨大落差的农药外行宋运辉，依然秉持奋斗初心，坚持不懈带领大家进行低毒高效农药研发，让在被取缔边缘的小农药厂起死回生。雷东宝带领登峰电线厂合并小厂，成立雷霆电缆集群，立规矩、跑投标、搞外贸、招商引资，尝尽人情冷暖，他仍然把集体和村民的利益摆在首位。杨巡与梁思申合作建商场，搭上了梁家关系，生意场上不见光的阴影里，他几次在做好人还是做坏人之间徘徊，总还是挣扎着做心安之事。梁思申在合资中尽力平衡着洛达和东海的利益，洛达同事在一次中外摩擦中小题大做，借机提出让梁思申下台的条件，梁思申最终妥协，用自己的退出让东海恢复安全生产。从起初的避嫌到逐渐敞开心扉，宋运辉和梁思申互通心意，携手面对未来的挑战。一路浮沉，风云变幻，不变的是勇往直前的追梦人们的实干与拼搏。",
+    "genreTitle": "剧情",
+    "releaseDate": "2018-12-10",
+    "posterPath": "/fyYHn14aP3HJISqalER7E3S0qa0.jpg",
+    "backdropPath": "/9njs4uMroaRTbadHbMhObC6gEvx.jpg",
+    "rating": 8.5,
+    "voteCount": 21,
+    "popularity": 63.9839
+   },
+   {
+    "id": 66370,
+    "tmdbId": 66370,
+    "mediaType": "tv",
+    "title": "欢乐颂",
+    "description": "国际大都会上海，霓虹闪烁，人头攒动。多少年轻人从四面八方云集十里洋场，追寻着似乎触手可及的事业、爱情和梦想。在一个名为“欢乐颂”的小区，居住着五个年龄相仿的女孩子，分别是合租一套房的供职外企的“胡同公主”樊胜美（蒋欣饰 ）、家境良好的乖乖女关雎尔（乔欣 饰）、来自小城市的普通上班族邱莹莹（杨紫 饰），另外还有集美貌、智商事业于一身的海归女安迪（刘涛 饰）和古灵精怪的富二代曲筱绡（王子文 饰）。俗话说“三个女人一台戏”，更何况是五个有着不同性格、背景和人生经历的青春女孩。她们相互碰撞，彼此依偎，共同讲述了繁华城市中女孩子们的奋斗物语。",
+    "genreTitle": "剧情",
+    "releaseDate": "2016-04-18",
+    "posterPath": "/9dl4t6r20hIOmwa1iY5w2CEOy38.jpg",
+    "backdropPath": "/zod4ZmqjOioiPfKqLfAFl4e6xof.jpg",
+    "rating": 6.5,
+    "voteCount": 26,
+    "popularity": 94.8413
+   },
+   {
+    "id": 64197,
+    "tmdbId": 64197,
+    "mediaType": "tv",
+    "title": "琅琊榜",
+    "description": "十二年前七万赤焰军被奸人所害导致全军覆没，冤死梅岭，只剩少帅林殊侥幸生还。十二年后林殊改头换面化身“麒麟才子”梅长苏，建立江左盟，以“琅琊榜”第一才子的身份重返帝都。梅长苏背负血海深仇，暗中帮助昔日挚友靖王周旋于太子与誉王的斗争之中，同时又遇到了昔日未婚妻——云南王郡主穆霓凰却不能相见。梅长苏以病弱之躯为昭雪冤案、为振兴河山，踏上了一条黑暗又惊心动魄的夺嫡之路……",
+    "genreTitle": "剧情",
+    "releaseDate": "2015-09-19",
+    "posterPath": "/pzDC9rdyJhGdgVGoYuAj8LTHBtJ.jpg",
+    "backdropPath": "/4pBohJyXnAf7yvzyMTD1953RIjY.jpg",
+    "rating": 8.8,
+    "voteCount": 79,
+    "popularity": 61.6072
+   },
+   {
+    "id": 65176,
+    "tmdbId": 65176,
+    "mediaType": "tv",
+    "title": "伪装者",
+    "description": "故事发生在抗日战争如火如荼的关键阶段，汪伪政府投敌叛国，华夏大地民不聊生，炎黄子孙的命运危在旦夕。上海明氏企业的董事长明镜（刘敏涛 饰）胸怀赤诚，暗中资助中国共产党。她的弟弟明楼（靳东 饰）则在军统担任特工，行踪诡秘。姐弟俩的弟弟明台（胡歌 饰）饱读诗书，本无心政治，谁知却在飞赴香港途中被军统高官王天风绑架招揽。万般无奈之下，明台只能隐姓埋名接受培训，并最终成为军统驻上海站的一名特工。在接下来的行动中，他与中共锄奸小组的程锦云（王乐君 饰）多有配合，两人在行动中也培养出非凡的信任与感情。\n\n国内局势风云变化，这两个年轻人则将面临着命运的严苛考验……",
+    "genreTitle": "悬疑, 剧情",
+    "releaseDate": "2015-08-31",
+    "posterPath": "/dPFwcqEr9OrPABEwHVZPtwHg6zD.jpg",
+    "backdropPath": "/gffJjryXbn3JCJ7Rw4nUyQGzB8l.jpg",
+    "rating": 8.3,
+    "voteCount": 20,
+    "popularity": 30.1133
    }
   ],
   "upcoming": []
@@ -120,24 +237,58 @@
  "白夜剧场": {
   "aired": [
    {
-    "mediaType": "tv",
-    "title": "白夜追凶",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "边水往事",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "雪迷宫",
-    "rating": 0
-   },
-   {
+    "id": 337458,
+    "tmdbId": 337458,
     "mediaType": "tv",
     "title": "白夜破晓",
-    "rating": 0
+    "description": "白夜系列之《白夜破晓》讲述了被灭门惨案牵连的双胞胎兄弟关宏峰和关宏宇（潘粤明 饰），与隐藏在暗处的犯罪组织对抗，联合多方力量，追查“2·13灭门案”真相，最终光明战胜黑暗的故事。",
+    "releaseDate": "2024-11-20",
+    "posterPath": "/6TTbLmRzhb7ptpBS1KAlK00Wkcb.jpg",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.3138
+   },
+   {
+    "id": 253649,
+    "tmdbId": 253649,
+    "mediaType": "tv",
+    "title": "雪迷宫",
+    "description": "九七年，禁毒局尚未成立，面对突然爆发的毒品危机，东北哈岚市临时组建了一支精英队伍，他们各有所长，但都对新型毒品一无所知……年轻刑警们不仅要面对穷凶极恶的贩毒集团、狡诈离奇的运毒手段，更要经受情与法的抉择、正义与人性的考验。他们肝胆相照、披荆斩棘，铸就了一段惩奸除恶的热血传奇。",
+    "genreTitle": "悬疑, 犯罪, 剧情",
+    "releaseDate": "2024-09-03",
+    "posterPath": "/pcJQmbSk5xwXYTj4M9A8xa5vm9p.jpg",
+    "backdropPath": "/w63L1IOedvSv19Oq61ohJlrPDTJ.jpg",
+    "rating": 8.1,
+    "voteCount": 10,
+    "popularity": 15.8481
+   },
+   {
+    "id": 252636,
+    "tmdbId": 252636,
+    "mediaType": "tv",
+    "title": "边水往事",
+    "description": "三边坡，一处鱼龙混杂的热带异域，一个繁茂与衰败并生的斑驳之地。意外流落三边坡的打工小白沈星（郭麒麟饰）遇到在多方势力间游走的三边坡和事佬猜叔（吴镇宇饰），一场冒险，一段善良微光指引下的回归，在留与逃的挣扎正在上演 。",
+    "genreTitle": "剧情, 犯罪",
+    "releaseDate": "2024-08-16",
+    "posterPath": "/fhlimtLNQKYdvgArV3aXCiB49RI.jpg",
+    "backdropPath": "/zWZJV304xSYKa2KRs73jyhnlz1c.jpg",
+    "rating": 7.3,
+    "voteCount": 29,
+    "popularity": 14.4483
+   },
+   {
+    "id": 73982,
+    "tmdbId": 73982,
+    "mediaType": "tv",
+    "title": "白夜追凶",
+    "description": "一场灭门惨案，让原本逍遥浪荡的关宏宇成了在逃的通缉嫌犯。身为刑侦支队队长的双胞胎哥哥关宏峰，誓要查出真相，但出于亲属回避的原则，警队禁止关宏峰参与灭门案的调查工作，关宏峰义愤辞职。调任了代支队长的周巡处于破案压力，也为了追寻关宏宇的下落，他设计让离职的关宏峰以“编外顾问”的身份继续参与各大重案要案的调查，而警队所有人都被隐瞒了。由于罹患“黑暗恐惧症”，白天和黑夜出现在警队的“顾问关宏峰”，其实是由孪生兄弟二人白夜分饰，性格迥异的兄弟两人在警队中马脚不断，背负着随时被周巡及各路人马发现的危险，一路侦破了各种大案要案，目的只是想伺机调阅灭门案的案卷查出真相，以还清白。",
+    "genreTitle": "犯罪, 剧情, 悬疑",
+    "releaseDate": "2017-08-30",
+    "posterPath": "/cMUymzvJL0MeXR7OuuBmR0KGaxZ.jpg",
+    "backdropPath": "/fBClDP2SLBn4NlqYSMkZwky3VEp.jpg",
+    "rating": 8.2,
+    "voteCount": 58,
+    "popularity": 22.9303
    }
   ],
   "upcoming": []
@@ -149,49 +300,130 @@
  "迷雾剧场": {
   "aired": [
    {
-    "mediaType": "tv",
-    "title": "无证之罪",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "隐秘的角落",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "沉默的真相",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "八角亭谜雾",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "谁是凶手",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "淘金",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "回响",
-    "rating": 0
-   },
-   {
-    "mediaType": "tv",
-    "title": "平原上的摩西",
-    "rating": 0
-   },
-   {
+    "id": 258924,
+    "tmdbId": 258924,
     "mediaType": "tv",
     "title": "错位",
-    "rating": 0
+    "description": "　　故事以一桩“雨夜悬案”拉开序幕。刑警姜光明（马伊琍 饰）和新人警察石落（高至霆 饰）在调查一起独居女性被害案时，意外发现知名作家顾己鸣（佟大为 饰）的最新小说《黑雨》中所描绘的犯罪现场，与他们正在调查的案发现场惊人地重合。虚构与现实的交错，为警方的调查打开了新的突破口，但也将他们引向了更深的迷局。\n\n　　随着调查的深入，一个关乎“案中案”的真相被层层揭开。表面上光鲜亮丽的作家顾己鸣，其背后却隐藏着一段不为人知的黑暗过往。为了成名，他不惜利用前女友江娜（郑水晶 饰）的感情与帮助，窃取作家唐寻（王劲松 饰）的手稿作为创作灵感。当他发现江娜可能成为其飞黄腾达的障碍时，竟痛下杀手，背上人命。而在这一连串的事件背后，刑警姜光明也因丈夫的背叛，陷入了婚姻与事业的双重危机。\n\n　　最终，在警方的缜密调查下，顾己鸣的罪行昭然若揭，在婚礼上被绳之以法。而姜光明也在经历这一切后，选择勇敢面对生活，开启新的人生。",
+    "genreTitle": "犯罪, 悬疑, 剧情",
+    "releaseDate": "2024-07-11",
+    "posterPath": "/7gazZhvjdzJKRuA4bF6YOoYdRDW.jpg",
+    "backdropPath": "/xji1QKejfyjUF4dDtGJSO6iRx6B.jpg",
+    "rating": 7.4,
+    "voteCount": 9,
+    "popularity": 10.5282
+   },
+   {
+    "id": 222186,
+    "tmdbId": 222186,
+    "mediaType": "tv",
+    "title": "回响",
+    "description": "本剧以女警察冉咚咚及专案组成员侦破一桩凶杀案为主线，以女主角冉咚咚的夫妻感情生活为副线，双线交织，成功地塑造了一位追求真相、惩恶扬善的女警察形象。在侦破案件过程中，她克服了扑朔迷离的案情、丈夫是否背叛自己的心理干扰以及工作压力造成的轻度抑郁等三重困难，最终把罪犯绳之以法。",
+    "genreTitle": "剧情, 悬疑",
+    "releaseDate": "2023-03-16",
+    "posterPath": "/eECDfNRvwMO45622KFmTvcqDRKz.jpg",
+    "backdropPath": "/5WUc245D9APDn06UNWeQCRtmCsB.jpg",
+    "rating": 7.5,
+    "voteCount": 4,
+    "popularity": 10.7721
+   },
+   {
+    "id": 136440,
+    "tmdbId": 136440,
+    "mediaType": "tv",
+    "title": "平原上的摩西",
+    "description": "该剧改编自双雪涛同名小说，讲述了由一起出租车司机被杀案揭开的陈年往事。曾经的叛逆少年庄树（董子健 饰）成为刑警后负责侦查7年前的旧案，疑犯却逐渐指向了儿时留给自己美好记忆的邻家父女。随着调查的深入，一颗烟头让案情拨云见日，刑警悲哀的发现，自己可能也是当年那场惨案的参与者。",
+    "genreTitle": "剧情, 犯罪, 悬疑",
+    "releaseDate": "2023-01-16",
+    "posterPath": "/aRByCc2xes5JvojMrPcrZRLVW77.jpg",
+    "backdropPath": "/iXeioJrnO7XNC0h12Piw3kAWTgC.jpg",
+    "rating": 7.5,
+    "voteCount": 14,
+    "popularity": 2.2469
+   },
+   {
+    "id": 132281,
+    "tmdbId": 132281,
+    "mediaType": "tv",
+    "title": "淘金",
+    "description": "拱马国淘金区四木场，淘金客们要赶在雨季来临前淘到更多的砂金。金老板武建超为退休上岸积攒了数年的砂金被人摸走，又遭遇河段将被吞并的危机，背后操控这一切的是一个绰号为“猫头鹰”的神秘金贩。淘金新手陈保金为追寻哥哥意外死亡的真相，孤身一人来到拱马，却深陷迷局。突如其来的“洗场”，让淘金客们一季的辛苦与期冀付之东流。众人孤注一掷，奔向荒废数十年的姊妹岭老金场做最后一搏。淘金客们闯入深山老林，死亡的阴影一路伴随，而“猫头鹰”也逐渐浮出水面。",
+    "genreTitle": "犯罪, 剧情, 悬疑",
+    "releaseDate": "2022-01-18",
+    "posterPath": "/8aNMRIoYUorGEMmQF5kstZZKsVg.jpg",
+    "backdropPath": "/zwVk6EQe3eMu1oLM467kT3MF84I.jpg",
+    "rating": 8.0,
+    "voteCount": 1,
+    "popularity": 7.4976
+   },
+   {
+    "id": 131552,
+    "tmdbId": 131552,
+    "mediaType": "tv",
+    "title": "谁是凶手",
+    "description": "一起发生在南方四线小城海舟市的连环凶案，在真相尘封了十六年之后，与这宗悬案有着千丝万缕的联系的人们，在各自不可告人的秘密中，一起等待真相浮出水面。",
+    "genreTitle": "犯罪, 剧情, 悬疑",
+    "releaseDate": "2021-12-05",
+    "posterPath": "/aIxgcsNoB3bkLs9AGKgD0ESzzXE.jpg",
+    "backdropPath": "/258xf6i7Va9m7pPXJ1xJwNjCFfD.jpg",
+    "rating": 7.3,
+    "voteCount": 10,
+    "popularity": 10.5018
+   },
+   {
+    "id": 125460,
+    "tmdbId": 125460,
+    "mediaType": "tv",
+    "title": "八角亭谜雾",
+    "description": "十七年前，玄家小妹玄珍离奇被杀，案件搁置多年，不知真凶是何人。玄珍的双胞胎姐姐玄珠远走他乡。十七年后，小镇的又一宗凶杀案与玄家扯上关系，玄珍的哥哥玄梁成了嫌疑人对象，玄母命悬一线，四分五裂的家人在故乡重聚。 随着旧案真相渐渐浮出水面，备受煎熬的兄妹多年矛盾也终于再次爆发。一家四口将何去何从？",
+    "genreTitle": "犯罪, 家庭, 悬疑",
+    "releaseDate": "2021-10-13",
+    "posterPath": "/oZZT377nQBkyJj7a963PrAlVUoX.jpg",
+    "backdropPath": "/8rpZkWvBPaX9anEqQh2nYk9okJl.jpg",
+    "rating": 6.3,
+    "voteCount": 6,
+    "popularity": 1.6546
+   },
+   {
+    "id": 105053,
+    "tmdbId": 105053,
+    "mediaType": "tv",
+    "title": "沉默的真相",
+    "description": "一起看似简单的自杀案，背后隐藏着一个不可告人的巨大秘密；为了揭开这个秘密， 一群人历经七载，付出无数代价，甚至赌上性命…一个曾有大好前途，四平八稳的检察官江阳，但因受贿贪污，坐牢三年，再次出现在公众视野里竟是他出现在行李箱里的蜷缩的尸体；运送他尸体的当地著名律师张超。此案引发全市关注，刑警严良介入负责此案，与张超正面交锋。张超承认犯罪，却在接受法院宣判时当场翻供，并拿出不在场证据，案件陷入死局。",
+    "genreTitle": "剧情, 悬疑, 犯罪",
+    "releaseDate": "2020-09-16",
+    "posterPath": "/wU5L7mZA0Yy764D1WPP2403d0MG.jpg",
+    "backdropPath": "/bXTMPZsqyIprQl89ZzFYLEi05jI.jpg",
+    "rating": 8.5,
+    "voteCount": 65,
+    "popularity": 10.8798
+   },
+   {
+    "id": 104960,
+    "tmdbId": 104960,
+    "mediaType": "tv",
+    "title": "隐秘的角落",
+    "description": "该剧改编自紫金陈推理小说《坏小孩》，讲述了沿海小城的三个孩子在景区游玩时无意拍摄记录了一次谋杀，他们的冒险也由此展开。扑朔迷离的案情，将几个家庭裹挟其中，带向不可预知的未来……",
+    "genreTitle": "犯罪, 悬疑, 剧情",
+    "releaseDate": "2020-06-16",
+    "posterPath": "/zlaml7IKAIPa3NJE9LhRveELD0v.jpg",
+    "backdropPath": "/22DU3JT5EJ6fCkCUB8iYgwI8stO.jpg",
+    "rating": 8.4,
+    "voteCount": 85,
+    "popularity": 12.886
+   },
+   {
+    "id": 73386,
+    "tmdbId": 73386,
+    "mediaType": "tv",
+    "title": "无证之罪",
+    "description": "奔忙在都市森林中的蚁族白领，为了保护自己心爱的姑娘，无意间卷入了一场杀人案，成为凶案嫌犯。原本死水般的庸碌生活被瞬间打破，在警方和黑帮的双重追查下，求生的本能使人性在在危机中慢慢发酵出危险的味道。",
+    "genreTitle": "剧情, 犯罪",
+    "releaseDate": "2017-09-06",
+    "posterPath": "/xufu1tAufjKOsCMkY3T6QqubJTf.jpg",
+    "backdropPath": "/mKpxx0dDE2crQm8MJptBVaRtTKk.jpg",
+    "rating": 8.4,
+    "voteCount": 25,
+    "popularity": 10.7077
    }
   ],
   "upcoming": []
