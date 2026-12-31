@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:14:57+08:00",
+ "generated_at": "2027-01-01T07:09:02+08:00",
  "source": "mgtv pianku pcweb v3",
  "tv": [
   {
@@ -452,6 +452,21 @@
    "rating": 0
   },
   {
+   "id": 224755,
+   "tmdbId": 224755,
+   "mediaType": "tv",
+   "title": "女子推理社",
+   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2023-04-18",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
+   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
+   "rating": 9.5,
+   "voteCount": 4,
+   "popularity": 33.9866
+  },
+  {
    "id": 339488,
    "tmdbId": 339488,
    "mediaType": "tv",
@@ -468,32 +483,17 @@
   },
   {
    "mediaType": "tv",
-   "title": "甜蜜的任务 2027",
-   "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
-   "genreTitle": "访谈, 芒果出品",
+   "title": "声生不息·天涯共此时",
+   "description": "《声生不息·天涯共此时》是一档音乐文化交流节目，本季节目由来自两岸的优秀歌手组成常驻队伍，根据单轮主题，迎来一位常驻带领的对应数量特邀歌手组成的飞行队伍，两队展开宝岛金曲竞演对决，角逐领衔两岸观众大合唱的机会。节目在大陆主会场和台湾环岛分会场同步连线录制，以深入宝岛烟火日常的纪实拍摄、直击两岸共鸣音乐主题和两岸交流特别环节，架起两岸民众对话的桥梁，多维度促成以音乐为媒介的民间交流。",
+   "genreTitle": "音乐, 文化",
    "lastUpdateDate": "2026-12-31",
    "rating": 0
   },
   {
-   "id": 224755,
-   "tmdbId": 224755,
    "mediaType": "tv",
-   "title": "女子推理社",
-   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2023-04-18",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
-   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
-   "rating": 9.5,
-   "voteCount": 4,
-   "popularity": 33.9866
-  },
-  {
-   "mediaType": "tv",
-   "title": "声生不息·天涯共此时",
-   "description": "《声生不息·天涯共此时》是一档音乐文化交流节目，本季节目由来自两岸的优秀歌手组成常驻队伍，根据单轮主题，迎来一位常驻带领的对应数量特邀歌手组成的飞行队伍，两队展开宝岛金曲竞演对决，角逐领衔两岸观众大合唱的机会。节目在大陆主会场和台湾环岛分会场同步连线录制，以深入宝岛烟火日常的纪实拍摄、直击两岸共鸣音乐主题和两岸交流特别环节，架起两岸民众对话的桥梁，多维度促成以音乐为媒介的民间交流。",
-   "genreTitle": "音乐, 文化",
+   "title": "甜蜜的任务 2027",
+   "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
+   "genreTitle": "访谈, 芒果出品",
    "lastUpdateDate": "2026-12-31",
    "rating": 0
   },
@@ -519,7 +519,7 @@
    "description": "《后会友期》延续真实生活的叙事，针对当代人际疏离的普遍现象，拟邀请四组许久未见的朋友，进行集体旅行。在旅途中共同经历极致的美景，极限的体验，在不同的人生境遇中，重新面对友情的课题，找寻与朋友，与自我，与时间的相处，领悟友谊的价值和意义。",
    "genreTitle": "真人秀",
    "releaseDate": "2026-10-22",
-   "lastUpdateDate": "2026-12-31",
+   "lastUpdateDate": "2027-01-01",
    "posterPath": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
    "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
    "rating": 9.0,
@@ -554,7 +554,7 @@
    "title": "京东陪你看跨晚",
    "description": "依托《2026-2027湖南卫视芒果TV跨年演唱会》打造第二现场沉浸式超长跨年陪看聚会。好友团组队游戏，嘉宾轮番串门、独家话题、趣味挑战解锁京东跨年夜惊喜福利。",
    "genreTitle": "晚会",
-   "lastUpdateDate": "2026-12-31",
+   "lastUpdateDate": "2027-01-01",
    "rating": 0
   },
   {
@@ -562,23 +562,8 @@
    "title": "剧里有我们",
    "description": "《剧里有我们》是一档从电视剧出发，聊时代与生活的视频播客。主理人牛梦笛与台前幕后的创作者围坐对谈，重温经典。在剧中人的宠辱不惊中，寻得人生智慧。毕竟，每一部戏里，都藏着我们的故事。",
    "genreTitle": "播客",
-   "lastUpdateDate": "2026-12-30",
-   "rating": 0
-  },
-  {
-   "id": 304080,
-   "tmdbId": 304080,
-   "mediaType": "tv",
-   "title": "当家爸爸的聚会",
-   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
-   "genreTitle": "真人秀, 家庭",
-   "releaseDate": "2025-10-15",
    "lastUpdateDate": "2026-12-31",
-   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
-   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.7514
+   "rating": 0
   },
   {
    "id": 326406,
@@ -596,6 +581,21 @@
    "popularity": 2.5596
   },
   {
+   "id": 304080,
+   "tmdbId": 304080,
+   "mediaType": "tv",
+   "title": "当家爸爸的聚会",
+   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
+   "genreTitle": "真人秀, 家庭",
+   "releaseDate": "2025-10-15",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
+   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.7514
+  },
+  {
    "id": 154538,
    "tmdbId": 154538,
    "mediaType": "tv",
@@ -609,20 +609,6 @@
    "rating": 4.0,
    "voteCount": 1,
    "popularity": 1.6373
-  },
-  {
-   "id": 345379,
-   "tmdbId": 345379,
-   "mediaType": "tv",
-   "title": "单程博弈法",
-   "description": "八位性格迥异的青年首发集结，每人持有一张不可交易、不可摧毁的“单程车票”。他们以“宝藏猎人”身份入局，通过主游戏、1v1 挑战等环节，以极简博弈规则搭建真实青年社交实验场，让年轻人在竞争与合作、取舍与担当中照见诚信、规则意识与互助精神。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-09",
-   "lastUpdateDate": "2026-12-30",
-   "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
-   "rating": 10.0,
-   "voteCount": 1,
-   "popularity": 0.5702
   },
   {
    "id": 346346,
@@ -640,19 +626,18 @@
    "popularity": 0.8216
   },
   {
-   "id": 344323,
-   "tmdbId": 344323,
+   "id": 345379,
+   "tmdbId": 345379,
    "mediaType": "tv",
-   "title": "先出发再说",
-   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+   "title": "单程博弈法",
+   "description": "八位性格迥异的青年首发集结，每人持有一张不可交易、不可摧毁的“单程车票”。他们以“宝藏猎人”身份入局，通过主游戏、1v1 挑战等环节，以极简博弈规则搭建真实青年社交实验场，让年轻人在竞争与合作、取舍与担当中照见诚信、规则意识与互助精神。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-12-04",
-   "lastUpdateDate": "2026-12-29",
-   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
-   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 4.0726
+   "releaseDate": "2026-12-09",
+   "lastUpdateDate": "2026-12-30",
+   "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+   "rating": 10.0,
+   "voteCount": 1,
+   "popularity": 0.5702
   },
   {
    "id": 347388,
@@ -667,6 +652,21 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 0.5653
+  },
+  {
+   "id": 344323,
+   "tmdbId": 344323,
+   "mediaType": "tv",
+   "title": "先出发再说",
+   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-04",
+   "lastUpdateDate": "2026-12-29",
+   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
+   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 4.0726
   },
   {
    "id": 81123,
@@ -708,19 +708,12 @@
    "rating": 0
   },
   {
-   "id": 343957,
-   "tmdbId": 343957,
    "mediaType": "tv",
-   "title": "好好生活",
-   "description": "《好好生活》是一档生活实验真人秀节目，节目将讲述4位嘉宾用20天，在“预支”一定生活费并按期结清的设定下探索好好生活的N种方式。传递“好好生活不是花掉多少成本，而是能够奋斗出多少成本”的生活哲学。",
+   "title": "你好，星期六 2026",
+   "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-11-28",
-   "lastUpdateDate": "2026-12-28",
-   "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
-   "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 1.683
+   "lastUpdateDate": "2026-12-30",
+   "rating": 0
   },
   {
    "id": 342259,
@@ -738,12 +731,19 @@
    "popularity": 2.6364
   },
   {
+   "id": 343957,
+   "tmdbId": 343957,
    "mediaType": "tv",
-   "title": "你好，星期六 2026",
-   "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
+   "title": "好好生活",
+   "description": "《好好生活》是一档生活实验真人秀节目，节目将讲述4位嘉宾用20天，在“预支”一定生活费并按期结清的设定下探索好好生活的N种方式。传递“好好生活不是花掉多少成本，而是能够奋斗出多少成本”的生活哲学。",
    "genreTitle": "真人秀",
-   "lastUpdateDate": "2026-12-30",
-   "rating": 0
+   "releaseDate": "2026-11-28",
+   "lastUpdateDate": "2026-12-28",
+   "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
+   "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 1.683
   },
   {
    "id": 114473,
@@ -785,20 +785,6 @@
    "rating": 0
   },
   {
-   "id": 323399,
-   "tmdbId": 323399,
-   "mediaType": "tv",
-   "title": "创投新势力",
-   "description": "《创投新势力 第三季》是一档银行个性化定制节目，由著名财经专家领衔，创投、智库专家支持，选择中国专精特新领军企业为核心展示及拍摄对象，通过外景拍摄及演播厅路演等形式发掘企业的创新经验，讲述中国专精特新领域的新质生产力发展故事，力求为观众展开一幅充满活力、勇于探索的全国科技生态的崭新画卷。",
-   "genreTitle": "纪录片",
-   "releaseDate": "2024-09-09",
-   "lastUpdateDate": "2026-12-27",
-   "posterPath": "/mGCpQ8TjDH1iAuoPZ3YckDUglK6.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.1635
-  },
-  {
    "id": 341434,
    "tmdbId": 341434,
    "mediaType": "tv",
@@ -812,6 +798,20 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 1.8579
+  },
+  {
+   "id": 323399,
+   "tmdbId": 323399,
+   "mediaType": "tv",
+   "title": "创投新势力",
+   "description": "《创投新势力 第三季》是一档银行个性化定制节目，由著名财经专家领衔，创投、智库专家支持，选择中国专精特新领军企业为核心展示及拍摄对象，通过外景拍摄及演播厅路演等形式发掘企业的创新经验，讲述中国专精特新领域的新质生产力发展故事，力求为观众展开一幅充满活力、勇于探索的全国科技生态的崭新画卷。",
+   "genreTitle": "纪录片",
+   "releaseDate": "2024-09-09",
+   "lastUpdateDate": "2026-12-27",
+   "posterPath": "/mGCpQ8TjDH1iAuoPZ3YckDUglK6.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.1635
   },
   {
    "mediaType": "tv",
@@ -861,16 +861,16 @@
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 无损全景声",
-   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
+   "title": "好一个出道发布会 限定企划",
+   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 限定企划",
-   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
+   "title": "好一个出道发布会 无损全景声",
+   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0

@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T01:12:08+08:00",
+ "generated_at": "2027-01-01T07:07:00+08:00",
  "sources": {
   "guduo": {
    "ok": true,
-   "generated_at": "2027-01-01T01:13:46+08:00",
+   "generated_at": "2027-01-01T07:08:10+08:00",
    "count": {
     "剧集": 20,
     "动漫": 20,
@@ -14,7 +14,7 @@
   },
   "bangumi": {
    "ok": true,
-   "generated_at": "2027-01-01T01:14:57+08:00",
+   "generated_at": "2027-01-01T07:09:02+08:00",
    "count": 120,
    "file": "bangumi-hot.json"
   },
@@ -28,8 +28,8 @@
  },
  "tmdb": {
   "enabled": true,
-  "matched": 181,
-  "cached": 1,
+  "matched": 4,
+  "cached": 178,
   "unmatched": 18,
   "skipped": 0
  }

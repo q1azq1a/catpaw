@@ -1,7 +1,23 @@
 {
- "generated_at": "2027-01-01T00:57:12+08:00",
+ "generated_at": "2027-01-01T06:57:37+08:00",
  "source": "douban-public (self-built pipeline)",
  "items": [
+  {
+   "title": "双胞胎",
+   "mediaType": "tv",
+   "tmdbId": 46046,
+   "id": 46046,
+   "doubanId": "36812705",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情,惊悚,犯罪",
+   "rating": 7.8,
+   "doubanRating": 0.0,
+   "posterPath": "/hVtSumMfU8Rtq7L2axK8c40OW7n.jpg",
+   "backdropPath": "/8i9dzQdbfdFM4KMiSwFm8KxbQs0.jpg",
+   "description": "故事围绕深陷无爱婚姻的女主角妮可拉（麦肯兹·戴维斯 饰）展开。她与丈夫亚当（詹米·多南 饰）的关系令人窒息，直到亚当疏远多年的同卵双胞胎兄弟李突然重返她的生活。妮可拉与李之间纠葛的旧情瞬间点燃，威胁着现有的一切。\n一场突如其来的致命意外和电光火石间的决定彻底改变了局势——在接下来的短短一周内，为了保护孩子并掩盖真相，妮可拉与李被迫联手，在谎言与秘密编织的罗网中苦苦支撑。\n该剧翻拍自2019年的挪威悬疑犯罪剧《双胞胎》。",
+   "episodeText": "",
+   "region": "美国"
+  },
   {
    "title": "On Deck",
    "mediaType": "tv",
@@ -67,22 +83,6 @@
    "region": "西班牙"
   },
   {
-   "title": "双胞胎",
-   "mediaType": "tv",
-   "tmdbId": 46046,
-   "id": 46046,
-   "doubanId": "36812705",
-   "releaseDate": "2027-01-01",
-   "genreTitle": "剧情,惊悚,犯罪",
-   "rating": 7.8,
-   "doubanRating": 0.0,
-   "posterPath": "/hVtSumMfU8Rtq7L2axK8c40OW7n.jpg",
-   "backdropPath": "/8i9dzQdbfdFM4KMiSwFm8KxbQs0.jpg",
-   "description": "故事围绕深陷无爱婚姻的女主角妮可拉（麦肯兹·戴维斯 饰）展开。她与丈夫亚当（詹米·多南 饰）的关系令人窒息，直到亚当疏远多年的同卵双胞胎兄弟李突然重返她的生活。妮可拉与李之间纠葛的旧情瞬间点燃，威胁着现有的一切。\n一场突如其来的致命意外和电光火石间的决定彻底改变了局势——在接下来的短短一周内，为了保护孩子并掩盖真相，妮可拉与李被迫联手，在谎言与秘密编织的罗网中苦苦支撑。\n该剧翻拍自2019年的挪威悬疑犯罪剧《双胞胎》。",
-   "episodeText": "",
-   "region": "美国"
-  },
-  {
    "title": "挑夫",
    "mediaType": "tv",
    "tmdbId": 0,
@@ -131,18 +131,18 @@
    "region": "中国大陆"
   },
   {
-   "title": "奇妙萌可之鲸鱼宝石传说",
-   "mediaType": "movie",
-   "tmdbId": 1436168,
-   "id": 1436168,
-   "doubanId": "38454421",
+   "title": "末日度假酒店第四季",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39181645",
    "releaseDate": "2027-01-01",
-   "genreTitle": "动画,家庭,奇幻",
-   "rating": 9.8,
+   "genreTitle": "",
+   "rating": 0.0,
    "doubanRating": 0.0,
-   "posterPath": "/c9p7tngr37QJkzoAOaSjvpL94CY.jpg",
-   "backdropPath": "/mGC9sOyugcUELQ8LH2kl2kQXtFu.jpg",
-   "description": "梦幻之旅萌力全开！乐美公主与萌可勇闯深海，用爱与魔法开启一场守护妈妈的奇幻冒险！\n乐美公主与母亲爱心王后之间总是磕磕绊绊——她想做的事，和母亲要她做的事，常常不一样。\n直到一天，一场突如其来的变故席卷整个情感星球，爱心王后被卷入深海，消失无踪。乐美甚至来不及说一声抱歉，也没能最后一次拥抱母亲……\n为了打败恶龙找回妈妈，乐美携手萌可与新伙伴勇闯深海。梦幻绚丽的海底王国、危机四伏的海盗船……接连不断的奇妙际遇，让这场海洋冒险充满惊喜与挑战！\n鲸鱼宝石究竟蕴藏着怎样的力量？乐美能否跨越重重险阻，与妈妈再次相见？又能否在这场冒险中，揭开妈妈从未说出口的秘密？",
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938742209.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938742209.jpg",
+   "description": "",
    "episodeText": "",
    "region": "中国大陆"
   },
@@ -159,6 +159,22 @@
    "posterPath": "/8LljiFtIWifvUOPO9rWUK5FGb2D.jpg",
    "backdropPath": "/nK0FdbiOKHLeCO6pNcBa9oEqBeS.jpg",
    "description": "日本水原家族后人想高价收购中国下灌村半副最古老的斑竹麻将，遭下灌村麻将传人“和爷”断然拒绝，于是双方将展开一场巅峰对决。“和爷”要下灌村骆青青引在长沙创业的同学李志刚入局。此时，水原已将麻将世界冠军佐佐木潜入下灌村，被李志刚识破。双方上演了一幕假戏真做又真戏假做的麻将合一之旅。在这场麻将对决过程中，李志刚实现了个人的成长与转变，也收获了属于自己的爱情。",
+   "episodeText": "",
+   "region": "中国大陆"
+  },
+  {
+   "title": "奇妙萌可之鲸鱼宝石传说",
+   "mediaType": "movie",
+   "tmdbId": 1436168,
+   "id": 1436168,
+   "doubanId": "38454421",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "动画,家庭,奇幻",
+   "rating": 9.8,
+   "doubanRating": 0.0,
+   "posterPath": "/c9p7tngr37QJkzoAOaSjvpL94CY.jpg",
+   "backdropPath": "/mGC9sOyugcUELQ8LH2kl2kQXtFu.jpg",
+   "description": "梦幻之旅萌力全开！乐美公主与萌可勇闯深海，用爱与魔法开启一场守护妈妈的奇幻冒险！\n乐美公主与母亲爱心王后之间总是磕磕绊绊——她想做的事，和母亲要她做的事，常常不一样。\n直到一天，一场突如其来的变故席卷整个情感星球，爱心王后被卷入深海，消失无踪。乐美甚至来不及说一声抱歉，也没能最后一次拥抱母亲……\n为了打败恶龙找回妈妈，乐美携手萌可与新伙伴勇闯深海。梦幻绚丽的海底王国、危机四伏的海盗船……接连不断的奇妙际遇，让这场海洋冒险充满惊喜与挑战！\n鲸鱼宝石究竟蕴藏着怎样的力量？乐美能否跨越重重险阻，与妈妈再次相见？又能否在这场冒险中，揭开妈妈从未说出口的秘密？",
    "episodeText": "",
    "region": "中国大陆"
   }
