@@ -8,9 +8,13 @@
 
 数据源（豆瓣公开页面接口，无需登录）：
   - 热榜：m.douban.com/rexxar/api/v2/subject_collection/<collection>/items
-  - 即将上线候选：movie.douban.com/j/new_search_subjects?sort=R（按上映日期）
-    再逐条取 m.douban.com/rexxar/api/v2/<tv|movie>/<id> 详情核 pubdate，
-    只保留首播/上映日期 >= 今天（Asia/Shanghai）的条目。
+  - 即将上线（新剧来袭）：豆瓣 App「即将播出」同款榜单
+    m.douban.com/rexxar/api/v2/<tv|movie>/coming_soon 全量分页（剧+电影），
+    只留未播出、pubdate 精确日期、今天起 90 天内；TMDB 必须匹配上才保留
+    （标题去季数搜索、输出保留第几季，年份/决定性类型/国家防串，类型重合
+    打分择优，只要海报不强制横图）；清洗同 TMDB ID 只留最早、国产动画
+    想看<50 丢、国产高季数>=10 季且想看<200 丢；按上线日期升序最多 64 条。
+    （2027-01-01 用户定版：筛选/匹配按此口径，样式仍用 Danf 自己的。）
   - 热评：m.douban.com/rexxar/api/v2/<tv|movie>/<id>/interests?order_by=hot
 
 TMDB 匹配：key 从环境变量 TMDB_API_KEY 读取（v3 api_key；若为 JWT 形态则按
@@ -130,6 +134,67 @@ def strip_season(title):
     return t.strip() or str(title or "").strip()
 
 
+_CN_NUM = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+           "六": 6, "七": 7, "八": 8, "九": 9}
+
+
+def extract_season(title):
+    """标题里的季数：'第十二季'->12、'Season 3'->3；没有 -> None。"""
+    m = re.search(r"第([一二三四五六七八九十百\d]+)季", str(title or ""))
+    if m:
+        s = m.group(1)
+        if s.isdigit():
+            return int(s)
+        if "百" in s:
+            return 100
+        if "十" in s:
+            a, _, b = s.partition("十")
+            return (_CN_NUM.get(a, 1) if a else 1) * 10 + (_CN_NUM.get(b, 0) if b else 0)
+        return _CN_NUM.get(s)
+    m = re.search(r"Season\s*(\d+)", str(title or ""), flags=re.I)
+    return int(m.group(1)) if m else None
+
+
+# 豆瓣类型名 -> TMDB genre id 集合（剧/电影 id 体系合并，防串与打分用）
+DOUBAN_GENRE_TMDB = {
+    "剧情": {18}, "喜剧": {35}, "动画": {16}, "动漫": {16}, "纪录片": {99},
+    "动作": {28, 10759}, "冒险": {12, 10759}, "科幻": {878, 10765},
+    "奇幻": {14, 10765}, "悬疑": {9648, 53}, "惊悚": {53, 9648},
+    "犯罪": {80}, "爱情": {10749}, "家庭": {10751}, "战争": {10752, 10768},
+    "历史": {36}, "西部": {37}, "恐怖": {27}, "音乐": {10402},
+    "真人秀": {10764}, "脱口秀": {10767}, "新闻": {10763}, "儿童": {10762},
+    "电视电影": {10770},
+}
+# 决定性类型：豆瓣带此类型时 TMDB 候选必须带对应 id，否则同名不同版本
+DECISIVE_GENRES = {"动画": 16, "动漫": 16, "纪录片": 99}
+
+# 播出地区 -> TMDB origin_country 代码（国家防串）
+REGION_COUNTRIES = {
+    "中国大陆": {"CN"}, "中国香港": {"HK"}, "中国台湾": {"TW"},
+    "中国": {"CN", "HK", "TW"}, "日本": {"JP"}, "美国": {"US"},
+    "英国": {"GB"}, "韩国": {"KR"}, "法国": {"FR"}, "德国": {"DE"},
+    "加拿大": {"CA"}, "澳大利亚": {"AU"}, "西班牙": {"ES"},
+    "意大利": {"IT"}, "俄罗斯": {"RU"}, "印度": {"IN"}, "泰国": {"TH"},
+    "新加坡": {"SG"}, "希腊": {"GR"}, "爱尔兰": {"IE"}, "荷兰": {"NL"},
+    "瑞典": {"SE"}, "挪威": {"NO"}, "丹麦": {"DK"}, "芬兰": {"FI"},
+    "比利时": {"BE"}, "瑞士": {"CH"}, "奥地利": {"AT"}, "葡萄牙": {"PT"},
+    "土耳其": {"TR"}, "巴西": {"BR"}, "墨西哥": {"MX"}, "阿根廷": {"AR"},
+    "新西兰": {"NZ"}, "南非": {"ZA"}, "以色列": {"IL"}, "波兰": {"PL"},
+    "捷克": {"CZ"}, "匈牙利": {"HU"}, "乌克兰": {"UA"}, "越南": {"VN"},
+    "菲律宾": {"PH"}, "印度尼西亚": {"ID"}, "马来西亚": {"MY"},
+}
+
+
+def region_country_codes(region):
+    """地区 -> 国家代码集合；取最长匹配键（中国大陆优先于中国）；不明 -> None。"""
+    text = str(region or "").strip()
+    best = None
+    for name, codes in REGION_COUNTRIES.items():
+        if text.startswith(name) and (best is None or len(name) > len(best[0])):
+            best = (name, codes)
+    return best[1] if best else None
+
+
 def base_item(raw, media_type):
     """豆瓣榜单条目 -> 与模块兼容的字段（TMDB 字段待匹配后覆盖）。"""
     title = str(raw.get("title") or "").strip()
@@ -236,6 +301,123 @@ class Tmdb:
             item["description"] = hit["description"]
         return True
 
+    def _get(self, path, params=None):
+        params = dict(params or {})
+        headers = {}
+        if self.key.count(".") == 2 and len(self.key) > 60:
+            headers["Authorization"] = f"Bearer {self.key}"
+        else:
+            params["api_key"] = self.key
+        return self.fetcher.get_json(
+            f"https://api.themoviedb.org/3{path}", params=params,
+            mobile=False, referer="https://www.themoviedb.org/", headers=headers)
+
+    def match_upcoming(self, item, region, genres):
+        """即将上线专用匹配：必须匹配上才保留（调用方据返回值丢弃）。
+
+        标题去季数搜索（不按年份过滤搜索，防新一季搜不到），输出标题不动、
+        保留第几季；年份只在校验时用：非季条目首播/上映年与豆瓣 pubdate 年
+        差 <=2，季条目该季 air_date 年差 <=1（季日期缺失时不以年份拒绝）；
+        动画/纪录片决定性类型防串；国家/地区防串；类型重合打分择优；
+        只要海报，不强制横图。releaseDate 不被 TMDB 覆盖（豆瓣 pubdate 为准）。
+        """
+        if not self.enabled or not item["title"]:
+            return False
+        cache_key = f'upcoming:{item["mediaType"]}:{item["doubanId"]}'
+        hit = self.cache.get(cache_key)
+        if not hit:
+            season = extract_season(item["title"]) if item["mediaType"] == "tv" else None
+            pub_year = int(item["releaseDate"][:4])
+            queries = [strip_season(item["title"])]
+            if queries[0] != item["title"]:
+                queries.append(item["title"])
+            results, seen_rid = [], set()
+            try:
+                for q in queries:
+                    for r in self._get(f'/search/{item["mediaType"]}',
+                                       {"query": q, "language": "zh-CN",
+                                        "include_adult": "false", "page": 1}).get("results") or []:
+                        if r.get("id") not in seen_rid:
+                            seen_rid.add(r.get("id"))
+                            results.append(r)
+            except Exception as e:
+                print(f"  ! TMDB 查询失败 {item['title']}: {e}", file=sys.stderr)
+                return False
+            hit = self._pick_upcoming(results, item, region, genres, season, pub_year)
+            if hit:  # 未匹配不缓存：TMDB 后续补条目后下轮可重试
+                self.cache[cache_key] = hit
+                self.dirty = True
+        if not hit:
+            return False
+        item["tmdbId"] = hit["tmdbId"]
+        item["id"] = hit["tmdbId"]
+        if hit.get("rating"):
+            item["rating"] = hit["rating"]
+        if hit.get("posterPath"):
+            item["posterPath"] = hit["posterPath"]
+        if hit.get("backdropPath"):
+            item["backdropPath"] = hit["backdropPath"]
+        if not item["description"] and hit.get("description"):
+            item["description"] = hit["description"]
+        return True
+
+    def _pick_upcoming(self, results, item, region, genres, season, pub_year):
+        want = strip_season(item["title"]).strip().lower()
+        want_codes = region_country_codes(region)
+        best, best_score = None, -1
+        for r in results[:20]:
+            if not r.get("poster_path"):  # 只要海报，不强制横图
+                continue
+            names = [r.get("name"), r.get("title"),
+                     r.get("original_name"), r.get("original_title")]
+            names = [strip_season(str(n)).strip().lower() for n in names if n]
+            exact = want in names
+            partial = any(len(min(want, n, key=len)) >= 4 and (want in n or n in want)
+                          for n in names)
+            if not exact and not partial:
+                continue
+            gids = set(r.get("genre_ids") or [])
+            if any(g in DECISIVE_GENRES and DECISIVE_GENRES[g] not in gids
+                   for g in genres):
+                continue  # 决定性类型防串
+            origin = set(r.get("origin_country") or [])
+            if want_codes and origin and not (want_codes & origin):
+                continue  # 国家/地区防串
+            date = r.get("first_air_date") or r.get("release_date") or ""
+            score = 10 if exact else 5
+            score += 2 * sum(1 for g in genres
+                             if DOUBAN_GENRE_TMDB.get(g, set()) & gids)
+            if want_codes and origin:
+                score += 2
+            if season:
+                air = ""
+                try:
+                    air = self._get(f'/tv/{r["id"]}/season/{season}',
+                                    {"language": "zh-CN"}).get("air_date") or ""
+                except Exception:
+                    air = ""
+                if air[:4].isdigit():
+                    if abs(int(air[:4]) - pub_year) > 1:
+                        continue
+                    score += 3 - abs(int(air[:4]) - pub_year)
+            else:
+                if not date[:4].isdigit() or abs(int(date[:4]) - pub_year) > 2:
+                    continue
+                score += 3 - abs(int(date[:4]) - pub_year)
+            score += min(float(r.get("vote_count") or 0), 500) / 500.0
+            score += min(float(r.get("popularity") or 0), 50) / 100.0
+            if score > best_score:
+                best, best_score = r, score
+        if not best:
+            return {}
+        return {
+            "tmdbId": int(best["id"]),
+            "rating": round(float(best.get("vote_average") or 0), 1),
+            "posterPath": best.get("poster_path") or "",
+            "backdropPath": best.get("backdrop_path") or "",
+            "description": str(best.get("overview") or "")[:500],
+        }
+
     @staticmethod
     def _pick(results, item, year):
         want = strip_season(item["title"]).lower()
@@ -313,129 +495,119 @@ def fetch_hot_comment(fetcher, item):
 PUBDATE_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})(?:\(([^)]*)\))?")
 
 
-def fetch_upcoming(fetcher, tmdb, today, max_items=60, pages=3, prev_items=None,
-                   hot_items=None):
-    """候选来自按上映日期排序的公开搜索 + 正在/即将上映电影榜，
-    逐条核详情 pubdate，只留未来日期；再并入上一版仍未到期的条目防抖动丢失。"""
-    candidates = {}  # doubanId -> mediaType
-    # 电影候选走 movie_showing 榜即可，不再叠桌面搜索（少一半详情请求）
-    jobs = [("电视剧", "tv", page) for page in range(pages)]
-    for round_no in range(2):  # 桌面站偶发 403，失败页隔一轮再试
-        failed = []
-        for tag, media_type, page in jobs:
-            try:
-                data = fetcher.get_json(
-                    "https://movie.douban.com/j/new_search_subjects",
-                    params={"sort": "R", "range": "0,10", "tags": tag, "start": page * 20},
-                    mobile=False, referer="https://movie.douban.com/explore")
-            except Exception as e:
-                print(f"  ! 即将上线候选({tag} p{page})失败: {e}", file=sys.stderr)
-                failed.append((tag, media_type, page))
-                continue
-            for row in data.get("data") or []:
-                if row.get("id"):
-                    candidates.setdefault(str(row["id"]), media_type)
-        jobs = failed
-        if not jobs:
+def fetch_coming_soon(fetcher, media_type):
+    """豆瓣 App「即将播出」榜单全量分页（剧 tv/coming_soon、电影 movie/coming_soon）。"""
+    items, start = [], 0
+    while True:
+        data = fetcher.get_json(
+            f"https://m.douban.com/rexxar/api/v2/{media_type}/coming_soon",
+            params={"start": start, "count": 50})
+        batch = data.get("subjects") or []
+        if not batch:
             break
-    # 豆瓣月度定档片单（2027-01-01 用户定：新剧来袭用豆瓣即将播出数据）：
-    # 桌面搜索 sort=R 只到今天、未来精确日期进不了候选，致 douban-upcoming
-    # 只有今天 11 条。skynet new_playlists 里当月「定档热门新剧/电影推荐」
-    # 片单含明天后条目，逐条核 pubdate 后只留 >=今天。
-    try:
-        now = datetime.now(CST)
-        months = {(now.year, now.month)}
-        nxt = now.replace(day=28) + timedelta(days=4)
-        months.add((nxt.year, nxt.month))
-        for subject_type, media_type in (("tv", "tv"), ("movie", "movie")):
-            try:
-                data = fetcher.get_json(
-                    "https://m.douban.com/rexxar/api/v2/skynet/new_playlists",
-                    params={"subject_type": subject_type})
-            except Exception as e:
-                print(f"  ! 月度片单列表失败 {subject_type}: {e}", file=sys.stderr)
+        items.extend(batch)
+        start += len(batch)
+        if start >= int(data.get("total") or 0):
+            break
+    return items
+
+
+_VENDOR_NAMES = {
+    "iqiyi": "爱奇艺", "tencent": "腾讯视频", "youku": "优酷",
+    "mango": "芒果TV", "bilibili": "哔哩哔哩", "migu": "咪咕视频",
+    "sohu": "搜狐视频", "letv": "乐视视频", "pptv": "PPTV",
+}
+
+
+def platform_from_vendor_icons(raw):
+    for url in raw.get("vendor_icons") or []:
+        stem = os.path.basename(str(url)).rsplit(".", 1)[0]
+        if stem:
+            return _VENDOR_NAMES.get(stem.lower(), stem)
+    return ""
+
+
+def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
+                   hot_items=None):
+    """新剧来袭：豆瓣即将播出榜单（剧+电影）全量 -> 筛选/清洗 -> TMDB 匹配。
+
+    筛选：未播出、pubdate 精确日期、今天起 90 天内；清洗：国产动画想看<50、
+    国产高季数>=10 季且想看<200 先丢（省 TMDB 请求），同 TMDB ID 只留最早；
+    TMDB 必须匹配上才保留；按上线日期升序、最多 max_items 条。候选已按
+    日期升序处理，集满即停与全量筛完再截断等价。prev/hot 参数保留兼容旧
+    调用，不再并入上一版（失败保留上一版由 main 的空结果护栏负责）。
+    """
+    today_d = datetime.strptime(today, "%Y-%m-%d").date()
+    deadline = today_d + timedelta(days=90)
+    pool = []  # (release_date, media_type, raw, region, wish)
+    for media_type in ("tv", "movie"):
+        subjects = fetch_coming_soon(fetcher, media_type)
+        kept = 0
+        for raw in subjects:
+            if raw.get("type") != media_type or raw.get("is_released"):
                 continue
-            for group in data.get("data") or []:
-                for entry in group.get("items") or []:
-                    title = str(entry.get("title") or "")
-                    if not any(title.startswith(f"{y}年{m}月") and "定档" in title
-                               for y, m in months):
-                        continue
-                    try:
-                        coll = fetcher.get_json(
-                            f"https://m.douban.com/rexxar/api/v2/subject_collection/{entry['id']}/items",
-                            params={"start": 0, "count": 100})
-                    except Exception as e:
-                        print(f"  ! 月度片单失败 {title}: {e}", file=sys.stderr)
-                        continue
-                    for raw in coll.get("subject_collection_items") or []:
-                        if raw.get("id"):
-                            candidates.setdefault(str(raw["id"]), media_type)
-    except Exception as e:
-        print(f"  ! 月度定档片单失败: {e}", file=sys.stderr)
-    try:  # movie_soon 即将上映电影榜
-        for raw in fetch_channel(fetcher, "movie_soon", 50):
-            if raw.get("id"):
-                candidates.setdefault(str(raw["id"]), "movie")
-    except Exception as e:
-        print(f"  ! movie_soon 候选失败: {e}", file=sys.stderr)
-    try:  # movie_showing 实为即将上映电影榜（移动端接口，较稳）
-        for raw in fetch_channel(fetcher, "movie_showing", 60):
-            if raw.get("id"):
-                candidates.setdefault(str(raw["id"]), "movie")
-    except Exception as e:
-        print(f"  ! movie_showing 候选失败: {e}", file=sys.stderr)
-    # 桌面搜索被反爬时兜底：热榜里无集数信息、无评分的剧集多为未播，逐条核 pubdate
-    for item in hot_items or []:
-        if (item.get("mediaType") == "tv" and not item.get("episodeText")
-                and not item.get("doubanRating") and item.get("doubanId")):
-            candidates.setdefault(item["doubanId"], "tv")
-    # 上一版仍未到期的条目直接保留（下方合并），不再逐条查详情，省请求防超时
-    prev_future_ids = {str(i.get("doubanId")) for i in prev_items or []
-                       if i.get("releaseDate", "") >= today}
-    items = []
-    for douban_id, media_type in candidates.items():
-        if douban_id in prev_future_ids:
+            dated = []
+            for entry in raw.get("pubdate") or []:
+                m = re.match(r"(\d{4})-(\d{2})-(\d{2})(?:\(([^)]*)\))?",
+                             str(entry).strip())
+                if m:
+                    dated.append((f"{m.group(1)}-{m.group(2)}-{m.group(3)}",
+                                  m.group(4) or ""))
+            dated = [d for d in dated
+                     if today_d.isoformat() <= d[0] <= deadline.isoformat()]
+            if not dated:
+                continue
+            dated.sort()
+            release_date, region = dated[0]
+            wish = raw.get("wish_count")
+            wish = int(wish) if isinstance(wish, (int, float)) else 0
+            pool.append((release_date, media_type, raw, region, wish))
+            kept += 1
+        print(f"  coming_soon {media_type}: 全量 {len(subjects)}，90天内未播 {kept}")
+    # 日期升序；同日按想看人数降序（电影同日不被剧集挤掉）
+    pool.sort(key=lambda x: (x[0], -x[4]))
+
+    items, seen_tmdb, pre_dropped, unmatched, deduped = [], set(), 0, 0, 0
+    for release_date, media_type, raw, region, wish in pool:
+        if len(items) >= max_items:
+            break
+        genres = [str(g) for g in raw.get("genres") or []]
+        season = extract_season(raw.get("title")) if media_type == "tv" else None
+        if region == "中国大陆" and ("动画" in genres or "动漫" in genres) \
+                and wish < 50:
+            pre_dropped += 1
             continue
-        try:
-            d = fetcher.get_json(f"https://m.douban.com/rexxar/api/v2/{media_type}/{douban_id}",
-                                 retries=2, timeout=15)
-        except Exception as e:
-            print(f"  ! 详情失败 {media_type}/{douban_id}: {e}", file=sys.stderr)
+        if region == "中国大陆" and season and season >= 10 and wish < 200:
+            pre_dropped += 1
             continue
-        future = []
-        for entry in d.get("pubdate") or []:
-            m = PUBDATE_RE.search(str(entry))
-            if m:
-                date = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
-                if date >= today:
-                    future.append((date, m.group(4) or ""))
-        if not future:
+        item = base_item(raw, media_type)
+        if not item["title"] or not item["doubanId"]:
             continue
-        future.sort()
-        release_date, region = future[0]
-        item = base_item(d, media_type)
-        item["description"] = str(d.get("intro") or item["description"])[:500]
-        if d.get("genres"):
-            item["genreTitle"] = ",".join(d["genres"])
         item["releaseDate"] = release_date
-        item["region"] = region or (d.get("countries") or [""])[0]
-        vendors = d.get("vendors") or []
-        if vendors and vendors[0].get("title"):
-            item["platform"] = vendors[0]["title"]
-        rate_info = d.get("rate_info") if isinstance(d.get("rate_info"), dict) else {}
-        wish = d.get("wish_count") or rate_info.get("wish_count")
-        if isinstance(wish, (int, float)) and wish > 0:
-            item["wishCount"] = int(wish)
-        tmdb.match(item)
-        item["releaseDate"] = release_date  # 上线日期以豆瓣 pubdate 为准，不被 TMDB 覆盖
+        item["region"] = region
+        if genres:
+            item["genreTitle"] = ",".join(genres)
+        if raw.get("intro"):
+            item["description"] = str(raw["intro"])[:500]
+        if not item["posterPath"] and raw.get("cover_url"):
+            item["posterPath"] = item["backdropPath"] = str(raw["cover_url"])
+        platform = platform_from_vendor_icons(raw)
+        if platform:
+            item["platform"] = platform
+        if wish > 0:
+            item["wishCount"] = wish
+        if not tmdb.match_upcoming(item, region, genres):
+            unmatched += 1
+            continue
+        key = (media_type, item["tmdbId"])
+        if key in seen_tmdb:  # 日期升序处理，先到即最早
+            deduped += 1
+            continue
+        seen_tmdb.add(key)
         items.append(item)
-    seen_ids = {i["doubanId"] for i in items}
-    for old in prev_items or []:  # 上一版仍未到期且本轮没抓到的，保留
-        if old.get("releaseDate", "") >= today and old.get("doubanId") not in seen_ids:
-            items.append(old)
-    items.sort(key=lambda x: x["releaseDate"])
-    return items[:max_items]
+    print(f"  upcoming 池 {len(pool)}，清洗丢 {pre_dropped}，TMDB 未匹配丢 "
+          f"{unmatched}，同 TMDB 去重 {deduped}，保留 {len(items)}")
+    return items
 
 
 # ---------- 落盘（失败保留上一版） ----------

@@ -21,7 +21,10 @@ python3 fetch_douban.py --limit 50 --comments-per-channel 20
   → `{text, author}`（与模块热评读取方式一致；无 TMDB key 时为空）。
 - `douban-upcoming.json` — `{generated_at, source, items}`，条目额外带
   `platform` / `region` / `wishCount`（有才写），`releaseDate` 为豆瓣
-  pubdate 的完整日期。
+  pubdate 的完整日期。来源为豆瓣即将播出榜单 `tv/movie/coming_soon`
+  全量（剧+电影），只留未播出、精确日期、90 天内，TMDB 必须匹配上，
+  清洗同 TMDB 去重/国产动画想看<50/国产高季数>=10 季想看<200，
+  按日期升序最多 64 条（2027-01-01 定版）。
 
 每条字段：`title / mediaType / tmdbId / id / doubanId / releaseDate /
 genreTitle（逗号分隔）/ rating / doubanRating / posterPath / backdropPath /
