@@ -16,11 +16,11 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.26",
+    version: "2.2.27",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
-    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.20：国漫 native 轮播原生条目；播出角标；Danf 维护）",
+    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放，带集数/评分角标（Danf 维护）",
     author: "Danf",
     modules: [
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [

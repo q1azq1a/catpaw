@@ -5,11 +5,11 @@
 
 WidgetMetadata = {
   id: "rex.platform.patched",
-  title: "平台剧场（角标补丁版）",
-  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
+  title: "平台剧场",
+  description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点、动画疯人气榜与新剧即将上线，补 TMDB 总集数/当前集数/评分与播出角标（Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.22",
+  version: "2.2.23",
   requiredVersion: "0.0.1",
 
   modules: [

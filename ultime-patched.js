@@ -13,10 +13,10 @@
 // =========================================================================
 var WidgetMetadata = {
     id: "rex.ultime.patched",
-    title: "终极聚合（角标补丁版）",
-    description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
+    title: "终极聚合",
+    description: "动漫、影剧、综艺、流行风向与平台分流一网打尽，补 TMDB 总集数/当前集数/评分与播出角标（Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.15",
+    version: "1.4.16",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
