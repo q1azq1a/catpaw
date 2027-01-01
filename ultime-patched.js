@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.14",
+    version: "1.4.15",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -85,6 +85,7 @@ var WidgetMetadata = {
                 { name: "genre", title: "题材流派", type: "enumeration", value: "all", enumOptions: [ { title: "🌟 全部题材 (All)", value: "all" }, { title: "🛸 科幻 (Sci-Fi)", value: "scifi" }, { title: "🔍 悬疑 (Mystery)", value: "mystery" }, { title: "👻 恐怖 (Horror)", value: "horror" }, { title: "🔪 犯罪 (Crime)", value: "crime" }, { title: "💥 动作 (Action)", value: "action" }, { title: "😂 喜剧 (Comedy)", value: "comedy" }, { title: "❤️ 爱情 (Romance)", value: "romance" }, { title: "🎭 剧情 (Drama)", value: "drama" }, { title: "🐉 奇幻 (Fantasy)", value: "fantasy" }, { title: "🎨 动画 (Animation)", value: "animation" }, { title: "🎥 纪录片 (Documentary)", value: "documentary" } ] },
                 { name: "region", title: "国家/地区", type: "enumeration", value: "all", enumOptions: [ { title: "🌍 全球 (所有国家)", value: "all" }, { title: "🇨🇳 中国大陆", value: "cn" }, { title: "🇭🇰 中国香港", value: "hk" }, { title: "🇹🇼 中国台湾", value: "tw" }, { title: "🏮 港台 (香港+台湾)", value: "hktw" }, { title: "🇯🇵 日本", value: "jp" }, { title: "🇰🇷 韩国", value: "kr" }, { title: "🌸 日韩合集", value: "jpkr" }, { title: "🇹🇭 泰国", value: "th" }, { title: "🇸🇬 新加坡", value: "sg" }, { title: "🇲🇾 马来西亚", value: "my" }, { title: "🇮🇳 印度", value: "in" }, { title: "🌏 亚太大区", value: "apac" }, { title: "🇺🇸 美国", value: "us" }, { title: "🇬🇧 英国", value: "gb" }, { title: "🇩🇪 德国", value: "de" }, { title: "🇸🇪 瑞典", value: "se" }, { title: "🇪🇺 欧洲全境", value: "europe" }, { title: "🇪🇸 西班牙", value: "es" }, { title: "🇲🇽 墨西哥", value: "mx" }, { title: "💃 西语/拉丁美洲", value: "latin" } ] },
                 { name: "order_rule", title: "排序规则", type: "enumeration", value: "popularity", enumOptions: [ { title: "🔥 热门趋势", value: "popularity" }, { title: "⭐ 评分最高", value: "rating" }, { title: "📅 最新上线", value: "time" } ] },
+                { name: "filter_year", title: "年份筛选", type: "enumeration", value: "all", enumOptions: [ { title: "全部年份", value: "all" }, { title: "2027年", value: "2027" }, { title: "2026年", value: "2026" }, { title: "2025年", value: "2025" }, { title: "2024年", value: "2024" }, { title: "2023年", value: "2023" }, { title: "2022年及以前", value: "le2022" } ] },
                 { name: "page", title: "页码", type: "page", startPage: 1 }
             ]
         },
@@ -105,7 +106,7 @@ var WidgetMetadata = {
                     ]
                 },
                 { name: "general_sort", title: "榜单分类", type: "enumeration", value: "popular", belongTo: { paramName: "movie_source", value: ["general"] }, enumOptions: [ { title: "🔥 流行趋势 (Popular)", value: "popular" }, { title: "⭐️ 历史高分 (Top Rated)", value: "top_rated" }, { title: "💰 全球票房榜 (Box Office)", value: "box_office" }, { title: "🏆 奥斯卡佳片 (Oscar)", value: "oscar" } ] },
-                { name: "yearly_sort", title: "选择年份", type: "enumeration", value: "2024", belongTo: { paramName: "movie_source", value: ["yearly"] }, enumOptions: [ { title: "2025年 最佳", value: "2025" }, { title: "2024年 最佳", value: "2024" }, { title: "2023年 最佳", value: "2023" }, { title: "2022年 最佳", value: "2022" }, { title: "2021年 最佳", value: "2021" }, { title: "2020年 最佳", value: "2020" }, { title: "2019年 最佳", value: "2019" }, { title: "2018年 最佳", value: "2018" }, { title: "2017年 最佳", value: "2017" }, { title: "2016年 最佳", value: "2016" }, { title: "2015年 最佳", value: "2015" } ] },
+                { name: "yearly_sort", title: "选择年份", type: "enumeration", value: "2024", belongTo: { paramName: "movie_source", value: ["yearly"] }, enumOptions: [ { title: "2027年 最佳", value: "2027" }, { title: "2026年 最佳", value: "2026" }, { title: "2025年 最佳", value: "2025" }, { title: "2024年 最佳", value: "2024" }, { title: "2023年 最佳", value: "2023" }, { title: "2022年 最佳", value: "2022" }, { title: "2021年 最佳", value: "2021" }, { title: "2020年 最佳", value: "2020" }, { title: "2019年 最佳", value: "2019" }, { title: "2018年 最佳", value: "2018" }, { title: "2017年 最佳", value: "2017" }, { title: "2016年 最佳", value: "2016" }, { title: "2015年 最佳", value: "2015" } ] },
                 { name: "genre_sort", title: "选择类型", type: "enumeration", value: "878", belongTo: { paramName: "movie_source", value: ["genre"] }, enumOptions: [ { title: "🛸 科幻 (Sci-Fi)", value: "878" }, { title: "🎭 剧情 (Drama)", value: "18" }, { title: "🤯 悬疑 (Mystery)", value: "9648" }, { title: "💥 动作 (Action)", value: "28" }, { title: "😂 喜剧 (Comedy)", value: "35" }, { title: "❤️ 爱情 (Romance)", value: "10749" }, { title: "👻 恐怖 (Horror)", value: "27" }, { title: "🔪 犯罪 (Crime)", value: "80" }, { title: "🧙‍♂️ 奇幻 (Fantasy)", value: "14" }, { title: "🦄 动画 (Animation)", value: "16" } ] },
                 { name: "page", title: "页码", type: "page", startPage: 1 }
             ]
@@ -140,6 +141,7 @@ var WidgetMetadata = {
                         { title: "⭐ 高分神级 (Top Rated)", value: "top" }
                     ]
                 },
+                { name: "filter_year", title: "年份筛选", type: "enumeration", value: "all", enumOptions: [ { title: "全部年份", value: "all" }, { title: "2027年", value: "2027" }, { title: "2026年", value: "2026" }, { title: "2025年", value: "2025" }, { title: "2024年", value: "2024" }, { title: "2023年", value: "2023" }, { title: "2022年及以前", value: "le2022" } ] },
                 { name: "page", title: "页码", type: "page", startPage: 1 }
             ]
         },
@@ -237,6 +239,7 @@ var WidgetMetadata = {
                     name: "sort", title: "排序", type: "enumeration", value: "popularity.desc",
                     enumOptions: [ { title: "🔥 热度最高", value: "popularity.desc" }, { title: "📅 最新首播", value: "first_air_date.desc" }, { title: "⭐ 评分最高", value: "vote_average.desc" } ]
                 },
+                { name: "filter_year", title: "年份筛选", type: "enumeration", value: "all", enumOptions: [ { title: "全部年份", value: "all" }, { title: "2027年", value: "2027" }, { title: "2026年", value: "2026" }, { title: "2025年", value: "2025" }, { title: "2024年", value: "2024" }, { title: "2023年", value: "2023" }, { title: "2022年及以前", value: "le2022" } ] },
                 { name: "page", title: "页码", type: "page", startPage: 1 }
             ]
         },
@@ -264,6 +267,7 @@ var WidgetMetadata = {
                     name: "mediaType", title: "榜单类型", type: "enumeration", value: "tv",
                     enumOptions: [ { title: "📺 剧集 (TV Shows)", value: "tv" }, { title: "🎬 电影 (Movies)", value: "movie" } ]
                 },
+                { name: "sort_type", title: "排序方式", type: "enumeration", value: "default", enumOptions: [ { title: "默认原序", value: "default" }, { title: "评分最高", value: "rating" }, { title: "年份新→旧", value: "year" } ] },
                 { name: "page", title: "页码", type: "page", startPage: 1 }
             ]
         }
@@ -292,7 +296,7 @@ function getGlobalGenreText(ids) {
 }
 
 // 统一 UI 卡片构建工厂
-function buildItem({ id, tmdbId, type, title, date, poster, backdrop, rating, genreText, subTitle, desc }) {
+function buildItem({ id, tmdbId, type, title, date, poster, backdrop, genreText, subTitle, desc }) {
     return {
         id: String(id),
         tmdbId: parseInt(tmdbId) || parseInt(id),
@@ -307,6 +311,40 @@ function buildItem({ id, tmdbId, type, title, date, poster, backdrop, rating, ge
         subTitle: subTitle
     };
 }
+
+// ---- 年份筛选/本地排序/discover 年份参数（v2.2.22 平台 / v1.4.15 终极同口径）----
+// filter_year 取值 all/2027..2023/le2022（2022及以前）；年份取 releaseDate 首四位、
+// 缺失退 year 字段；无年份条目在年份筛选时剔除（不编造）。未知值回落全部。
+function itemYearOf(raw) {
+  const m = /^(\d{4})/.exec(String((raw && (raw.releaseDate || raw.first_air_date || raw.release_date || raw.date)) || ""));
+  if (m) return Number(m[1]);
+  const y = /^(\d{4})/.exec(String((raw && raw.year) || ""));
+  return y ? Number(y[1]) : 0;
+}
+function filterByYear(list, filterYear) {
+  const fy = String(filterYear || "all");
+  if (!["2027", "2026", "2025", "2024", "2023", "le2022"].includes(fy)) return list || [];
+  return (list || []).filter(raw => {
+    const y = itemYearOf(raw);
+    if (!y) return false;
+    return fy === "le2022" ? y <= 2022 : y === Number(fy);
+  });
+}
+// 本地排序：default 原序 / rating 高分优先 / year 年份新到旧（无年份垫底）；稳定排序保原序
+function sortByRatingYear(list, sortType) {
+  const st = String(sortType || "default");
+  if (st !== "rating" && st !== "year") return list || [];
+  return [...(list || [])].sort((a, b) => st === "rating"
+    ? ((Number(b.rating) || parseFloat(b.doubanRating) || 0) - (Number(a.rating) || parseFloat(a.doubanRating) || 0))
+    : (itemYearOf(b) - itemYearOf(a)));
+}
+// discover 年份参数：具体年份走 *_year，le2022 走 *_date.lte=2022-12-31
+function applyDiscoverYear(params, mediaType, filterYear) {
+  const fy = String(filterYear || "all");
+  if (fy === "le2022") params[mediaType === "movie" ? "primary_release_date.lte" : "first_air_date.lte"] = "2022-12-31";
+  else if (["2027", "2026", "2025", "2024", "2023"].includes(fy)) params[mediaType === "movie" ? "primary_release_year" : "first_air_date_year"] = fy;
+}
+
 
 
 // =========================================================================
@@ -433,7 +471,7 @@ const ADVANCED_GENRE_MAP = {
 };
 const REGION_MAP = { "all": "", "cn": "CN", "hk": "HK", "tw": "TW", "hktw": "HK|TW", "jp": "JP", "kr": "KR", "jpkr": "JP|KR", "th": "TH", "sg": "SG", "my": "MY", "in": "IN", "apac": "CN|HK|TW|JP|KR|TH|SG|MY|IN", "us": "US", "gb": "GB", "de": "DE", "se": "SE", "europe": "GB|DE|FR|IT|ES|SE|NO|DK|FI|NL|BE|CH|AT|IE", "es": "ES", "mx": "MX", "latin": "ES|MX|AR|CO|CL|PE|VE" };
 
-async function fetchGenreRankData(mediaType, genre, region, sort_rule, page) {
+async function fetchGenreRankData(mediaType, genre, region, sort_rule, page, filterYear) {
     const genreId = ADVANCED_GENRE_MAP[genre] ? ADVANCED_GENRE_MAP[genre][mediaType] : "";
     const originCountry = REGION_MAP[region] || "";
     let tmdbSortBy = sort_rule === "rating" ? "vote_average.desc" : (sort_rule === "time" ? (mediaType === "movie" ? "primary_release_date.desc" : "first_air_date.desc") : "popularity.desc");
@@ -445,6 +483,7 @@ async function fetchGenreRankData(mediaType, genre, region, sort_rule, page) {
         const today = new Date(); today.setMonth(today.getMonth() + 1); const maxDate = today.toISOString().split('T')[0];
         if (mediaType === "movie") queryParams["primary_release_date.lte"] = maxDate; else queryParams["first_air_date.lte"] = maxDate;
     }
+    applyDiscoverYear(queryParams, mediaType, filterYear);
     try {
         const p0 = Math.max(1, parseInt(page, 10) || 1);
         const [resA, resB] = await Promise.all([
@@ -461,6 +500,7 @@ async function fetchGenreRankData(mediaType, genre, region, sort_rule, page) {
                 description: item.overview || "",
                 posterPath: item.poster_path ? `https://image.tmdb.org/t/p/w500${item.poster_path}` : "",
                 backdropPath: item.backdrop_path ? `https://image.tmdb.org/t/p/w780${item.backdrop_path}` : "",
+                rating: Number(item.vote_average) || 0,
                 _popularity: item.popularity || 0,
                 _date: date || "1970-01-01"
             };
@@ -477,8 +517,8 @@ async function loadGenreRank(params = {}) {
 
     if (mediaType === "all") {
         const [movies, tvs] = await Promise.all([
-            fetchGenreRankData("movie", genre, region, sort_rule, page),
-            fetchGenreRankData("tv", genre, region, sort_rule, page)
+            fetchGenreRankData("movie", genre, region, sort_rule, page, params.filter_year),
+            fetchGenreRankData("tv", genre, region, sort_rule, page, params.filter_year)
         ]);
         let items = [...movies, ...tvs];
         items.sort((a, b) => {
@@ -490,7 +530,7 @@ async function loadGenreRank(params = {}) {
         if (items.length === 0) return page === 1 ? [{ id: "empty", type: "text", title: "未找到符合条件" }] : [];
         return items;
     } else {
-        const items = await fetchGenreRankData(mediaType, genre, region, sort_rule, page);
+        const items = await fetchGenreRankData(mediaType, genre, region, sort_rule, page, params.filter_year);
         if (items.length === 0) return page === 1 ? [{ id: "empty", type: "text", title: "未找到符合条件" }] : [];
         return items;
     }
@@ -530,6 +570,7 @@ async function loadVarietyShows(params = {}) {
     } else if (list_type === "top") {
         queryParams.sort_by = "vote_average.desc"; queryParams["vote_count.gte"] = 15;
     }
+    applyDiscoverYear(queryParams, "tv", params.filter_year);
 
     try {
         const [resA, resB] = await Promise.all([
@@ -811,6 +852,7 @@ async function loadPlatformMatrix(params = {}) {
     if (category === "movie" && !foreignPlatforms.includes(platformId)) return page === 1 ? [{ id: "empty", type: "text", title: "暂不支持国内平台电影", description: "请切换为剧集或国外平台" }] : [];
 
     const queryParams = { language: "zh-CN", sort_by: sort, page: page, include_adult: false, include_null_first_air_dates: false };
+    applyDiscoverYear(queryParams, category === "movie" ? "movie" : "tv", params.filter_year);
     if (category.startsWith("tv_")) {
         queryParams.with_networks = platformId;
         if (category === "tv_anime") queryParams.with_genres = "16";
@@ -849,7 +891,7 @@ async function loadOfficialTop10(params = {}) {
     let titles = await fetchFlixPatrolData(platform, region, mediaType);
 
     if (titles.length === 0) {
-        return await fetchTmdbFallback_Top10(platform, region, mediaType);
+        return sortByRatingYear(await fetchTmdbFallback_Top10(platform, region, mediaType), params.sort_type);
     }
 
     const searchPromises = titles.slice(0, 10).map((title, index) =>
@@ -862,7 +904,7 @@ async function loadOfficialTop10(params = {}) {
     if (finalItems.length === 0) {
         return [{ id: "error", title: "匹配失败", description: "获取了榜单但TMDB无数据", type: "text" }];
     }
-    return finalItems;
+    return sortByRatingYear(finalItems, params.sort_type);
 }
 
 async function fetchFlixPatrolData(platform, region, mediaType) {
@@ -912,7 +954,7 @@ async function searchTmdbForTop10(queryTitle, mediaType, rank) {
 
             return {
                 id: String(item.id), tmdbId: parseInt(item.id), type: "tmdb", mediaType: mediaType, title: item.name || item.title,
-                releaseDate: date, year: date.substring(0, 4), genreTitle: getGlobalGenreText(item.genre_ids),
+                releaseDate: date, year: date.substring(0, 4), rating: Number(item.vote_average) || 0, genreTitle: getGlobalGenreText(item.genre_ids),
                 subTitle: `TOP ${rank}`, posterPath: item.poster_path ? `https://image.tmdb.org/t/p/w500${item.poster_path}` : "",
                 backdropPath: item.backdrop_path ? `https://image.tmdb.org/t/p/w780${item.backdrop_path}` : "",
                 description: item.overview || ""
@@ -930,7 +972,7 @@ async function fetchTmdbFallback_Top10(platform, region, mediaType) {
             const date = item.first_air_date || item.release_date || "";
             return {
                 id: String(item.id), tmdbId: parseInt(item.id), type: "tmdb", mediaType: mediaType, title: item.name || item.title,
-                releaseDate: date, year: date.substring(0, 4), genreTitle: getGlobalGenreText(item.genre_ids), subTitle: `TOP ${index + 1}`,
+                releaseDate: date, year: date.substring(0, 4), rating: Number(item.vote_average) || 0, genreTitle: getGlobalGenreText(item.genre_ids), subTitle: `TOP ${index + 1}`,
                 posterPath: item.poster_path ? `https://image.tmdb.org/t/p/w500${item.poster_path}` : "", backdropPath: item.backdrop_path ? `https://image.tmdb.org/t/p/w780${item.backdrop_path}` : "",
                 description: item.overview || ""
             };
@@ -1069,7 +1111,6 @@ async function loadBangumiCalendar(params = {}) {
                 date: tmdbItem.first_air_date || item.air_date,
                 poster: tmdbItem.poster_path,
                 backdrop: tmdbItem.backdrop_path,
-                rating: tmdbItem.vote_average || item.rating?.score,
                 genreText: getGenreText(tmdbItem.genre_ids),
                 desc: tmdbItem.overview || item.summary || "暂无简介"
             });
@@ -1208,7 +1249,7 @@ async function loadBilibiliRank(params = {}) {
             if (!tmdbItem) return null;
             return buildItem({
                 id: tmdbItem.id, tmdbId: tmdbItem.id, type: "tv", title: tmdbItem.name || tmdbItem.title,
-                date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path, rating: tmdbItem.vote_average?.toFixed(1),
+                date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path,
                 genreText: getGlobalGenreText(tmdbItem.genre_ids), desc: tmdbItem.overview, subTitle: item.new_ep?.index_show || "热播中"
             });
         });
@@ -1228,7 +1269,7 @@ async function loadTmdbAnimeRanking(params = {}) {
     try {
         const res = await Widget.tmdb.get("/discover/tv", { params: queryParams });
         return (res.results || []).map(item => buildItem({
-            id: item.id, tmdbId: item.id, type: "tv", title: item.name || item.title, date: item.first_air_date, poster: item.poster_path, backdrop: item.backdrop_path, rating: item.vote_average?.toFixed(1), genreText: getGlobalGenreText(item.genre_ids), desc: item.overview
+            id: item.id, tmdbId: item.id, type: "tv", title: item.name || item.title, date: item.first_air_date, poster: item.poster_path, backdrop: item.backdrop_path, genreText: getGlobalGenreText(item.genre_ids), desc: item.overview
         }));
     } catch (e) { return []; }
 }
@@ -1242,7 +1283,7 @@ async function loadAniListRanking(params = {}) {
         const promises = data.map(async (media) => {
             const tmdbItem = await searchTmdbAnimeStrict(media.title.native || media.title.romaji, media.title.english, media.seasonYear);
             if (!tmdbItem) return null;
-            return buildItem({ id: tmdbItem.id, tmdbId: tmdbItem.id, type: "tv", title: tmdbItem.name || tmdbItem.title, date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path, rating: tmdbItem.vote_average?.toFixed(1), genreText: getGlobalGenreText(tmdbItem.genre_ids), desc: tmdbItem.overview });
+            return buildItem({ id: tmdbItem.id, tmdbId: tmdbItem.id, type: "tv", title: tmdbItem.name || tmdbItem.title, date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path, genreText: getGlobalGenreText(tmdbItem.genre_ids), desc: tmdbItem.overview });
         });
         const results = await Promise.all(promises);
         return results.filter(Boolean);
@@ -1261,7 +1302,7 @@ async function loadMalRanking(params = {}) {
         const promises = data.map(async (item) => {
             const tmdbItem = await searchTmdbAnimeStrict(item.title_japanese || item.title, item.title_english, null);
             if (!tmdbItem) return null;
-            return buildItem({ id: tmdbItem.id, tmdbId: tmdbItem.id, type: "tv", title: tmdbItem.name || tmdbItem.title, date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path, rating: tmdbItem.vote_average?.toFixed(1), genreText: getGlobalGenreText(tmdbItem.genre_ids), desc: tmdbItem.overview });
+            return buildItem({ id: tmdbItem.id, tmdbId: tmdbItem.id, type: "tv", title: tmdbItem.name || tmdbItem.title, date: tmdbItem.first_air_date, poster: tmdbItem.poster_path, backdrop: tmdbItem.backdrop_path, genreText: getGlobalGenreText(tmdbItem.genre_ids), desc: tmdbItem.overview });
         });
         const results = await Promise.all(promises);
         return results.filter(Boolean);
@@ -1460,8 +1501,9 @@ const UltimeInfo = {
         info.vote = Number(d.vote_average) || 0;
         info.genres = (Array.isArray(d.genres) ? d.genres : []).map(g => Math.floor(Number(g && g.id)) || 0).filter(x => x > 0);
         info.poster = String(d.poster_path || "");
-        info.backdrop = pickTitledBackdrop(d.images) || String(d.backdrop_path || "");
-        info.backdropTitled = !!pickTitledBackdrop(d.images);
+        const titledBackdrop = pickTitledBackdrop(d.images);
+        info.backdrop = titledBackdrop || String(d.backdrop_path || "");
+        info.backdropTitled = !!titledBackdrop;
         info.firstAir = String(d.release_date || "");
         info.title = String(d.title || "");
         info.overview = String(d.overview || "");
@@ -1501,8 +1543,9 @@ const UltimeInfo = {
       info.hasNextKnown = true;
       info.genres = (Array.isArray(d.genres) ? d.genres : []).map(g => Math.floor(Number(g && g.id)) || 0).filter(x => x > 0);
       info.poster = String(d.poster_path || "");
-      info.backdrop = pickTitledBackdrop(d.images) || String(d.backdrop_path || "");
-        info.backdropTitled = !!pickTitledBackdrop(d.images);
+      const titledBackdrop = pickTitledBackdrop(d.images);
+      info.backdrop = titledBackdrop || String(d.backdrop_path || "");
+      info.backdropTitled = !!titledBackdrop;
       info.firstAir = String(d.first_air_date || "");
       info.title = String(d.name || d.title || "");
       info.overview = String(d.overview || "");

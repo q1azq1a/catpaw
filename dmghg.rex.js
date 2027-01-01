@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.25",
+    version: "2.2.26",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -26,50 +26,58 @@ var WidgetMetadata = {
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "21"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "native", title: "原生渲染（轮播）", type: "enumeration", value: "off", enumOptions: [{title: "关（角标富集）", value: "off"}, {title: "开（原版轮播）", value: "on"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch20", title: "日漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "20"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch22", title: "剧场", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "22"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch23", title: "美漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "23"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch25", title: "特摄", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "25"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch32", title: "少儿", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "32"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch26", title: "动态漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "26"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "ch27", title: "猜你想看", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "27"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
             {name: "page", title: "页码", type: "page"}
         ]},
         {id: "loadResource", title: "播放资源", functionName: "loadResource", type: "stream", cacheDuration: 300, params: [
@@ -83,7 +91,6 @@ var WidgetMetadata = {
         cacheDuration: 3600,
         params: [
             {name: "keyword", title: "关键词", type: "input"},
-            {name: "airing", title: "播出角标", type: "enumeration", value: "on", enumOptions: [{title: "显示更新集数", value: "on"}, {title: "关闭", value: "off"}]},
             {name: "page", title: "页码", type: "page"}
         ]
     }
@@ -689,11 +696,7 @@ function parseContinuBadge(continu) {
     }
     return {episode: n, ended: ended, schedule: schedule};
 }
-function continuBadgeText(continu) {
-    var b = parseContinuBadge(continu);
-    if (!b || !(b.episode >= 1)) return "";
-    return b.ended ? ("全" + b.episode + "集") : ("更新至" + b.episode + "集");
-}
+
 // v2.2.17 列表页副标题统一规则: 连载总集数≤100「YYYY-MM·当前/总 ★评分」
 // (连载段不带「集」), 连载总集数>100 只写当前集数裸数字「YYYY-MM·508 ★评分」;
 // 完结「YYYY-MM·全N ★评分」(2026-12-12 14:00 用户定: 全N不带集, 防挤掉评分)。角标完结仍「全N集」、过百「508/554」。
@@ -750,9 +753,10 @@ function nextAirLine(schedule, episode, now) {
     var dd = String(best.getDate()); if (dd.length < 2) dd = "0" + dd;
     return mm + "/" + dd + " 播第" + (episode + 1) + "集";
 }
-// 播出角标开关: 参数 airing, 缺省/未知值按 on (搜索聚合未传参时同样显示角标)
+// 播出角标恒开 (v2.2.26 起删 airing 参数声明): 旧保存值一律忽略,
+// 角标富集为默认形态, 不再提供关闭开关 (native 轮播开关保留)。
 function airingOn(params) {
-    return String((params && params.airing) || "on") !== "off";
+    return true;
 }
 // 原生渲染开关 (v2.2.20, 首页轮播 banner 行专用, 仅国漫入口声明): native=on 时
 // 只返裸 tmdb 身份 {id:"tv.<id>", type:"tmdb"}, 宿主原生渲染 logo 特效标题图/
@@ -815,6 +819,33 @@ async function loadList(params) {
     // 全部约等于请求时刻, 与原生序逆序 105/199), 按它重排等于按同步秒数洗牌, 故不重排。
     var data = await apiGetRetry("/pc/video/list", {channel: channel, page: page, limit: PAGE_SIZE, sort: sort}, 10);
     var items = (data && Array.isArray(data.items) ? data.items : []).map(mapItem).filter(Boolean);
+    // 本地筛选 (v2.2.26): 状态按 continu 解析 (完结/连载, 无集数无排期信号如
+    // 「正片」两边都不算), 年份按上游 year 字段 (mapItem 落 releaseDate 年份);
+    // filter_year 选定后无年份条目剔除。默认 全部/空 时整段跳过, 行为与旧版
+    // 逐条一致 (含首页 40 条); 筛选后单页不足 40 条可接受, 翻页继续筛。
+    var fStatus = String(params.filter_status || "all");
+    var fYear = String(params.filter_year || "");
+    if (fStatus === "airing" || fStatus === "ended" || fYear) {
+        items = items.filter(function (it) {
+            if (fYear) {
+                var y = parseInt(String(it.releaseDate || "").slice(0, 4), 10) || 0;
+                if (!y) return false;
+                if (fYear === "2010s") { if (y < 2010 || y > 2019) return false; }
+                else if (fYear === "2000s") { if (y < 2000 || y > 2009) return false; }
+                else if (fYear === "before2000") { if (y >= 2000) return false; }
+                else if (y !== parseInt(fYear, 10)) return false;
+            }
+            if (fStatus === "airing" || fStatus === "ended") {
+                var cont = String(it.subtitle || "");
+                var b = parseContinuBadge(cont);
+                var ended = !!(b && b.episode >= 1 && b.ended);
+                var airing = !!(b && !b.ended && (b.episode >= 1 || /更|连载|休播|更新|播出/.test(cont)));
+                if (fStatus === "ended" && !ended) return false;
+                if (fStatus === "airing" && !airing) return false;
+            }
+            return true;
+        });
+    }
     return await resolveTmdb(items, undefined, airingOn(params), nativeOn(params));
 }
 // ===== 搜索 =====
@@ -858,7 +889,7 @@ function matchTier(titleNorm, kwNorm) {
 // 关键词提取: App 按契约注入 params.keyword; 其余别名/嵌套/未知字段兜底只防调用方差异,
 // 含旧版保存参数把 keyword 覆盖成空字符串时从其他字段找回关键词的情形。
 var KEYWORD_ALIASES = ["keyword", "searchKeyword", "key", "q", "query", "text", "title", "name", "input", "wd", "kw", "searchText", "value"];
-var NON_KEYWORD_KEYS = {page: 1, offset: 1, channel: 1, sortBy: 1, sort: 1, airing: 1, native: 1, language: 1, timezone: 1, userId: 1, configId: 1, type: 1, id: 1, link: 1, actionId: 1, itemId: 1, count: 1, folder: 1};
+var NON_KEYWORD_KEYS = {page: 1, offset: 1, channel: 1, sortBy: 1, sort: 1, airing: 1, native: 1, filter_status: 1, filter_year: 1, language: 1, timezone: 1, userId: 1, configId: 1, type: 1, id: 1, link: 1, actionId: 1, itemId: 1, count: 1, folder: 1};
 function keywordFromValue(v, depth) {
     if (v == null) return "";
     depth = depth || 0;
@@ -997,17 +1028,7 @@ function tmdbBetter(a, b) {
     if (pa !== pb) return pa > pb;
     return a.idx < b.idx;
 }
-function pickTmdbMatch(results, strippedNorm, yearHint) {
-    var best = null;
-    (results || []).slice(0, 10).forEach(function (r, idx) {
-        if (!r || !(Number(r.id) > 0)) return;
-        var s = tmdbNameScore(r, strippedNorm);
-        if (!(s.score > 0)) return;
-        var cand = {r: r, score: s.score, len: s.len, yearHit: tmdbYearHit(r, yearHint), genreHit: tmdbGenreHit(r), idx: idx};
-        if (!best || tmdbBetter(cand, best)) best = cand;
-    });
-    return best ? best.r : null;
-}
+
 // v2.2.13 总集数: 胜者确定后补一次 TMDB detail (tv/{id}) 取总集数与完结状态, 供角标
 // 「当前/总集数」显示 (genreTitle 末尾「总N集」tag)。完结标志取 status Ended/Canceled。
 // detail 失败不丢绑定: totalEpisodes=0/finished=false, 调用方以旧绑定总集数回退。

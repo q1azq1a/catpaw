@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.21",
+  version: "2.2.22",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -56,14 +56,27 @@ WidgetMetadata = {
           ]
         },
         {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
           name: "page",
           title: "頁碼",
           type: "page",
           startPage: 1
         },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -105,14 +118,27 @@ WidgetMetadata = {
           ]
         },
         {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
           name: "page",
           title: "頁碼",
           type: "page",
           startPage: 1
         },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -174,8 +200,6 @@ WidgetMetadata = {
             { title: "戰爭政治", value: "战争政治" }
           ]
         },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "on",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示上線日期", value: "on" }] },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
@@ -234,8 +258,21 @@ WidgetMetadata = {
             { title: "高分優先", value: "rating" }
           ]
         },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
         {
           name: "page",
           title: "頁碼",
@@ -284,6 +321,21 @@ WidgetMetadata = {
           ]
         },
         {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
           name: "page",
           title: "頁碼",
           type: "page",
@@ -323,8 +375,21 @@ WidgetMetadata = {
             { title: "高分優先", value: "rating" }
           ]
         },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
         {
           name: "page",
           title: "頁碼",
@@ -387,10 +452,34 @@ WidgetMetadata = {
             { title: "兒童劇集", value: "kids_tv" }
           ]
         },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
+          name: "sort_type",
+          title: "排序方式",
+          type: "enumeration",
+          value: "default",
+          enumOptions: [
+            { title: "默認原序", value: "default" },
+            { title: "高分優先", value: "rating" },
+            { title: "年份新→舊", value: "year" }
+          ]
+        },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -439,6 +528,32 @@ WidgetMetadata = {
           enumOptions: [
             { title: "劇集 TOP 10", value: "tv" },
             { title: "電影 TOP 10", value: "movies" }
+          ]
+        },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
+          name: "sort_type",
+          title: "排序方式",
+          type: "enumeration",
+          value: "default",
+          enumOptions: [
+            { title: "默認原序", value: "default" },
+            { title: "高分優先", value: "rating" },
+            { title: "年份新→舊", value: "year" }
           ]
         },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
@@ -498,6 +613,21 @@ WidgetMetadata = {
             { title: "高分優先", value: "rating" }
           ]
         },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
@@ -521,10 +651,34 @@ WidgetMetadata = {
             { title: "電影", value: "电影" }
           ]
         },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
+          ]
+        },
+        {
+          name: "sort_type",
+          title: "排序方式",
+          type: "enumeration",
+          value: "default",
+          enumOptions: [
+            { title: "默認原序", value: "default" },
+            { title: "高分優先", value: "rating" },
+            { title: "年份新→舊", value: "year" }
+          ]
+        },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -540,9 +694,7 @@ WidgetMetadata = {
         { name: "category", title: "類型", type: "enumeration", value: "電影", belongTo: { paramName: "filter", value: ["categories"] }, enumOptions: [{ title: "電影", value: "電影" }, { title: "OVA", value: "OVA" }, { title: "雙語", value: "雙語" }, { title: "泡麵番", value: "泡麵番" }, { title: "真人演出", value: "真人演出" }] },
         { name: "target", title: "對象", type: "enumeration", value: "闔家觀賞", belongTo: { paramName: "filter", value: ["targets"] }, enumOptions: [{ title: "闔家觀賞", value: "闔家觀賞" }, { title: "付費會員", value: "付費會員" }, { title: "年齡限制", value: "年齡限制" }] },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
-        { name: "language", title: "語言", type: "language", value: "zh-CN" },
-        { name: "airing", title: "播出角標", type: "enumeration", value: "off",
-          enumOptions: [{ title: "關閉（原榜單）", value: "off" }, { title: "顯示更新集數", value: "on" }] }
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -621,6 +773,21 @@ WidgetMetadata = {
             { title: "🔥 热门趋势", value: "popularity" },
             { title: "⭐ 评分最高", value: "rating" },
             { title: "📅 最新上线", value: "time" }
+          ]
+        },
+        {
+          name: "filter_year",
+          title: "年份篩選",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部年份", value: "all" },
+            { title: "2027年", value: "2027" },
+            { title: "2026年", value: "2026" },
+            { title: "2025年", value: "2025" },
+            { title: "2024年", value: "2024" },
+            { title: "2023年", value: "2023" },
+            { title: "2022年及以前", value: "le2022" }
           ]
         },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
@@ -711,6 +878,39 @@ const Utils = {
 };
 
 
+// ---- 年份筛选/本地排序/discover 年份参数（v2.2.22 平台 / v1.4.15 终极同口径）----
+// filter_year 取值 all/2027..2023/le2022（2022及以前）；年份取 releaseDate 首四位、
+// 缺失退 year 字段；无年份条目在年份筛选时剔除（不编造）。未知值回落全部。
+function itemYearOf(raw) {
+  const m = /^(\d{4})/.exec(String((raw && (raw.releaseDate || raw.first_air_date || raw.release_date || raw.date)) || ""));
+  if (m) return Number(m[1]);
+  const y = /^(\d{4})/.exec(String((raw && raw.year) || ""));
+  return y ? Number(y[1]) : 0;
+}
+function filterByYear(list, filterYear) {
+  const fy = String(filterYear || "all");
+  if (!["2027", "2026", "2025", "2024", "2023", "le2022"].includes(fy)) return list || [];
+  return (list || []).filter(raw => {
+    const y = itemYearOf(raw);
+    if (!y) return false;
+    return fy === "le2022" ? y <= 2022 : y === Number(fy);
+  });
+}
+// 本地排序：default 原序 / rating 高分优先 / year 年份新到旧（无年份垫底）；稳定排序保原序
+function sortByRatingYear(list, sortType) {
+  const st = String(sortType || "default");
+  if (st !== "rating" && st !== "year") return list || [];
+  return [...(list || [])].sort((a, b) => st === "rating"
+    ? ((Number(b.rating) || parseFloat(b.doubanRating) || 0) - (Number(a.rating) || parseFloat(a.doubanRating) || 0))
+    : (itemYearOf(b) - itemYearOf(a)));
+}
+// discover 年份参数：具体年份走 *_year，le2022 走 *_date.lte=2022-12-31
+function applyDiscoverYear(params, mediaType, filterYear) {
+  const fy = String(filterYear || "all");
+  if (fy === "le2022") params[mediaType === "movie" ? "primary_release_date.lte" : "first_air_date.lte"] = "2022-12-31";
+  else if (["2027", "2026", "2025", "2024", "2023"].includes(fy)) params[mediaType === "movie" ? "primary_release_year" : "first_air_date_year"] = fy;
+}
+
 // ---- 角标补丁：TMDB 信息层（总集数/评分/当前集数/原产地，供首页角标模板与派生频道）----
 function parseEpisodeState(value) {
   const s = String(value || "").trim();
@@ -728,11 +928,6 @@ function parseEpisodeState(value) {
   m = /^共\s*(?:第\s*)?(\d+)\s*(集|期|话)$/.exec(s);
   if (m) return { total: Number(m[1]), unit: m[2] === "期" ? "期" : "集" };
   return null;
-}
-
-function parseEpisodeCur(value) {
-  const st = parseEpisodeState(value);
-  return st && st.cur > 0 && !st.ended ? st.cur : 0;
 }
 
 // ---- 动漫共和国集数源（动画第三源）：AES 认证头 + RSA/AES 响应解密，移植自 dmghg.rex.js 最小必要代码 ----
@@ -815,12 +1010,6 @@ function dmgB64Decode(str) {
         if (bits >= 8) { bits -= 8; bytes.push((buf >> bits) & 0xff); }
     }
     return bytes;
-}
-function dmgB64UrlEncodeUtf8(str) {
-    return dmgB64Encode(dmgUtf8Encode(str)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-}
-function dmgB64UrlDecodeToUtf8(b64url) {
-    return dmgUtf8Decode(dmgB64Decode(b64url));
 }
 
 // ===== AES (CBC, PKCS7) =====
@@ -1157,11 +1346,6 @@ async function dmgApiGet(path, params, timeoutSec) {
     DMG_API_INFLIGHT[key] = p;
     try { return await p; } finally { if (DMG_API_INFLIGHT[key] === p) delete DMG_API_INFLIGHT[key]; }
 }
-// 失败重试一次 (上游单请求 p90 约 1.9 秒且偶有瞬时失败; 重试只在失败路径付出代价)
-async function dmgApiGetRetry(path, params, timeoutSec) {
-    try { return await dmgApiGet(path, params, timeoutSec); }
-    catch (e) { return await dmgApiGet(path, params, timeoutSec); }
-}
 async function dmgApiGetOnce(path, params, timeoutSec) {
     var ts = String(Date.now());
     var plainB64 = dmgB64Encode(dmgUtf8Encode("0.1.0-" + ts + "-3-1.0.0-win32"));
@@ -1463,8 +1647,9 @@ const TmdbInfo = {
       info.lang = String(d.original_language || "").toLowerCase();
       info.genres = (Array.isArray(d.genres) ? d.genres : []).map(g => Math.floor(Number(g && g.id)) || 0).filter(x => x > 0);
       info.poster = String(d.poster_path || "");
-      info.backdrop = pickTitledBackdrop(d.images) || String(d.backdrop_path || "");
-      info.backdropTitled = !!pickTitledBackdrop(d.images);
+      const titledBackdrop = pickTitledBackdrop(d.images);
+      info.backdrop = titledBackdrop || String(d.backdrop_path || "");
+      info.backdropTitled = !!titledBackdrop;
       info.firstAir = String(d.first_air_date || d.release_date || "");
       if (!info.ended) {
         try { info.airCur = await this.fetchAir(id, info); } catch (e) { info.airCur = -2; }
@@ -1715,7 +1900,7 @@ const DERIVED_CHANNELS = {
   }
 };
 
-async function loadDerivedList(data, channel, sortType, page) {
+async function loadDerivedList(data, channel, sortType, page, filterYear) {
   const cfg = DERIVED_CHANNELS[channel];
   const seen = new Set();
   const pool = [];
@@ -1728,7 +1913,7 @@ async function loadDerivedList(data, channel, sortType, page) {
       pool.push(raw);
     }
   }
-  const sorted = Utils.sortList(pool, sortType);
+  const sorted = Utils.sortList(filterByYear(pool, filterYear), sortType);
   const want = Math.max(1, parseInt(page, 10) || 1) * 24;
   const collected = [];
   let scanned = 0;
@@ -1762,13 +1947,12 @@ async function loadDouban(params = {}) {
 
   let page;
   if (DERIVED_CHANNELS[params.channel]) {
-    page = await loadDerivedList(data, params.channel, params.sort_type, params.page);
+    page = await loadDerivedList(data, params.channel, params.sort_type, params.page, params.filter_year);
   } else {
     let list = data?.[params.channel] || [];
-    list = Utils.sortList(list, params.sort_type); // 直接同步调用，不再 await
+    list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type); // 直接同步调用，不再 await
     page = Utils.paginate(list, params.page);
   }
-  if (params.airing !== "on") return Utils.toVideoItems(page);
   const airingItems = page.map(raw => {
     const item = Utils.toVideoItem(raw);
     if (!item || item.type !== "tmdb") return item;
@@ -1794,7 +1978,7 @@ async function loadDoubanComments(params = {}) {
   if (data === Utils.emptyTips) return data;
 
   let list = data?.[params.channel] || [];
-  list = Utils.sortList(list, params.sort_type);
+  list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type);
   const comments = data?.comments || {};
   // tmdb 类型会被宿主用官方简介覆盖 description；这里改用 url 类型自带字段，
   // 热评才能原样进入卡片，同时保留原始 tmdb ID 供详情页还原。
@@ -1824,7 +2008,6 @@ async function loadDoubanComments(params = {}) {
       releaseDate: raw.releaseDate
     };
   }).filter(Boolean);
-  if (params.airing !== "on") return items;
   // 热评是卡片正文：富集只补角标字段，description 原样还原，不被集数首行覆盖
   const desc = new Map(items.map(it => [it.link, it.description]));
   const enriched = await TmdbInfo.apply(items);
@@ -2020,11 +2203,8 @@ async function loadUpcoming(params = {}) {
   } else {
     items.sort((a, b) => String(a.releaseDate).localeCompare(String(b.releaseDate)));
   }
-  // 播出角標开启时返回带上线日期角标的条目（与豆瓣熱榜同款做法）；
-  // 关闭时返回原榜单的 tmdb 条目。两种都去掉剧名里的季数。角标默认开启。
-  const airing = String(params.airing || "on");
-  if (airing === "on") return items.map(toUpcomingAiringItem).filter(Boolean);
-  return items.map(toUpcomingItem).filter(Boolean);
+  // 恒返回带上线日期角标的条目（v2.2.22 起无开关，忽略旧 params.airing），去掉剧名里的季数。
+  return items.map(toUpcomingAiringItem).filter(Boolean);
 }
 
 
@@ -2050,9 +2230,8 @@ async function loadTheater(params = {}) {
     list = [...(brandData.upcoming || []), ...(brandData.aired || [])];
   }
 
-  list = Utils.sortList(list, params.sort_type); // 同步调用
+  list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type); // 同步调用
   const page = Utils.paginate(list, params.page);
-  if (params.airing !== "on") return Utils.toVideoItems(page);
   const airingItems = page.map(raw => {
     if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
     const id = Number(raw.tmdbId || raw.id);
@@ -2083,8 +2262,22 @@ async function loadBangumi(params = {}) {
     list = list.filter(item => genreName && String(item.genreTitle || "").includes(genreName));
   }
 
-  list = Utils.sortList(list, params.sort_type); // 同步调用
-  return Utils.toVideoItems(Utils.paginate(list, params.page));
+  list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type); // 同步调用
+  const page = Utils.paginate(list, params.page);
+  // v2.2.22 恒富集角标（仿骨朵 builder）：转 url 型经 TmdbInfo.apply 补总集数/评分/当前集数；
+  // 非 tv 或无 tmdbId 条目回退裸身份不丢弃，榜单口径不变。
+  const airingItems = page.map(raw => {
+    if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
+    const tmdbId = Number(raw.tmdbId || raw.id);
+    if (!Number.isFinite(tmdbId) || tmdbId <= 0) return Utils.toVideoItem(raw);
+    const link = `tmdb:tv:${tmdbId}`;
+    return { id: link, link, type: "url", title: raw.title || "", mediaType: "tv",
+      description: raw.description || "", genreTitle: raw.genreTitle || "", releaseDate: raw.releaseDate || "",
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Number(raw.rating) : undefined,
+      ...(raw.episodeText ? { durationText: raw.episodeText } : {}) };
+  }).filter(Boolean);
+  return TmdbInfo.apply(airingItems);
 }
 
 /**
@@ -2097,10 +2290,9 @@ async function loadMangoTV(params = {}) {
   const sort_by = params.sort_by || "tv";
   let list = data?.[sort_by] || [];
 
-  list = Utils.sortList(list, params.sort_type); // 同步调用
+  list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type); // 同步调用
   const page = Utils.paginate(list, params.page);
-  if (params.airing !== "on") return Utils.toVideoItems(page);
-  // v2.2.9 airing 富集分支（仿骨朵 builder）：转 url 型经 TmdbInfo.apply，
+  // 恒富集分支（仿骨朵 builder）：转 url 型经 TmdbInfo.apply，
   // 列表页副标题按规则写；无 tmdbId 的条目回退裸身份不丢弃，榜单口径不变。
   const airingItems = page.map(raw => {
     if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
@@ -2124,9 +2316,8 @@ async function loadMangoTV(params = {}) {
 async function loadGuduo(params = {}) {
   const data = await Utils.fetch("guduo-hot.json");
   if (data === Utils.emptyTips) return data;
-  const list = data?.categories?.[params.category || "剧集"] || [];
+  const list = sortByRatingYear(filterByYear(data?.categories?.[params.category || "剧集"] || [], params.filter_year), params.sort_type);
   const pageItems = Utils.paginate(list, params.page);
-  if (params.airing !== "on") return Utils.toVideoItems(pageItems);
   const airingItems = pageItems.map(raw => {
     if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
     const tmdbId = Number(raw.tmdbId || raw.id);
@@ -2156,7 +2347,6 @@ async function loadAniGamer(params = {}) {
     const list = sort === "monthly" && filter !== "all" && values[filter].includes(selectedValue)
       ? data.filters?.monthly?.[filter]?.[selectedValue]?.[page] || []
       : data.lists[sort]?.[page] || [];
-    if (params.airing !== "on") return Utils.toVideoItems(list);
     const airingItems = list.map(raw => {
       if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);
       const tmdbId = Number(raw.tmdbId || raw.id);
@@ -2207,8 +2397,7 @@ async function loadFlixPatrol(params = {}) {
     seen.add(key);
     unique.push(item);
   }
-  const pageItems = Utils.paginate(unique, params.page, 40);
-  if (params.airing !== "on") return Utils.toVideoItems(pageItems);
+  const pageItems = Utils.paginate(sortByRatingYear(filterByYear(unique, params.filter_year), params.sort_type), params.page, 40);
   const airingItems = pageItems.map(raw => {
     const mediaType = raw.mediaType === "movie" ? "movie" : "tv";
     if (mediaType !== "tv") return Utils.toVideoItem(raw);
@@ -2239,7 +2428,7 @@ async function loadFlixPatrolRanked(params = {}) {
     const chart = allowedCharts.includes(params.chart) ? params.chart : "tv";
     const platform = data.platforms[params.platform || "netflix"];
     if (!platform) return [];
-    const list = (platform.charts?.[chart] || []).filter(item => Number(item.rank) > 0);
+    const list = sortByRatingYear(filterByYear((platform.charts?.[chart] || []).filter(item => Number(item.rank) > 0), params.filter_year), params.sort_type);
     if (!list.length) return [];
 
     const items = [];
@@ -2521,7 +2710,7 @@ async function loadQqTeaserMerged(params = {}) {
       && !TEASER_LIVE_ACTION_TITLE.test(String(entry.displayTitle || entry.title || "")));
     const filter = params.tag && params.tag !== "all" ? String(params.tag) : "";
     const sort = ["heat", "updated", "new", "rating"].includes(params.sort) ? params.sort : "heat";
-    const sorted = teaserSort(merged.filter(entry => teaserMatches(entry, filter)), sort);
+    const sorted = teaserSort(filterByYear(merged.filter(entry => teaserMatches(entry, filter)), params.filter_year), sort);
     const teaserItems = Utils.paginate(sorted, Math.max(1, parseInt(params.page, 10) || 1), 12).map(entry => {
       const mediaType = entry.mediaType === "movie" ? "movie" : "tv";
       const tmdbId = Number(entry.tmdbId);
@@ -2582,7 +2771,7 @@ function genreRankGenreText(ids) {
   const names = (Array.isArray(ids) ? ids : []).map(id => GENRE_RANK_NAMES[Math.floor(Number(id)) || 0]).filter(Boolean);
   return names.join(", ");
 }
-async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
+async function fetchGenreRank(mediaType, genre, region, sortRule, page, filterYear) {
   const map = GENRE_RANK_GENRES[genre] || GENRE_RANK_GENRES.all;
   const genreId = map[mediaType] || "";
   const origin = GENRE_RANK_REGIONS[region] || "";
@@ -2599,6 +2788,7 @@ async function fetchGenreRank(mediaType, genre, region, sortRule, page) {
     if (mediaType === "movie") params["primary_release_date.lte"] = max;
     else params["first_air_date.lte"] = max;
   }
+  applyDiscoverYear(params, mediaType, filterYear);
   // TMDB discover 一页20条: 双页合并凑40 (首页行左拉约40, 2026-12-29)
   const p0 = Math.max(1, parseInt(page, 10) || 1);
   const [resA, resB] = await Promise.all([
@@ -2637,8 +2827,8 @@ async function loadGenreRank(params = {}) {
   try {
     if (mediaType === "all") {
       const [movies, tvs] = await Promise.all([
-        fetchGenreRank("movie", genre, region, sortRule, page),
-        fetchGenreRank("tv", genre, region, sortRule, page)
+        fetchGenreRank("movie", genre, region, sortRule, page, params.filter_year),
+        fetchGenreRank("tv", genre, region, sortRule, page, params.filter_year)
       ]);
       items = movies.concat(tvs);
       items.sort((a, b) => sortRule === "time" ? (new Date(b._date) - new Date(a._date))
@@ -2646,7 +2836,7 @@ async function loadGenreRank(params = {}) {
         : (b._popularity - a._popularity));
       items = items.slice(0, 40);
     } else if (mediaType === "movie" || mediaType === "tv") {
-      items = await fetchGenreRank(mediaType, genre, region, sortRule, page);
+      items = await fetchGenreRank(mediaType, genre, region, sortRule, page, params.filter_year);
     } else {
       items = [];
     }
