@@ -390,6 +390,11 @@ else url = direct;
 if (/doubanio\.com/i.test(url) && url.indexOf("@Referer=") < 0) {
 url += "@Referer=https://movie.douban.com/";
 }
+// 国外图床（TMDB/IMDb/TVMaze/Bangumi）电视直连不通/极慢（2027-01-02 真机一堆空封面，
+// 线上 URL 本身全 200）：走 weserv 图片代理并缩到宽 400，豆瓣国内图床保持直连
+if (/^https?:\/\/(image\.tmdb\.org|m\.media-amazon\.com|static\.tvmaze\.com|lain\.bgm\.tv)\//i.test(url)) {
+url = "https://images.weserv.nl/?url=" + encodeURIComponent(url) + "&w=400";
+}
 return url;
 }
 
