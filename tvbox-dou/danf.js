@@ -112,7 +112,7 @@ return SHARED[key];
 function createSpider(site) {
 var ext = {};
 var urls = DATA_URLS.slice();
-var cacheMs = 60 * 60 * 1000;
+var cacheMs = 10 * 60 * 1000; // 10分钟：数据更新后电视尽快拿到新海报，勿拉长
 var timeoutMs = 15000;
 var sh = sharedFor(urls.join("|"));
 
@@ -167,7 +167,8 @@ async function fetchRows() {
 var errs = [];
 for (var i = 0; i < urls.length; i++) {
 try {
-var res = await call(urls[i], {
+var bust = urls[i] + (urls[i].indexOf("?")>=0?"&":"?") + "v=" + Math.floor(Date.now()/600000);
+var res = await call(bust, {
 headers: { "User-Agent": UA, "Accept": "application/json, */*;q=0.8"},
 timeout: timeoutMs
 });

@@ -990,6 +990,12 @@ def enrich_posters(rows, pipe, prev_rows, tmdb):
                    "bangumi" if ("bgm" in pic or "bangumi" in pic) else
                    "empty" if not pic else "other")
             stats[src] = stats.get(src, 0) + 1
+    # 防回归：热门国漫头部条目必须有非豆瓣海报（2027-01-02 完美世界等灰块）
+    for r in rows:
+        if "国漫" in str(r.get("name") or ""):
+            for item in r["items"][:10]:
+                pic = str(item.get("pic") or "")
+                assert pic and "doubanio" not in pic, f"国漫头部海报异常 {item.get('name')} {pic}"
     return swapped, stats
 
 
