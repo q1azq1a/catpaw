@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.31",
+  version: "2.2.33",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -836,6 +836,26 @@ const Utils = {
         const resp = await Widget.http.get(url, { decodable: true });
         if (!resp?.data) continue;
         return typeof resp.data === "string" ? JSON.parse(resp.data) : resp.data;
+      } catch (e) {
+        console.error(`[Error] ${url}: ${e.message}`);
+      }
+    }
+    return this.emptyTips;
+  },
+
+  // 新片来袭专用：只用自有管道 data/douban-upcoming.json
+  // （2027-01-01 用户定用自己的数据，makk 数据源残留已清理）。
+  async fetchUpcoming() {
+    const urls = [
+      "https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/douban-upcoming.json",
+      "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/douban-upcoming.json"
+    ];
+    for (const url of urls) {
+      try {
+        const resp = await Widget.http.get(url, { decodable: true });
+        if (!resp?.data) continue;
+        const data = typeof resp.data === "string" ? JSON.parse(resp.data) : resp.data;
+        if (data && Array.isArray(data.items) && data.items.length) return data;
       } catch (e) {
         console.error(`[Error] ${url}: ${e.message}`);
       }
@@ -1779,7 +1799,7 @@ const TmdbInfo = {
         if (fst.ended && fst.total > 0) fseg = "全" + fst.total + fu;
         else if (fst.cur > 0 && fst.total > fst.cur) fseg = fst.total > 100 ? String(fst.cur) : fst.cur + "/" + fst.total + fu;
         else if (fst.cur > 0) fseg = String(fst.cur) + fu;
-        else if (fst.total > 0) fseg = fst.total > 100 ? "" : "共" + fst.total + fu;
+        else if (fst.total > 0) fseg = fst.total > 100 ? "" : "全" + fst.total + fu;
         const fr = Number(it.rating) > 0 ? "★" + (Math.round(Number(it.rating) * 10) / 10).toFixed(1) : "";
         if (fym && fseg) it.subtitle = fym + "·" + fseg + (fr ? " " + fr : "");
         else if (fseg) it.subtitle = fseg + (fr ? " " + fr : "");
@@ -1828,7 +1848,7 @@ const TmdbInfo = {
         else if (st.se && it.durationText && cur === baseCur) dur = it.durationText;
         else if (cur > 0 && st.cur === cur && it.durationText) dur = it.durationText;
         else if (cur > 0) dur = "更新至" + cur + unit;
-        else if (total > 0) dur = "共" + total + unit;
+        else if (total > 0) dur = "全" + total + unit;
         if (dur) { it.durationText = dur; this.syncFirstLine(it, dur); }
         // v2.2.9 首页副标题通道补齐：FlixPatrol/动画疯等 builder 的 genreTitle 写空、
         // 简介无「首播：」行，模板 metaText 拼不出「年月 · 类型」（TOP10/巴哈姆特行
@@ -1891,7 +1911,7 @@ const TmdbInfo = {
         else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
         else if (cur > 0 && total > 0 && emitTotal) epSeg = total > 100 ? String(cur) : cur + "/" + total + u;
         else if (cur > 0) epSeg = String(cur) + u;
-        else if (total > 0) epSeg = total > 100 ? "" : "共" + total + u;
+        else if (total > 0) epSeg = total > 100 ? "" : "全" + total + u;
         const rTxt = rating > 0 ? "★" + (Math.round(rating * 10) / 10).toFixed(1) : "";
         if (ym && epSeg) it.subtitle = ym + "·" + epSeg + (rTxt ? " " + rTxt : "");
         else if (ym) it.subtitle = ym + (rTxt ? "  " + rTxt : "");
@@ -2090,7 +2110,7 @@ async function loadDetail(link) {
   const key = `${mediaType}.${tmdbId}`;
   // douban-upcoming 链接在 douban-upcoming.json 里找，详情带上线日期与平台
   if (String(link || "").startsWith("douban-upcoming:")) {
-    const data = await Utils.fetch("douban-upcoming.json");
+    const data = await Utils.fetchUpcoming();
     if (data === Utils.emptyTips) return null;
     const raw = (data.items || []).find(entry =>
       `${entry.mediaType || "tv"}.${Number(entry.id)}` === key);
@@ -2224,7 +2244,11 @@ function toUpcomingAiringItem(item) {
   if (item.platform) meta.push(item.platform);
   if (item.releaseDate) meta.push(item.releaseDate + " 上线");
   if (meta.length) {
-    base.description = meta.join(" · ") + (base.description ? "\n" + base.description : "");
+    // 首播行是首页模板副标题的日期通道（模板 premiereDate 只认「首播：日期」
+    // 或 releaseDate，宿主投影不透传 releaseDate 时靠它拼「完整日期 上线 · 类型」）
+    const premiere = /^\d{4}-\d{2}-\d{2}$/.test(String(item.releaseDate || ""))
+      ? "首播：" + item.releaseDate : "";
+    base.description = [meta.join(" · "), premiere, base.description].filter(Boolean).join("\n");
   }
   if (badge) {
     base.episodeText = badge;
@@ -2243,7 +2267,7 @@ function toUpcomingAiringItem(item) {
  * 整页返回（不分页），首页组件靠它渲染完整榜单与“共 N 部”计数。
  */
 async function loadUpcoming(params = {}) {
-  const data = await Utils.fetch("douban-upcoming.json");
+  const data = await Utils.fetchUpcoming();
   if (data === Utils.emptyTips) return data;
 
   let items = (data.items || []).slice();

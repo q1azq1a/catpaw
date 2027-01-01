@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.19",
+    version: "1.4.20",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1633,7 +1633,7 @@ const UltimeInfo = {
       if (ended) { const t = Math.max(total, cur); if (t > 0) { dur = "全" + t + "集"; epSeg = "全" + t; } }
       else if (cur > 0 && total > 0) { dur = "更新至" + cur + "集"; epSeg = total > 100 ? String(cur) : cur + "/" + total; }
       else if (cur > 0) { dur = "更新至" + cur + "集"; epSeg = String(cur); }
-      else if (total > 0) { dur = "共" + total + "集"; epSeg = total > 100 ? "" : String(total); }
+      else if (total > 0) { dur = "全" + total + "集"; epSeg = total > 100 ? "" : String(total); }
       stag = this.seasonTag(info, cur, ended);
     }
     if (rating > 0) gt = gt ? gt + " / ★" + rating.toFixed(1) : "★" + rating.toFixed(1);

@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.37",
+  version: "1.3.38",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5913,7 +5913,7 @@ const __ysEpisodeInfo = {
     let dur = "";
     if (ended) { const t = displayTotal > 0 ? displayTotal : cur; if (t > 0) dur = "全" + t + "集"; }
     else if (cur > 0) dur = "更新至" + cur + "集";
-    else if (displayTotal > 0) dur = "共" + displayTotal + "集";
+    else if (displayTotal > 0) dur = "全" + displayTotal + "集";
     // 日期回填：裸年/-01-01 垫日期/缺失时用 TMDB 真实首播日，首页 meta 才能显年月
     const rdNow = String(item.releaseDate || "");
     if (info.firstAir && /^\d{4}-\d{2}-\d{2}$/.test(info.firstAir) &&
@@ -6073,7 +6073,7 @@ function __ysSubtitleEpSeg(item) {
     return cur[1];
   }
   const upcoming = dur.match(/^共(\d+)集$/);
-  if (upcoming) { const t = Number(upcoming[1]); return t > 100 ? "" : "共" + t; }
+  if (upcoming) { const t = Number(upcoming[1]); return t > 100 ? "" : "全" + t; }
   return dur;
 }
 function __ysApplySubtitle(items, fallbackKind) {
