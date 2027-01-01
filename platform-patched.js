@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.29",
+  version: "2.2.30",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1519,14 +1519,14 @@ const TmdbInfo = {
   empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], origin: [], lang: "", seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "", lastSeason: 0, lastEp: 0, nextSeason: 0, nextEp: 0, seasonPremiere: "", lastAir: "" }; },
   // v2.2.8：缓存键升 v4，刷掉 v3 的旧口径缓存（v3 条目无 poster/backdrop/firstAir，
   // 动画疯等无海报源回填时会读不到；新口径见 _fetchOne 回填字段）
-  key(id) { return "tmdbinfo:v9:" + id; }, // v9: 新增 lastAir（追新日历按最新集播出日排序）
+  key(id) { return "tmdbinfo:v8:" + id; }, // v2.2.30 回退 v8：v9 升键使全行缓存冷启动、逐条重查 detail 致宿主「持续高负载」暂停；lastAir 随新写入 v8 条目，旧条目缺 lastAir 时日历排序退热度、不失效
   // TMDB 请求并发上限 + 失败重试一次：首页多行并发调用时无上限爆发会触发限流，
   // season 请求失败曾使 airCur=-1 并被缓存，频道间集数就此分叉
   _sem: 0,
   _queue: [],
   _inflight: {},
   async _acquire() {
-    if (this._sem < 6) { this._sem++; return; }
+    if (this._sem < 4) { this._sem++; return; }
     await new Promise(res => this._queue.push(res));
     this._sem++;
   },
@@ -2951,10 +2951,18 @@ async function loadGenreRank(params = {}) {
 // ---- v2.2.29：追新日历（用户 2027-01-01：日历的都放进分类，最新更新集数的放前面）----
 // 口径：TMDB discover/tv air_date 窗口（近 N 天有新集播出，含今天），全品类
 // （国产/欧美/日韩/动漫/综艺/纪录片都在内，不按地区类型过滤）；先按热度抓
-// 4 页（80 条）作候选池，再逐条取 detail 的最新一集播出日重排——今天有新集
+// 2 页（40 条）作候选池，再分批（4 并发）取 detail 的最新一集播出日重排——今天有新集
 // （分集日期累计 airCur 超过 last_episode_to_air 的 cur）按今天算，其余按
 // last_episode_to_air.air_date；同日按热度。取前 40 经 TmdbInfo.apply 出角标。
+const _calendarInflight = {};
 async function loadCalendar(params = {}) {
+  const _ck = String(params.days || "7") + ":" + String(params.page || 1);
+  if (_calendarInflight[_ck]) return _calendarInflight[_ck];
+  const _p = _loadCalendar(params).then(r => { delete _calendarInflight[_ck]; return r; }, e => { delete _calendarInflight[_ck]; throw e; });
+  _calendarInflight[_ck] = _p;
+  return _p;
+}
+async function _loadCalendar(params = {}) {
   const page = Math.max(1, parseInt(params.page, 10) || 1);
   const days = [3, 7, 14].includes(parseInt(params.days, 10)) ? parseInt(params.days, 10) : 7;
   const today = TmdbInfo.todayStr();
@@ -2963,9 +2971,9 @@ async function loadCalendar(params = {}) {
   const gte = from.getFullYear() + "-" + p2(from.getMonth() + 1) + "-" + p2(from.getDate());
   let raw = [];
   try {
-    const pages = await Promise.all([1, 2, 3, 4].map(i =>
+    const pages = await Promise.all([1, 2].map(i =>
       TmdbInfo.tmdbGet("discover/tv", { language: "zh-CN", sort_by: "popularity.desc",
-        include_adult: false, "air_date.gte": gte, "air_date.lte": today, page: (page - 1) * 4 + i })
+        include_adult: false, "air_date.gte": gte, "air_date.lte": today, page: (page - 1) * 2 + i })
         .catch(() => null)));
     raw = pages.flatMap(r => (r && Array.isArray(r.results)) ? r.results : []);
   } catch (e) { raw = []; }
@@ -2989,11 +2997,15 @@ async function loadCalendar(params = {}) {
     });
   }
   if (!items.length) return page === 1 ? Utils.emptyTips : [];
-  await Promise.all(items.map(it => TmdbInfo.fetchOne(it._tmdbId).then(info => {
-    // 今天播出的集不在 last_episode_to_air 里：airCur 超过 cur 即今天有新集
-    it._lastAir = (typeof info.airCur === "number" && info.airCur > (info.cur || 0)) ? today : (info.lastAir || "");
-    it._cur = Math.max(info.cur || 0, (typeof info.airCur === "number" && info.airCur > 0) ? info.airCur : 0);
-  }).catch(() => {})));
+  // 分批 4 并发取 detail（v2.2.30 降载：原 80 条 Promise.all 全量并发，
+  // 叠加缓存冷启动触发宿主高负载暂停）；缓存命中 fetchOne 直接返回不发请求
+  for (let _i = 0; _i < items.length; _i += 4) {
+    await Promise.all(items.slice(_i, _i + 4).map(it => TmdbInfo.fetchOne(it._tmdbId).then(info => {
+      // 今天播出的集不在 last_episode_to_air 里：airCur 超过 cur 即今天有新集
+      it._lastAir = (typeof info.airCur === "number" && info.airCur > (info.cur || 0)) ? today : (info.lastAir || "");
+      it._cur = Math.max(info.cur || 0, (typeof info.airCur === "number" && info.airCur > 0) ? info.airCur : 0);
+    }).catch(() => {})));
+  }
   items.sort((a, b) => (b._lastAir || "").localeCompare(a._lastAir || "") || (b._popularity - a._popularity));
   const top = items.slice(0, 40);
   for (const it of top) { delete it._tmdbId; delete it._popularity; delete it._lastAir; delete it._cur; }
