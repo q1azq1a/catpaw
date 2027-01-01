@@ -1,5 +1,5 @@
 // Danf · 影视TV(FongMi/TV) QuickJS 源
-// 把 Rex Danf 首页榜单搬到电视，精简为 4 分类：最新动漫 / 最新 / 热门 / 高分。
+// 把 Rex Danf 首页榜单搬到电视，7 分类：最新动漫 / 最新电视剧 / 最新电影 / 热门电视剧 / 热门电影 / 高分电视剧 / 高分电影。
 // 数据来自自建管道聚合文件 danf-tv.json
 // （catpaw 仓 data/，raw 优先、jsDelivr 兜底），本站只做榜单展示，不做播放解析。
 // 条目 vod_id = "msearch:" + 片名（同豆瓣站）：点条目由宿主多站搜索找资源，
@@ -37,15 +37,19 @@ var DATA_URLS = [
 "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/danf-tv.json"
 ];
 var UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36";
-var PAGE_SIZE = 40; // 每页条数（homeVod 取最新动漫 40 条；category 靠分页翻完）
+var PAGE_SIZE = 40; // 每页条数（category 靠分页翻完）
+var HOME_SIZE = 60; // 首页更新推荐条数（同动漫共和国站：国漫+日漫+剧场版最新更新交错 60）
 var TMDB_IMG = "https://image.tmdb.org/t/p/w500";
 
-// 4 分类定版（用户 2027-01-01 精简：不要 26 分类只要最新动漫/最新/热门/高分）
+// 7 分类定版（2027-01-02 用户：电视剧和电影分开，最新动漫保留）
 var CATEGORIES = [
 { id: "anime", name: "最新动漫" },
-{ id: "latest", name: "最新" },
-{ id: "hot", name: "热门" },
-{ id: "top", name: "高分" }
+{ id: "latest_tv", name: "最新电视剧" },
+{ id: "latest_movie", name: "最新电影" },
+{ id: "hot_tv", name: "热门电视剧" },
+{ id: "hot_movie", name: "热门电影" },
+{ id: "top_tv", name: "高分电视剧" },
+{ id: "top_movie", name: "高分电影" }
 ];
 
 // 26 行行序（合并时桶内按此序排，决定去重保留哪条与展示顺序）
@@ -264,32 +268,45 @@ return out;
 function classifyRow(name) {
 var n = normRowName(name);
 if (!n) return null;
-if (n === "最新动漫" || n === "动漫" || n === "anime" || n === "latestanime") return "anime";
-if (n === "最新" || n === "latest") return "latest";
-if (n === "热门" || n === "hot") return "hot";
-if (n === "高分" || n === "top") return "top";
-if (n === "新片来袭") return "latest";
+// 7 分类组名/id 直入
+var direct = { "最新动漫":"anime", "动漫":"anime", "anime":"anime", "latestanime":"anime",
+"最新电视剧":"latest_tv", "latesttv":"latest_tv", "latest_tv":"latest_tv",
+"最新电影":"latest_movie", "latestmovie":"latest_movie", "latest_movie":"latest_movie",
+"热门电视剧":"hot_tv", "hottv":"hot_tv", "hot_tv":"hot_tv",
+"热门电影":"hot_movie", "hotmovie":"hot_movie", "hot_movie":"hot_movie",
+"高分电视剧":"top_tv", "toptv":"top_tv", "top_tv":"top_tv",
+"高分电影":"top_movie", "topmovie":"top_movie", "top_movie":"top_movie" };
+if (direct[n]) return direct[n];
+// 旧 4 组名：无来源拆分时的兜底桶（有 from/sourceRow 时按子行拆，见 buildBuckets）
+if (n === "最新" || n === "latest") return "latest_tv";
+if (n === "热门" || n === "hot") return "hot_tv";
+if (n === "高分" || n === "top") return "top_tv";
+if (n === "新片来袭") return "latest_tv"; // 剧影混合，归最新电视剧（备注保留来源）
+var isMovie = n.indexOf("电影") >= 0 || n === "豆瓣top250";
 if (n.indexOf("最新") === 0) {
 var suffix = n.slice(2);
-return (suffix === "国漫" || suffix === "日漫" || suffix === "剧场版")? "anime": "latest";
+if (suffix === "国漫" || suffix === "日漫" || suffix === "剧场版") return "anime";
+return isMovie ? "latest_movie" : "latest_tv";
 }
-if (n.indexOf("热门") === 0) return "hot";
-if (n.indexOf("高分") === 0) return "top";
-if (n.indexOf("top250") >= 0 || n.indexOf("总排行") >= 0) return "top";
+if (n.indexOf("热门") === 0) return isMovie ? "hot_movie" : "hot_tv";
+if (n.indexOf("高分") === 0) return isMovie ? "top_movie" : "top_tv";
+if (n.indexOf("top250") >= 0) return n.indexOf("电影") >= 0 || n === "豆瓣top250" ? "top_movie" : "top_tv";
+if (n.indexOf("总排行") >= 0) return "top_tv"; // Bangumi动漫总排行
 return null;
 }
 
 function isGroupName(name) {
 var n = normRowName(name);
-return n === "最新动漫" || n === "动漫" || n === "anime" || n === "latestanime" ||
-n === "最新" || n === "latest" || n === "热门" || n === "hot" ||
-n === "高分" || n === "top";
+return ["最新动漫","动漫","anime","latestanime","最新","latest","热门","hot","高分","top",
+"最新电视剧","latesttv","latest_tv","最新电影","latestmovie","latest_movie",
+"热门电视剧","hottv","hot_tv","热门电影","hotmovie","hot_movie",
+"高分电视剧","toptv","top_tv","高分电影","topmovie","top_movie"].indexOf(n) >= 0;
 }
 
 // 条目自带来源行名（已分组数据里拆桶/保留来源用）：显式字段优先，
 // 其次 remarks/episodeText 里出现的已知 26 行名。
 function itemSourceRow(c) {
-var fields = [c.sourceRow, c.rowName, c.sourceRowName, c.row, c.fromRow,
+var fields = [c.from, c.sourceRow, c.rowName, c.sourceRowName, c.row, c.fromRow,
 c.category, c.type_name, c.source];
 for (var i = 0; i < fields.length; i++) {
 var v = str(fields[i]).trim();
@@ -306,8 +323,8 @@ return "";
 // 桶内顺序：已知 26 行按 ROW_NAMES 序、分组行按 CATEGORIES 序、其余按文件序；
 // 同桶内同名同年去重保留先出现的一条。
 function buildBuckets(rows) {
-var buckets = { anime: [], latest: [], hot: [], top: [] };
-var seen = { anime: {}, latest: {}, hot: {}, top: {} };
+var buckets = {}, seen = {};
+CATEGORIES.forEach(function (c) { buckets[c.id] = []; seen[c.id] = {}; });
 var extras = [];
 function rowRank(name) {
 var n = normRowName(name);
@@ -466,7 +483,7 @@ total: total
 };
 }
 
-/* ── 首页分类：静态 4 分类，不联网 */
+/* ── 首页分类：静态 7 分类，不联网 */
 
 function home(filter) {
 return ret({
@@ -483,20 +500,47 @@ if (CATEGORIES[i].id === id) return CATEGORIES[i].name;
 return "";
 }
 
-/* ── 首页推荐：最新动漫 40 条（3 组数据拆不出动漫时退到最新，不让首页空白） */
+/* ── 首页更新推荐：同动漫共和国站，国漫+日漫+剧场版最新更新交错 60 个 */
 
 async function homeVod() {
 var rows = await loadRows();
 var buckets = buildBuckets(rows).buckets;
-var list = toList(buckets.anime, "最新动漫").slice(0, PAGE_SIZE);
-if (!list.length) list = toList(buckets.latest, "最新").slice(0, PAGE_SIZE);
+// 同 TV 动漫共和国站首页更新推荐：国漫+日漫+剧场版最新更新交错 60 个。
+// 三子行各自已按最新更新排序，轮流各取 1 条交错，去重后凑满 60。
+var sub = { "最新·国漫": [], "最新·日漫": [], "最新·剧场版": [] };
+var rest = [];
+buckets.anime.forEach(function (e) {
+if (sub[e.sourceRow]) sub[e.sourceRow].push(e); else rest.push(e);
+});
+var queues = [sub["最新·国漫"], sub["最新·日漫"], sub["最新·剧场版"]];
+var picked = [], seenKey = {};
+function tryPick(e) {
+if (!e) return;
+var k = normTitle(nameOf(e.card)) + "|" + yearOf(e.card);
+if (seenKey[k]) return;
+seenKey[k] = 1;
+picked.push(e);
+}
+var idx = 0;
+while (picked.length < HOME_SIZE) {
+var progressed = false;
+for (var q = 0; q < queues.length && picked.length < HOME_SIZE; q++) {
+if (idx < queues[q].length) { tryPick(queues[q][idx]); progressed = true; }
+}
+idx++;
+if (!progressed) break;
+}
+// 子行来源缺失（旧分组数据）时用 anime 桶其余条目补满，再退最新电视剧不空白
+for (var i = 0; i < rest.length && picked.length < HOME_SIZE; i++) tryPick(rest[i]);
+var list = toList(picked, "最新动漫").slice(0, HOME_SIZE);
+if (!list.length) list = toList(buckets.latest_tv, "最新电视剧").slice(0, HOME_SIZE);
 if (!list.length) {
-throw new Error("Danf 最新动漫/最新均无数据（danf-tv.json 行名对不上或为空）");
+throw new Error("Danf 最新动漫/最新电视剧均无数据（danf-tv.json 行名对不上或为空）");
 }
 return ret({ list: list });
 }
 
-/* ── 分类：4 桶分页 40 条/页。tid 认 anime/latest/hot/top、分类名、
+/* ── 分类：7 桶分页 40 条/页。tid 认 anime/latest/hot/top、分类名、
 // 旧版 r01..r26 与 26 行名（都映射到所属桶，兼容旧缓存/配置） */
 
 function bucketIdOf(tid) {
@@ -524,7 +568,7 @@ msg: "「" + categoryNameOf(id) + "」暂无数据（danf-tv.json 未包含对�
 return ret(pageSlice(list, pg));
 }
 
-/* ── 搜索：4 桶 + 数据里多出的行内按片名过滤，跨桶同名同年去重 */
+/* ── 搜索：7 桶 + 数据里多出的行内按片名过滤，跨桶同名同年去重 */
 
 async function search(key, quick, pg) {
 var word = normTitle(key);

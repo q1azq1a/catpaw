@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""生成 danf-tv.json：Danf 站四类（最新动漫/最新/热门/高分）电视分类数据。
+"""生成 danf-tv.json：Danf 站七类（最新动漫/最新电视剧/最新电影/热门电视剧/热门电影/高分电视剧/高分电影）电视分类数据。
 
-结构（2027-01-01 用户精简定版）：顶层 groups 四组——最新动漫/最新/
-热门/高分，新片来袭归最新，最新组不含动漫三行。每组含 rows（子行标题+来源+条目，子行即原 Danf 首页
+结构（2027-01-01 用户精简定版）：顶层 groups 七组，电视剧与电影分开，新片来袭归最新电视剧。每组含 rows（子行标题+来源+条目，子行即原 Danf 首页
 对应行，每子行 40 条）与 items（组内子行合并去重列表，条目额外带
 from=来源子行名，供只认分类的客户端直接用）。
 条目字段 {name, pic, remarks, year}：
@@ -41,7 +40,7 @@ from=来源子行名，供只认分类的客户端直接用）。
     最新）补齐；补齐条目无年份字段，year 留空。
 
 可靠性：单子行构建失败/为空时沿用上一版 output/danf-tv.json 该子行；
-四组 26 子行齐全才原子替换。仅标准库。建议在管道其它脚本之后跑
+七组 26 子行齐全才原子替换。仅标准库。建议在管道其它脚本之后跑
 （workflow 已加一步，产物 cp 到 data/danf-tv.json）。
 
 用法：
@@ -85,19 +84,20 @@ ROW_NAMES = [
 # 四类分组（最新动漫独立组，新片来袭归最新）；子行顺序即组内顺序
 GROUPS = [
     ("最新动漫", ["最新·国漫", "最新·日漫", "最新·剧场版"]),
-    ("最新", ["最新·国产剧", "最新·欧美剧", "最新·电影",
+    ("最新电视剧", ["最新·国产剧", "最新·欧美剧",
               "最新·日剧", "最新·韩剧", "最新·国产综艺", "新片来袭"]),
-    ("热门", ["热门·全球剧集", "热门·豆瓣剧集", "热门·TMDB剧集",
-              "热门·电影", "热门·豆瓣电影", "热门·TMDB电影",
+    ("最新电影", ["最新·电影"]),
+    ("热门电视剧", ["热门·全球剧集", "热门·豆瓣剧集", "热门·TMDB剧集",
               "热门·国漫", "热门·Bangumi动漫", "热门·纪录片"]),
-    ("高分", ["高分·TMDB剧集", "IMDb Top250剧集", "高分·TMDB电影",
-              "豆瓣Top250", "IMDb Top250电影", "Bangumi动漫总排行",
-              "高分·纪录片"]),
+    ("热门电影", ["热门·电影", "热门·豆瓣电影", "热门·TMDB电影"]),
+    ("高分电视剧", ["高分·TMDB剧集", "IMDb Top250剧集",
+              "Bangumi动漫总排行", "高分·纪录片"]),
+    ("高分电影", ["高分·TMDB电影", "豆瓣Top250", "IMDb Top250电影"]),
 ]
 
 
 def group_rows(rows):
-    """26 子行 -> 4 组；每组 rows 保子行，items 为组内合并去重（带 from）。"""
+    """26 子行 -> 7 组；每组 rows 保子行，items 为组内合并去重（带 from）。"""
     by_name = {r["name"]: r for r in rows}
     groups = []
     for gname, names in GROUPS:
@@ -742,7 +742,7 @@ def build_rows(http, tmdb, pipe, online=True):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        description="生成 danf-tv.json（最新动漫/最新/热门/高分 4 组，26 子行 × 40 条）")
+        description="生成 danf-tv.json（7 组，26 子行 × 40 条）")
     ap.add_argument("--out", default=os.path.join(HERE, "output", "danf-tv.json"))
     ap.add_argument("--offline", action="store_true",
                     help="不拉线上 data/、不直抓豆瓣（只用本地管道产物）")
@@ -801,8 +801,8 @@ def main(argv=None):
             print(f"  {r['name']:<16}{len(r['items']):>5}  {r['source']}{flag}")
     total = sum(len(r["items"]) for r in rows)
     print(f"\n共 {len(groups)} 组 {len(rows)} 子行 {total} 条 -> {args.out}")
-    if len(groups) != 4 or len(rows) != 26 or any(not r["items"] for r in rows):
-        print("校验失败：组数!=4/子行数!=26 或有空子行", file=sys.stderr)
+    if len(groups) != 7 or len(rows) != 26 or any(not r["items"] for r in rows):
+        print("校验失败：组数!=7/子行数!=26 或有空子行", file=sys.stderr)
         return 1
     if short and args.strict:
         print(f"校验失败（--strict）：不足40的行 {short}", file=sys.stderr)
