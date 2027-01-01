@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.36",
+  version: "1.3.37",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -2553,7 +2553,71 @@ async function __ysOrig_loadDoubanHotListWithTmdb(params = {}) {
   }
   
   const collectionId = collectionMatch[1];
-  
+
+  // 豆瓣热播走自建管道缓存（2027-01-01 用户定：热门缓存到我们这里即可，
+  // 不需要触发风控）：管道每日低频抓豆瓣热播剧集 tv_hot / 热映电影
+  // movie_showing 并预匹配 TMDB，缓存 catpaw data/douban-hot.json；
+  // 模块只拉缓存（raw 优先、jsDelivr 兜底），不直连豆瓣。缓存条目已带
+  // tmdbId/海报/评分/集数文案，映射成榜单条目取40；不足40（如新频道
+  // 首跑前 movie 仅30）用 TMDB discover 同类热门补尾。缓存拉不到时
+  // 返回空榜不回退直连，避免每台设备直连豆瓣触发风控。
+  const cacheKind = collectionId === "tv_real_time_hotest" ? "tv"
+    : collectionId === "movie_real_time_hotest" ? "movie" : "";
+  if (cacheKind && params.type === cacheKind) {
+    let cache = null;
+    for (const u of ["https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/douban-hot.json",
+                     "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/douban-hot.json"]) {
+      try {
+        const resp = await Widget.http.get(u, { decodable: true });
+        const body = resp && resp.data !== undefined ? resp.data : resp;
+        cache = typeof body === "string" ? JSON.parse(body) : body;
+        if (cache && typeof cache === "object") break;
+      } catch (e) { cache = null; }
+    }
+    if (!cache) return [];
+    const channelItems = cacheKind === "tv" ? (cache.tv || [])
+      : ((cache.movie_showing && cache.movie_showing.length) ? cache.movie_showing : (cache.movie || []));
+    const seenIds = new Set();
+    const items = [];
+    for (const raw of channelItems) {
+      const tmdbId = Math.floor(Number(raw && (raw.tmdbId || raw.id))) || 0;
+      if (!raw || tmdbId <= 0 || seenIds.has(tmdbId)) continue;
+      seenIds.add(tmdbId);
+      items.push({
+        id: tmdbId, type: "tmdb", title: raw.title || "",
+        description: [raw.episodeText || "", raw.description || ""].filter(Boolean).join("\n"),
+        releaseDate: raw.releaseDate || "",
+        backdropPath: raw.backdropPath || "", posterPath: raw.posterPath || "",
+        rating: Number(raw.rating) || 0, mediaType: cacheKind,
+        genreTitle: String(raw.genreTitle || "").split(",").filter(Boolean).join("•"),
+        originalDoubanTitle: raw.title || "", originalDoubanId: raw.doubanId || ""
+      });
+      if (items.length >= 40) break;
+    }
+    const noLocalFilter = !params.filter_year && (!params.sort_type || params.sort_type === "default");
+    if (items.length >= 40 || !noLocalFilter) return items.slice(0, 40);
+    try {
+      for (let pg = 1; pg <= 3 && items.length < 40; pg++) {
+        const d = await Widget.tmdb.get("discover/" + cacheKind, { params: { language: "zh-CN", sort_by: "popularity.desc", page: pg, "vote_count.gte": 10, include_adult: false } });
+        for (const r of (d && d.results) || []) {
+          if (!r || !r.id || seenIds.has(r.id) || !r.poster_path) continue;
+          seenIds.add(r.id);
+          items.push({
+            id: r.id, type: "tmdb",
+            title: cacheKind === "tv" ? (r.name || r.original_name || "") : (r.title || r.original_title || ""),
+            description: r.overview || "",
+            releaseDate: cacheKind === "tv" ? (r.first_air_date || "") : (r.release_date || ""),
+            backdropPath: r.backdrop_path || "", posterPath: r.poster_path,
+            rating: r.vote_average || 0, mediaType: cacheKind,
+            genreTitle: (r.genre_ids || []).map(id => mapTmdbGenreIdToChineseName(id)).filter(Boolean).join("•")
+          });
+          if (items.length >= 40) break;
+        }
+      }
+    } catch (e) { /* 补齐失败保留缓存榜 */ }
+    return filterBlockedItems(items).slice(0, 40);
+  }
+
   const apiUrl = `https://m.douban.com/rexxar/api/v2/subject_collection/${collectionId}/items?updated_at&items_only=1&for_mobile=1`;
   const referer = `https://m.douban.com/subject_collection/${collectionId}/`;
   
@@ -2596,38 +2660,7 @@ async function __ysOrig_loadDoubanHotListWithTmdb(params = {}) {
   const processedItemsWithMultiDetection = detectAndAssignTypePreferences(processedItems);
 
   const imdbItems = await fetchImdbItemsForDouban(processedItemsWithMultiDetection);
-  // 豆瓣实时热榜左拉补齐约40（2027-01-01）：源头固定10条、匹配后更少，
-  // 首页左滑很少。剧集/电影实时热榜在无筛选/默认排序时，用 TMDB
-  // discover 同类热门补尾去重至40，豆瓣榜单在前口径不变；书影音
-  // 综合榜与带筛选/排序时不补。补齐失败保留豆瓣原榜。
-  const hotKind = collectionId === "tv_real_time_hotest" ? "tv"
-    : collectionId === "movie_real_time_hotest" ? "movie" : "";
-  const noLocalFilter = !params.filter_year && (!params.sort_type || params.sort_type === "default");
-  if (!hotKind || params.type !== hotKind || !noLocalFilter || imdbItems.length >= 40) return imdbItems;
-  try {
-    const seen = new Set(imdbItems.map(it => Math.floor(Number(it && it.id)) || 0));
-    const extra = [];
-    for (let pg = 1; pg <= 3 && imdbItems.length + extra.length < 40; pg++) {
-      const d = await Widget.tmdb.get("discover/" + hotKind, { params: { language: "zh-CN", sort_by: "popularity.desc", page: pg, "vote_count.gte": 10, include_adult: false } });
-      for (const r of (d && d.results) || []) {
-        if (!r || !r.id || seen.has(r.id) || !r.poster_path) continue;
-        seen.add(r.id);
-        extra.push({
-          id: r.id, type: "tmdb",
-          title: hotKind === "tv" ? (r.name || r.original_name || "") : (r.title || r.original_title || ""),
-          description: r.overview || "",
-          releaseDate: hotKind === "tv" ? (r.first_air_date || "") : (r.release_date || ""),
-          backdropPath: r.backdrop_path || "", posterPath: r.poster_path,
-          rating: r.vote_average || 0, mediaType: hotKind,
-          genreTitle: (r.genre_ids || []).map(id => mapTmdbGenreIdToChineseName(id)).filter(Boolean).join("•")
-        });
-        if (imdbItems.length + extra.length >= 40) break;
-      }
-    }
-    return filterBlockedItems([...imdbItems, ...extra]).slice(0, 40);
-  } catch (e) {
-    return imdbItems;
-  }
+  return imdbItems;
 }
 
 async function __ysOrig_loadDoubanRecommendMovies(params = {}) {

@@ -50,6 +50,10 @@ CHANNELS = {
     "show_domestic": "show_domestic",
     "show_foreign": "show_foreign",
     "movie": "movie_hot",
+    # 热映电影（2027-01-01 用户定：豆瓣热播缓存到 catpaw data/，模块只拉
+    # 缓存不直连豆瓣）：movie_hot 总量仅30，热映63条供最热门·豆瓣电影行
+    # 取40；管道每日低频抓取（workflow cron 每日02:00），不触发风控。
+    "movie_showing": "movie_showing",
 }
 
 MOBILE_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
@@ -119,6 +123,10 @@ def normalize_episode_text(s, media_type):
 def strip_season(title):
     t = re.sub(r"\s*第[一二三四五六七八九十百\d]+季\s*$", "", str(title or "").strip())
     t = re.sub(r"\s*Season\s*\d+\s*$", "", t, flags=re.I)
+    # 综艺季数后缀：喜人奇妙夜3/一饭封神2/披荆斩棘2026 -> 本体名再搜
+    # （TMDB 多按本体名建条目；年份打分护栏防错配同名旧作）
+    t = re.sub(r"(?<=[\u4e00-\u9fa5])(?:19|20)\d{2}\s*$", "", t)
+    t = re.sub(r"(?<=[\u4e00-\u9fa5])\d\s*$", "", t)
     return t.strip() or str(title or "").strip()
 
 
@@ -198,7 +206,7 @@ class Tmdb:
             return False
         cache_key = f'{item["mediaType"]}:{item["doubanId"]}'
         hit = self.cache.get(cache_key)
-        if hit is None:
+        if not hit:  # 未匹配不永久缓存：TMDB 后续补条目后下轮可重试（每日低频）
             year = item["releaseDate"][:4]
             try:
                 results = self._search(item["mediaType"], strip_season(item["title"]), year)
@@ -426,7 +434,7 @@ def main():
     seen = {}  # doubanId -> item（跨频道去重匹配/热评）
     failed_channels = []
     for channel, collection in CHANNELS.items():
-        media_type = "movie" if channel == "movie" else "tv"
+        media_type = "movie" if channel in ("movie", "movie_showing") else "tv"
         try:
             raws = fetch_channel(fetcher, collection, args.limit)
             items = []

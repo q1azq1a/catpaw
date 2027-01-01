@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.27",
+  version: "2.2.28",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1970,7 +1970,9 @@ async function __supplementTo40(list, channel) {
         if (matched.length + extra.length >= 48) break;
       }
     }
-    return [...list, ...extra];
+    // 未匹配条目 id=0 本就被 toVideoItem 过滤不显示，留在列表只占分页
+    // 名额（综艺34条匹配24，补后分页48仍只显38）；补齐时剔除未匹配。
+    return [...matched, ...extra];
   } catch (e) { return list; }
 }
 
