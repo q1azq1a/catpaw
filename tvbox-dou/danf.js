@@ -29,7 +29,8 @@
 // * home() 静态返回 4 分类不联网（秒开）；数据在 homeVod/category/search 时
 // 懒加载，模块级缓存（跨实例复用），刷新失败时用旧缓存兜底。
 // * 合并去重按同名同年（保留先出现的一条，行序按下方 ROW_NAMES）；
-// 角标参考 Rex：评分纯数字进 vod_score（右上），集数进 vod_remarks（右下，全N/3/12/裸数字）；
+// 角标（宿主卡片只有左下 remarks 位）：「更新到n集·★9.1」，有总集数「更新到n/总集·★9.1」，
+// 完结「全n集·★9.1」，电影只「★9.1」；评分另进 vod_score/vod_douban_score 纯数字。
 // 豆瓣海报带 @Referer 防 418 灰块。
 // * 两个数据源都拉不到且无缓存时抛错说明原因，绝不返回「成功但空列表」。
 
@@ -421,26 +422,52 @@ if (/^\d{4}/.test(d)) return d.slice(0, 4);
 return "";
 }
 
-// remarks（右下角标位）：只放集数，Rex 口径——完结「全N」、连载有总数「3/12」、
-// 只知当前「10」、综艺保留「期」；评分已拆到 vod_score 纯数字，不再混在 remarks。
-// 数据无季信息，S05 前缀做不到（不编造）；NEW 红点宿主无字段，做不到。
+// remarks（宿主左下角标位，用户 2027-01-02 定版）：
+// 连载「更新到n集·★9.1」，有总集数「更新到n/总集·★9.1」，完结「全n集·★9.1」，
+// 电影只「★9.1」；无评分省略★段，无集数只留★段。综艺「更新到n期·★9.1」，
+// 新片来袭保留上线日期「2027-01-02 上线·★9.1」。数据无季信息，不编 S05 前缀。
 function remarksOf(c, rating, sourceRow, categoryName) {
 var ep = str(c.episodeText || c.remarks || c.vod_remarks ||
 c.latest_episode_label || c.subtitle).trim();
-// 去掉评分段与来源行前缀
-ep = ep.replace(/★\s*\d+(?:\.\d+)?/g, "").replace(/^\s*·\s*/, "").replace(/\s*·\s*$/, "").trim();
-var m;
-if ((m = /(\d+)\s*[集话]全|全\s*(\d+)\s*[集话]|共\s*(\d+)\s*[集话]/.exec(ep))) return "全" + (m[1] || m[2] || m[3]);
-if ((m = /更新至\s*(\d+)\s*\/\s*(\d+)\s*集?/.exec(ep))) return m[1] + "/" + m[2];
-if ((m = /(\d+)\s*\/\s*(\d+)\s*集/.exec(ep))) return m[1] + "/" + m[2];
-if ((m = /更新至\s*(\d+)\s*[集话]/.exec(ep))) return m[1];
-if ((m = /更新至\s*(\d+)\s*期/.exec(ep))) return m[1] + "期";
-if ((m = /^(\d+)\s*集$/.exec(ep))) return m[1];
+// 去掉评分段、来源行前缀与首尾分隔符
+ep = ep.replace(/★\s*\d+(?:\.\d+)?/g, "");
+for (var i = 0; i < ROW_NAMES.length; i++) ep = ep.split(ROW_NAMES[i]).join("");
+ep = ep.replace(/^\s*·\s*/, "").replace(/\s*·\s*$/, "").trim();
+var star = rating? "★" + rating: "";
+// 电影只显评分：分类/来源行带「电影」、豆瓣Top250（电影榜）、条目自带 movie 类型
+var isMovie = str(categoryName).indexOf("电影") >= 0 ||
+str(sourceRow).indexOf("电影") >= 0 || normRowName(sourceRow) === "豆瓣top250" ||
+c.mediaType === "movie" || c.media_type === "movie" || c.type === "movie";
+if (isMovie) return star;
+var label = "";
+var m, cur, tot;
+// 当前+总集数组合先判：「更新至2/12集」「更新至2集·共12集」「共12集·更新至2集」
+if ((m = /更新[至到]\s*(\d+)\s*\/\s*(\d+)\s*集?/.exec(ep)) ||
+(m = /(\d+)\s*\/\s*(\d+)\s*集/.exec(ep))) {
+label = "更新到" + parseInt(m[1], 10) + "/" + parseInt(m[2], 10) + "集";
+} else if ((cur = /更新[至到]\s*(\d+)\s*[集话]/.exec(ep)) &&
+(tot = /(?:全|共)\s*(\d+)\s*[集话]|(\d+)\s*[集话]全/.exec(ep))) {
+label = "更新到" + parseInt(cur[1], 10) + "/" + parseInt(tot[1] || tot[2], 10) + "集";
+} else if ((m = /(\d+)\s*[集话]全|全\s*(\d+)\s*[集话]|共\s*(\d+)\s*[集话]/.exec(ep))) {
+label = "全" + parseInt(m[1] || m[2] || m[3], 10) + "集";
+} else if ((m = /更新[至到]\s*(\d+)\s*期/.exec(ep))) {
+label = "更新到" + parseInt(m[1], 10) + "期";
+} else if ((m = /更新[至到]\s*(\d+)\s*[集话]/.exec(ep))) {
+label = "更新到" + parseInt(m[1], 10) + "集";
+} else if ((m = /^(\d+)\s*集$/.exec(ep))) {
+label = "更新到" + parseInt(m[1], 10) + "集";
 // 动漫共和国 continu 原文：「03|周五10:00更」「1#周五22:30更」「1全」「1080P」
-if ((m = /^(\d+)\s*全/.exec(ep))) return "全" + m[1];
-if ((m = /^(\d+)\s*[#|]/.exec(ep))) return String(parseInt(m[1], 10));
-if (/^(1080P|720P|正片|HD)$/i.test(ep)) return "";
-return ep;
+} else if ((m = /^(\d+)\s*全/.exec(ep))) {
+label = "全" + parseInt(m[1], 10) + "集";
+} else if ((m = /^(\d+)\s*[#|]/.exec(ep))) {
+label = "更新到" + parseInt(m[1], 10) + "集";
+} else if (/^(1080P|720P|正片|HD)$/i.test(ep)) {
+label = "";
+} else {
+label = ep; // 上线日期等原文保留
+}
+if (label && star) return label + "·" + star;
+return label || star;
 }
 
 // 桶内条目 [{card, sourceRow}] → vod 列表：同名不同年搜索词加年份防 vod_id
