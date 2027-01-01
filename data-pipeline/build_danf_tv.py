@@ -469,6 +469,22 @@ def imdb_row(embedded, tmdb, cache, media_type):
                 cache[imdb_id] = hit
             if hit.get("name"):
                 name, pic, yr = hit["name"], hit.get("pic", ""), hit.get("year") or year
+        if not pic:
+            # 无 TMDB key/未匹配时用 IMDb suggestion 接口补海报（免 key），避免整行无图
+            hit = cache.get(imdb_id) or {}
+            if not hit.get("pic"):
+                try:
+                    data = tmdb.http.get_json(
+                        f"https://v3.sg.media-imdb.com/suggestion/x/{imdb_id}.json",
+                        headers={"User-Agent": DESKTOP_UA}, retries=2)
+                    for d in data.get("d") or []:
+                        if d.get("id") == imdb_id and (d.get("i") or {}).get("imageUrl"):
+                            hit = {**hit, "pic": d["i"]["imageUrl"]}
+                            break
+                    cache[imdb_id] = hit
+                except Exception as e:
+                    print(f"  ! IMDb suggestion {imdb_id} 失败: {e}", file=sys.stderr)
+            pic = hit.get("pic", "")
         entries.append({"name": name, "pic": pic,
                         "remarks": remarks_of(rating), "year": yr, "_tmdb": 0})
     return take(entries)
@@ -713,7 +729,7 @@ def build_rows(http, tmdb, pipe, online=True):
                 else "imdb-embedded(yingshi,no-tmdb-key:英文名无海报)")
     put("IMDb Top250剧集", imdb_row(tv_emb, tmdb, cache, "tv"), imdb_src)
     put("IMDb Top250电影", imdb_row(movies_emb, tmdb, cache, "movie"), imdb_src)
-    if tmdb.enabled:
+    if True:
         os.makedirs(os.path.dirname(cache_path), exist_ok=True)
         with open(cache_path, "w", encoding="utf-8") as f:
             json.dump(cache, f, ensure_ascii=False)
