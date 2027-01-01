@@ -10,7 +10,7 @@
   - 热榜：m.douban.com/rexxar/api/v2/subject_collection/<collection>/items
   - 即将上线（新剧来袭）：豆瓣 App「即将播出」同款榜单
     m.douban.com/rexxar/api/v2/<tv|movie>/coming_soon 全量分页（剧+电影），
-    只留未播出、pubdate 精确日期、今天起 90 天内；TMDB 必须匹配上才保留
+    只留 pubdate 精确日期、今天起 90 天内（今日上线即使已标已播出也保留，过去日期丢）；TMDB 必须匹配上才保留
     （标题去季数搜索、输出保留第几季，年份/决定性类型/国家防串，类型重合
     打分择优，只要海报不强制横图）；清洗同 TMDB ID 只留最早、国产动画
     想看<50 丢、国产高季数>=10 季且想看<200 丢；按上线日期升序最多 64 条。
@@ -531,11 +531,11 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
                    hot_items=None):
     """新剧来袭：豆瓣即将播出榜单（剧+电影）全量 -> 筛选/清洗 -> TMDB 匹配。
 
-    筛选：未播出、pubdate 精确日期、今天起 90 天内；清洗：国产动画想看<50、
+    筛选：pubdate 精确日期、今天起 90 天内，今日上线即使 is_released 也保留；清洗：国产动画想看<50、
     国产高季数>=10 季且想看<200 先丢（省 TMDB 请求），同 TMDB ID 只留最早；
     TMDB 必须匹配上才保留；按上线日期升序、最多 max_items 条。候选已按
-    日期升序处理，集满即停与全量筛完再截断等价。prev/hot 参数保留兼容旧
-    调用，不再并入上一版（失败保留上一版由 main 的空结果护栏负责）。
+    日期升序处理，集满即停与全量筛完再截断等价。今日条目上线后会从 coming_soon 榜单下架，靠上一版保留（releaseDate==今天
+    且已 TMDB 匹配）+ 桌面搜索 sort=R 今日补齐；hot 参数保留兼容旧调用。
     """
     today_d = datetime.strptime(today, "%Y-%m-%d").date()
     deadline = today_d + timedelta(days=90)
@@ -544,7 +544,7 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
         subjects = fetch_coming_soon(fetcher, media_type)
         kept = 0
         for raw in subjects:
-            if raw.get("type") != media_type or raw.get("is_released"):
+            if raw.get("type") != media_type:
                 continue
             dated = []
             for entry in raw.get("pubdate") or []:
@@ -559,11 +559,56 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
                 continue
             dated.sort()
             release_date, region = dated[0]
+            # 今日上线到下午会被豆瓣标 is_released，仍算新片保留；
+            # 已播出且日期不是今天的丢弃（过去日期已由 dated 过滤）
+            if raw.get("is_released") and release_date != today_d.isoformat():
+                continue
             wish = raw.get("wish_count")
             wish = int(wish) if isinstance(wish, (int, float)) else 0
             pool.append((release_date, media_type, raw, region, wish))
             kept += 1
-        print(f"  coming_soon {media_type}: 全量 {len(subjects)}，90天内未播 {kept}")
+        print(f"  coming_soon {media_type}: 全量 {len(subjects)}，90天内入池 {kept}")
+    # 今日补齐：上线当天的条目会从 coming_soon 下架（实测 2027-01-01
+    # 榜单里 1 月 1 日 0 条）。常态靠上一版保留（见文末），仅当上一版
+    # 没有今日已匹配条目时才用桌面搜索 sort=R 首屏补齐，逐条核详情
+    # pubdate==今天，按想看人数取前 12，清洗/TMDB 口径一致。
+    today_s = today_d.isoformat()
+    prev_today = [i for i in prev_items or []
+                  if i.get("releaseDate") == today_s and i.get("tmdbId")]
+    if not prev_today:
+        known = {str(x[2].get("id")) for x in pool}
+        supplement = []
+        for tag, media_type in (("电视剧", "tv"), ("电影", "movie")):
+            try:
+                data = fetcher.get_json(
+                    "https://movie.douban.com/j/new_search_subjects",
+                    params={"sort": "R", "range": "0,10", "tags": tag, "start": 0},
+                    mobile=False, referer="https://movie.douban.com/explore")
+            except Exception as e:
+                print(f"  ! 今日补齐搜索失败 {tag}: {e}", file=sys.stderr)
+                continue
+            for row in data.get("data") or []:
+                douban_id = str(row.get("id") or "")
+                if not douban_id or douban_id in known:
+                    continue
+                try:
+                    d = fetcher.get_json(
+                        f"https://m.douban.com/rexxar/api/v2/{media_type}/{douban_id}",
+                        retries=2, timeout=15)
+                except Exception:
+                    continue
+                regions = [m.group(4) or "" for m in
+                           (PUBDATE_RE.search(str(e)) for e in d.get("pubdate") or [])
+                           if m and f"{m.group(1)}-{m.group(2)}-{m.group(3)}" == today_s]
+                if not regions:
+                    continue
+                wish = d.get("wish_count")
+                wish = int(wish) if isinstance(wish, (int, float)) else 0
+                supplement.append((today_s, media_type, d, regions[0], wish))
+                known.add(douban_id)
+        supplement.sort(key=lambda x: -x[4])
+        pool.extend(supplement[:12])
+        print(f"  今日补齐: 候选 {len(supplement)}，入池 {min(len(supplement), 12)}")
     # 日期升序；同日按想看人数降序（电影同日不被剧集挤掉）
     pool.sort(key=lambda x: (x[0], -x[4]))
 
@@ -592,6 +637,8 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
         if not item["posterPath"] and raw.get("cover_url"):
             item["posterPath"] = item["backdropPath"] = str(raw["cover_url"])
         platform = platform_from_vendor_icons(raw)
+        if not platform and raw.get("vendors"):
+            platform = str((raw["vendors"][0] or {}).get("title") or "")
         if platform:
             item["platform"] = platform
         if wish > 0:
@@ -605,6 +652,16 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
             continue
         seen_tmdb.add(key)
         items.append(item)
+    # 上一版今日条目保留：昨天还是「明天」入选的，今天上线后榜单下架，
+    # 已 TMDB 匹配的直接保留排最前（今日徽标靠它），未匹配的不带回。
+    if prev_today:
+        have = {(i.get("mediaType"), i.get("tmdbId")) for i in items}
+        have_db = {i.get("doubanId") for i in items}
+        keep = [i for i in prev_today
+                if (i.get("mediaType"), i.get("tmdbId")) not in have
+                and i.get("doubanId") not in have_db]
+        items = (keep + items)[:max_items]
+        print(f"  上一版今日保留 {len(keep)} 条")
     print(f"  upcoming 池 {len(pool)}，清洗丢 {pre_dropped}，TMDB 未匹配丢 "
           f"{unmatched}，同 TMDB 去重 {deduped}，保留 {len(items)}")
     return items
