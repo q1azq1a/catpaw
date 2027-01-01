@@ -380,8 +380,8 @@ c.sourceCover || c.image).trim();
 var path = str(c.posterPath || c.poster_path || c.backdropPath ||
 c.backdrop_path).trim();
 var url = "";
-if (/^https?:\/\//i.test(direct)) url = direct;
-else if (/^https?:\/\//i.test(path)) url = path;
+// 海报兜底顺序 TMDB -> IMDb -> 豆瓣：posterPath(TMDB) 优先于直链图
+if (/^https?:\/\//i.test(path)) url = path;
 else if (path) url = TMDB_IMG + (path.charAt(0) === "/"? path: "/" + path);
 else url = direct;
 // 豆瓣图床防盗链：裸 URL 返回 418（海报灰块主因），带 @Referer 后缀宿主才带头请求
@@ -430,10 +430,10 @@ c.latest_episode_label || c.subtitle).trim();
 // 去掉评分段与来源行前缀
 ep = ep.replace(/★\s*\d+(?:\.\d+)?/g, "").replace(/^\s*·\s*/, "").replace(/\s*·\s*$/, "").trim();
 var m;
-if ((m = /(\d+)\s*集全|全\s*(\d+)\s*集/.exec(ep))) return "全" + (m[1] || m[2]);
+if ((m = /(\d+)\s*[集话]全|全\s*(\d+)\s*[集话]|共\s*(\d+)\s*[集话]/.exec(ep))) return "全" + (m[1] || m[2] || m[3]);
 if ((m = /更新至\s*(\d+)\s*\/\s*(\d+)\s*集?/.exec(ep))) return m[1] + "/" + m[2];
 if ((m = /(\d+)\s*\/\s*(\d+)\s*集/.exec(ep))) return m[1] + "/" + m[2];
-if ((m = /更新至\s*(\d+)\s*集/.exec(ep))) return m[1];
+if ((m = /更新至\s*(\d+)\s*[集话]/.exec(ep))) return m[1];
 if ((m = /更新至\s*(\d+)\s*期/.exec(ep))) return m[1] + "期";
 if ((m = /^(\d+)\s*集$/.exec(ep))) return m[1];
 // 动漫共和国 continu 原文：「03|周五10:00更」「1#周五22:30更」「1全」「1080P」
@@ -480,7 +480,7 @@ vod_area: str(c.area || c.region),
 type_name: typeName || e.sourceRow || "",
 vod_content: str(c.description || c.overview)
 };
-if (rating) vod.vod_score = rating;
+if (rating) { vod.vod_score = rating; vod.vod_douban_score = rating; }
 out.push(vod);
 }
 return out;
@@ -940,6 +940,28 @@ if (!seen2[k2]) { seen2[k2] = 1; picked2.push(e2); }
 idx2++;
 if (!progressed2) break;
 }
+// 上游 continu 只有当前集、无评分：用 danf-tv 数据按片名补评分与总集数
+try {
+var enrichRows = await loadRows();
+var enrichMap = {};
+enrichRows.forEach(function (r) {
+(r.items || []).forEach(function (it) {
+var k = normTitle(nameOf(it));
+if (k && !enrichMap[k]) enrichMap[k] = it;
+});
+});
+picked2.forEach(function (e) {
+var hit = enrichMap[normTitle(e.card.name)];
+if (!hit) return;
+var hr = ratingOf(hit);
+if (hr) e.card.rating = hr;
+var curM = /^(\d+)\s*[#|]/.exec(e.card.remarks) || /更新至\s*(\d+)/.exec(e.card.remarks);
+var totM = /\d+\s*\/\s*(\d+)/.exec(str(hit.remarks)) || /全\s*(\d+)\s*[集话]/.exec(str(hit.remarks));
+if (curM && totM && parseInt(totM[1], 10) > parseInt(curM[1], 10)) {
+e.card.remarks = "更新至" + parseInt(curM[1], 10) + "/" + parseInt(totM[1], 10) + "集";
+}
+});
+} catch (err) { /* 补不上不影响首页 */ }
 var liveList = toList(picked2, "最新动漫").slice(0, HOME_SIZE);
 if (liveList.length) return ret({ list: liveList });
 } catch (err) { /* 上游失败退管道数据 */ }

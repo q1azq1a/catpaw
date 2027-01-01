@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:55:47+08:00",
+ "generated_at": "2027-01-02T00:18:00+08:00",
  "source": "danf-tv pipeline (build_danf_tv.py)",
  "tmdb": false,
  "inputs": {
@@ -22,43 +22,43 @@
      "items": [
       {
        "name": "雪中悍刀行",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938355163.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
        "remarks": "更新至6集",
        "year": "2026"
       },
       {
        "name": "三体短篇集：平行之境",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "火旺",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938044898.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
        "remarks": "更新至7集",
        "year": "2026"
       },
       {
        "name": "第一序列 第二季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "镇魂街 第五季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937712487.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
        "remarks": "更新至5集",
        "year": "2026"
       },
       {
        "name": "万相之王",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938606920.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "后西游记 第一季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936243116.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/mSPivp8zKzoif5Y7rJqt5kC3ZHO.jpg",
        "remarks": "★5.4",
        "year": "2026"
       },
@@ -148,7 +148,7 @@
       },
       {
        "name": "一念永恒 完结季",
-       "pic": "",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNDQyYmRiMzMtZDczNy00Y2Y5LWE2MzAtNjFjZmQ5NjgyYzcyXkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
@@ -268,7 +268,7 @@
      "items": [
       {
        "name": "学生会也有洞！",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935222216.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
        "remarks": "★8.4",
        "year": "2026"
       },
@@ -280,97 +280,97 @@
       },
       {
        "name": "魂环",
-       "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938144351.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
        "remarks": "",
        "year": "2026"
       },
       {
        "name": "冰之城墙 第2季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935297047.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
        "remarks": "★8.3",
        "year": "2026"
       },
       {
        "name": "愚者之夜",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937815047.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
        "remarks": "★7.4",
        "year": "2026"
       },
       {
        "name": "药屋少女的呢喃 第三季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/xbKX08dDouIvNLzJbUzM2FTnhsc.jpg",
        "remarks": "★7.9",
        "year": "2026"
       },
       {
        "name": "青之芦苇 第二季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933571707.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
        "remarks": "★8.9",
        "year": "2026"
       },
       {
        "name": "FX战士久留美",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935924656.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
        "remarks": "★7.8",
        "year": "2026"
       },
       {
        "name": "黑色五叶草 第二季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933756095.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
        "remarks": "★9.1",
        "year": "2026"
       },
       {
        "name": "赛博朋克：边缘行者 第二季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937474557.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
        "remarks": "★5.6",
        "year": "2026"
       },
       {
        "name": "你好、我是受心上人所托来做恋爱药的魔女。",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935817685.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
        "remarks": "★7.6",
        "year": "2026"
       },
       {
        "name": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935646070.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
        "remarks": "★7.1",
        "year": "2026"
       },
       {
        "name": "某暗部的少女共栖",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935714559.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
        "remarks": "★7.4",
        "year": "2026"
       },
       {
        "name": "乱马1/2 第三季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMWUyY2UyNjgtYTg5MC00MDZmLWE1MzEtZmU2YWE2ZTMzMjUwXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★8.7",
        "year": "2026"
       },
       {
        "name": "青之箱 第二季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935264086.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
        "remarks": "★7.8",
        "year": "2026"
       },
       {
        "name": "东京复仇者 三天战争篇",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935216912.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BOWIwY2RkZmUtMjBhNS00OWVkLWIzNWMtYTUzYWYxOTc4ZDJiXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★7.8",
        "year": "2026"
       },
       {
        "name": "世界最强魔女，始动",
-       "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2935284521.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/pw9Ha86plPe344JED6ij85UPZKZ.jpg",
        "remarks": "★6.8",
        "year": "2026"
       },
       {
        "name": "罗梅莉亚战记",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935745896.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/47NrmoMEaZ2noGQeYgkU6crWora.jpg",
        "remarks": "★7.0",
        "year": "2026"
       },
@@ -382,61 +382,61 @@
       },
       {
        "name": "装备我最强",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935776318.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
        "remarks": "★6.4",
        "year": "2026"
       },
       {
        "name": "借出去的魔力要用【分期还款】强制收回",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935252446.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
        "remarks": "★4.6",
        "year": "2026"
       },
       {
        "name": "女友的朋友",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935522216.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/7BlZ0aKGPHiP6KKzqikU0Z9NsSR.jpg",
        "remarks": "★5.5",
        "year": "2026"
       },
       {
        "name": "转生后的大圣女，极力隐瞒圣女的身份",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2931084936.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/dwnkFRVIpT2eJEhfFsiVG1I4Crv.jpg",
        "remarks": "★5.6",
        "year": "2026"
       },
       {
        "name": "魔法★探险家",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935333636.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/7V70UHOfMRef1vlsNX396MJQMmT.jpg",
        "remarks": "★6.0",
        "year": "2026"
       },
       {
        "name": "转生成哥布林有问题吗？",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2930610169.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
        "remarks": "★5.2",
        "year": "2026"
       },
       {
        "name": "野生的大魔王出现了！第二季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935929192.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/2pQHfraIKbqcOYgdq6H96tqHFop.jpg",
        "remarks": "★7.1",
        "year": "2026"
       },
       {
        "name": "战车椅子",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934886930.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
        "remarks": "★6.0",
        "year": "2026"
       },
       {
        "name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-       "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938514901.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/6TOjIFH86VmOFRRSpfZh1TeNeNd.jpg",
        "remarks": "★6.8",
        "year": "2026"
       },
       {
        "name": "七龙珠超：比鲁斯",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935478803.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
        "remarks": "★8.3",
        "year": "2026"
       },
@@ -484,7 +484,7 @@
       },
       {
        "name": "弹珠汽水瓶里的千岁同学 第2部分",
-       "pic": "https://lain.bgm.tv/r/400/pic/cover/l/83/49/584847_5nM0F.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMDdjNDFiMzYtYmI3ZS00Y2ViLTgwMGMtMWY1YmRhZDI5YjkzXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★4.6 · 共11话",
        "year": "2026"
       },
@@ -682,7 +682,7 @@
       },
       {
        "name": "剧场版 空之境界 第五章 矛盾螺旋",
-       "pic": "https://lain.bgm.tv/r/400/pic/cover/l/ff/49/1333_0Dn08.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMWNiMWZiY2UtNDBkOS00ZmU0LTkyZTctNDM2ZmQxOTM0M2UyXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★8.4 · 共1话",
        "year": "2008"
       },
@@ -758,49 +758,49 @@
    "items": [
     {
      "name": "雪中悍刀行",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938355163.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
      "remarks": "更新至6集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "三体短篇集：平行之境",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "火旺",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938044898.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
      "remarks": "更新至7集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "第一序列 第二季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "镇魂街 第五季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937712487.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
      "remarks": "更新至5集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "万相之王",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938606920.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "最新·国漫"
     },
     {
      "name": "后西游记 第一季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936243116.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/mSPivp8zKzoif5Y7rJqt5kC3ZHO.jpg",
      "remarks": "★5.4",
      "year": "2026",
      "from": "最新·国漫"
@@ -905,7 +905,7 @@
     },
     {
      "name": "一念永恒 完结季",
-     "pic": "",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNDQyYmRiMzMtZDczNy00Y2Y5LWE2MzAtNjFjZmQ5NjgyYzcyXkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "最新·国漫"
@@ -1038,7 +1038,7 @@
     },
     {
      "name": "学生会也有洞！",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935222216.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/4EgNPER5TRh2wrfM59gQF2BJGze.jpg",
      "remarks": "★8.4",
      "year": "2026",
      "from": "最新·日漫"
@@ -1052,112 +1052,112 @@
     },
     {
      "name": "魂环",
-     "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938144351.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
      "remarks": "",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "冰之城墙 第2季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935297047.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
      "remarks": "★8.3",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "愚者之夜",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937815047.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
      "remarks": "★7.4",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "药屋少女的呢喃 第三季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/xbKX08dDouIvNLzJbUzM2FTnhsc.jpg",
      "remarks": "★7.9",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "青之芦苇 第二季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933571707.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
      "remarks": "★8.9",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "FX战士久留美",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935924656.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
      "remarks": "★7.8",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "黑色五叶草 第二季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933756095.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
      "remarks": "★9.1",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "赛博朋克：边缘行者 第二季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937474557.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/kL0jycZo9QAIhempGbsb88uw1E1.jpg",
      "remarks": "★5.6",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "你好、我是受心上人所托来做恋爱药的魔女。",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935817685.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
      "remarks": "★7.6",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935646070.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
      "remarks": "★7.1",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "某暗部的少女共栖",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935714559.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
      "remarks": "★7.4",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "乱马1/2 第三季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMWUyY2UyNjgtYTg5MC00MDZmLWE1MzEtZmU2YWE2ZTMzMjUwXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★8.7",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "青之箱 第二季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935264086.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
      "remarks": "★7.8",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "东京复仇者 三天战争篇",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935216912.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BOWIwY2RkZmUtMjBhNS00OWVkLWIzNWMtYTUzYWYxOTc4ZDJiXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★7.8",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "世界最强魔女，始动",
-     "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2935284521.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/pw9Ha86plPe344JED6ij85UPZKZ.jpg",
      "remarks": "★6.8",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "罗梅莉亚战记",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935745896.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/47NrmoMEaZ2noGQeYgkU6crWora.jpg",
      "remarks": "★7.0",
      "year": "2026",
      "from": "最新·日漫"
@@ -1171,70 +1171,70 @@
     },
     {
      "name": "装备我最强",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935776318.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
      "remarks": "★6.4",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "借出去的魔力要用【分期还款】强制收回",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935252446.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
      "remarks": "★4.6",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "女友的朋友",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935522216.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/7BlZ0aKGPHiP6KKzqikU0Z9NsSR.jpg",
      "remarks": "★5.5",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "转生后的大圣女，极力隐瞒圣女的身份",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2931084936.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/dwnkFRVIpT2eJEhfFsiVG1I4Crv.jpg",
      "remarks": "★5.6",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "魔法★探险家",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935333636.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/7V70UHOfMRef1vlsNX396MJQMmT.jpg",
      "remarks": "★6.0",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "转生成哥布林有问题吗？",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2930610169.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
      "remarks": "★5.2",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "野生的大魔王出现了！第二季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935929192.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/2pQHfraIKbqcOYgdq6H96tqHFop.jpg",
      "remarks": "★7.1",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "战车椅子",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934886930.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
      "remarks": "★6.0",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-     "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938514901.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/6TOjIFH86VmOFRRSpfZh1TeNeNd.jpg",
      "remarks": "★6.8",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "七龙珠超：比鲁斯",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935478803.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
      "remarks": "★8.3",
      "year": "2026",
      "from": "最新·日漫"
@@ -1283,7 +1283,7 @@
     },
     {
      "name": "弹珠汽水瓶里的千岁同学 第2部分",
-     "pic": "https://lain.bgm.tv/r/400/pic/cover/l/83/49/584847_5nM0F.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMDdjNDFiMzYtYmI3ZS00Y2ViLTgwMGMtMWY1YmRhZDI5YjkzXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★4.6 · 共11话",
      "year": "2026",
      "from": "最新·日漫"
@@ -1493,7 +1493,7 @@
     },
     {
      "name": "剧场版 空之境界 第五章 矛盾螺旋",
-     "pic": "https://lain.bgm.tv/r/400/pic/cover/l/ff/49/1333_0Dn08.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMWNiMWZiY2UtNDBkOS00ZmU0LTkyZTctNDM2ZmQxOTM0M2UyXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★8.4 · 共1话",
      "year": "2008",
      "from": "最新·剧场版"
@@ -1844,7 +1844,7 @@
       },
       {
        "name": "制作魔法：走进《哈利·波特与魔法石》",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
@@ -2036,7 +2036,7 @@
       },
       {
        "name": "波西·杰克逊 第三季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937383983.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★7.0",
        "year": "2026"
       },
@@ -2210,7 +2210,7 @@
       },
       {
        "name": "疯了！我女友是女性主义者",
-       "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937986758.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
        "remarks": "★6.8",
        "year": ""
       },
@@ -2240,7 +2240,7 @@
       },
       {
        "name": "女帝",
-       "pic": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937501995.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/tyhPwxqvStTKuc7p1InUPVSuNbq.jpg",
        "remarks": "",
        "year": ""
       },
@@ -2276,19 +2276,19 @@
       },
       {
        "name": "杀死你的旅途 第二季",
-       "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937108883.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYWI3NzU5YzgtYTgxNy00NGNiLWFjN2MtMjhkMTg1YjAxZTlkXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★7.9",
        "year": ""
       },
       {
        "name": "罪蓝之路",
-       "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937233193.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
        "remarks": "★6.4",
        "year": ""
       },
       {
        "name": "爱上草莓的季节",
-       "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935445247.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/epa5dI3OECLcm6mxgSPNgUxpCmj.jpg",
        "remarks": "★6.1",
        "year": ""
       },
@@ -2504,7 +2504,7 @@
       },
       {
        "name": "挑情丑闻",
-       "pic": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2935610891.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BZTZlMWVjNjQtMjliYS00MDI5LTg4ZmItZWQ4NzIwODgyZDE1XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★5.5",
        "year": ""
       },
@@ -2534,7 +2534,7 @@
       },
       {
        "name": "可能的爱",
-       "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
        "remarks": "★8.6",
        "year": ""
       },
@@ -2552,7 +2552,7 @@
       },
       {
        "name": "财阀X刑警 第二季",
-       "pic": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2934098881.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BOTJjN2Q1ZjItNDQ1MC00MDE5LTk5ODktMzE2NDQzYTNhNWEzXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★6.9",
        "year": ""
       },
@@ -2768,7 +2768,7 @@
       },
       {
        "name": "不栩此行",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937570342.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNTI1ZjhkZTUtYWY3OS00YjMwLWIxMTUtYWEyZmI0YjE4ZDBiXkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
@@ -3354,7 +3354,7 @@
     },
     {
      "name": "制作魔法：走进《哈利·波特与魔法石》",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "最新·欧美剧"
@@ -3578,7 +3578,7 @@
     },
     {
      "name": "波西·杰克逊 第三季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937383983.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNzllNmRlN2EtMDQyOC00ODJjLTg4OWQtZDNmNGU3YzlkNjc1XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★7.0",
      "year": "2026",
      "from": "最新·欧美剧"
@@ -3774,7 +3774,7 @@
     },
     {
      "name": "疯了！我女友是女性主义者",
-     "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937986758.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
      "remarks": "★6.8",
      "year": "",
      "from": "最新·日剧"
@@ -3809,7 +3809,7 @@
     },
     {
      "name": "女帝",
-     "pic": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937501995.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/tyhPwxqvStTKuc7p1InUPVSuNbq.jpg",
      "remarks": "",
      "year": "",
      "from": "最新·日剧"
@@ -3851,21 +3851,21 @@
     },
     {
      "name": "杀死你的旅途 第二季",
-     "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937108883.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYWI3NzU5YzgtYTgxNy00NGNiLWFjN2MtMjhkMTg1YjAxZTlkXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★7.9",
      "year": "",
      "from": "最新·日剧"
     },
     {
      "name": "罪蓝之路",
-     "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937233193.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
      "remarks": "★6.4",
      "year": "",
      "from": "最新·日剧"
     },
     {
      "name": "爱上草莓的季节",
-     "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935445247.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/epa5dI3OECLcm6mxgSPNgUxpCmj.jpg",
      "remarks": "★6.1",
      "year": "",
      "from": "最新·日剧"
@@ -4089,7 +4089,7 @@
     },
     {
      "name": "挑情丑闻",
-     "pic": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2935610891.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BZTZlMWVjNjQtMjliYS00MDI5LTg4ZmItZWQ4NzIwODgyZDE1XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★5.5",
      "year": "",
      "from": "最新·韩剧"
@@ -4124,7 +4124,7 @@
     },
     {
      "name": "可能的爱",
-     "pic": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
      "remarks": "★8.6",
      "year": "",
      "from": "最新·韩剧"
@@ -4145,7 +4145,7 @@
     },
     {
      "name": "财阀X刑警 第二季",
-     "pic": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2934098881.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BOTJjN2Q1ZjItNDQ1MC00MDE5LTk5ODktMzE2NDQzYTNhNWEzXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★6.9",
      "year": "",
      "from": "最新·韩剧"
@@ -4390,7 +4390,7 @@
     },
     {
      "name": "不栩此行",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937570342.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNTI1ZjhkZTUtYWY3OS00YjMwLWIxMTUtYWEyZmI0YjE4ZDBiXkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "最新·国产综艺"
@@ -6095,7 +6095,7 @@
       },
       {
        "name": "一念永恒 完结季",
-       "pic": "",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNDQyYmRiMzMtZDczNy00Y2Y5LWE2MzAtNjFjZmQ5NjgyYzcyXkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
@@ -6119,31 +6119,31 @@
       },
       {
        "name": "三体短篇集：平行之境",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "第一序列 第二季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "镇魂街 第五季",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937712487.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
        "remarks": "更新至5集",
        "year": "2026"
       },
       {
        "name": "万相之王",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938606920.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
        "remarks": "更新至3集",
        "year": "2026"
       },
       {
        "name": "后西游记 第一季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936243116.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/mSPivp8zKzoif5Y7rJqt5kC3ZHO.jpg",
        "remarks": "★5.4",
        "year": "2026"
       },
@@ -6269,7 +6269,7 @@
       },
       {
        "name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-       "pic": "https://lain.bgm.tv/r/400/pic/cover/l/c6/8d/624085_eee51.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/6TOjIFH86VmOFRRSpfZh1TeNeNd.jpg",
        "remarks": "★6.7 · 共25话",
        "year": "2026"
       },
@@ -6329,7 +6329,7 @@
       },
       {
        "name": "恶女不才，请多关照 ～雏宫蝶鼠换身传～ 第2部分",
-       "pic": "https://lain.bgm.tv/r/400/pic/cover/l/79/ee/705345_9cxoW.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/btdVYnkRuwaHOLooc5phlUImusV.jpg",
        "remarks": "★7.5",
        "year": "2027"
       },
@@ -6491,7 +6491,7 @@
      "items": [
       {
        "name": "制作魔法：走进《哈利·波特与魔法石》",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
@@ -6527,7 +6527,7 @@
       },
       {
        "name": "守护解放西·传承季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMmNlNjE1MWItYWQ2OS00NzNjLWE3MjAtODQ2YjcwYmRkMzhjXkEyXkFqcGc@._V1_.jpg",
        "remarks": "更新至6集",
        "year": "2026"
       },
@@ -7120,7 +7120,7 @@
     },
     {
      "name": "一念永恒 完结季",
-     "pic": "",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNDQyYmRiMzMtZDczNy00Y2Y5LWE2MzAtNjFjZmQ5NjgyYzcyXkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "热门·国漫"
@@ -7148,35 +7148,35 @@
     },
     {
      "name": "三体短篇集：平行之境",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "热门·国漫"
     },
     {
      "name": "第一序列 第二季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "热门·国漫"
     },
     {
      "name": "镇魂街 第五季",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937712487.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
      "remarks": "更新至5集",
      "year": "2026",
      "from": "热门·国漫"
     },
     {
      "name": "万相之王",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938606920.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/4H7El1JjoEaLY3YfmZI2BLcd3eW.jpg",
      "remarks": "更新至3集",
      "year": "2026",
      "from": "热门·国漫"
     },
     {
      "name": "后西游记 第一季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936243116.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/mSPivp8zKzoif5Y7rJqt5kC3ZHO.jpg",
      "remarks": "★5.4",
      "year": "2026",
      "from": "热门·国漫"
@@ -7309,7 +7309,7 @@
     },
     {
      "name": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
-     "pic": "https://lain.bgm.tv/r/400/pic/cover/l/c6/8d/624085_eee51.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/6TOjIFH86VmOFRRSpfZh1TeNeNd.jpg",
      "remarks": "★6.7 · 共25话",
      "year": "2026",
      "from": "热门·Bangumi动漫"
@@ -7379,7 +7379,7 @@
     },
     {
      "name": "恶女不才，请多关照 ～雏宫蝶鼠换身传～ 第2部分",
-     "pic": "https://lain.bgm.tv/r/400/pic/cover/l/79/ee/705345_9cxoW.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/btdVYnkRuwaHOLooc5phlUImusV.jpg",
      "remarks": "★7.5",
      "year": "2027",
      "from": "热门·Bangumi动漫"
@@ -7561,7 +7561,7 @@
     },
     {
      "name": "制作魔法：走进《哈利·波特与魔法石》",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "热门·纪录片"
@@ -7603,7 +7603,7 @@
     },
     {
      "name": "守护解放西·传承季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMmNlNjE1MWItYWQ2OS00NzNjLWE3MjAtODQ2YjcwYmRkMzhjXkEyXkFqcGc@._V1_.jpg",
      "remarks": "更新至6集",
      "year": "2026",
      "from": "热门·纪录片"
@@ -9774,7 +9774,7 @@
       },
       {
        "name": "虫师 续章 第2部分",
-       "pic": "https://lain.bgm.tv/r/400/pic/cover/l/9c/c7/106207_z8288.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BOGE4YWYyMDgtMzRjZi00N2VlLWI4Y2QtNTcxMWEzZmUyZTdmXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★8.6 · 共10话",
        "year": "2014"
       },
@@ -9972,13 +9972,13 @@
       },
       {
        "name": "制作魔法：走进《哈利·波特与魔法石》",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
        "remarks": "",
        "year": "2026"
       },
       {
        "name": "守护解放西·传承季",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMmNlNjE1MWItYWQ2OS00NzNjLWE3MjAtODQ2YjcwYmRkMzhjXkEyXkFqcGc@._V1_.jpg",
        "remarks": "更新至6集",
        "year": "2026"
       },
@@ -10858,7 +10858,7 @@
     },
     {
      "name": "虫师 续章 第2部分",
-     "pic": "https://lain.bgm.tv/r/400/pic/cover/l/9c/c7/106207_z8288.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BOGE4YWYyMDgtMzRjZi00N2VlLWI4Y2QtNTcxMWEzZmUyZTdmXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★8.6 · 共10话",
      "year": "2014",
      "from": "Bangumi动漫总排行"
@@ -11082,14 +11082,14 @@
     },
     {
      "name": "制作魔法：走进《哈利·波特与魔法石》",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_.jpg",
      "remarks": "",
      "year": "2026",
      "from": "高分·纪录片"
     },
     {
      "name": "守护解放西·传承季",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMmNlNjE1MWItYWQ2OS00NzNjLWE3MjAtODQ2YjcwYmRkMzhjXkEyXkFqcGc@._V1_.jpg",
      "remarks": "更新至6集",
      "year": "2026",
      "from": "高分·纪录片"
@@ -11435,241 +11435,241 @@
      "items": [
       {
        "name": "肖申克的救赎",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936346968.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.7",
        "year": "1994"
       },
       {
        "name": "霸王别姬",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2911205318.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYjMzZjcwNzItNTYwZC00NzAxLWE3MmMtYmU3ZjdkMWMxNDMwXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.6",
        "year": "1993"
       },
       {
        "name": "泰坦尼克号",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p457760035.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.5",
        "year": "1997"
       },
       {
        "name": "阿甘正传",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p510876253.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.5",
        "year": "1994"
       },
       {
        "name": "千与千寻",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2557573348.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/dnwMqbndJpOEhoVqjlMU9U7LFle.jpg",
        "remarks": "★9.4",
        "year": "2001"
       },
       {
        "name": "星际穿越",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2614988097.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.4",
        "year": "2014"
       },
       {
        "name": "美丽人生",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2578474613.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.5",
        "year": "1997"
       },
       {
        "name": "这个杀手不太冷",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2913554676.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNGRkYTNhOWQtYmI0Ni00MjZhLWJmMzAtMTA2Mjg4NGNiNDU0XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.4",
        "year": "1994"
       },
       {
        "name": "盗梦空间",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p513344864.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg",
        "remarks": "★9.4",
        "year": "2010"
       },
       {
        "name": "楚门的世界",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p479682972.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.4",
        "year": "1998"
       },
       {
        "name": "辛德勒的名单",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p492406163.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.5",
        "year": "1993"
       },
       {
        "name": "忠犬八公的故事",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2587099240.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNTU5NjYyYTgtZGQ3My00MzRhLThjNGYtZmVjN2JjYjhkMjhhXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.4",
        "year": "2009"
       },
       {
        "name": "海上钢琴师",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2914698334.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
        "remarks": "★9.3",
        "year": "1998"
       },
       {
        "name": "疯狂动物城",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2924128964.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BOTMyMjEyNzIzMV5BMl5BanBnXkFtZTgwNzIyNjU0NzE@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2016"
       },
       {
        "name": "三傻大闹宝莱坞",
-       "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p579729551.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.2",
        "year": "2009"
       },
       {
        "name": "机器人总动员",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934742160.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2008"
       },
       {
        "name": "放牛班的春天",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2884280708.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BZjE1ZWFmMjItNDE5Yy00OTEyLWIxMjQtMmU0MDYzMjU4NjMzXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2004"
       },
       {
        "name": "控方证人",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2927451337.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.6",
        "year": "1957"
       },
       {
        "name": "无间道",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2597979873.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNWZjNDdiOWUtZDI0Ni00YmY1LTk4MmYtM2Y0YTY3ZTc3OWFiXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2002"
       },
       {
        "name": "寻梦环游记",
-       "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2505426431.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.1",
        "year": "2017"
       },
       {
        "name": "大话西游之大圣娶亲",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2455050536.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNWMzYzE5YjktYjBlYS00NGExLThkZDItMmNjOTg5YTM1NzFhXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.2",
        "year": "1995"
       },
       {
        "name": "熔炉",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1363250216.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTUyNTc3NTg3M15BMl5BanBnXkFtZTgwMzc1MTAzMjE@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2011"
       },
       {
        "name": "触不可及",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1454261925.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2011"
       },
       {
        "name": "教父",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p616779645.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "1972"
       },
       {
        "name": "哈利·波特与魔法石",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2913781448.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
        "remarks": "★9.2",
        "year": "2001"
       },
       {
        "name": "末代皇帝",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p452089833.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYjIxYWFiMDgtZTgyMy00MjFiLWIyMmEtNGIyZjc1NTRlMzQ3XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "1987"
       },
       {
        "name": "当幸福来敲门",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2220721286.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTQ5NjQ0NDI3NF5BMl5BanBnXkFtZTcwNDI0MjEzMw@@._V1_.jpg",
        "remarks": "★9.1",
        "year": "2006"
       },
       {
        "name": "龙猫",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2540924496.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.2",
        "year": "1988"
       },
       {
        "name": "活着",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2597919477.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMjZlNzNmMTktNzQzZC00YWI2LTkyMmYtMGYwZjhjNzA0MDU0XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "1994"
       },
       {
        "name": "怦然心动",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p501177648.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTU2NjQ1Nzc4MF5BMl5BanBnXkFtZTcwNTM0NDk1Mw@@._V1_.jpg",
        "remarks": "★9.1",
        "year": "2010"
       },
       {
        "name": "蝙蝠侠：黑暗骑士",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p462657443.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
        "remarks": "★9.2",
        "year": "2008"
       },
       {
        "name": "指环王3：王者无敌",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2642829472.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2003"
       },
       {
        "name": "我不是药神",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2527119568.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BZTQ4YWZiOWUtYWI4Ny00ODljLWE3N2MtMDUxOGJkNTg4ZjkwXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.0",
        "year": "2018"
       },
       {
        "name": "乱世佳人",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1963126880.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYmYxZTE3YzMtYmE2Yy00NmFlLTkzYTAtYTAzN2IzNDFkN2E0XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "1939"
       },
       {
        "name": "让子弹飞",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1512562287.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMjI2NDQ5Mzg0NF5BMl5BanBnXkFtZTgwMDM3NjI2MDE@._V1_.jpg",
        "remarks": "★9.0",
        "year": "2010"
       },
       {
        "name": "飞屋环游记",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p485887754.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNmI1ZTc5MWMtMDYyOS00ZDc2LTkzOTAtNjQ4NWIxNjYyNDgzXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.1",
        "year": "2009"
       },
       {
        "name": "海蒂和爷爷",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2554525534.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BZDBjZjY0ZjMtNGFlNi00YWRmLThkYjUtY2Q3YmFlMmJkYzI5XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2015"
       },
       {
        "name": "哈尔的移动城堡",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2907583906.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BMTY1OTg0MjE3MV5BMl5BanBnXkFtZTcwNTUxMTkyMQ@@._V1_.jpg",
        "remarks": "★9.1",
        "year": "2004"
       },
       {
        "name": "十二怒汉",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2173577632.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.4",
        "year": "1957"
       },
       {
        "name": "素媛",
-       "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2118532944.jpg",
+       "pic": "https://m.media-amazon.com/images/M/MV5BNzBiMDNhOWMtMTI0ZC00MjUxLTk0NzYtYzQxZGRjMjFmNDA3XkEyXkFqcGc@._V1_.jpg",
        "remarks": "★9.3",
        "year": "2013"
       }
@@ -12205,273 +12205,273 @@
     },
     {
      "name": "肖申克的救赎",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936346968.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.7",
      "year": "1994",
      "from": "豆瓣Top250"
     },
     {
      "name": "霸王别姬",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2911205318.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYjMzZjcwNzItNTYwZC00NzAxLWE3MmMtYmU3ZjdkMWMxNDMwXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.6",
      "year": "1993",
      "from": "豆瓣Top250"
     },
     {
      "name": "泰坦尼克号",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p457760035.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.5",
      "year": "1997",
      "from": "豆瓣Top250"
     },
     {
      "name": "阿甘正传",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p510876253.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.5",
      "year": "1994",
      "from": "豆瓣Top250"
     },
     {
      "name": "千与千寻",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2557573348.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/dnwMqbndJpOEhoVqjlMU9U7LFle.jpg",
      "remarks": "★9.4",
      "year": "2001",
      "from": "豆瓣Top250"
     },
     {
      "name": "星际穿越",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2614988097.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.4",
      "year": "2014",
      "from": "豆瓣Top250"
     },
     {
      "name": "美丽人生",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2578474613.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.5",
      "year": "1997",
      "from": "豆瓣Top250"
     },
     {
      "name": "这个杀手不太冷",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2913554676.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNGRkYTNhOWQtYmI0Ni00MjZhLWJmMzAtMTA2Mjg4NGNiNDU0XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.4",
      "year": "1994",
      "from": "豆瓣Top250"
     },
     {
      "name": "盗梦空间",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p513344864.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg",
      "remarks": "★9.4",
      "year": "2010",
      "from": "豆瓣Top250"
     },
     {
      "name": "楚门的世界",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p479682972.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.4",
      "year": "1998",
      "from": "豆瓣Top250"
     },
     {
      "name": "辛德勒的名单",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p492406163.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.5",
      "year": "1993",
      "from": "豆瓣Top250"
     },
     {
      "name": "忠犬八公的故事",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2587099240.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNTU5NjYyYTgtZGQ3My00MzRhLThjNGYtZmVjN2JjYjhkMjhhXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.4",
      "year": "2009",
      "from": "豆瓣Top250"
     },
     {
      "name": "疯狂动物城",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2924128964.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BOTMyMjEyNzIzMV5BMl5BanBnXkFtZTgwNzIyNjU0NzE@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2016",
      "from": "豆瓣Top250"
     },
     {
      "name": "三傻大闹宝莱坞",
-     "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p579729551.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.2",
      "year": "2009",
      "from": "豆瓣Top250"
     },
     {
      "name": "机器人总动员",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934742160.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2008",
      "from": "豆瓣Top250"
     },
     {
      "name": "放牛班的春天",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2884280708.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BZjE1ZWFmMjItNDE5Yy00OTEyLWIxMjQtMmU0MDYzMjU4NjMzXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2004",
      "from": "豆瓣Top250"
     },
     {
      "name": "控方证人",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2927451337.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNjRhNTQzMzQtMWViMi00ODQ1LTg0MTEtYWE4ZWZlYjM4YjJhXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.6",
      "year": "1957",
      "from": "豆瓣Top250"
     },
     {
      "name": "无间道",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2597979873.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNWZjNDdiOWUtZDI0Ni00YmY1LTk4MmYtM2Y0YTY3ZTc3OWFiXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2002",
      "from": "豆瓣Top250"
     },
     {
      "name": "寻梦环游记",
-     "pic": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2505426431.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.1",
      "year": "2017",
      "from": "豆瓣Top250"
     },
     {
      "name": "大话西游之大圣娶亲",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2455050536.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNWMzYzE5YjktYjBlYS00NGExLThkZDItMmNjOTg5YTM1NzFhXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.2",
      "year": "1995",
      "from": "豆瓣Top250"
     },
     {
      "name": "熔炉",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1363250216.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTUyNTc3NTg3M15BMl5BanBnXkFtZTgwMzc1MTAzMjE@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2011",
      "from": "豆瓣Top250"
     },
     {
      "name": "触不可及",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1454261925.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2011",
      "from": "豆瓣Top250"
     },
     {
      "name": "教父",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p616779645.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "1972",
      "from": "豆瓣Top250"
     },
     {
      "name": "哈利·波特与魔法石",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2913781448.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
      "remarks": "★9.2",
      "year": "2001",
      "from": "豆瓣Top250"
     },
     {
      "name": "末代皇帝",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p452089833.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYjIxYWFiMDgtZTgyMy00MjFiLWIyMmEtNGIyZjc1NTRlMzQ3XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "1987",
      "from": "豆瓣Top250"
     },
     {
      "name": "当幸福来敲门",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2220721286.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTQ5NjQ0NDI3NF5BMl5BanBnXkFtZTcwNDI0MjEzMw@@._V1_.jpg",
      "remarks": "★9.1",
      "year": "2006",
      "from": "豆瓣Top250"
     },
     {
      "name": "龙猫",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2540924496.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.2",
      "year": "1988",
      "from": "豆瓣Top250"
     },
     {
      "name": "活着",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2597919477.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMjZlNzNmMTktNzQzZC00YWI2LTkyMmYtMGYwZjhjNzA0MDU0XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "1994",
      "from": "豆瓣Top250"
     },
     {
      "name": "怦然心动",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p501177648.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTU2NjQ1Nzc4MF5BMl5BanBnXkFtZTcwNTM0NDk1Mw@@._V1_.jpg",
      "remarks": "★9.1",
      "year": "2010",
      "from": "豆瓣Top250"
     },
     {
      "name": "蝙蝠侠：黑暗骑士",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p462657443.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
      "remarks": "★9.2",
      "year": "2008",
      "from": "豆瓣Top250"
     },
     {
      "name": "指环王3：王者无敌",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2642829472.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2003",
      "from": "豆瓣Top250"
     },
     {
      "name": "我不是药神",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2527119568.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BZTQ4YWZiOWUtYWI4Ny00ODljLWE3N2MtMDUxOGJkNTg4ZjkwXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.0",
      "year": "2018",
      "from": "豆瓣Top250"
     },
     {
      "name": "乱世佳人",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1963126880.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYmYxZTE3YzMtYmE2Yy00NmFlLTkzYTAtYTAzN2IzNDFkN2E0XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "1939",
      "from": "豆瓣Top250"
     },
     {
      "name": "让子弹飞",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1512562287.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMjI2NDQ5Mzg0NF5BMl5BanBnXkFtZTgwMDM3NjI2MDE@._V1_.jpg",
      "remarks": "★9.0",
      "year": "2010",
      "from": "豆瓣Top250"
     },
     {
      "name": "飞屋环游记",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p485887754.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNmI1ZTc5MWMtMDYyOS00ZDc2LTkzOTAtNjQ4NWIxNjYyNDgzXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.1",
      "year": "2009",
      "from": "豆瓣Top250"
     },
     {
      "name": "海蒂和爷爷",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2554525534.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BZDBjZjY0ZjMtNGFlNi00YWRmLThkYjUtY2Q3YmFlMmJkYzI5XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2015",
      "from": "豆瓣Top250"
     },
     {
      "name": "哈尔的移动城堡",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2907583906.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BMTY1OTg0MjE3MV5BMl5BanBnXkFtZTcwNTUxMTkyMQ@@._V1_.jpg",
      "remarks": "★9.1",
      "year": "2004",
      "from": "豆瓣Top250"
     },
     {
      "name": "十二怒汉",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2173577632.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.4",
      "year": "1957",
      "from": "豆瓣Top250"
     },
     {
      "name": "素媛",
-     "pic": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2118532944.jpg",
+     "pic": "https://m.media-amazon.com/images/M/MV5BNzBiMDNhOWMtMTI0ZC00MjUxLTk0NzYtYzQxZGRjMjFmNDA3XkEyXkFqcGc@._V1_.jpg",
      "remarks": "★9.3",
      "year": "2013",
      "from": "豆瓣Top250"

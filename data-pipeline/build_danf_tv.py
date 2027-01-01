@@ -6,7 +6,8 @@
 from=来源子行名，供只认分类的客户端直接用）。
 条目字段 {name, pic, remarks, year}：
   name    标题（TMDB 富集时为中文名）
-  pic     海报完整 URL（TMDB 路径补 image.tmdb.org 前缀，豆瓣/Bangumi 原 URL）
+  pic     海报完整 URL，TMDB 优先（image.tmdb.org 稳定无防盗链），
+          豆瓣/Bangumi/IMDb 图只兜底（豆瓣图床裸 URL 418，宿主带 Referer）
   remarks 评分/集数，如 "★8.3 · 更新至10集"；新片来袭为 "2027-01-05 上线"
   year    年份字符串（查不到为空，不编造）
 
@@ -269,7 +270,8 @@ def take(entries, limit=TARGET):
         seen.add(k)
         if tmdb:
             seen_tmdb.add(tmdb)
-        out.append({kk: e[kk] for kk in ("name", "pic", "remarks", "year")})
+        out.append({**{kk: e[kk] for kk in ("name", "pic", "remarks", "year")},
+                    "_tmdb": tmdb})
         if len(out) >= limit:
             break
     return out
@@ -756,6 +758,241 @@ def build_rows(http, tmdb, pipe, online=True):
     return [rows[name] for name in ROW_NAMES]
 
 
+# ---------- 海报 TMDB 优先富集 ----------
+# norm_item 已优先 posterPath；落到豆瓣/Bangumi/IMDb 图的是 TMDB 未匹配条目。
+# 富集两层：①已有匹配图（管道产物+本轮各行+上一版 danf-tv，按片名归一，
+# 上一版即跨轮缓存，Actions 无持久缓存也逐轮累积）；②有 key 时 TMDB
+# search 按片名（去季后缀）+年份匹配。匹配不上保留原图兜底，不编造。
+
+MOVIE_ROWS = {"最新·电影", "最新·剧场版", "热门·电影", "热门·豆瓣电影",
+              "热门·TMDB电影", "高分·TMDB电影", "豆瓣Top250", "IMDb Top250电影"}
+
+SEASON_RE = re.compile(
+    r"\s*(第[一二三四五六七八九十\d]+季|Season\s*\d+|S\d+|Part\s*\d+|第[一二三四五六七八九十\d]+部分)\s*$",
+    re.I)
+
+
+def title_key(name):
+    return dedupe_key({"name": SEASON_RE.sub("", str(name or "")).strip()})
+
+
+def is_tmdb_pic(pic):
+    return "image.tmdb.org" in str(pic or "")
+
+
+def collect_tmdb_pics(obj, out):
+    """递归收集 {片名归一: TMDB海报}，同名不同图只留先出现的。"""
+    if isinstance(obj, dict):
+        name = str(obj.get("title") or obj.get("name") or "").strip()
+        pic = pic_url(obj.get("posterPath") or obj.get("poster_path")
+                      or obj.get("pic"))
+        if name and is_tmdb_pic(pic):
+            out.setdefault(title_key(name), pic)
+            out.setdefault(dedupe_key({"name": name}), pic)
+        for v in obj.values():
+            collect_tmdb_pics(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            collect_tmdb_pics(v, out)
+
+
+def tmdb_search_poster(tmdb, name, year, media_type):
+    query = SEASON_RE.sub("", name).strip() or name
+    params = {"query": query, "language": "zh-CN", "include_adult": "false"}
+    if year:
+        params["first_air_date_year" if media_type == "tv" else "year"] = year
+    data = tmdb.get(f"search/{media_type}", params)
+    want = title_key(name)
+    for r in data.get("results") or []:
+        rname = str(r.get("name") or r.get("title") or "")
+        rorig = str(r.get("original_name") or r.get("original_title") or "")
+        if not r.get("poster_path"):
+            continue
+        if title_key(rname) == want or title_key(rorig) == want:
+            return (pic_url(r["poster_path"]),
+                    float(r.get("vote_average") or 0), r.get("id") or 0)
+    return ("", 0, 0)
+
+
+def imdb_search_poster(http, name, year):
+    """IMDb suggestion 按片名补图（免 key，Amazon CDN 稳定）。
+
+    匹配护栏：片名精确命中，或只有一个候选，或年份对上；对不上宁可
+    留豆瓣图，不拿错海报。"""
+    query = SEASON_RE.sub("", name).strip() or name
+    data = http.get_json(
+        "https://v3.sg.media-imdb.com/suggestion/x/"
+        + urllib.parse.quote(query) + ".json",
+        headers={"User-Agent": DESKTOP_UA}, retries=2)
+    cands = [d for d in data.get("d") or []
+             if (d.get("i") or {}).get("imageUrl")]
+    if not cands:
+        return ""
+    want = title_key(name)
+    for d in cands:
+        if title_key(d.get("l") or "") == want:
+            return d["i"]["imageUrl"]
+    if year:
+        for d in cands:
+            if str(d.get("y") or "") == str(year):
+                return d["i"]["imageUrl"]
+    if len(cands) == 1:
+        return cands[0]["i"]["imageUrl"]
+    return ""
+
+
+def collect_episode_totals(obj, out):
+    """递归收集 {片名归一: 总集数}：episodeText/remarks 的全N、cur/total。"""
+    if isinstance(obj, dict):
+        name = str(obj.get("title") or obj.get("name") or "").strip()
+        ep = str(obj.get("episodeText") or obj.get("remarks") or "")
+        m = re.search(r"\d+\s*/\s*(\d+)", ep) or re.search(r"全\s*(\d+)\s*[集话]", ep)
+        if name and m:
+            out.setdefault(title_key(name), int(m.group(1)))
+            out.setdefault(dedupe_key({"name": name}), int(m.group(1)))
+        for v in obj.values():
+            collect_episode_totals(v, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            collect_episode_totals(v, out)
+
+
+def enrich_posters(rows, pipe, prev_rows, tmdb):
+    """海报兜底顺序 TMDB -> IMDb -> 豆瓣/原图；集数补总集数写 cur/total。
+
+    返回 (换图数, 来源统计)。"""
+    known = {}
+    collect_tmdb_pics(pipe, known)
+    collect_tmdb_pics(prev_rows, known)
+    collect_tmdb_pics(rows, known)
+    known_imdb = {}
+
+    def collect_imdb(obj):
+        if isinstance(obj, dict):
+            name = str(obj.get("title") or obj.get("name") or "").strip()
+            pic = str(obj.get("pic") or "")
+            if name and "media-amazon" in pic:
+                known_imdb.setdefault(title_key(name), pic)
+                known_imdb.setdefault(dedupe_key({"name": name}), pic)
+            for v in obj.values():
+                collect_imdb(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                collect_imdb(v)
+
+    collect_imdb(prev_rows)
+    totals = {}
+    collect_episode_totals(pipe, totals)
+    collect_episode_totals(prev_rows, totals)
+    tmdb_total_cache = {}
+    swapped, searched, imdb_searched = 0, {}, {}
+    for r in rows:
+        media_type = "movie" if r["name"] in MOVIE_ROWS else "tv"
+        for item in r["items"]:
+            if is_tmdb_pic(item.get("pic")):
+                continue
+            hit = known.get(dedupe_key(item)) or known.get(title_key(item["name"]))
+            if not hit and tmdb.enabled:
+                ck = f"{media_type}|{title_key(item['name'])}|{item.get('year') or ''}"
+                if ck not in searched:
+                    try:
+                        searched[ck] = tmdb_search_poster(
+                            tmdb, item["name"], item.get("year") or "", media_type)
+                    except Exception as e:
+                        print(f"  ! TMDB 海报搜索 {item['name']} 失败: {e}",
+                              file=sys.stderr)
+                        searched[ck] = ("", 0, 0)
+                hit, hit_rating, hit_id = searched[ck]
+                if hit_id and not item.get("_tmdb"):
+                    item["_tmdb"] = hit_id
+                if hit_rating > 0 and "★" not in (item.get("remarks") or ""):
+                    item["remarks"] = remarks_of(hit_rating) + (
+                        " · " + item["remarks"] if item.get("remarks") else "")
+            if not hit and "media-amazon" not in str(item.get("pic") or ""):
+                # 第二层 IMDb（豆瓣图防盗链只作最后兜底）；上一版已换的
+                # IMDb 图按片名复用，免每轮重搜
+                hit = known_imdb.get(dedupe_key(item)) or \
+                    known_imdb.get(title_key(item["name"])) or ""
+            if not hit and "media-amazon" not in str(item.get("pic") or ""):
+                ck = f"imdb|{title_key(item['name'])}|{item.get('year') or ''}"
+                if ck not in imdb_searched:
+                    try:
+                        imdb_searched[ck] = imdb_search_poster(
+                            tmdb.http, item["name"], item.get("year") or "")
+                    except Exception as e:
+                        print(f"  ! IMDb 海报搜索 {item['name']} 失败: {e}",
+                              file=sys.stderr)
+                        imdb_searched[ck] = ""
+                hit = imdb_searched[ck]
+            if hit:
+                item["pic"] = hit
+                swapped += 1
+        # 集数补总：remarks「更新至N集」->「更新至N/T集」（宿主左下显示 2/12）
+        for item in r["items"]:
+            m = re.search(r"更新至\s*(\d+)\s*集", item.get("remarks") or "")
+            if not m or "/" in item["remarks"]:
+                continue
+            cur = int(m.group(1))
+            total = totals.get(dedupe_key(item)) or totals.get(title_key(item["name"]))
+            ended = False
+            if not total and tmdb.enabled and media_type == "tv" \
+                    and not item.get("_tmdb"):
+                # 无 tmdbId（豆瓣直抓行）：按片名搜索匹配拿 id
+                ck = f"searchid|{title_key(item['name'])}|{item.get('year') or ''}"
+                if ck not in searched:
+                    try:
+                        params = {"query": SEASON_RE.sub("", item["name"]).strip(),
+                                  "language": "zh-CN", "include_adult": "false"}
+                        if item.get("year"):
+                            params["first_air_date_year"] = item["year"]
+                        data = tmdb.get("search/tv", params)
+                        found = 0
+                        for r in data.get("results") or []:
+                            if title_key(r.get("name") or "") == title_key(item["name"]) \
+                                    or title_key(r.get("original_name") or "") == title_key(item["name"]):
+                                found = r.get("id") or 0
+                                break
+                        searched[ck] = found
+                    except Exception as e:
+                        print(f"  ! TMDB 搜索 id {item['name']} 失败: {e}",
+                              file=sys.stderr)
+                        searched[ck] = 0
+                item["_tmdb"] = searched[ck]
+            if not total and tmdb.enabled and media_type == "tv" and item.get("_tmdb"):
+                tid = item["_tmdb"]
+                if tid not in tmdb_total_cache:
+                    try:
+                        d = tmdb.get(f"tv/{tid}", {"language": "zh-CN"})
+                        tmdb_total_cache[tid] = (
+                            int(d.get("number_of_episodes") or 0),
+                            str(d.get("status") or "") in ("Ended", "Canceled"))
+                    except Exception as e:
+                        print(f"  ! TMDB 总集数 {item['name']} 失败: {e}",
+                              file=sys.stderr)
+                        tmdb_total_cache[tid] = (0, False)
+                total, ended = tmdb_total_cache[tid]
+            if total and total > cur:
+                item["remarks"] = item["remarks"].replace(
+                    m.group(0), f"更新至{cur}/{total}集")
+            elif total and total == cur and ended:
+                item["remarks"] = item["remarks"].replace(
+                    m.group(0), f"全{total}集")
+    for r in rows:
+        for item in r["items"]:
+            item.pop("_tmdb", None)
+    stats = {}
+    for r in rows:
+        for item in r["items"]:
+            pic = str(item.get("pic") or "")
+            src = ("tmdb" if is_tmdb_pic(pic) else
+                   "douban" if "doubanio" in pic else
+                   "imdb" if "media-amazon" in pic else
+                   "bangumi" if ("bgm" in pic or "bangumi" in pic) else
+                   "empty" if not pic else "other")
+            stats[src] = stats.get(src, 0) + 1
+    return swapped, stats
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(
         description="生成 danf-tv.json（7 组，26 子行 × 40 条）")
@@ -792,6 +1029,9 @@ def main(argv=None):
             print(f"  ! {r['name']} 本轮为空，沿用上一版", file=sys.stderr)
             r["items"] = prev[r["name"]]["items"]
             r["source"] += "+retained-previous"
+
+    swapped, poster_stats = enrich_posters(rows, pipe, list(prev.values()), tmdb)
+    print(f"海报富集：换图 {swapped} 条（TMDB>IMDb>豆瓣）；来源 {poster_stats}")
 
     groups = group_rows(rows)
     payload = {
