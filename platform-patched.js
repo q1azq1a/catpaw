@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.24",
+  version: "2.2.25",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1941,6 +1941,39 @@ function normalizeEpisodeText(value, mediaType) {
 /**
  * 模块 1：加载豆瓣榜单
  */
+
+// 短频道补齐约40（2027-01-01）：豆瓣频道源头总量不足40（韩剧28/日剧21/
+// 纪录片29/国产综艺34且匹配后更少），首页左滑条数少；不足时用 TMDB
+// discover 同类（地区/类型）热门补齐去重，源榜单在前口径不变。
+const __supplementSpec = {
+  tv_korean: { with_origin_country: "KR" },
+  tv_japanese: { with_origin_country: "JP" },
+  tv_documentary: { with_genres: "99" },
+  show_domestic: { with_origin_country: "CN", with_genres: "10764|10767" },
+  show_foreign: { with_genres: "10764|10767" }
+};
+async function __supplementTo40(list, channel) {
+  const spec = __supplementSpec[channel];
+  const matched = (list || []).filter(x => Number(x && (x.tmdbId || x.id)) > 0);
+  if (!spec || matched.length >= 40) return list;
+  try {
+    const seen = new Set(matched.map(x => Number(x.tmdbId || x.id)));
+    const extra = [];
+    for (let pg = 1; pg <= 3 && matched.length + extra.length < 48; pg++) {
+      const d = await Widget.tmdb.get("discover/tv", { params: Object.assign({ language: "zh-CN", sort_by: "popularity.desc", page: pg, "vote_count.gte": 2 }, spec) });
+      for (const r of (d && d.results) || []) {
+        if (!r || !r.id || seen.has(r.id) || !r.poster_path) continue;
+        seen.add(r.id);
+        extra.push({ title: r.name || r.original_name || "", mediaType: "tv", tmdbId: r.id, id: r.id,
+          releaseDate: r.first_air_date || "", genreTitle: "", rating: r.vote_average || 0,
+          posterPath: r.poster_path, backdropPath: r.backdrop_path || "", description: r.overview || "", episodeText: "" });
+        if (matched.length + extra.length >= 48) break;
+      }
+    }
+    return [...list, ...extra];
+  } catch (e) { return list; }
+}
+
 async function loadDouban(params = {}) {
   const data = await Utils.fetch("douban-hot.json");
   if (data === Utils.emptyTips) return data;
@@ -1950,8 +1983,9 @@ async function loadDouban(params = {}) {
     page = await loadDerivedList(data, params.channel, params.sort_type, params.page, params.filter_year);
   } else {
     let list = data?.[params.channel] || [];
-    list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type); // 直接同步调用，不再 await
-    page = Utils.paginate(list, params.page);
+    list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type);
+    if ((!params.page || Number(params.page) === 1) && (!params.filter_year || params.filter_year === "all")) list = await __supplementTo40(list, params.channel);
+    page = Utils.paginate(list, params.page, __supplementSpec[params.channel] ? 48 : 40);
   }
   const airingItems = page.map(raw => {
     const item = Utils.toVideoItem(raw);
@@ -2316,7 +2350,20 @@ async function loadMangoTV(params = {}) {
 async function loadGuduo(params = {}) {
   const data = await Utils.fetch("guduo-hot.json");
   if (data === Utils.emptyTips) return data;
-  const list = sortByRatingYear(filterByYear(data?.categories?.[params.category || "剧集"] || [], params.filter_year), params.sort_type);
+  let list = sortByRatingYear(filterByYear(data?.categories?.[params.category || "剧集"] || [], params.filter_year), params.sort_type);
+  // 骨朵官方只给前20，动漫类用豆瓣动漫榜补齐约40（源榜在前）
+  if ((params.category || "剧集") === "动漫" && (!params.page || Number(params.page) === 1) && list.length >= 10 && list.length < 40) {
+    try {
+      const dh = await Utils.fetch("douban-hot.json");
+      const seen = new Set(list.map(x => Number(x.tmdbId || x.id)));
+      for (const raw of (dh && dh.tv_animation) || []) {
+        const id = Number(raw && (raw.tmdbId || raw.id));
+        if (!id || seen.has(id)) continue;
+        seen.add(id); list.push(raw);
+        if (list.length >= 40) break;
+      }
+    } catch (e) {}
+  }
   const pageItems = Utils.paginate(list, params.page);
   const airingItems = pageItems.map(raw => {
     if (!raw || (raw.mediaType || "tv") !== "tv") return Utils.toVideoItem(raw);

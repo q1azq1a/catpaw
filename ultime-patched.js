@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.17",
+    version: "1.4.18",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -735,8 +735,8 @@ async function loadImdbList(category, mediaType, page) {
         }
         if (category.startsWith("trending_")) {
             const timeWindow = category === "trending_day" ? "day" : "week";
-            const [resA, resB] = await Promise.all([1, 2].map(k => Widget.tmdb.get(`/trending/${mediaType}/${timeWindow}`, { params: { language: "zh-CN", page: page * 2 - 2 + k } })));
-            items = [...(resA.results || []), ...(resB.results || [])].filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(i => buildImdbItem(i));
+            const resAll = await Promise.all([1, 2, 3].map(k => Widget.tmdb.get(`/trending/${mediaType}/${timeWindow}`, { params: { language: "zh-CN", page: (page - 1) * 2 + k } })));
+            items = resAll.flatMap(r => r.results || []).filter((v,i,a)=>a.findIndex(x=>x&&v&&x.id===v.id)===i).map(i => buildImdbItem(i)).filter(x => x && x.posterPath).slice(0, 40);
         } else {
             if (mediaType === "all") {
                 const [resM, resT] = await Promise.all([ Widget.tmdb.get(`/movie/${category}`, { params: { language: "zh-CN", page: page } }), Widget.tmdb.get(`/tv/${category}`, { params: { language: "zh-CN", page: page } }) ]);

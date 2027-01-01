@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.33",
+  version: "1.3.34",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1493,7 +1493,11 @@ async function __ysLoadHot(params, kind) {
   const apiParams = region
     ? { language: params.language || 'zh-CN', with_origin_country: region, sort_by: 'popularity.desc' }
     : { language: params.language || 'zh-CN' };
-  const [data] = await Promise.all([ysTmdb2(api, apiParams, page), fetchTmdbGenres()]);
+  const [data, data2] = await Promise.all([ysTmdb2(api, apiParams, page), ysTmdb2(api, apiParams, page + 1).catch(() => null), fetchTmdbGenres()]);
+  if (data && Array.isArray(data.results) && data2 && Array.isArray(data2.results)) {
+    const seenIds = new Set(data.results.map(r => r && r.id));
+    data.results = [...data.results, ...data2.results.filter(r => r && !seenIds.has(r.id))];
+  }
   const genreId = parseInt(params.filter_genre, 10) || 0;
   const items = (data.results || [])
     .filter(item => item.poster_path && (region || !item.media_type || item.media_type === kind))
@@ -1511,7 +1515,7 @@ async function __ysLoadHot(params, kind) {
       mediaType: kind,
       genreTitle: getTmdbGenreTitles(item.genre_ids || [], kind)
     }));
-  return filterBlockedItems(__ysSortLocal(items, params.sort_type));
+  return filterBlockedItems(__ysSortLocal(items, params.sort_type)).slice(0, 40);
 }
 async function __ysOrig_loadTodayHotTV(params) { return __ysLoadHot(params, "tv"); }
 async function __ysOrig_loadTodayHotMovies(params) { return __ysLoadHot(params, "movie"); }
