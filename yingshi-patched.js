@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.31",
+  version: "1.3.32",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -4893,8 +4893,12 @@ async function fetchItemDetails_bg(pendingItem, categoryHint, rankingContext = {
     }
     if (!rDate && yearForTmdb) rDate = `${yearForTmdb}-01-01`;
 
+    let __bgmdHit = false;
+    if (WidgetConfig_bg.BGM_USE_BGMD_INDEX) {
+        try { const __m = await getBgmdMap_bg(); const __e = __m.get(String(pendingItem.id)); __bgmdHit = !!(__e && __e.tmdbId && __e.tmdbType); } catch (e) {}
+    }
     try {
-        if (pendingItem.detailLink) {
+        if (!__bgmdHit && pendingItem.detailLink) {
             const detailFetchOptions = { 
                 headers: { 
                     "Referer": `${WidgetConfig_bg.BGM_BASE_URL}/`, 
@@ -5133,49 +5137,85 @@ async function processBangumiPage_bg(url, categoryHint, currentPageString, ranki
             throw new Error(`请求Bangumi列表页失败: ${e.message}`); 
         } 
     }
-    if (currentPage >= 1) { 
-        const numPagesToPrefetchAhead = 2; 
-        for (let i = 1; i <= numPagesToPrefetchAhead; i++) {
-            const pageNumToPrefetch = currentPage + i;
-            let nextPageUrlToPrefetch;
-            if (url.includes("page=")) {
-                nextPageUrlToPrefetch = url.replace(/page=\d+/, `page=${pageNumToPrefetch}`);
-            } else if (url.includes("?")) {
-                nextPageUrlToPrefetch = `${url}&page=${pageNumToPrefetch}`;
-            } else {
-                nextPageUrlToPrefetch = `${url}?page=${pageNumToPrefetch}`;
-            }
-
-            if (nextPageUrlToPrefetch && nextPageUrlToPrefetch !== url) {
-                PrefetchCache_bg.fetchAndCacheHtml(nextPageUrlToPrefetch, commonHeaders).catch(() => {
-                });
-            }
-        }
-    }
     const pendingItems = parseBangumiListItems_bg(listHtml);
 
     if (pendingItems.length === 0) { if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 从HTML未解析到任何条目。`); return []; }
     if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 解析到 ${pendingItems.length} 个条目。开始并发获取详情 (最大并发: ${WidgetConfig_bg.MAX_CONCURRENT_DETAILS_FETCH})...`);
-    const results = [];
-    for (let i = 0; i < pendingItems.length; i += WidgetConfig_bg.MAX_CONCURRENT_DETAILS_FETCH) {
-        const batch = pendingItems.slice(i, i + WidgetConfig_bg.MAX_CONCURRENT_DETAILS_FETCH);
-        if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 处理详情批次 ${Math.floor(i/WidgetConfig_bg.MAX_CONCURRENT_DETAILS_FETCH)+1} (数量: ${batch.length})`);
-        const detailPromises = batch.map(item => CacheUtil_bg.cachedOrFetch( 
-            CONSTANTS_bg.CACHE_KEYS.ITEM_DETAIL_COMPUTED, 
-            { itemId: item.id, category: categoryHint, scriptVer: CONSTANTS_bg.SCRIPT_VERSION, callingContextYear: rankingContextInfo?.year || 'all' }, 
-            () => fetchItemDetails_bg(item, categoryHint, rankingContextInfo, bangumiAccessToken, null), 
-            { calculateTTL: calculateContentTTL_bg, context: { currentDate: new Date() }, ttlIdentifier: rankingContextInfo } 
-        ).catch(e => { console.error(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 条目详情处理失败 (BGM ID: ${item.id}): `, e.message); return null; }) );
-        const settledResults = await Promise.allSettled(detailPromises);
-        settledResults.forEach(sr => { if (sr.status === 'fulfilled' && sr.value) { results.push(sr.value); } else if (sr.status === 'rejected') { console.error(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 一个条目详情Promise被拒绝:`, sr.reason?.message); } });
-    }
+    // 连续并发池（v1.3.32）：原分批屏障等整批最慢一条才开下一批，改 worker 池保序
+    const results = new Array(pendingItems.length).fill(null);
+    let __nextIdx = 0;
+    const __worker = async () => {
+        while (__nextIdx < pendingItems.length) {
+            const idx = __nextIdx++;
+            const item = pendingItems[idx];
+            try {
+                results[idx] = await CacheUtil_bg.cachedOrFetch(
+                    CONSTANTS_bg.CACHE_KEYS.ITEM_DETAIL_COMPUTED,
+                    { itemId: item.id, category: categoryHint, scriptVer: CONSTANTS_bg.SCRIPT_VERSION, callingContextYear: rankingContextInfo?.year || 'all' },
+                    () => fetchItemDetails_bg(item, categoryHint, rankingContextInfo, bangumiAccessToken, null),
+                    { calculateTTL: calculateContentTTL_bg, context: { currentDate: new Date() }, ttlIdentifier: rankingContextInfo }
+                );
+            } catch (e) { console.error(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 条目详情处理失败 (BGM ID: ${item.id}): `, e.message); }
+        }
+    };
+    await Promise.all(Array.from({ length: Math.min(WidgetConfig_bg.MAX_CONCURRENT_DETAILS_FETCH, pendingItems.length) }, __worker));
+    for (let i = results.length - 1; i >= 0; i--) if (!results[i]) results.splice(i, 1);
+
 
     if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [BGM页面处理] 列表页处理完成。返回 ${results.length} 条有效结果.`);
     return results;
 }
 
+// Bangumi 管道优先（v1.3.32）：原刮削链每页 24 条要打 bangumi.tv 50+ 次
+// （列表+逐条详情页+逐条封面页+预取下两页）再逐条 TMDB 搜索/详情，
+// 真机约一分钟。改走自建管道预匹配 JSON（raw+jsDelivr 双链，条目带
+// TMDB id/海报/评分/类型），一页只剩 1 次数据请求 + 富集层集数 detail
+// （有 storage 缓存）；管道失败/超页才回退原刮削链，口径不变。
+async function __ysBgmPipeline(file, page) {
+    const urls = [
+        "https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/" + file,
+        "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/" + file
+    ];
+    // raw/jsDelivr 竞速取先到（国内 raw 常慢，jsDelivr 有 gzip+CDN）
+    const raced = urls.map(function (url) {
+        return Widget.http.get(url).then(function (resp) {
+            const data = resp && typeof resp.data === "string" ? JSON.parse(resp.data) : (resp && resp.data);
+            const list = (data && (data.hot_anime || data.items)) || [];
+            if (list.filter(function (a) { return a && Number(a.tmdbId || a.id) > 0; }).length < 10) throw new Error("empty");
+            return data;
+        });
+    });
+    let data = null;
+    try { data = await Promise.race(raced); } catch (e) {
+        for (const pr of raced) { try { data = await pr; break; } catch (e2) {} }
+    }
+    if (!data) return null;
+    const list = data.hot_anime || data.items || [];
+    const matched = list.filter(function (a) { return a && Number(a.tmdbId || a.id) > 0; });
+    if (matched.length < 10) return null;
+    const start = (Math.max(1, parseInt(page, 10) || 1) - 1) * 40;
+    const slice = matched.slice(start, start + 40);
+    if (!slice.length) return null;
+    return slice.map(function (a) {
+        return {
+            id: Number(a.tmdbId || a.id),
+            type: "tmdb",
+            title: a.title || a.sourceTitle || "",
+            description: a.description || a.overview || "",
+            releaseDate: a.releaseDate || "",
+            backdropPath: a.backdropPath || "",
+            posterPath: a.posterPath || "",
+            rating: Number(a.rating) > 0 ? Number(a.rating) : 0,
+            mediaType: a.mediaType || "tv",
+            genreTitle: a.genreTitle || ""
+        };
+    });
+}
+
 async function __ysOrig_fetchRecentHot_bg(params = {}) { 
     const page = params.page || "1";
+    const piped = await __ysBgmPipeline("bangumi-hot.json", page);
+    if (piped) return piped;
     const category = CONSTANTS_bg.MEDIA_TYPES.ANIME; 
     const url = `${WidgetConfig_bg.BGM_BASE_URL}/${category}/browser/?sort=trends&page=${page}`;
     if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [模式] 获取近期热门动画: 页=${page}`);
@@ -5264,6 +5304,10 @@ async function __ysOrig_fetchAirtimeRanking_bg(params = {}) {
             cache_suffix: rankingContextIdentifierSuffix 
         };
         if (WidgetConfig_bg.DEBUG_LOGGING) console.log(`${CONSTANTS_bg.LOG_PREFIX_GENERAL} [fetchAirtimeRanking_bg] rankingContextInfo:`, rankingContextInfo);
+        if (typeFilter === "all" && !yearFilter && monthFilter === "all" && sort === "rank" && allTagsToQuery.length === 0 && !title_keyword) {
+            const pipedRank = await __ysBgmPipeline("bangumi-rank.json", page);
+            if (pipedRank) return pipedRank;
+        }
         let results = await processBangumiPage_bg(url, category, page, rankingContextInfo, null, null); 
         
         if (title_keyword && results && results.length > 0) {

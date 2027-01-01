@@ -448,15 +448,15 @@ def parse_bangumi_trends(page_html: str) -> list[dict]:
     return items
 
 
-def build_bangumi(matcher: TmdbMatcher, pages: int) -> dict:
+def build_bangumi(matcher: TmdbMatcher, pages: int, sort: str = "trends") -> dict:
     raw_items: list[dict] = []
     seen: set[int] = set()
     for page in range(1, pages + 1):
-        url = f"{BGM_BASE}/anime/browser?sort=trends&page={page}"
+        url = f"{BGM_BASE}/anime/browser?sort={sort}&page={page}"
         parsed = parse_bangumi_trends(http_get_text(url))
         if page == 1 and len(parsed) < 10:
             raise FetchError(
-                f"Bangumi trends 首页仅解析到 {len(parsed)} 条，页面结构可能已变")
+                f"Bangumi {sort} 首页仅解析到 {len(parsed)} 条，页面结构可能已变")
         for it in parsed:
             if it["sourceId"] not in seen:
                 seen.add(it["sourceId"])
@@ -484,11 +484,15 @@ def build_bangumi(matcher: TmdbMatcher, pages: int) -> dict:
         })
         items.append(matcher.match(item))
         time.sleep(REQUEST_DELAY / 2)
+    # 瘦身（2027-01-01）：删 items 重复键与 overview/sourceUrl 等冗余字段，
+    # 文件约减半；消费端 platform/ultime/yingshi 均读 hot_anime
+    for it in items:
+        for k in ("overview", "sourceUrl", "tmdbTitle", "originalTitle", "sourceTitle"):
+            it.pop(k, None)
     return {
         "generated_at": now_iso(),
-        "source": "Bangumi bgm.tv/anime/browser?sort=trends（近期注目）",
+        "source": f"Bangumi bgm.tv/anime/browser?sort={sort}",
         "hot_anime": items,
-        "items": items,  # loadBangumi 兼容 hot_anime / items 两键
     }
 
 
@@ -673,6 +677,11 @@ def main(argv: list[str] | None = None) -> int:
     if "bangumi" in only:
         run("bangumi", "bangumi-hot.json",
             lambda prev: build_bangumi(matcher, args.bangumi_pages),
+            lambda p: len(p["hot_anime"]))
+        # 总排行（sort=rank）：影视榜单 Bangumi 总排行行管道优先消费，
+        # 免真机逐条刮 bangumi.tv 详情页（2027-01-01 慢行优化）
+        run("bangumi-rank", "bangumi-rank.json",
+            lambda prev: build_bangumi(matcher, args.bangumi_pages, sort="rank"),
             lambda p: len(p["hot_anime"]))
     if "anigamer" in only:
         def _anigamer(prev):
