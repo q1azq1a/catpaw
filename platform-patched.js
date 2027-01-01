@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.28",
+  version: "2.2.29",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -793,6 +793,28 @@ WidgetMetadata = {
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
+    },
+    {
+      title: "📅 追新日历",
+      description: "近7天有新集播出的剧集日历（TMDB discover air_date 窗口），按最新一集播出日排序，角标显示更新集数",
+      functionName: "loadCalendar",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        {
+          name: "days",
+          title: "日历范围",
+          type: "enumeration",
+          value: "7",
+          enumOptions: [
+            { title: "近3天", value: "3" },
+            { title: "近7天", value: "7" },
+            { title: "近14天", value: "14" }
+          ]
+        },
+        { name: "page", title: "頁碼", type: "page", startPage: 1 },
+        { name: "language", title: "語言", type: "language", value: "zh-CN" }
+      ]
     }
   ]
 };
@@ -1494,10 +1516,10 @@ function pickTitledBackdrop(images) {
 }
 
 const TmdbInfo = {
-  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], origin: [], lang: "", seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "", lastSeason: 0, lastEp: 0, nextSeason: 0, nextEp: 0, seasonPremiere: "" }; },
+  empty() { return { total: 0, maintained: 0, ended: false, vote: 0, cur: 0, airCur: -1, genres: [], origin: [], lang: "", seasons: [], hasNext: false, hasNextKnown: false, poster: "", backdrop: "", firstAir: "", lastSeason: 0, lastEp: 0, nextSeason: 0, nextEp: 0, seasonPremiere: "", lastAir: "" }; },
   // v2.2.8：缓存键升 v4，刷掉 v3 的旧口径缓存（v3 条目无 poster/backdrop/firstAir，
   // 动画疯等无海报源回填时会读不到；新口径见 _fetchOne 回填字段）
-  key(id) { return "tmdbinfo:v8:" + id; }, // v8: 新增 seasonPremiere（新季 NEW 红点）
+  key(id) { return "tmdbinfo:v9:" + id; }, // v9: 新增 lastAir（追新日历按最新集播出日排序）
   // TMDB 请求并发上限 + 失败重试一次：首页多行并发调用时无上限爆发会触发限流，
   // season 请求失败曾使 airCur=-1 并被缓存，频道间集数就此分叉
   _sem: 0,
@@ -1622,6 +1644,7 @@ const TmdbInfo = {
         info.lastSeason = Math.floor(Number(last.season_number));
         info.lastEp = Math.floor(Number(last.episode_number));
         info.cur = this.cumulative(info.seasons, info.lastSeason, info.lastEp);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(String(last.air_date || ""))) info.lastAir = String(last.air_date);
       }
       const next = d.next_episode_to_air;
       if (next && Number(next.season_number) > 0 && Number(next.episode_number) > 0) {
@@ -2922,4 +2945,57 @@ async function loadGenreRank(params = {}) {
   if (!items.length) return page === 1 ? [{ id: "empty", type: "text", title: "未找到符合条件" }] : [];
   for (const it of items) { delete it._popularity; delete it._date; }
   return TmdbInfo.apply(items);
+}
+
+
+// ---- v2.2.29：追新日历（用户 2027-01-01：日历的都放进分类，最新更新集数的放前面）----
+// 口径：TMDB discover/tv air_date 窗口（近 N 天有新集播出，含今天），全品类
+// （国产/欧美/日韩/动漫/综艺/纪录片都在内，不按地区类型过滤）；先按热度抓
+// 4 页（80 条）作候选池，再逐条取 detail 的最新一集播出日重排——今天有新集
+// （分集日期累计 airCur 超过 last_episode_to_air 的 cur）按今天算，其余按
+// last_episode_to_air.air_date；同日按热度。取前 40 经 TmdbInfo.apply 出角标。
+async function loadCalendar(params = {}) {
+  const page = Math.max(1, parseInt(params.page, 10) || 1);
+  const days = [3, 7, 14].includes(parseInt(params.days, 10)) ? parseInt(params.days, 10) : 7;
+  const today = TmdbInfo.todayStr();
+  const from = new Date(); from.setDate(from.getDate() - (days - 1));
+  const p2 = n => String(n).padStart(2, "0");
+  const gte = from.getFullYear() + "-" + p2(from.getMonth() + 1) + "-" + p2(from.getDate());
+  let raw = [];
+  try {
+    const pages = await Promise.all([1, 2, 3, 4].map(i =>
+      TmdbInfo.tmdbGet("discover/tv", { language: "zh-CN", sort_by: "popularity.desc",
+        include_adult: false, "air_date.gte": gte, "air_date.lte": today, page: (page - 1) * 4 + i })
+        .catch(() => null)));
+    raw = pages.flatMap(r => (r && Array.isArray(r.results)) ? r.results : []);
+  } catch (e) { raw = []; }
+  const seen = new Set();
+  const items = [];
+  for (const item of raw) {
+    const id = Math.floor(Number(item && item.id)) || 0;
+    if (!id || seen.has(id) || !(item.name || item.title)) continue;
+    seen.add(id);
+    const date = item.first_air_date || "";
+    const vote = Number(item.vote_average) || 0;
+    const premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    items.push({
+      id: "tmdb:tv:" + id, link: "tmdb:tv:" + id, type: "url", mediaType: "tv",
+      title: item.name || item.title || "",
+      genreTitle: genreRankGenreText(item.genre_ids), releaseDate: date,
+      description: [premiere, item.overview || ""].filter(Boolean).join("\n"),
+      posterPath: item.poster_path || "", backdropPath: item.backdrop_path || "",
+      rating: vote > 0 ? Math.round(vote * 10) / 10 : 0,
+      _tmdbId: id, _popularity: Number(item.popularity) || 0, _lastAir: ""
+    });
+  }
+  if (!items.length) return page === 1 ? Utils.emptyTips : [];
+  await Promise.all(items.map(it => TmdbInfo.fetchOne(it._tmdbId).then(info => {
+    // 今天播出的集不在 last_episode_to_air 里：airCur 超过 cur 即今天有新集
+    it._lastAir = (typeof info.airCur === "number" && info.airCur > (info.cur || 0)) ? today : (info.lastAir || "");
+    it._cur = Math.max(info.cur || 0, (typeof info.airCur === "number" && info.airCur > 0) ? info.airCur : 0);
+  }).catch(() => {})));
+  items.sort((a, b) => (b._lastAir || "").localeCompare(a._lastAir || "") || (b._popularity - a._popularity));
+  const top = items.slice(0, 40);
+  for (const it of top) { delete it._tmdbId; delete it._popularity; delete it._lastAir; delete it._cur; }
+  return TmdbInfo.apply(top);
 }
