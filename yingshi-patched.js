@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.41",
+  version: "1.3.42",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6138,8 +6138,8 @@ function __ysFullDate(v) {
   const d = String(v || "");
   return /^\d{4}-\d{2}-\d{2}$/.test(d) && !/-01-01$/.test(d) ? d : "";
 }
-function __ysInsertPremiere(item) {
-  const d = __ysFullDate(item.releaseDate);
+function __ysInsertPremiere(item, forceDate) {
+  const d = forceDate || __ysFullDate(item.releaseDate);
   if (!d || /首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(item.description || ""))) return;
   const lines = String(item.description || "") ? String(item.description).split("\n") : [];
   const at = lines.length && /^(?:更新至\d+集|全\d+集|共\d+集)$/.test(lines[0].trim()) ? 1 : 0;
@@ -6155,19 +6155,19 @@ async function __ysDateEnrich(items) {
     const kind = __ysMediaKind(item, "");
     const tmdbId = Math.floor(Number(item.tmdb_id || item.tmdbId || (item.type === "tmdb" ? item.id : 0))) || 0;
     const year = String(item.releaseDate || "").match(/^(\d{4})/);
-    const cacheKey = "ys-date:v1:" + (tmdbId > 0 ? kind + ":" + tmdbId : "douban:" + kind + ":" + item.title + ":" + (year ? year[1] : ""));
+    const cacheKey = "ys-date:v2:" + (tmdbId > 0 ? kind + ":" + tmdbId : "douban:" + kind + ":" + item.title + ":" + (year ? year[1] : ""));
     jobs.push((async function () {
       let date = "";
       try {
         const cached = Widget.storage.get(cacheKey);
         const cv = typeof cached === "string" ? JSON.parse(cached) : cached;
-        if (cv && typeof cv.date === "string" && Date.now() - (Number(cv.ts) || 0) < 30 * 86400000) date = cv.date;
+        if (cv && typeof cv.date === "string" && Date.now() - (Number(cv.ts) || 0) < (cv.date ? 30 * 86400000 : 86400000)) date = cv.date;
       } catch (e) {}
       if (!date) {
         try {
           if (tmdbId > 0) {
             const d = await __ysEpisodeInfo.tmdbGet(kind + "/" + tmdbId, { language: "zh-CN" });
-            date = __ysFullDate(d && (d.release_date || d.first_air_date));
+            date = /^\d{4}-\d{2}-\d{2}$/.test(String((d && (d.release_date || d.first_air_date)) || "")) ? String(d.release_date || d.first_air_date) : "";
             if (date && !item.genreTitle && Array.isArray(d.genres)) {
               item.genreTitle = d.genres.map(function (g) { return mapTmdbGenreIdToChineseName(g && g.id); }).filter(Boolean).join("•");
             }
@@ -6175,8 +6175,9 @@ async function __ysDateEnrich(items) {
             const body = await __ysEpisodeInfo.tmdbGet("search/" + kind, { query: item.title, language: "zh-CN", include_adult: "false" });
             const norm = function (t) { return String(t || "").replace(/[\s·・:：\-—_]/g, "").toLowerCase(); };
             for (const r of (body && body.results) || []) {
-              const rd = __ysFullDate(r && (r.release_date || r.first_air_date));
-              if (!rd || rd.slice(0, 4) !== year[1]) continue;
+              const rdRaw = String((r && (r.release_date || r.first_air_date)) || "");
+              const rd = /^\d{4}-\d{2}-\d{2}$/.test(rdRaw) ? rdRaw : "";
+              if (!rd || Math.abs(Number(rd.slice(0, 4)) - Number(year[1])) > 1) continue;
               const titles = [r.title, r.name, r.original_title, r.original_name];
               if (titles.some(function (t) { return norm(t) === norm(item.title); })) { date = rd; break; }
             }
@@ -6184,7 +6185,7 @@ async function __ysDateEnrich(items) {
         } catch (e) { date = ""; }
         try { Widget.storage.set(cacheKey, { ts: Date.now(), date: date }); } catch (e) {}
       }
-      if (date) { item.releaseDate = date; __ysInsertPremiere(item); }
+      if (date) { item.releaseDate = date; __ysInsertPremiere(item, date); }
     })());
   }
   await Promise.all(jobs);
@@ -6245,8 +6246,16 @@ function __ysMergeLists(lists,cap){
   while(more&&out.length<cap){ more=false;
     for(var li=0;li<lists.length;li++){ var arr=lists[li]||[];
       if(idx<arr.length){ more=true; var it=arr[idx]; var ks=__ysMergeKeys(it);
-        var dup=ks.some(function(k){return seen[k];});
-        if(it&&it.title&&!dup){ ks.forEach(function(k){seen[k]=1;}); out.push(it); if(out.length>=cap)break; } } }
+        var kept=null; ks.forEach(function(k){ if(!kept&&seen[k]) kept=seen[k]; });
+        if(it&&it.title&&kept){
+          // 重复条目不丢信息：保留条目缺完整日期时，从重复源补首播日期
+          // （豆瓣源只有年份/富集未命中时，TMDB/IMDb 源同片有完整日期）
+          var kd=String(kept.releaseDate||""), dd=String(it.releaseDate||"");
+          if(!/^\d{4}-\d{2}-\d{2}$/.test(kd)&&/^\d{4}-\d{2}-\d{2}$/.test(dd)){
+            kept.releaseDate=dd; __ysInsertPremiere(kept,dd);
+          } else if(/^\d{4}-\d{2}-\d{2}$/.test(kd)){ __ysInsertPremiere(kept,kd); }
+        }
+        if(it&&it.title&&!kept){ ks.forEach(function(k){seen[k]=it;}); out.push(it); if(out.length>=cap)break; } } }
     idx++; }
   return out;
 }
