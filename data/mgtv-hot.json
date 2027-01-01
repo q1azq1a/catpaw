@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:09:02+08:00",
+ "generated_at": "2027-01-01T13:52:11+08:00",
  "source": "mgtv pianku pcweb v3",
  "tv": [
   {
@@ -59,7 +59,7 @@
    "description": "表面是游刃有余的“海后”莫七七，不是在甩男友就是在甩男友的路上，宣称“不吃回头草”。直到她因醉酒将七位前任拉群求复合，生活开始全面失控，她不得不在职场修罗场与情感迷宫中，重新审视自己的“不回头”哲学。",
    "genreTitle": "剧情",
    "releaseDate": "2026-12-21",
-   "lastUpdateDate": "2026-12-31",
+   "lastUpdateDate": "2027-01-01",
    "posterPath": "/4aZukGRK4SZeu6u4nrIuWQ2ZAqz.jpg",
    "backdropPath": "/fySGOcVXKpyNeAqlW1qHakbeNms.jpg",
    "rating": 0.0,
@@ -188,7 +188,7 @@
    "description": "2011年5月，全国“清网行动”启动。吉州公安局成立追逃专班，由刑警队正副队长带队，七名民警协同作战，成功抓获“东方神偷”“毒枭女”及匪首陈天华等多名要犯。故事塑造了赵树涛、肖玲等民警形象，展现公安依托科技、凭过硬本领打赢追逃硬仗的历程。",
    "genreTitle": "剧情",
    "releaseDate": "2026-11-27",
-   "lastUpdateDate": "2026-12-31",
+   "lastUpdateDate": "2027-01-01",
    "posterPath": "/jCzXpvvXafKyOLtYoliivTsdfZP.jpg",
    "backdropPath": "/kJmTMJBkw2gCIe5lHgIHDdkyyaF.jpg",
    "rating": 0.0,
@@ -445,71 +445,42 @@
  "show": [
   {
    "mediaType": "tv",
+   "title": "声生不息·天涯共此时",
+   "description": "《声生不息·天涯共此时》是一档音乐文化交流节目，本季节目由来自两岸的优秀歌手组成常驻队伍，根据单轮主题，迎来一位常驻带领的对应数量特邀歌手组成的飞行队伍，两队展开宝岛金曲竞演对决，角逐领衔两岸观众大合唱的机会。节目在大陆主会场和台湾环岛分会场同步连线录制，以深入宝岛烟火日常的纪实拍摄、直击两岸共鸣音乐主题和两岸交流特别环节，架起两岸民众对话的桥梁，多维度促成以音乐为媒介的民间交流。",
+   "genreTitle": "音乐, 文化",
+   "lastUpdateDate": "2027-01-01",
+   "rating": 0
+  },
+  {
+   "id": 341434,
+   "tmdbId": 341434,
+   "mediaType": "tv",
+   "title": "后会友期 沉浸版",
+   "description": "《后会友期 沉浸版》是《后会友期》的官方衍生节目，完整展示四组真人秀嘉宾友情关系，沉浸式感受真实的友情困局。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-10-22",
+   "lastUpdateDate": "2027-01-01",
+   "posterPath": "/bNVRk1wQas6mHedxbfwVCqsNURF.jpg",
+   "backdropPath": "/f7Nbj5FwSsoCqxE2ZWq1MMcu8Kd.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 1.8579
+  },
+  {
+   "mediaType": "tv",
+   "title": "等你下班",
+   "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
+   "genreTitle": "纪实, 真人秀",
+   "lastUpdateDate": "2027-01-01",
+   "rating": 0
+  },
+  {
+   "mediaType": "tv",
    "title": "你好，星期六 2027",
    "description": "《你好，星期六》节目以全新打造的好六街街区为背景，将平凡生活的烟火气搬进演播厅，展现市井生活人间百态。深度挖掘好6团和飞行嘉宾们的艺能，对当下最具热点的社会话题以及正能量价值观导向进行引导和输出。",
    "genreTitle": "真人秀",
    "lastUpdateDate": "2027-01-01",
    "rating": 0
-  },
-  {
-   "id": 224755,
-   "tmdbId": 224755,
-   "mediaType": "tv",
-   "title": "女子推理社",
-   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2023-04-18",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
-   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
-   "rating": 9.5,
-   "voteCount": 4,
-   "popularity": 33.9866
-  },
-  {
-   "id": 339488,
-   "tmdbId": 339488,
-   "mediaType": "tv",
-   "title": "佳佳的花园",
-   "description": "《佳佳的花园》是靳梦佳为自己、也为同路人打造的一座城市之外的“精神自留地”。每期她邀请一位女性同行者来到花园，以“轻劳作+深对谈”的沉浸形式，在泥土与植物的包裹下，卸下心防，自然交心。从身体感知到心灵共鸣，传递真实、松弛、不完美的治愈力量，陪伴当代女性找到属于自己的生长节奏。",
-   "genreTitle": "播客",
-   "releaseDate": "2026-10-02",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
-   "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.3023
-  },
-  {
-   "mediaType": "tv",
-   "title": "声生不息·天涯共此时",
-   "description": "《声生不息·天涯共此时》是一档音乐文化交流节目，本季节目由来自两岸的优秀歌手组成常驻队伍，根据单轮主题，迎来一位常驻带领的对应数量特邀歌手组成的飞行队伍，两队展开宝岛金曲竞演对决，角逐领衔两岸观众大合唱的机会。节目在大陆主会场和台湾环岛分会场同步连线录制，以深入宝岛烟火日常的纪实拍摄、直击两岸共鸣音乐主题和两岸交流特别环节，架起两岸民众对话的桥梁，多维度促成以音乐为媒介的民间交流。",
-   "genreTitle": "音乐, 文化",
-   "lastUpdateDate": "2026-12-31",
-   "rating": 0
-  },
-  {
-   "mediaType": "tv",
-   "title": "甜蜜的任务 2027",
-   "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
-   "genreTitle": "访谈, 芒果出品",
-   "lastUpdateDate": "2026-12-31",
-   "rating": 0
-  },
-  {
-   "id": 346135,
-   "tmdbId": 346135,
-   "mediaType": "tv",
-   "title": "那些年你们追过的我们",
-   "description": "以行业亲历者的共情视角，寻访那些曾活跃在荧幕、后逐渐淡出公众视线的艺人、主持人等。",
-   "genreTitle": "脱口秀, 纪录片",
-   "releaseDate": "2026-11-12",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/aNU2pNDiJX084kIfg7RavDFmiLA.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.3912
   },
   {
    "id": 338938,
@@ -535,19 +506,56 @@
    "rating": 0
   },
   {
-   "id": 239038,
-   "tmdbId": 239038,
+   "id": 224755,
+   "tmdbId": 224755,
    "mediaType": "tv",
-   "title": "爱的修学旅行",
-   "description": "《爱的修学旅行 第二季》是一档以“婚姻教育”与“亲密关系成长”为核心的亲密关系成长创新真人秀。节目邀请四组处于婚姻门槛前的情侣，在心理学专家的全程陪伴与专业指导下，通过一系列精心设计的“爱的练习”，系统学习步入婚姻前必须了解与掌握的婚姻知识：涵盖情感沟通、冲突解决、家庭责任、财务规划、代际关系等婚姻生活的关键维度。在旅程终点，每对情侣将基于充分的认知与体验，做出是否正式步入婚姻的郑重决定。",
+   "title": "女子推理社",
+   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
    "genreTitle": "真人秀",
-   "releaseDate": "2023-11-07",
+   "releaseDate": "2023-04-18",
+   "lastUpdateDate": "2027-01-01",
+   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
+   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
+   "rating": 9.5,
+   "voteCount": 4,
+   "popularity": 33.9866
+  },
+  {
+   "id": 339488,
+   "tmdbId": 339488,
+   "mediaType": "tv",
+   "title": "佳佳的花园",
+   "description": "《佳佳的花园》是靳梦佳为自己、也为同路人打造的一座城市之外的“精神自留地”。每期她邀请一位女性同行者来到花园，以“轻劳作+深对谈”的沉浸形式，在泥土与植物的包裹下，卸下心防，自然交心。从身体感知到心灵共鸣，传递真实、松弛、不完美的治愈力量，陪伴当代女性找到属于自己的生长节奏。",
+   "genreTitle": "播客",
+   "releaseDate": "2026-10-02",
    "lastUpdateDate": "2026-12-31",
-   "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
-   "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
-   "rating": 7.0,
-   "voteCount": 1,
-   "popularity": 11.2594
+   "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
+   "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.3023
+  },
+  {
+   "mediaType": "tv",
+   "title": "甜蜜的任务 2027",
+   "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
+   "genreTitle": "访谈, 芒果出品",
+   "lastUpdateDate": "2026-12-31",
+   "rating": 0
+  },
+  {
+   "id": 346135,
+   "tmdbId": 346135,
+   "mediaType": "tv",
+   "title": "那些年你们追过的我们",
+   "description": "以行业亲历者的共情视角，寻访那些曾活跃在荧幕、后逐渐淡出公众视线的艺人、主持人等。",
+   "genreTitle": "脱口秀, 纪录片",
+   "releaseDate": "2026-11-12",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/aNU2pNDiJX084kIfg7RavDFmiLA.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.3912
   },
   {
    "mediaType": "tv",
@@ -556,6 +564,21 @@
    "genreTitle": "晚会",
    "lastUpdateDate": "2027-01-01",
    "rating": 0
+  },
+  {
+   "id": 239038,
+   "tmdbId": 239038,
+   "mediaType": "tv",
+   "title": "爱的修学旅行",
+   "description": "《爱的修学旅行 第二季》是一档以“婚姻教育”与“亲密关系成长”为核心的亲密关系成长创新真人秀。节目邀请四组处于婚姻门槛前的情侣，在心理学专家的全程陪伴与专业指导下，通过一系列精心设计的“爱的练习”，系统学习步入婚姻前必须了解与掌握的婚姻知识：涵盖情感沟通、冲突解决、家庭责任、财务规划、代际关系等婚姻生活的关键维度。在旅程终点，每对情侣将基于充分的认知与体验，做出是否正式步入婚姻的郑重决定。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2023-11-07",
+   "lastUpdateDate": "2027-01-01",
+   "posterPath": "/3mcekQNoJFgciDfKRoKpW7JrD1X.jpg",
+   "backdropPath": "/oDsJr57a2H29P4DVzZLUCztVMPZ.jpg",
+   "rating": 7.0,
+   "voteCount": 1,
+   "popularity": 11.2594
   },
   {
    "mediaType": "tv",
@@ -573,7 +596,7 @@
    "description": "延续“老友抱团旅居养老”内核，聚焦上世纪末的资深艺人老友团，以“群居养老生活+外出旅居活动”形式记录老友团深度群居的真实日常，以老友间的真诚与松弛，续写有笑有泪的人间故事，呈现当代中年群体对于老去的真实态度，完成一场真实的50+养老价值创造实录。",
    "genreTitle": "真人秀",
    "releaseDate": "2026-06-28",
-   "lastUpdateDate": "2026-12-30",
+   "lastUpdateDate": "2027-01-01",
    "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
    "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
    "rating": 0.0,
@@ -611,21 +634,6 @@
    "popularity": 1.6373
   },
   {
-   "id": 346346,
-   "tmdbId": 346346,
-   "mediaType": "tv",
-   "title": "老有意思群友会",
-   "description": "《老有意思群友会》打造线下真实群聊的世界观，邀请歌手吴克群化身群主，搭配4位艺人担任群管理，集结6位热爱生活、单身且乐于社交的“新老人”嘉宾，一同奔赴海南岛开启热带旅行。没有强配对压力，可遇知己，也可奔赴心动，在一路同行的相处中，完成一场自在松弛的线下社交局。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-16",
-   "lastUpdateDate": "2026-12-30",
-   "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
-   "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.8216
-  },
-  {
    "id": 345379,
    "tmdbId": 345379,
    "mediaType": "tv",
@@ -638,6 +646,21 @@
    "rating": 10.0,
    "voteCount": 1,
    "popularity": 0.5702
+  },
+  {
+   "id": 346346,
+   "tmdbId": 346346,
+   "mediaType": "tv",
+   "title": "老有意思群友会",
+   "description": "《老有意思群友会》打造线下真实群聊的世界观，邀请歌手吴克群化身群主，搭配4位艺人担任群管理，集结6位热爱生活、单身且乐于社交的“新老人”嘉宾，一同奔赴海南岛开启热带旅行。没有强配对压力，可遇知己，也可奔赴心动，在一路同行的相处中，完成一场自在松弛的线下社交局。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-16",
+   "lastUpdateDate": "2027-01-01",
+   "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
+   "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.8216
   },
   {
    "id": 347388,
@@ -685,17 +708,17 @@
   },
   {
    "mediaType": "tv",
-   "title": "佩你健康",
-   "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
-   "genreTitle": "播客",
+   "title": "手信集·重庆篇",
+   "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
+   "genreTitle": "真人秀, 情感",
    "lastUpdateDate": "2026-12-29",
    "rating": 0
   },
   {
    "mediaType": "tv",
-   "title": "手信集·重庆篇",
-   "description": "《手信集・重庆篇》本节目以“限时不心动旅行约会”为模式，每季选址一座城市，由两位素不相识的嘉宾在五天四夜中展开一段不问来处、不留未来的限时约会。在本季重庆篇中，男女嘉宾在见面前各写下了六个想和对方一起完成的“心动瞬间”。他们住在城市的两端，晚上只能靠着邮件交流次日白天的行程。当时间慢下来，当两个人相互靠近，当蓝调拥抱着重庆，一场“老派约会”悄然开启…",
-   "genreTitle": "真人秀, 情感",
+   "title": "佩你健康",
+   "description": "《佩你健康》是一档专为中青年女性定制的健康科普视频播客。节目主持人徐佩璐每期邀请一位国内外顶尖在职医学专家、一位跨界嘉宾围坐开聊，通过嘉宾（艺人、运动员、作家、行业KOL等）在健康方面亲身分享，与医学专家跨界碰撞，在轻松的氛围中立刻获得能上手的健康干货，让每一位女性更懂自己的身体。",
+   "genreTitle": "播客",
    "lastUpdateDate": "2026-12-29",
    "rating": 0
   },
@@ -716,21 +739,6 @@
    "rating": 0
   },
   {
-   "id": 342259,
-   "tmdbId": 342259,
-   "mediaType": "tv",
-   "title": "旷野地图加载中",
-   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-19",
-   "lastUpdateDate": "2026-12-29",
-   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
-   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 2.6364
-  },
-  {
    "id": 343957,
    "tmdbId": 343957,
    "mediaType": "tv",
@@ -744,6 +752,21 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 1.683
+  },
+  {
+   "id": 342259,
+   "tmdbId": 342259,
+   "mediaType": "tv",
+   "title": "旷野地图加载中",
+   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-19",
+   "lastUpdateDate": "2026-12-29",
+   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
+   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 2.6364
   },
   {
    "id": 114473,
@@ -785,21 +808,6 @@
    "rating": 0
   },
   {
-   "id": 341434,
-   "tmdbId": 341434,
-   "mediaType": "tv",
-   "title": "后会友期 沉浸版",
-   "description": "《后会友期 沉浸版》是《后会友期》的官方衍生节目，完整展示四组真人秀嘉宾友情关系，沉浸式感受真实的友情困局。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-10-22",
-   "lastUpdateDate": "2026-12-25",
-   "posterPath": "/bNVRk1wQas6mHedxbfwVCqsNURF.jpg",
-   "backdropPath": "/f7Nbj5FwSsoCqxE2ZWq1MMcu8Kd.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 1.8579
-  },
-  {
    "id": 323399,
    "tmdbId": 323399,
    "mediaType": "tv",
@@ -837,18 +845,10 @@
   },
   {
    "mediaType": "tv",
-   "title": "等你下班",
-   "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
-   "genreTitle": "纪实, 真人秀",
-   "lastUpdateDate": "2026-12-28",
-   "rating": 0
-  },
-  {
-   "mediaType": "tv",
    "title": "我家那闺女2026",
    "description": "《我家那闺女2026》是由一档以当代女性真实生活为核心的成长纪实真人秀，作为国民长青综艺IP，系列重启后凭借真实、温暖、治愈的内容底色收获全民好评。节目以多元女性人生生活为看点，集结各年龄段各圈层嘉宾矩阵，全方位描摹新时代女性群像。既展现女性的突围力量，也记录新生代女孩的成长蜕变，用真实纪实的镜头消解刻板印象，打造兼具情绪治愈、人文温度、社会思考的正向内容。",
    "genreTitle": "明星, 真人秀, 芒果出品",
-   "lastUpdateDate": "2026-12-31",
+   "lastUpdateDate": "2027-01-01",
    "rating": 0
   },
   {
@@ -861,16 +861,16 @@
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 限定企划",
-   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
+   "title": "好一个出道发布会 无损全景声",
+   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 无损全景声",
-   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
+   "title": "好一个出道发布会 限定企划",
+   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0

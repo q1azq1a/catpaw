@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:09:20+08:00",
+ "generated_at": "2027-01-01T13:52:29+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -13,7 +13,7 @@
      "言情",
      "古装"
     ],
-    "episodeText": "更新至8集",
+    "episodeText": "更新至10集",
     "year": "2026",
     "tmdbId": 324290,
     "mediaType": "tv",
@@ -152,34 +152,6 @@
     "rating": 0
    },
    {
-    "source": "iq",
-    "cid": "iq2516093452169701",
-    "title": "两个她",
-    "displayTitle": "两个她",
-    "teaser": "罪案撕开夜场隐秘",
-    "tags": [
-     "悬疑",
-     "罪案",
-     "普通话"
-    ],
-    "episodeText": "全20集",
-    "year": "2026",
-    "tmdbId": 346103,
-    "mediaType": "tv",
-    "posterPath": "/4sn9WjqtX2o39kCT3anXOGzabnQ.jpg",
-    "genreIds": [
-     18
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-16",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 4.1258
-   },
-   {
     "source": "mgtv",
     "cid": "mg934246",
     "title": "孤勇者",
@@ -272,24 +244,6 @@
      "iq",
      "mgtv"
     ]
-   },
-   {
-    "source": "iq",
-    "cid": "iq5630101272939301",
-    "title": "麻衣少年行",
-    "displayTitle": "麻衣少年行",
-    "teaser": "麻衣遗孤炼绝学复仇",
-    "tags": [
-     "奇幻",
-     "汉唐",
-     "清装"
-    ],
-    "episodeText": "全12集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0
    },
    {
     "source": "iq",
@@ -396,6 +350,36 @@
    },
    {
     "source": "iq",
+    "cid": "iq8683144489271401",
+    "title": "不可告人",
+    "displayTitle": "不可告人",
+    "teaser": "欧豪李一桐探寻真相",
+    "tags": [
+     "悬疑",
+     "罪案",
+     "剧情"
+    ],
+    "episodeText": "全12集",
+    "year": "2024",
+    "tmdbId": 241208,
+    "mediaType": "tv",
+    "posterPath": "/uSJjTZJPImABs7vKOZrvRfwwvUR.jpg",
+    "backdropPath": "/ixX9nDofrQ8LYWmUZcsmfjKqnQI.jpg",
+    "genreIds": [
+     9648,
+     80
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2024-05-08",
+    "lastUpdateDate": "2024-05-04",
+    "rating": 5.4,
+    "voteCount": 5,
+    "popularity": 9.8851
+   },
+   {
+    "source": "iq",
     "cid": "iq3757044018545201",
     "title": "人生若如初见",
     "displayTitle": "人生若如初见",
@@ -453,28 +437,6 @@
     "rating": 7.6,
     "voteCount": 12,
     "popularity": 10.0533
-   },
-   {
-    "source": "iq",
-    "cid": "iq8800260703052601",
-    "title": "嫡女烬华",
-    "displayTitle": "嫡女烬华",
-    "teaser": "侯府嫡女手撕庶母",
-    "tags": [
-     "汉唐",
-     "清装",
-     "宋元"
-    ],
-    "episodeText": "全12集",
-    "year": "2026",
-    "tmdbId": 346776,
-    "mediaType": "tv",
-    "posterPath": "/oXwHoio1P4Vkepan4boZonQ3smp.jpg",
-    "releaseDate": "2026-12-24",
-    "lastUpdateDate": "2026-12-03",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.3547
    },
    {
     "source": "iq",
@@ -598,31 +560,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq8787426049474601",
-    "title": "依依向北风",
-    "displayTitle": "依依向北风",
-    "teaser": "时代变革中的抉择",
-    "tags": [],
-    "episodeText": "全38集",
-    "year": "2025",
-    "tmdbId": 302880,
-    "mediaType": "tv",
-    "posterPath": "/l7iYhf74ICLNAzbShvMjr8uGfzb.jpg",
-    "backdropPath": "/9F4mwAnDA1ETOq2ghu1oEMv9YT.jpg",
-    "genreIds": [
-     18
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2025-10-19",
-    "lastUpdateDate": "2025-11-05",
-    "rating": 9.0,
-    "voteCount": 1,
-    "popularity": 8.3618
-   },
-   {
-    "source": "iq",
     "cid": "iq1835856813314101",
     "title": "夺金战",
     "displayTitle": "夺金战",
@@ -648,6 +585,31 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 1.6855
+   },
+   {
+    "source": "iq",
+    "cid": "iq8787426049474601",
+    "title": "依依向北风",
+    "displayTitle": "依依向北风",
+    "teaser": "时代变革中的抉择",
+    "tags": [],
+    "episodeText": "全38集",
+    "year": "2025",
+    "tmdbId": 302880,
+    "mediaType": "tv",
+    "posterPath": "/l7iYhf74ICLNAzbShvMjr8uGfzb.jpg",
+    "backdropPath": "/9F4mwAnDA1ETOq2ghu1oEMv9YT.jpg",
+    "genreIds": [
+     18
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2025-10-19",
+    "lastUpdateDate": "2025-11-05",
+    "rating": 9.0,
+    "voteCount": 1,
+    "popularity": 8.3618
    },
    {
     "source": "iq",
@@ -803,24 +765,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq4837561415412301",
-    "title": "唐朝诡案之妖异录",
-    "displayTitle": "唐朝诡案之妖异录",
-    "teaser": "二人携手潜伏多年的不良帅拼死破局。",
-    "tags": [
-     "奇幻",
-     "汉唐",
-     "清装"
-    ],
-    "episodeText": "全14集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-12",
-    "lastUpdateDate": "2026-12-12",
-    "rating": 0
-   },
-   {
-    "source": "iq",
     "cid": "iq2688559109420501",
     "title": "百草追凶",
     "displayTitle": "百草追凶",
@@ -878,6 +822,53 @@
    },
    {
     "source": "iq",
+    "cid": "iq8978341521237101",
+    "title": "开标之战",
+    "displayTitle": "开标之战",
+    "teaser": "塌方四年腐根一朝挖尽",
+    "tags": [
+     "普通话",
+     "内地",
+     "都市"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "tmdbId": 336187,
+    "mediaType": "tv",
+    "posterPath": "/zAUoebDjfkOaYQWNLRpUz82CeYK.jpg",
+    "backdropPath": "/gme81r21SGOvUJ9vsSWU7DPgmz5.jpg",
+    "genreIds": [
+     18
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-09-26",
+    "lastUpdateDate": "2026-09-26",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.9014
+   },
+   {
+    "source": "iq",
+    "cid": "iq7936328085075901",
+    "title": "打更人诡事",
+    "displayTitle": "打更人诡事",
+    "teaser": "夜行无归路闻香即黄泉",
+    "tags": [
+     "悬疑",
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全24集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0
+   },
+   {
+    "source": "iq",
     "cid": "iq6859821517463501",
     "title": "大夏奇闻诡案录",
     "displayTitle": "大夏奇闻诡案录",
@@ -893,6 +884,34 @@
     "releaseDate": "2026-11-16",
     "lastUpdateDate": "2026-11-16",
     "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6630402085017101",
+    "title": "南洋识骨",
+    "displayTitle": "南洋识骨",
+    "teaser": "出马玄师下南洋探诡驱",
+    "tags": [
+     "普通话",
+     "内地"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "tmdbId": 336498,
+    "mediaType": "tv",
+    "posterPath": "/tpMg9o27hbC9ALYUJkJpteMrOyF.jpg",
+    "genreIds": [
+     18,
+     9648
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-09-24",
+    "lastUpdateDate": "2026-09-24",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.2434
    },
    {
     "source": "iq",
@@ -919,6 +938,36 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.6823
+   },
+   {
+    "source": "iq",
+    "cid": "iq4059460543141001",
+    "title": "绝代风华苏东坡",
+    "displayTitle": "绝代风华苏东坡",
+    "teaser": "观东坡绝境蜕变",
+    "tags": [
+     "架空",
+     "普通话",
+     "古装"
+    ],
+    "episodeText": "全14集",
+    "year": "2026",
+    "tmdbId": 339159,
+    "mediaType": "tv",
+    "posterPath": "/A5M1j23HeltonHkvruAA83Jrmfi.jpg",
+    "backdropPath": "/uQKqgKWP21E6TKbybmMovZxluGo.jpg",
+    "genreIds": [
+     18,
+     10765
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-10-19",
+    "lastUpdateDate": "2026-10-19",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.1656
    },
    {
     "source": "iq",
@@ -957,89 +1006,59 @@
    },
    {
     "source": "iq",
-    "cid": "iq1631304522155401",
-    "title": "真探·一九四九",
-    "displayTitle": "真探·一九四九",
-    "teaser": "真探小队走进历史",
+    "cid": "iq3242855710174101",
+    "title": "暗金",
+    "displayTitle": "暗金",
+    "teaser": "邓超元双面卧底罪恶迷",
     "tags": [
-     "奇幻",
+     "悬疑",
      "普通话",
      "内地"
     ],
-    "episodeText": "全9集",
+    "episodeText": "全25集",
     "year": "2026",
-    "tmdbId": 340089,
+    "tmdbId": 326836,
     "mediaType": "tv",
-    "posterPath": "/naY29VgIEloUItu0LGbehngNtTW.jpg",
-    "backdropPath": "/1sURciOVo7RH6o3fiDeCgnYtejQ.jpg",
+    "posterPath": "/8kFVdS8mH2SzEmrHBjXmqTGWLvB.jpg",
+    "backdropPath": "/3wWZVtOG4y7fTgc8qtZOzPCmcvQ.jpg",
     "genreIds": [
      18
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-10-30",
-    "lastUpdateDate": "2026-10-30",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.344
+    "releaseDate": "2026-07-03",
+    "lastUpdateDate": "2026-07-03",
+    "rating": 10.0,
+    "voteCount": 1,
+    "popularity": 1.1643
    },
    {
     "source": "iq",
-    "cid": "iq2349242955839501",
-    "title": "师兄太稳健",
-    "displayTitle": "师兄太稳健",
-    "teaser": "抽象之王 整活洪荒",
+    "cid": "iq3321467963247901",
+    "title": "江湖夜雨十年灯",
+    "displayTitle": "江湖夜雨十年灯",
+    "teaser": "魔君强制爱千金",
     "tags": [],
-    "episodeText": "全30集",
+    "episodeText": "全37集",
     "year": "2026",
-    "tmdbId": 272938,
+    "tmdbId": 262932,
     "mediaType": "tv",
-    "posterPath": "/lqPc3hI2HRlDb0afjx3bB5NNYWy.jpg",
-    "backdropPath": "/8zsKL8gDjv7NI7HHk4POIBMl2jE.jpg",
-    "genreIds": [
-     35,
-     10759,
-     10765
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-08-19",
-    "lastUpdateDate": "2026-08-31",
-    "rating": 6.0,
-    "voteCount": 16,
-    "popularity": 9.9554
-   },
-   {
-    "source": "iq",
-    "cid": "iq2517697783850801",
-    "title": "云秀行",
-    "displayTitle": "云秀行",
-    "teaser": "一朝相恋 顶峰相见",
-    "tags": [
-     "言情",
-     "古装",
-     "喜剧"
-    ],
-    "episodeText": "全36集",
-    "year": "2026",
-    "tmdbId": 239901,
-    "mediaType": "tv",
-    "posterPath": "/vPx0onfCRZbJbaBCnsOgukQ5QJn.jpg",
-    "backdropPath": "/dStkVJ2dQPe2Ak9X4McM1606vNn.jpg",
+    "posterPath": "/fExFPnVTUMmRdSxon9ASsWQGkNr.jpg",
+    "backdropPath": "/6640A10Z0aysTCroNQQPK8ZB4FH.jpg",
     "genreIds": [
      18,
-     35
+     10759,
+     9648
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-06-20",
-    "lastUpdateDate": "2026-06-24",
-    "rating": 3.8,
-    "voteCount": 8,
-    "popularity": 16.9403
+    "releaseDate": "2026-02-22",
+    "lastUpdateDate": "2026-03-11",
+    "rating": 7.1,
+    "voteCount": 12,
+    "popularity": 17.9887
    },
    {
     "source": "mgtv",
@@ -1094,7 +1113,7 @@
      "CN"
     ],
     "releaseDate": "2026-12-21",
-    "lastUpdateDate": "2026-12-31",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 6.985
@@ -1313,7 +1332,7 @@
      "CN"
     ],
     "releaseDate": "2026-11-27",
-    "lastUpdateDate": "2026-12-31",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 1.6486
@@ -1771,52 +1790,28 @@
    },
    {
     "source": "iq",
-    "cid": "iq453380300",
-    "title": "过年好",
-    "displayTitle": "过年好",
-    "teaser": "赵本山大鹏爆笑贺岁",
+    "cid": "iq4871252384827500",
+    "title": "人间蒸发",
+    "displayTitle": "人间蒸发",
+    "teaser": "网红深陷裸贷迷奸漩涡",
     "tags": [
-     "普通话",
-     "喜剧",
-     "家庭"
-    ],
-    "year": "2016",
-    "tmdbId": 382054,
-    "mediaType": "movie",
-    "posterPath": "/3CUKpd7nYhvbXaQFVHiylYxA0pV.jpg",
-    "backdropPath": "/6p3YFB31MgtXFe1TklZJ69LLSu.jpg",
-    "genreIds": [
-     18
-    ],
-    "releaseDate": "2016-02-01",
-    "lastUpdateDate": "2016-02-01",
-    "rating": 5.2,
-    "voteCount": 5,
-    "popularity": 2.3894
-   },
-   {
-    "source": "iq",
-    "cid": "iq5837862231336300",
-    "title": "沙海密藏",
-    "displayTitle": "沙海密藏",
-    "teaser": "沙海寻宝生死迷局",
-    "tags": [
-     "动作",
+     "悬疑",
      "犯罪"
     ],
     "year": "2026",
-    "tmdbId": 1892035,
+    "tmdbId": 1889000,
     "mediaType": "movie",
-    "posterPath": "/3Zx9EEpcscYAHeNs6Jr71u12DuB.jpg",
+    "posterPath": "/adC09kc3jIRSCDnohYPR18Hioop.jpg",
+    "backdropPath": "/nE0jheK9Ojhrso2Id7rb3jHHlaU.jpg",
     "genreIds": [
-     12,
-     9648
+     9648,
+     80
     ],
-    "releaseDate": "2026-12-29",
-    "lastUpdateDate": "2026-12-29",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 3.3378
+    "releaseDate": "2026-12-22",
+    "lastUpdateDate": "2026-12-22",
+    "rating": 1.0,
+    "voteCount": 1,
+    "popularity": 1.0878
    },
    {
     "source": "iq",
@@ -1832,6 +1827,32 @@
     "releaseDate": "2026-12-21",
     "lastUpdateDate": "2026-12-21",
     "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5637320766597100",
+    "title": "战火黎明",
+    "displayTitle": "战火黎明",
+    "teaser": "血肉横飞荡平日寇",
+    "tags": [
+     "动作",
+     "普通话",
+     "华语"
+    ],
+    "year": "2021",
+    "tmdbId": 920363,
+    "mediaType": "movie",
+    "posterPath": "/cHTloLSn3ACFPVVzaW5AwKpz6H4.jpg",
+    "backdropPath": "/xI0Kanh9jUtsHaJpd8oONMBi1o4.jpg",
+    "genreIds": [
+     28,
+     10752
+    ],
+    "releaseDate": "2020-01-01",
+    "lastUpdateDate": "2021-12-27",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.4638
    },
    {
     "source": "iq",
@@ -1887,6 +1908,31 @@
    },
    {
     "source": "iq",
+    "cid": "iq1139614000",
+    "title": "杀出恶人谷",
+    "displayTitle": "杀出恶人谷",
+    "teaser": "拳拳到肉经典搏杀",
+    "tags": [
+     "动作",
+     "普通话",
+     "犯罪"
+    ],
+    "year": "2018",
+    "tmdbId": 888661,
+    "mediaType": "movie",
+    "posterPath": "/dwGXEd8wtIxL8nuiGS1SJkGw5Uw.jpg",
+    "backdropPath": "/vI2GnXKLYZ8phG0NDLbo0tAnkKJ.jpg",
+    "genreIds": [
+     80
+    ],
+    "releaseDate": "2018-07-22",
+    "lastUpdateDate": "2018-07-22",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.0193
+   },
+   {
+    "source": "iq",
     "cid": "iq2212072597021100",
     "title": "药王天棺·重启",
     "displayTitle": "药王天棺·重启",
@@ -1912,6 +1958,44 @@
     "rating": 6.0,
     "voteCount": 3,
     "popularity": 0.2166
+   },
+   {
+    "source": "iq",
+    "cid": "iq1365514400",
+    "title": "不要脱轨",
+    "displayTitle": "不要脱轨",
+    "teaser": "情欲脱轨的迷局",
+    "tags": [
+     "普通话",
+     "爱情",
+     "家庭"
+    ],
+    "year": "2018",
+    "tmdbId": 883966,
+    "mediaType": "movie",
+    "posterPath": "/1N0wzDQ08bne2MzFi9hQg022abJ.jpg",
+    "backdropPath": "/9z2fnhoO3r1JZoJvHOYMzKdzc7U.jpg",
+    "genreIds": [
+     18
+    ],
+    "releaseDate": "2018-10-12",
+    "lastUpdateDate": "2018-10-12",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.0251
+   },
+   {
+    "source": "iq",
+    "cid": "iq1908051743504300",
+    "title": "剑侠情缘之破天噬",
+    "displayTitle": "剑侠情缘之破天噬",
+    "teaser": "少年阴阳师破封印",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "movie",
+    "releaseDate": "2026-12-29",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 0
    },
    {
     "source": "iq",
@@ -1973,6 +2057,27 @@
    },
    {
     "source": "iq",
+    "cid": "iq6271031788763300",
+    "title": "巨蛇闯体校",
+    "displayTitle": "巨蛇闯体校",
+    "teaser": "体校美女惨遭巨蛇缠身",
+    "tags": [],
+    "year": "2026",
+    "tmdbId": 1817028,
+    "mediaType": "movie",
+    "posterPath": "/iB2HL07LiczGOhMsKDK1ZtgSGdY.jpg",
+    "backdropPath": "/mp7ZkYH2PFOIxphpSBhewUQONdo.jpg",
+    "genreIds": [
+     18
+    ],
+    "releaseDate": "2026-11-04",
+    "lastUpdateDate": "2026-11-04",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.5928
+   },
+   {
+    "source": "iq",
     "cid": "iq6557404996622100",
     "title": "疍家风云",
     "displayTitle": "疍家风云",
@@ -2016,147 +2121,6 @@
     "rating": 5.0,
     "voteCount": 1,
     "popularity": 0.5745
-   },
-   {
-    "source": "iq",
-    "cid": "iq5637320766597100",
-    "title": "战火黎明",
-    "displayTitle": "战火黎明",
-    "teaser": "血肉横飞荡平日寇",
-    "tags": [
-     "动作",
-     "普通话",
-     "华语"
-    ],
-    "year": "2021",
-    "tmdbId": 920363,
-    "mediaType": "movie",
-    "posterPath": "/cHTloLSn3ACFPVVzaW5AwKpz6H4.jpg",
-    "backdropPath": "/xI0Kanh9jUtsHaJpd8oONMBi1o4.jpg",
-    "genreIds": [
-     28,
-     10752
-    ],
-    "releaseDate": "2020-01-01",
-    "lastUpdateDate": "2021-12-27",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.4638
-   },
-   {
-    "source": "iq",
-    "cid": "iq4744510180516500",
-    "title": "毒战囚笼",
-    "displayTitle": "毒战囚笼",
-    "teaser": "昔日战友破境循环",
-    "tags": [
-     "动作",
-     "犯罪"
-    ],
-    "year": "2026",
-    "mediaType": "movie",
-    "releaseDate": "2026-10-22",
-    "lastUpdateDate": "2026-10-22",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq4643437283523800",
-    "title": "狄仁杰之狼人劫",
-    "displayTitle": "狄仁杰之狼人劫",
-    "teaser": "狄公大战狼人萨满",
-    "tags": [
-     "悬疑"
-    ],
-    "year": "2026",
-    "tmdbId": 1789496,
-    "mediaType": "movie",
-    "posterPath": "/lNzZZJXfa6kifGymK1eR9A5nvmv.jpg",
-    "backdropPath": "/lCywgIvcVE02gdm5nrfVwSbf00G.jpg",
-    "genreIds": [
-     9648,
-     14
-    ],
-    "releaseDate": "2026-10-06",
-    "lastUpdateDate": "2026-10-06",
-    "rating": 4.0,
-    "voteCount": 2,
-    "popularity": 1.1573
-   },
-   {
-    "source": "iq",
-    "cid": "iq2876265921208500",
-    "title": "战神戚继光之不让江山",
-    "displayTitle": "战神戚继光之不让江山",
-    "teaser": "戚继光血战倭寇守横屿",
-    "tags": [
-     "动作"
-    ],
-    "year": "2026",
-    "tmdbId": 1796449,
-    "mediaType": "movie",
-    "posterPath": "/2uZ52YvqH93DHFINIdtv4naPPZV.jpg",
-    "backdropPath": "/5t3zadhOtiFCiDKl8IeJisyKXj4.jpg",
-    "genreIds": [
-     36,
-     10752,
-     18
-    ],
-    "releaseDate": "2026-10-13",
-    "lastUpdateDate": "2026-10-13",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.3111
-   },
-   {
-    "source": "iq",
-    "cid": "iq1534242457798400",
-    "title": "除暴之路",
-    "displayTitle": "除暴之路",
-    "teaser": "刘峰超铲娱乐圈黑势力",
-    "tags": [
-     "动作",
-     "犯罪"
-    ],
-    "year": "2026",
-    "tmdbId": 1580190,
-    "mediaType": "movie",
-    "posterPath": "/1plDuQsOfD3fyS4uJCA8hJ6qiRs.jpg",
-    "backdropPath": "/yiUUnJ1vIFGWITzolQioaRVII7m.jpg",
-    "genreIds": [
-     18,
-     80
-    ],
-    "releaseDate": "2026-09-23",
-    "lastUpdateDate": "2026-09-24",
-    "rating": 6.0,
-    "voteCount": 2,
-    "popularity": 1.2992
-   },
-   {
-    "source": "iq",
-    "cid": "iq1139614000",
-    "title": "杀出恶人谷",
-    "displayTitle": "杀出恶人谷",
-    "teaser": "拳拳到肉经典搏杀",
-    "tags": [
-     "动作",
-     "普通话",
-     "犯罪"
-    ],
-    "year": "2018",
-    "tmdbId": 888661,
-    "mediaType": "movie",
-    "posterPath": "/dwGXEd8wtIxL8nuiGS1SJkGw5Uw.jpg",
-    "backdropPath": "/vI2GnXKLYZ8phG0NDLbo0tAnkKJ.jpg",
-    "genreIds": [
-     80
-    ],
-    "releaseDate": "2018-07-22",
-    "lastUpdateDate": "2018-07-22",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.0193
    },
    {
     "source": "iq",
@@ -2303,29 +2267,46 @@
    },
    {
     "source": "iq",
-    "cid": "iq4060262711647800",
-    "title": "追恶",
-    "displayTitle": "追恶",
-    "teaser": "释小龙血拼人贩黑帮",
-    "tags": [
-     "动作",
-     "犯罪"
-    ],
+    "cid": "iq6682542868140300",
+    "title": "今晚正好",
+    "displayTitle": "今晚正好",
+    "teaser": "马思纯陈昊森街头暧昧",
+    "tags": [],
     "year": "2026",
-    "tmdbId": 1480790,
+    "tmdbId": 1488778,
     "mediaType": "movie",
-    "posterPath": "/gar7WVDgFo7EIlr0MZf4w7dckk1.jpg",
-    "backdropPath": "/Yjxlvqb1QxyUGCOzm9SIkq53Wr.jpg",
+    "posterPath": "/yNC2rc1CDauPjyosunsrC52Kf44.jpg",
+    "backdropPath": "/nwX6zvJ5aWUdJvUc0IM8sljq89C.jpg",
     "genreIds": [
-     28,
-     80,
-     53
+     35,
+     10749
     ],
-    "releaseDate": "2026-04-10",
-    "lastUpdateDate": "2026-04-10",
-    "rating": 6.1,
-    "voteCount": 7,
-    "popularity": 2.8554
+    "releaseDate": "2026-05-20",
+    "lastUpdateDate": "2026-05-22",
+    "rating": 6.2,
+    "voteCount": 4,
+    "popularity": 2.2902
+   },
+   {
+    "source": "iq",
+    "cid": "iq5790534445504300",
+    "title": "灵石觉醒",
+    "displayTitle": "灵石觉醒",
+    "teaser": "石猴觉醒燃战太白金星",
+    "tags": [],
+    "year": "2026",
+    "tmdbId": 1737422,
+    "mediaType": "movie",
+    "posterPath": "/eVQMRpJgU3J0IhoDcJILAY5IUtq.jpg",
+    "backdropPath": "/4HguraawCfUYEyStVGVotH8W7U8.jpg",
+    "genreIds": [
+     16
+    ],
+    "releaseDate": "2026-07-25",
+    "lastUpdateDate": "2026-07-25",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.1613
    },
    {
     "source": "iq",
@@ -2356,48 +2337,125 @@
    },
    {
     "source": "iq",
-    "cid": "iq5790534445504300",
-    "title": "灵石觉醒",
-    "displayTitle": "灵石觉醒",
-    "teaser": "石猴觉醒燃战太白金星",
-    "tags": [],
-    "year": "2026",
-    "tmdbId": 1737422,
-    "mediaType": "movie",
-    "posterPath": "/eVQMRpJgU3J0IhoDcJILAY5IUtq.jpg",
-    "backdropPath": "/4HguraawCfUYEyStVGVotH8W7U8.jpg",
-    "genreIds": [
-     16
+    "cid": "iq4060262711647800",
+    "title": "追恶",
+    "displayTitle": "追恶",
+    "teaser": "释小龙血拼人贩黑帮",
+    "tags": [
+     "动作",
+     "犯罪"
     ],
-    "releaseDate": "2026-07-25",
-    "lastUpdateDate": "2026-07-25",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.1613
+    "year": "2026",
+    "tmdbId": 1480790,
+    "mediaType": "movie",
+    "posterPath": "/gar7WVDgFo7EIlr0MZf4w7dckk1.jpg",
+    "backdropPath": "/Yjxlvqb1QxyUGCOzm9SIkq53Wr.jpg",
+    "genreIds": [
+     28,
+     80,
+     53
+    ],
+    "releaseDate": "2026-04-10",
+    "lastUpdateDate": "2026-04-10",
+    "rating": 6.1,
+    "voteCount": 7,
+    "popularity": 2.8554
    },
    {
     "source": "iq",
-    "cid": "iq1754838065482200",
-    "title": "嫁妻",
-    "displayTitle": "嫁妻",
-    "teaser": "儿子求编制妻子当筹码",
+    "cid": "iq3063972729009400",
+    "title": "钟馗",
+    "displayTitle": "钟馗",
+    "teaser": "千年神话全新改编",
     "tags": [
-     "家庭",
-     "喜剧"
+     "魔幻",
+     "动画",
+     "奇幻"
     ],
     "year": "2026",
-    "tmdbId": 1672403,
+    "tmdbId": 1174145,
     "mediaType": "movie",
-    "posterPath": "/1STlclBTMDQjFj8KO0K9FE5dUNb.jpg",
-    "backdropPath": "/fzOfBHaAwktgxryWP9V99oBGd3x.jpg",
+    "posterPath": "/zsWPTAfEI6ealbmIpw0G6QArSSc.jpg",
+    "backdropPath": "/3wqcEXkwInpm8u9uu5Vh8tlMQ8.jpg",
     "genreIds": [
-     35
+     16,
+     28,
+     14
     ],
-    "releaseDate": "2026-04-15",
-    "lastUpdateDate": "2026-04-15",
+    "releaseDate": "2026-05-30",
+    "lastUpdateDate": "2026-05-30",
+    "rating": 4.3,
+    "voteCount": 3,
+    "popularity": 1.5975
+   },
+   {
+    "source": "iq",
+    "cid": "iq7541662490977700",
+    "title": "我想留在你身边",
+    "displayTitle": "我想留在你身边",
+    "teaser": "毕雯珺何蓝逗宿命追爱",
+    "tags": [],
+    "year": "2026",
+    "tmdbId": 1716541,
+    "mediaType": "movie",
+    "posterPath": "/eUconXwgew1PsFuDG6DtFdOI0UK.jpg",
+    "backdropPath": "/s1HlzQhIghfQphmgFdodRuS5lG6.jpg",
+    "genreIds": [
+     10749,
+     14
+    ],
+    "releaseDate": "2026-09-12",
+    "lastUpdateDate": "2026-08-19",
+    "rating": 5.0,
+    "voteCount": 2,
+    "popularity": 0.9537
+   },
+   {
+    "source": "iq",
+    "cid": "iq5799358269494900",
+    "title": "大蛇5：怪兽都市",
+    "displayTitle": "大蛇5：怪兽都市",
+    "teaser": "包贝尔监狱霸凌遭锤",
+    "tags": [
+     "惊悚"
+    ],
+    "year": "2026",
+    "tmdbId": 1623740,
+    "mediaType": "movie",
+    "posterPath": "/zNylFqyrmXiCSQ8x62ezq702wsV.jpg",
+    "backdropPath": "/3Fj1BZfs4nQdBccsfqSvc5AJNUa.jpg",
+    "genreIds": [
+     28,
+     12,
+     14,
+     27
+    ],
+    "releaseDate": "2026-01-29",
+    "lastUpdateDate": "2026-01-29",
+    "rating": 5.7,
+    "voteCount": 3,
+    "popularity": 2.4463
+   },
+   {
+    "source": "iq",
+    "cid": "iq15645159200",
+    "title": "欲望商店",
+    "displayTitle": "欲望商店",
+    "teaser": "神秘的欲望商店",
+    "tags": [
+     "魔幻",
+     "普通话",
+     "喜剧"
+    ],
+    "year": "2020",
+    "tmdbId": 781286,
+    "mediaType": "movie",
+    "posterPath": "/A1e0sW57OkUdEey21r0VwRjp6bw.jpg",
+    "releaseDate": "2020-05-04",
+    "lastUpdateDate": "2020-05-04",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.0516
+    "popularity": 0.0685
    },
    {
     "source": "iq",
@@ -2475,214 +2533,167 @@
    },
    {
     "source": "iq",
-    "cid": "iq8184197335225400",
-    "title": "奇门遁甲：逢凶化吉",
-    "displayTitle": "奇门遁甲：逢凶化吉",
-    "teaser": "彭禺厶奇门破敌",
+    "cid": "iq6622380429342100",
+    "title": "我的学姐是青蛇",
+    "displayTitle": "我的学姐是青蛇",
+    "teaser": "白蛇传全新改编",
     "tags": [
      "魔幻",
-     "喜剧",
      "奇幻"
     ],
     "year": "2026",
-    "tmdbId": 1766096,
+    "tmdbId": 1670658,
     "mediaType": "movie",
-    "posterPath": "/8mIocZkmHIHAZB2VY9J4z9jm1Y2.jpg",
-    "backdropPath": "/8xhyPNAXDKqzRRewCu2s90MdVFc.jpg",
-    "genreIds": [
-     35,
-     14,
-     12
-    ],
-    "releaseDate": "2026-09-08",
-    "lastUpdateDate": "2026-09-08",
+    "posterPath": "/8YwUqRPeFcdyoyC1c216TX8yHzO.jpg",
+    "backdropPath": "/nfQaQhDzPdimyygaXHXvjfzAOAm.jpg",
+    "releaseDate": "2026-04-14",
+    "lastUpdateDate": "2026-04-14",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.993
+    "popularity": 0.1378
    },
    {
     "source": "iq",
-    "cid": "iq7639526724287400",
-    "title": "不留活口",
-    "displayTitle": "不留活口",
-    "teaser": "逃兵归来血洗匪窝",
+    "cid": "iq5349343229375000",
+    "title": "爱是愤怒",
+    "displayTitle": "爱是愤怒",
+    "teaser": "王安宇王玉雯潮汕情书",
+    "tags": [],
+    "year": "2026",
+    "tmdbId": 1435047,
+    "mediaType": "movie",
+    "posterPath": "/rZHnArtizd9qitO1igGS6zvWsjs.jpg",
+    "backdropPath": "/yuN6OlVWtxO0tUiXRAc7fCvUIfs.jpg",
+    "genreIds": [
+     80,
+     10749
+    ],
+    "releaseDate": "2026-06-19",
+    "lastUpdateDate": "2026-08-21",
+    "rating": 5.0,
+    "voteCount": 3,
+    "popularity": 1.3191
+   },
+   {
+    "source": "iq",
+    "cid": "iq2122230023807000",
+    "title": "重出江湖",
+    "displayTitle": "重出江湖",
+    "teaser": "黑帮双雄强强对杀",
     "tags": [
-     "犯罪",
-     "喜剧"
+     "动作",
+     "犯罪"
     ],
     "year": "2026",
-    "tmdbId": 1709565,
+    "tmdbId": 1716009,
     "mediaType": "movie",
-    "posterPath": "/sePE65oFsMYz6z9MkYV3djRe7yo.jpg",
-    "backdropPath": "/kfBc4yh6DoaoxUCnJNNa4GWe0mI.jpg",
+    "posterPath": "/mFcxMKEdGTVqmnFEAYfFeLXMzCk.jpg",
+    "backdropPath": "/gLZ4IwHtKCkV4qgF1Hgms6ZCkuh.jpg",
     "genreIds": [
-     35,
-     80
+     80,
+     28
     ],
-    "releaseDate": "2026-06-06",
-    "lastUpdateDate": "2026-06-06",
-    "rating": 6.0,
-    "voteCount": 1,
-    "popularity": 1.2464
+    "releaseDate": "2026-06-23",
+    "lastUpdateDate": "2026-06-23",
+    "rating": 4.5,
+    "voteCount": 2,
+    "popularity": 0.6989
    },
    {
     "source": "iq",
-    "cid": "iq6912764466662200",
-    "title": "数到三",
-    "displayTitle": "数到三",
-    "teaser": "惠英红深陷丧子迷局",
+    "cid": "iq2050035097697800",
+    "title": "怖偶惊情",
+    "displayTitle": "怖偶惊情",
+    "teaser": "深山古宅的千年诅咒",
+    "tags": [],
+    "year": "2026",
+    "tmdbId": 1683639,
+    "mediaType": "movie",
+    "posterPath": "/6OaThuWPmamergMyVNK8AaQ2kPx.jpg",
+    "backdropPath": "/fAj9Nm9RoOVO4oBgThUCuhwsAdQ.jpg",
+    "genreIds": [
+     27,
+     53
+    ],
+    "releaseDate": "2026-04-30",
+    "lastUpdateDate": "2026-07-27",
+    "rating": 3.0,
+    "voteCount": 2,
+    "popularity": 0.3922
+   },
+   {
+    "source": "iq",
+    "cid": "iq1450817209323500",
+    "title": "入凶宅",
+    "displayTitle": "入凶宅",
+    "teaser": "女中介闯灵异鬼宅",
     "tags": [
-     "家庭",
+     "惊悚",
+     "恐怖"
+    ],
+    "year": "2026",
+    "tmdbId": 1726224,
+    "mediaType": "movie",
+    "posterPath": "/2sELkEp7eDPOxxgxJx3snhG7cnX.jpg",
+    "backdropPath": "/fvYXyKM7h6i7E14ljXvgwYxx3db.jpg",
+    "genreIds": [
+     9648,
+     53,
+     27
+    ],
+    "releaseDate": "2026-07-05",
+    "lastUpdateDate": "2026-07-05",
+    "rating": 4.0,
+    "voteCount": 1,
+    "popularity": 0.4464
+   },
+   {
+    "source": "iq",
+    "cid": "iq4643437283523800",
+    "title": "狄仁杰之狼人劫",
+    "displayTitle": "狄仁杰之狼人劫",
+    "teaser": "狄公大战狼人萨满",
+    "tags": [
      "悬疑"
     ],
     "year": "2026",
-    "tmdbId": 1306055,
+    "tmdbId": 1789496,
     "mediaType": "movie",
-    "posterPath": "/xMeSojHGqZntQ8tlrxhXaZUoOLi.jpg",
-    "backdropPath": "/n0hqyWelh52kBuBAftH1V1omTTW.jpg",
+    "posterPath": "/lNzZZJXfa6kifGymK1eR9A5nvmv.jpg",
+    "backdropPath": "/lCywgIvcVE02gdm5nrfVwSbf00G.jpg",
     "genreIds": [
-     18
+     9648,
+     14
     ],
-    "releaseDate": "2026-08-28",
-    "lastUpdateDate": "2026-09-19",
-    "rating": 6.5,
-    "voteCount": 4,
-    "popularity": 0.5011
+    "releaseDate": "2026-10-06",
+    "lastUpdateDate": "2026-10-06",
+    "rating": 4.0,
+    "voteCount": 2,
+    "popularity": 1.1573
    },
    {
     "source": "iq",
-    "cid": "iq6529329190867800",
-    "title": "一路超平安",
-    "displayTitle": "一路超平安",
-    "teaser": "超治愈公路寻鲸之旅",
+    "cid": "iq1754838065482200",
+    "title": "嫁妻",
+    "displayTitle": "嫁妻",
+    "teaser": "儿子求编制妻子当筹码",
     "tags": [
+     "家庭",
      "喜剧"
     ],
     "year": "2026",
-    "tmdbId": 1761059,
+    "tmdbId": 1672403,
     "mediaType": "movie",
-    "posterPath": "/9IpSEwd7vmE2wUIDwvyf2RhiT7f.jpg",
-    "backdropPath": "/tKVo3s6MsSEyCPMFWzpu8fhdQ37.jpg",
+    "posterPath": "/1STlclBTMDQjFj8KO0K9FE5dUNb.jpg",
+    "backdropPath": "/fzOfBHaAwktgxryWP9V99oBGd3x.jpg",
     "genreIds": [
      35
     ],
-    "releaseDate": "2026-09-19",
-    "lastUpdateDate": "2026-09-19",
-    "rating": 3.0,
-    "voteCount": 2,
-    "popularity": 1.0304
-   },
-   {
-    "source": "iq",
-    "cid": "iq5855509878945700",
-    "title": "侵入",
-    "displayTitle": "侵入",
-    "teaser": "比异形接地气的变异",
-    "tags": [
-     "惊悚",
-     "家庭",
-     "科幻"
-    ],
-    "year": "2026",
-    "tmdbId": 1675930,
-    "mediaType": "movie",
-    "posterPath": "/8reBrOD3g9yHqLqWzahKg3CPiXx.jpg",
-    "backdropPath": "/h9NKvx6wXv2qjAUxV1zGTX2k5Oz.jpg",
-    "releaseDate": "2026-04-18",
-    "lastUpdateDate": "2026-04-18",
+    "releaseDate": "2026-04-15",
+    "lastUpdateDate": "2026-04-15",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.0423
-   },
-   {
-    "source": "iq",
-    "cid": "iq4053845385137800",
-    "title": "九叔之离奇命案",
-    "displayTitle": "九叔之离奇命案",
-    "teaser": "民国戏班里的血色复仇",
-    "tags": [
-     "惊悚",
-     "魔幻",
-     "悬疑"
-    ],
-    "year": "2026",
-    "tmdbId": 1724784,
-    "mediaType": "movie",
-    "posterPath": "/1jdAgIlmbx6q4fPuQDWDI02vt1w.jpg",
-    "backdropPath": "/wTDVHjdLHcPe7EW5KJSF6Q2PMDr.jpg",
-    "genreIds": [
-     53,
-     14
-    ],
-    "releaseDate": "2026-07-03",
-    "lastUpdateDate": "2026-07-02",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.4445
-   },
-   {
-    "source": "iq",
-    "cid": "iq4011330595052000",
-    "title": "阿望的奇妙旅途",
-    "displayTitle": "阿望的奇妙旅途",
-    "teaser": "笨小孩意外得超能力",
-    "tags": [
-     "魔幻",
-     "奇幻"
-    ],
-    "year": "2026",
-    "tmdbId": 1684571,
-    "mediaType": "movie",
-    "posterPath": "/peQWetmSL7XptlRfAOqDCE6d4rp.jpg",
-    "backdropPath": "/1HNHIKdoasEWKBxYsndTOv72JtG.jpg",
-    "releaseDate": "2026-04-20",
-    "lastUpdateDate": "2026-04-20",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.1223
-   },
-   {
-    "source": "iq",
-    "cid": "iq3360774092590000",
-    "title": "惊奇少女",
-    "displayTitle": "惊奇少女",
-    "teaser": "异能搭档绝境逃出生天",
-    "tags": [
-     "惊悚",
-     "科幻"
-    ],
-    "year": "2026",
-    "mediaType": "movie",
-    "releaseDate": "2026-04-21",
-    "lastUpdateDate": "2026-04-21",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq3063972729009400",
-    "title": "钟馗",
-    "displayTitle": "钟馗",
-    "teaser": "千年神话全新改编",
-    "tags": [
-     "魔幻",
-     "动画",
-     "奇幻"
-    ],
-    "year": "2026",
-    "tmdbId": 1174145,
-    "mediaType": "movie",
-    "posterPath": "/zsWPTAfEI6ealbmIpw0G6QArSSc.jpg",
-    "backdropPath": "/3wqcEXkwInpm8u9uu5Vh8tlMQ8.jpg",
-    "genreIds": [
-     16,
-     28,
-     14
-    ],
-    "releaseDate": "2026-05-30",
-    "lastUpdateDate": "2026-05-30",
-    "rating": 4.3,
-    "voteCount": 3,
-    "popularity": 1.5975
+    "popularity": 0.0516
    },
    {
     "source": "mgtv",
@@ -3412,18 +3423,42 @@
    },
    {
     "source": "iq",
-    "cid": "iq2342825629070101",
-    "title": "万物声生",
-    "displayTitle": "万物声生",
-    "teaser": "深入民族原创音乐会",
+    "cid": "iq1656171663429701",
+    "title": "趁热打铁",
+    "displayTitle": "趁热打铁",
+    "teaser": "少年沉浸式打铁试炼",
     "tags": [
      "内地",
-     "真人秀"
+     "爱奇艺出品"
     ],
     "year": "2026",
+    "tmdbId": 341535,
     "mediaType": "tv",
-    "releaseDate": "2026-12-27",
-    "lastUpdateDate": "2026-12-27",
+    "posterPath": "/tRkf3CCDINww90kTUC8k234OuB5.jpg",
+    "backdropPath": "/5rVJvrYDFKNekafcbujAknOocsG.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-11-11",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 1.308
+   },
+   {
+    "source": "iq",
+    "cid": "iq2033189611852401",
+    "title": "转公开可见",
+    "displayTitle": "转公开可见",
+    "teaser": "深度对谈挖掘明星故事",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
     "rating": 0
    },
    {
@@ -3441,33 +3476,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq8755339415577501",
-    "title": "新民族舞大会",
-    "displayTitle": "新民族舞大会",
-    "teaser": "全国舞者展现大美新疆",
-    "tags": [
-     "内地",
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 274932,
-    "mediaType": "tv",
-    "posterPath": "/mykzpLNIzGt6nQgO58EKoywmaL.jpg",
-    "backdropPath": "/tWiVXkx1LS4DaqcIcHZH0je1sVh.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2024-08-24",
-    "lastUpdateDate": "2026-11-29",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 1.0098
-   },
-   {
-    "source": "iq",
     "cid": "iq6099368293830901",
     "title": "繁花来了",
     "displayTitle": "繁花来了",
@@ -3477,95 +3485,6 @@
     "mediaType": "tv",
     "releaseDate": "2025-02-04",
     "lastUpdateDate": "2025-02-04",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq4086734181953301",
-    "title": "五星耀中华",
-    "displayTitle": "五星耀中华",
-    "teaser": "演播室文化竞答类节目",
-    "tags": [
-     "内地"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-02-07",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0,
-    "alsoOn": [
-     "iq"
-    ]
-   },
-   {
-    "source": "iq",
-    "cid": "iq2123834352642201",
-    "title": "浪花一朵朵s1-相约后海",
-    "displayTitle": "浪花一朵朵s1-相约后海",
-    "teaser": "美女帅哥囧途冒险游记",
-    "tags": [],
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-31",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq1493331996351601",
-    "title": "对话空间",
-    "displayTitle": "对话空间",
-    "teaser": "一档人文访谈节目",
-    "tags": [],
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-16",
-    "lastUpdateDate": "2026-12-16",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq8245964102277901",
-    "title": "今夜喜友秀",
-    "displayTitle": "今夜喜友秀",
-    "teaser": "大张伟付航深夜喜剧秀",
-    "tags": [
-     "内地",
-     "脱口秀",
-     "爱奇艺出品"
-    ],
-    "year": "2026",
-    "tmdbId": 314523,
-    "mediaType": "tv",
-    "posterPath": "/23d0Q5w4hAeAVlEvthUIGLgPaE3.jpg",
-    "backdropPath": "/szZSL1YrssnHc0KYW5Y3feU2sTw.jpg",
-    "genreIds": [
-     10767,
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-02-20",
-    "lastUpdateDate": "2026-04-25",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 2.7109
-   },
-   {
-    "source": "iq",
-    "cid": "iq8196229819723001",
-    "title": "我们的美好旅行",
-    "displayTitle": "我们的美好旅行",
-    "teaser": "探索真实关系的旅行",
-    "tags": [
-     "真人秀",
-     "内地"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-07-03",
-    "lastUpdateDate": "2026-07-03",
     "rating": 0
    },
    {
@@ -3598,34 +3517,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq7913065275481701",
-    "title": "2025爱奇艺尖叫之夜",
-    "displayTitle": "2025爱奇艺尖叫之夜",
-    "teaser": "它是一场以温暖为情、用致敬之心…",
-    "tags": [
-     "内地",
-     "爱奇艺出品",
-     "晚会"
-    ],
-    "year": "2025",
-    "tmdbId": 307664,
-    "mediaType": "tv",
-    "posterPath": "/bEuFu6Yx9PgW65v4ExURSNS1Map.jpg",
-    "backdropPath": "/ja78M1mowz1183pdlcyCkcRagyq.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2025-12-07",
-    "lastUpdateDate": "2025-12-06",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 5.2209
-   },
-   {
-    "source": "iq",
     "cid": "iq4305725458377501",
     "title": "短剧X家族",
     "displayTitle": "短剧X家族",
@@ -3654,31 +3545,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq2622781509900901",
-    "title": "户外成长计划",
-    "displayTitle": "户外成长计划",
-    "teaser": "一起向世界出发～",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 325575,
-    "mediaType": "tv",
-    "posterPath": "/xdACwUdnF2ULbkd0sAklwxvNL1O.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-06-16",
-    "lastUpdateDate": "2026-08-04",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 1.2525
-   },
-   {
-    "source": "iq",
     "cid": "iq2415020555346901",
     "title": "2026中央广播电视总台网络春晚",
     "displayTitle": "2026中央广播电视总台网络春晚",
@@ -3694,71 +3560,46 @@
    },
    {
     "source": "iq",
-    "cid": "iq1489321167114201",
-    "title": "中国瓷·世界行",
-    "displayTitle": "中国瓷·世界行",
-    "teaser": "当代陶瓷艺术海外巡展",
-    "tags": [],
+    "cid": "iq2342825629070101",
+    "title": "万物声生",
+    "displayTitle": "万物声生",
+    "teaser": "深入民族原创音乐会",
+    "tags": [
+     "内地",
+     "真人秀"
+    ],
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
     "rating": 0
    },
    {
     "source": "iq",
-    "cid": "iq1048932116714801",
-    "title": "艺笔封神",
-    "displayTitle": "艺笔封神",
-    "teaser": "彩妆师生存竞技游戏",
+    "cid": "iq8755339415577501",
+    "title": "新民族舞大会",
+    "displayTitle": "新民族舞大会",
+    "teaser": "全国舞者展现大美新疆",
     "tags": [
      "内地",
-     "竞技",
      "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 324054,
+    "tmdbId": 274932,
     "mediaType": "tv",
-    "posterPath": "/2eohEIJzsDDYCaMaNOIvmL3B1cR.jpg",
+    "posterPath": "/mykzpLNIzGt6nQgO58EKoywmaL.jpg",
+    "backdropPath": "/tWiVXkx1LS4DaqcIcHZH0je1sVh.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-05-27",
-    "lastUpdateDate": "2026-06-17",
+    "releaseDate": "2024-08-24",
+    "lastUpdateDate": "2026-11-29",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.258
-   },
-   {
-    "source": "iq",
-    "cid": "iq8345432667393701",
-    "title": "向内一公里",
-    "displayTitle": "向内一公里",
-    "teaser": "女性身心成长对话节目",
-    "tags": [
-     "内地",
-     "真人秀",
-     "访谈"
-    ],
-    "year": "2026",
-    "tmdbId": 336866,
-    "mediaType": "tv",
-    "posterPath": "/ooPu5fY0E4c5XC5TCtmMgOWnrHt.jpg",
-    "backdropPath": "/9zijb214Nk8Jx3SdsSUpdPFapBq.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-09-30",
-    "lastUpdateDate": "2026-11-04",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.9585
+    "popularity": 1.0098
    },
    {
     "source": "iq",
@@ -3801,27 +3642,21 @@
    },
    {
     "source": "iq",
-    "cid": "iq3526822420268701",
-    "title": "青春的长征",
-    "displayTitle": "青春的长征",
-    "teaser": "青春的长征",
-    "tags": [],
+    "cid": "iq4086734181953301",
+    "title": "五星耀中华",
+    "displayTitle": "五星耀中华",
+    "teaser": "演播室文化竞答类节目",
+    "tags": [
+     "内地"
+    ],
     "year": "2026",
-    "tmdbId": 338604,
     "mediaType": "tv",
-    "posterPath": "/kCM3E2EfP8Z0xRuH0DES9SvY7ed.jpg",
-    "backdropPath": "/pBcA9ibHJSatk2JtVRpDHgY7aPx.jpg",
-    "genreIds": [
-     99
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-10-08",
-    "lastUpdateDate": "2026-10-13",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.4635
+    "releaseDate": "2026-02-07",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0,
+    "alsoOn": [
+     "iq"
+    ]
    },
    {
     "source": "iq",
@@ -3838,19 +3673,57 @@
    },
    {
     "source": "iq",
-    "cid": "iq8235535946265101",
-    "title": "2026中秋奇妙游",
-    "displayTitle": "2026中秋奇妙游",
-    "teaser": "月满赴人间心安即圆满",
-    "tags": [
-     "内地",
-     "晚会"
-    ],
+    "cid": "iq2123834352642201",
+    "title": "浪花一朵朵s1-相约后海",
+    "displayTitle": "浪花一朵朵s1-相约后海",
+    "teaser": "美女帅哥囧途冒险游记",
+    "tags": [],
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-09-24",
-    "lastUpdateDate": "2026-09-24",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
     "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1493331996351601",
+    "title": "对话空间",
+    "displayTitle": "对话空间",
+    "teaser": "一档人文访谈节目",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-16",
+    "lastUpdateDate": "2026-12-16",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7913065275481701",
+    "title": "2025爱奇艺尖叫之夜",
+    "displayTitle": "2025爱奇艺尖叫之夜",
+    "teaser": "它是一场以温暖为情、用致敬之心…",
+    "tags": [
+     "内地",
+     "爱奇艺出品",
+     "晚会"
+    ],
+    "year": "2025",
+    "tmdbId": 307664,
+    "mediaType": "tv",
+    "posterPath": "/bEuFu6Yx9PgW65v4ExURSNS1Map.jpg",
+    "backdropPath": "/ja78M1mowz1183pdlcyCkcRagyq.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2025-12-07",
+    "lastUpdateDate": "2025-12-06",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 5.2209
    },
    {
     "source": "iq",
@@ -3866,6 +3739,34 @@
     "mediaType": "tv",
     "releaseDate": "2026-12-01",
     "lastUpdateDate": "2026-12-01",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7628296399549901",
+    "title": "云享健康2026",
+    "displayTitle": "云享健康2026",
+    "teaser": "做自己健康第一责任人",
+    "tags": [
+     "访谈"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7430963601014201",
+    "title": "2025微博视界大会",
+    "displayTitle": "2025微博视界大会",
+    "teaser": "多维助力剧综作品传播",
+    "tags": [],
+    "year": "2025",
+    "mediaType": "tv",
+    "releaseDate": "2025-11-03",
+    "lastUpdateDate": "2025-11-03",
     "rating": 0
    },
    {
@@ -3898,6 +3799,19 @@
    },
    {
     "source": "iq",
+    "cid": "iq5185701393303101",
+    "title": "2026年“文化中国·水立方杯”中文歌曲大赛启动仪式",
+    "displayTitle": "2026年“文化中国·水立方杯”中文歌曲大赛启动仪式",
+    "teaser": "中文歌曲大赛再度启航",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-01-21",
+    "lastUpdateDate": "2026-01-21",
+    "rating": 0
+   },
+   {
+    "source": "iq",
     "cid": "iq5020455228676601",
     "title": "读画·伟大的作品",
     "displayTitle": "读画·伟大的作品",
@@ -3907,6 +3821,34 @@
     "mediaType": "tv",
     "releaseDate": "2026-01-04",
     "lastUpdateDate": "2026-01-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4840770078797401",
+    "title": "萌宠来啦",
+    "displayTitle": "萌宠来啦",
+    "teaser": "宠物社交科普季",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-09-22",
+    "lastUpdateDate": "2026-09-22",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3789932818303701",
+    "title": "2026年\"文化中国·水立方杯\"中文歌曲大赛",
+    "displayTitle": "2026年\"文化中国·水立方杯\"中文歌曲大赛",
+    "teaser": "水立方杯中文歌曲大赛",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-08-08",
+    "lastUpdateDate": "2026-08-08",
     "rating": 0
    },
    {
@@ -3937,6 +3879,31 @@
    },
    {
     "source": "iq",
+    "cid": "iq2622781509900901",
+    "title": "户外成长计划",
+    "displayTitle": "户外成长计划",
+    "teaser": "一起向世界出发～",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 325575,
+    "mediaType": "tv",
+    "posterPath": "/xdACwUdnF2ULbkd0sAklwxvNL1O.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-06-16",
+    "lastUpdateDate": "2026-08-04",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 1.2525
+   },
+   {
+    "source": "iq",
     "cid": "iq2345232126597101",
     "title": "2026清明奇妙游",
     "displayTitle": "2026清明奇妙游",
@@ -3949,6 +3916,19 @@
     "mediaType": "tv",
     "releaseDate": "2026-04-04",
     "lastUpdateDate": "2026-04-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1523814298551701",
+    "title": "安徽2025国剧盛典",
+    "displayTitle": "安徽2025国剧盛典",
+    "teaser": "安徽2025国剧盛典",
+    "tags": [],
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-01-01",
+    "lastUpdateDate": "2026-01-01",
     "rating": 0
    },
    {
@@ -3966,53 +3946,126 @@
    },
    {
     "source": "iq",
-    "cid": "iq4350646745845401",
-    "title": "行动派少年",
-    "displayTitle": "行动派少年",
-    "teaser": "学习传统文化新潮流",
+    "cid": "iq1048932116714801",
+    "title": "艺笔封神",
+    "displayTitle": "艺笔封神",
+    "teaser": "彩妆师生存竞技游戏",
     "tags": [
+     "内地",
+     "竞技",
      "真人秀"
     ],
-    "year": "2025",
+    "year": "2026",
+    "tmdbId": 324054,
     "mediaType": "tv",
-    "releaseDate": "2025-07-30",
-    "lastUpdateDate": "2025-07-30",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq2553795246997901",
-    "title": "睦邻·柬埔寨",
-    "displayTitle": "睦邻·柬埔寨",
-    "teaser": "睦邻·柬埔寨",
-    "tags": [],
-    "year": "2025",
-    "tmdbId": 289778,
-    "mediaType": "tv",
-    "posterPath": "/39WLL8LoKYF8LMs5nmOoHmuaw0h.jpg",
+    "posterPath": "/2eohEIJzsDDYCaMaNOIvmL3B1cR.jpg",
+    "genreIds": [
+     10764
+    ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2025-04-17",
-    "lastUpdateDate": "2025-04-20",
+    "releaseDate": "2026-05-27",
+    "lastUpdateDate": "2026-06-17",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.1253
+    "popularity": 0.258
    },
    {
-    "source": "iq",
-    "cid": "iq2175172966884701",
-    "title": "2026“汉语桥”春节联欢晚会及冬令营",
-    "displayTitle": "2026“汉语桥”春节联欢晚会及冬令营",
-    "teaser": "四海迎新春中文连世界",
+    "source": "mgtv",
+    "cid": "mg916176",
+    "title": "后会友期 沉浸版",
+    "displayTitle": "后会友期 沉浸版",
+    "teaser": "沉浸式感受真实的友情困局",
     "tags": [
-     "曲艺",
-     "晚会"
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 341434,
+    "mediaType": "tv",
+    "posterPath": "/bNVRk1wQas6mHedxbfwVCqsNURF.jpg",
+    "backdropPath": "/f7Nbj5FwSsoCqxE2ZWq1MMcu8Kd.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-10-22",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 1.8579
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg918293",
+    "title": "声生不息·天涯共此时",
+    "displayTitle": "声生不息·天涯共此时",
+    "teaser": "音乐文化交流节目",
+    "tags": [
+     "音乐",
+     "文化"
     ],
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-02-15",
-    "lastUpdateDate": "2026-02-15",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930640",
+    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "teaser": "2026-2027跨年演唱会",
+    "tags": [
+     "芒果出品",
+     "演唱会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg914227",
+    "title": "后会友期",
+    "displayTitle": "后会友期",
+    "teaser": "友情治愈纪实类真人秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 338938,
+    "mediaType": "tv",
+    "posterPath": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
+    "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-10-22",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 9.0,
+    "voteCount": 2,
+    "popularity": 118.3992
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg931060",
+    "title": "等你下班",
+    "displayTitle": "等你下班",
+    "teaser": "城市人文纪实综艺",
+    "tags": [
+     "纪实",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0
    },
    {
@@ -4028,33 +4081,6 @@
     "mediaType": "tv",
     "lastUpdateDate": "2027-01-01",
     "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg922060",
-    "title": "女子推理社",
-    "displayTitle": "女子推理社",
-    "teaser": "女性视角解读事件背后",
-    "tags": [
-     "芒果出品",
-     "推理"
-    ],
-    "year": "2026",
-    "tmdbId": 224755,
-    "mediaType": "tv",
-    "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
-    "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2023-04-18",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 9.5,
-    "voteCount": 4,
-    "popularity": 33.9866
    },
    {
     "source": "mgtv",
@@ -4096,18 +4122,30 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg918293",
-    "title": "声生不息·天涯共此时",
-    "displayTitle": "声生不息·天涯共此时",
-    "teaser": "音乐文化交流节目",
+    "cid": "mg922060",
+    "title": "女子推理社",
+    "displayTitle": "女子推理社",
+    "teaser": "女性视角解读事件背后",
     "tags": [
-     "音乐",
-     "文化"
+     "芒果出品",
+     "推理"
     ],
     "year": "2026",
+    "tmdbId": 224755,
     "mediaType": "tv",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0
+    "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
+    "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2023-04-18",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 9.5,
+    "voteCount": 4,
+    "popularity": 33.9866
    },
    {
     "source": "mgtv",
@@ -4137,61 +4175,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg914227",
-    "title": "后会友期",
-    "displayTitle": "后会友期",
-    "teaser": "友情治愈纪实类真人秀",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 338938,
-    "mediaType": "tv",
-    "posterPath": "/pH1zpLMuagE8wji4kg3SEJ1RB3.jpg",
-    "backdropPath": "/vOu2RYpWGGScdYpNw8WVmDbjdUs.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-10-22",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 9.0,
-    "voteCount": 2,
-    "popularity": 118.3992
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg930640",
-    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
-    "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
-    "teaser": "2026-2027跨年演唱会",
-    "tags": [
-     "芒果出品",
-     "演唱会"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg934335",
-    "title": "京东陪你看跨晚",
-    "displayTitle": "京东陪你看跨晚",
-    "teaser": "沉浸式超长跨年陪看",
-    "tags": [
-     "晚会"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg915166",
     "title": "爱的修学旅行",
     "displayTitle": "爱的修学旅行",
@@ -4212,10 +4195,24 @@
      "CN"
     ],
     "releaseDate": "2023-11-07",
-    "lastUpdateDate": "2026-12-31",
+    "lastUpdateDate": "2027-01-01",
     "rating": 7.0,
     "voteCount": 1,
     "popularity": 11.2594
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934335",
+    "title": "京东陪你看跨晚",
+    "displayTitle": "京东陪你看跨晚",
+    "teaser": "沉浸式超长跨年陪看",
+    "tags": [
+     "晚会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
    },
    {
     "source": "mgtv",
@@ -4230,34 +4227,6 @@
     "mediaType": "tv",
     "lastUpdateDate": "2026-12-31",
     "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg913872",
-    "title": "快乐老家",
-    "displayTitle": "快乐老家",
-    "teaser": "老友团再次集结",
-    "tags": [
-     "明星",
-     "旅游",
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 326406,
-    "mediaType": "tv",
-    "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
-    "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-06-28",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 2.5596
    },
    {
     "source": "mgtv",
@@ -4289,30 +4258,56 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg931929",
-    "title": "老有意思群友会",
-    "displayTitle": "老有意思群友会",
-    "teaser": "完成一场自在松弛的线下社交局。",
+    "cid": "mg913872",
+    "title": "快乐老家",
+    "displayTitle": "快乐老家",
+    "teaser": "老友团再次集结",
     "tags": [
+     "明星",
      "旅游",
-     "明星"
+     "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 346346,
+    "tmdbId": 326406,
     "mediaType": "tv",
-    "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
-    "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
+    "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
+    "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-16",
-    "lastUpdateDate": "2026-12-30",
+    "releaseDate": "2026-06-28",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 0.8216
+    "popularity": 2.5596
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928981",
+    "title": "单程博弈法",
+    "displayTitle": "单程博弈法",
+    "teaser": "真实青年社交实验场",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 345379,
+    "mediaType": "tv",
+    "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-12-09",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 10.0,
+    "voteCount": 1,
+    "popularity": 0.5702
    },
    {
     "source": "mgtv",
@@ -4344,28 +4339,30 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg928981",
-    "title": "单程博弈法",
-    "displayTitle": "单程博弈法",
-    "teaser": "真实青年社交实验场",
+    "cid": "mg931929",
+    "title": "老有意思群友会",
+    "displayTitle": "老有意思群友会",
+    "teaser": "完成一场自在松弛的线下社交局。",
     "tags": [
-     "真人秀"
+     "旅游",
+     "明星"
     ],
     "year": "2026",
-    "tmdbId": 345379,
+    "tmdbId": 346346,
     "mediaType": "tv",
-    "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+    "posterPath": "/g7bv3Eo9hX0ZLjnY3GGSI7HxmHP.jpg",
+    "backdropPath": "/kFwteycrmadwAr8gNDQ7nQrV7Y.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-09",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 10.0,
-    "voteCount": 1,
-    "popularity": 0.5702
+    "releaseDate": "2026-12-16",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.8216
    },
    {
     "source": "mgtv",
@@ -4495,6 +4492,20 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg822501",
+    "title": "你好，星期六 2026",
+    "displayTitle": "你好，星期六 2026",
+    "teaser": "棚内周播趣味艺能综艺秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg926355",
     "title": "好好生活",
     "displayTitle": "好好生活",
@@ -4518,20 +4529,6 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 1.683
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg822501",
-    "title": "你好，星期六 2026",
-    "displayTitle": "你好，星期六 2026",
-    "teaser": "棚内周播趣味艺能综艺秀",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 0
    },
    {
     "source": "mgtv",
@@ -4645,32 +4642,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg916176",
-    "title": "后会友期 沉浸版",
-    "displayTitle": "后会友期 沉浸版",
-    "teaser": "沉浸式感受真实的友情困局",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 341434,
-    "mediaType": "tv",
-    "posterPath": "/bNVRk1wQas6mHedxbfwVCqsNURF.jpg",
-    "backdropPath": "/f7Nbj5FwSsoCqxE2ZWq1MMcu8Kd.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-10-22",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 1.8579
-   },
-   {
-    "source": "mgtv",
     "cid": "mg905413",
     "title": "乐book之·中场未竟",
     "displayTitle": "乐book之·中场未竟",
@@ -4697,21 +4668,6 @@
     "year": "2026",
     "mediaType": "tv",
     "lastUpdateDate": "2026-12-31",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg931060",
-    "title": "等你下班",
-    "displayTitle": "等你下班",
-    "teaser": "城市人文纪实综艺",
-    "tags": [
-     "纪实",
-     "真人秀"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-28",
     "rating": 0
    },
    {
@@ -4752,7 +4708,7 @@
     ],
     "year": "2026",
     "mediaType": "tv",
-    "lastUpdateDate": "2026-12-31",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0
    },
    {
@@ -4851,12 +4807,71 @@
      "14-17",
      "热血"
     ],
-    "episodeText": "更新至24集",
+    "episodeText": "更新至33集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-30",
     "lastUpdateDate": "2026-12-30",
     "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7035495838112401",
+    "title": "三国赵云传",
+    "displayTitle": "三国赵云传",
+    "teaser": "青年赵云辞故土投乱世",
+    "tags": [
+     "历史",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至2集",
+    "year": "2027",
+    "mediaType": "tv",
+    "releaseDate": "2027-01-01",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5984658577620301",
+    "title": "JJ与妹妹的爆笑变身记",
+    "displayTitle": "JJ与妹妹的爆笑变身记",
+    "teaser": "这些角色都会因变身与误会陷入混乱。",
+    "tags": [],
+    "episodeText": "更新至27集",
+    "year": "2027",
+    "mediaType": "tv",
+    "releaseDate": "2027-01-04",
+    "lastUpdateDate": "2027-01-04",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq2727865235962401",
+    "title": "钱王传奇",
+    "displayTitle": "钱王传奇",
+    "teaser": "吴越王钱镠的传奇人生",
+    "tags": [],
+    "episodeText": "更新至1集",
+    "year": "2027",
+    "tmdbId": 347524,
+    "mediaType": "tv",
+    "posterPath": "/jYNA6i4YDqTfoJendRaVmwMLsdn.jpg",
+    "backdropPath": "/xOs7G6Z3L65itMT8XIojqVKYTw2.jpg",
+    "genreIds": [
+     16,
+     18,
+     10762
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2027-01-01",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.2081
    },
    {
     "source": "iq",
@@ -4885,20 +4900,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq5984658577620301",
-    "title": "JJ与妹妹的爆笑变身记",
-    "displayTitle": "JJ与妹妹的爆笑变身记",
-    "teaser": "这些角色都会因变身与误会陷入混乱。",
-    "tags": [],
-    "episodeText": "更新至26集",
-    "year": "2027",
-    "mediaType": "tv",
-    "releaseDate": "2027-01-04",
-    "lastUpdateDate": "2027-01-04",
-    "rating": 0
-   },
-   {
-    "source": "iq",
     "cid": "iq5305224104606401",
     "title": "大主宰",
     "displayTitle": "大主宰",
@@ -4908,7 +4909,7 @@
      "18以上",
      "14-17"
     ],
-    "episodeText": "更新至105集",
+    "episodeText": "更新至106集",
     "year": "2026",
     "tmdbId": 226045,
     "mediaType": "tv",
@@ -4922,40 +4923,10 @@
      "CN"
     ],
     "releaseDate": "2023-06-30",
-    "lastUpdateDate": "2026-12-22",
+    "lastUpdateDate": "2026-12-29",
     "rating": 9.3,
     "voteCount": 11,
     "popularity": 17.3858
-   },
-   {
-    "source": "iq",
-    "cid": "iq8837962497879001",
-    "title": "逆天邪神",
-    "displayTitle": "逆天邪神",
-    "teaser": "燃魂执剑 不负红颜",
-    "tags": [
-     "冒险",
-     "18以上",
-     "14-17"
-    ],
-    "episodeText": "更新至70集",
-    "year": "2026",
-    "tmdbId": 235643,
-    "mediaType": "tv",
-    "posterPath": "/xORt4bvPxAlRPddiwIjq8YF8Gbq.jpg",
-    "backdropPath": "/fN6yIzyr1xQXaVSN27OhtNy6u5n.jpg",
-    "genreIds": [
-     16,
-     10759
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2023-09-23",
-    "lastUpdateDate": "2026-12-29",
-    "rating": 8.6,
-    "voteCount": 7,
-    "popularity": 19.0733
    },
    {
     "source": "iq",
@@ -5021,6 +4992,36 @@
    },
    {
     "source": "iq",
+    "cid": "iq8837962497879001",
+    "title": "逆天邪神",
+    "displayTitle": "逆天邪神",
+    "teaser": "燃魂执剑 不负红颜",
+    "tags": [
+     "冒险",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至70集",
+    "year": "2026",
+    "tmdbId": 235643,
+    "mediaType": "tv",
+    "posterPath": "/xORt4bvPxAlRPddiwIjq8YF8Gbq.jpg",
+    "backdropPath": "/fN6yIzyr1xQXaVSN27OhtNy6u5n.jpg",
+    "genreIds": [
+     16,
+     10759
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2023-09-23",
+    "lastUpdateDate": "2026-12-29",
+    "rating": 8.6,
+    "voteCount": 7,
+    "popularity": 19.0733
+   },
+   {
+    "source": "iq",
     "cid": "iq232511601",
     "title": "开心锤锤",
     "displayTitle": "开心锤锤",
@@ -5030,7 +5031,7 @@
      "校园",
      "搞笑"
     ],
-    "year": "2026",
+    "year": "2027",
     "tmdbId": 202715,
     "mediaType": "tv",
     "posterPath": "/8Hpi9lsKbKmnjzmzNk8Us3mFqmB.jpg",
@@ -5042,24 +5043,10 @@
      "CN"
     ],
     "releaseDate": "2020-05-02",
-    "lastUpdateDate": "2026-12-31",
+    "lastUpdateDate": "2027-01-01",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 11.8232
-   },
-   {
-    "source": "iq",
-    "cid": "iq8939837560550601",
-    "title": "大宋少年行",
-    "displayTitle": "大宋少年行",
-    "teaser": "兄弟情义激荡家国情怀",
-    "tags": [],
-    "episodeText": "更新至8集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0
+    "popularity": 14.5683
    },
    {
     "source": "iq",
@@ -5068,7 +5055,7 @@
     "displayTitle": "无限回档，小师叔被我逼疯了",
     "teaser": "二人联手追查青丘魔气线索。",
     "tags": [],
-    "episodeText": "更新至10集",
+    "episodeText": "更新至12集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-28",
@@ -5082,7 +5069,7 @@
     "displayTitle": "太后她画风不对",
     "teaser": "母子同心护朝",
     "tags": [],
-    "episodeText": "更新至44集",
+    "episodeText": "全51集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-26",
@@ -5096,7 +5083,7 @@
     "displayTitle": "豌豆射手推万界",
     "teaser": "植物军团热血守护人族",
     "tags": [],
-    "episodeText": "更新至26集",
+    "episodeText": "更新至31集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-27",
@@ -5115,6 +5102,48 @@
     "mediaType": "tv",
     "releaseDate": "2026-12-26",
     "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8035796650193301",
+    "title": "弯弯车队：把月亮开回家",
+    "displayTitle": "弯弯车队：把月亮开回家",
+    "teaser": "刚拿下练习赛第一的小兔跳跳傻眼了。",
+    "tags": [],
+    "episodeText": "全25集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8545171963483001",
+    "title": "怀表乾坤七十年代女知青",
+    "displayTitle": "怀表乾坤七十年代女知青",
+    "teaser": "回乡探亲的军官陆景行由疑虑到相护。",
+    "tags": [],
+    "episodeText": "全30集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-30",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq6250175473213901",
+    "title": "高温末日：空调是我的命",
+    "displayTitle": "高温末日：空调是我的命",
+    "teaser": "末日求生与灾难悬疑",
+    "tags": [],
+    "episodeText": "更新至5集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-31",
+    "lastUpdateDate": "2026-12-31",
     "rating": 0
    },
    {
@@ -5142,25 +5171,11 @@
      "美食",
      "18以上"
     ],
-    "episodeText": "更新至328集",
+    "episodeText": "更新至330集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-10-20",
     "lastUpdateDate": "2026-10-20",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq2914769878475301",
-    "title": "怪谈副本：我的另类通关法",
-    "displayTitle": "怪谈副本：我的另类通关法",
-    "teaser": "从新手副本到多人超市等高难度副本。",
-    "tags": [],
-    "episodeText": "全42集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-24",
-    "lastUpdateDate": "2026-12-24",
     "rating": 0
    },
    {
@@ -5212,29 +5227,11 @@
     "displayTitle": "光之国小英雄传说",
     "teaser": "光之国小英雄传说",
     "tags": [],
-    "episodeText": "更新至70集",
+    "episodeText": "更新至71集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-11-01",
     "lastUpdateDate": "2026-11-01",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6950466258252201",
-    "title": "小小消防警长",
-    "displayTitle": "小小消防警长",
-    "teaser": "一部关于消防安全的剧",
-    "tags": [
-     "冒险",
-     "18以上",
-     "14-17"
-    ],
-    "episodeText": "更新至177集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-10-26",
-    "lastUpdateDate": "2026-10-26",
     "rating": 0
    },
    {
@@ -5257,6 +5254,66 @@
    },
    {
     "source": "iq",
+    "cid": "iq6950466258252201",
+    "title": "小小消防警长",
+    "displayTitle": "小小消防警长",
+    "teaser": "一部关于消防安全的剧",
+    "tags": [
+     "冒险",
+     "18以上",
+     "14-17"
+    ],
+    "episodeText": "更新至177集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-10-26",
+    "lastUpdateDate": "2026-10-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq7601824926586301",
+    "title": "新手爸爸成长记",
+    "displayTitle": "新手爸爸成长记",
+    "teaser": "带娃逆袭双丰收",
+    "tags": [],
+    "episodeText": "全101集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-11-17",
+    "lastUpdateDate": "2026-11-17",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq1050536448419101",
+    "title": "我的末世安全旅店",
+    "displayTitle": "我的末世安全旅店",
+    "teaser": "夏言携系统执掌一间破败宾馆。",
+    "tags": [],
+    "episodeText": "全208集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-11-11",
+    "lastUpdateDate": "2026-11-11",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4523914568957201",
+    "title": "麦克卡车运输记",
+    "displayTitle": "麦克卡车运输记",
+    "teaser": "轰隆隆 —— 麦克的卡车出发啦。",
+    "tags": [],
+    "episodeText": "更新至144集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-09-25",
+    "lastUpdateDate": "2026-09-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
     "cid": "iq8792239044578301",
     "title": "六个系统助我逆袭直播间",
     "displayTitle": "六个系统助我逆袭直播间",
@@ -5271,30 +5328,30 @@
    },
    {
     "source": "iq",
-    "cid": "iq8387145291483401",
-    "title": "咕咕嘎嘎闯关特工",
-    "displayTitle": "咕咕嘎嘎闯关特工",
-    "teaser": "咕嘎和Doro收到一份限时任务。",
+    "cid": "iq8230722951184401",
+    "title": "茵茵的身体秘境",
+    "displayTitle": "茵茵的身体秘境",
+    "teaser": "好奇的茵茵拥有一枚神奇放大镜胸章。",
     "tags": [],
     "episodeText": "更新至1集",
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-28",
-    "lastUpdateDate": "2026-12-28",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
     "rating": 0
    },
    {
     "source": "iq",
-    "cid": "iq7809585881141501",
-    "title": "咕咕嘎嘎冰雕大赛",
-    "displayTitle": "咕咕嘎嘎冰雕大赛",
-    "teaser": "靠一盏临场雕出的企鹅冰灯拿到外卡。",
+    "cid": "iq7579364282854401",
+    "title": "杰杰和麦琪之厨神赛",
+    "displayTitle": "杰杰和麦琪之厨神赛",
+    "teaser": "一个爱做计划的男孩加一只永远想先吃的乌龟",
     "tags": [],
-    "episodeText": "更新至1集",
+    "episodeText": "更新至3集",
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-28",
-    "lastUpdateDate": "2026-12-28",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
     "rating": 0
    },
    {
@@ -5318,81 +5375,11 @@
     "displayTitle": "她的山海",
     "teaser": "程见月被男友沈知衡哄骗剃光头发。",
     "tags": [],
-    "episodeText": "更新至12集",
+    "episodeText": "更新至15集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-25",
     "lastUpdateDate": "2026-12-25",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6790835254565201",
-    "title": "八零良缘：闺蜜遇良人踏实持家",
-    "displayTitle": "八零良缘：闺蜜遇良人踏实持家",
-    "teaser": "闺蜜错嫁周家兄弟携手过日子",
-    "tags": [],
-    "episodeText": "全32集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-22",
-    "lastUpdateDate": "2026-12-22",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6725859820899101",
-    "title": "锻骨凡人",
-    "displayTitle": "锻骨凡人",
-    "teaser": "凡人铸工逆伐仙魔",
-    "tags": [],
-    "episodeText": "全70集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-22",
-    "lastUpdateDate": "2026-12-22",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6572646143988701",
-    "title": "奶猫骑士：凶兽们都说养过我",
-    "displayTitle": "奶猫骑士：凶兽们都说养过我",
-    "teaser": "五大凶兽抢着当我家长！",
-    "tags": [],
-    "episodeText": "更新至10集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-27",
-    "lastUpdateDate": "2026-12-27",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6442695276662501",
-    "title": "全班都在盼我毕业",
-    "displayTitle": "全班都在盼我毕业",
-    "teaser": "他能不能让全班亲手划掉那个名字。",
-    "tags": [],
-    "episodeText": "更新至7集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-24",
-    "lastUpdateDate": "2026-12-24",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq6044821016203001",
-    "title": "站在成年岔路，护好全家前路",
-    "displayTitle": "站在成年岔路，护好全家前路",
-    "teaser": "站在成年岔路护好全家前路",
-    "tags": [],
-    "episodeText": "全19集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-22",
-    "lastUpdateDate": "2026-12-22",
     "rating": 0
    },
    {
@@ -5402,53 +5389,11 @@
     "displayTitle": "万古破局者",
     "teaser": "在强者为尊的世界里步步前行。",
     "tags": [],
-    "episodeText": "更新至9集",
+    "episodeText": "更新至18集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-28",
     "lastUpdateDate": "2026-12-28",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq5739195828227901",
-    "title": "光暗双生绯月神座",
-    "displayTitle": "光暗双生绯月神座",
-    "teaser": "随着叛神噬影吞噬神格、瓦解圣殿。",
-    "tags": [],
-    "episodeText": "更新至15集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-26",
-    "lastUpdateDate": "2026-12-26",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq5716735184495701",
-    "title": "方块世界荒野探险队",
-    "displayTitle": "方块世界荒野探险队",
-    "teaser": "体素方块荒野冒险剧",
-    "tags": [],
-    "episodeText": "更新至3集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-28",
-    "lastUpdateDate": "2026-12-28",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq5531434873674001",
-    "title": "杰杰和麦琪之机关大挑战",
-    "displayTitle": "杰杰和麦琪之机关大挑战",
-    "teaser": "方块小镇外有一片没人住的老场地。",
-    "tags": [],
-    "episodeText": "更新至3集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
     "rating": 0
    },
    {
@@ -5462,7 +5407,7 @@
      "14-17",
      "奇幻"
     ],
-    "episodeText": "更新至23集",
+    "episodeText": "更新至31集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-24",
@@ -5471,26 +5416,40 @@
    },
    {
     "source": "iq",
-    "cid": "iq5326080416661801",
-    "title": "荒岛求生：海难见真相",
-    "displayTitle": "荒岛求生：海难见真相",
-    "teaser": "荒岛携手造船梦",
+    "cid": "iq5326882582510701",
+    "title": "拾光小妖",
+    "displayTitle": "拾光小妖",
+    "teaser": "雨夜结伴寻访困在心结里的小妖",
     "tags": [],
-    "episodeText": "更新至19集",
+    "episodeText": "更新至15集",
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
     "rating": 0
    },
    {
     "source": "iq",
-    "cid": "iq4370700892052001",
-    "title": "亲妹专坑诡哥",
-    "displayTitle": "亲妹专坑诡哥",
-    "teaser": "两人携手守住人间烟火与一方平安。",
+    "cid": "iq4802266118116601",
+    "title": "哈基蜂美食测评",
+    "displayTitle": "哈基蜂美食测评",
+    "teaser": "可盒婶送来的香味总让他提前破功。",
     "tags": [],
-    "episodeText": "更新至3集",
+    "episodeText": "更新至1集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq4030582572630001",
+    "title": "一剑开天，剑冢谜局",
+    "displayTitle": "一剑开天，剑冢谜局",
+    "teaser": "意外觉醒独一无二的隐藏剑仙职业。",
+    "tags": [],
+    "episodeText": "全77集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-28",
@@ -5499,17 +5458,90 @@
    },
    {
     "source": "iq",
-    "cid": "iq4244760853964101",
-    "title": "卡皮巴拉机甲特勤队",
-    "displayTitle": "卡皮巴拉机甲特勤队",
-    "teaser": "特勤队得给每种怪物想出一招新办法。",
+    "cid": "iq3974430963290701",
+    "title": "傅你相思棠前旧梦",
+    "displayTitle": "傅你相思棠前旧梦",
+    "teaser": "花魁真女归相府又逢旧爱",
     "tags": [],
-    "episodeText": "更新至1集",
+    "episodeText": "全39集",
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-27",
-    "lastUpdateDate": "2026-12-27",
+    "releaseDate": "2026-12-23",
+    "lastUpdateDate": "2026-12-23",
     "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq3210769076277301",
+    "title": "人在高武，九大替身助我修炼",
+    "displayTitle": "人在高武，九大替身助我修炼",
+    "teaser": "觉醒武学替身全天修炼",
+    "tags": [],
+    "episodeText": "全42集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-24",
+    "lastUpdateDate": "2026-12-24",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg896161",
+    "title": "我靠模拟人生抽词条无敌了",
+    "displayTitle": "我靠模拟人生抽词条无敌了",
+    "teaser": "陆欢借模拟器携鼎斩魔守护人族",
+    "tags": [
+     "玄幻"
+    ],
+    "episodeText": "全90集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg922464",
+    "title": "举报成凰",
+    "displayTitle": "举报成凰",
+    "teaser": "转身向帝位走去",
+    "tags": [
+     "魔幻"
+    ],
+    "episodeText": "全20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg906274",
+    "title": "搜神",
+    "displayTitle": "搜神",
+    "teaser": "改编自干宝小说《搜神记》",
+    "tags": [
+     "冒险",
+     "魔幻"
+    ],
+    "episodeText": "更新至10集",
+    "year": "2026",
+    "tmdbId": 233291,
+    "mediaType": "tv",
+    "posterPath": "/mQqHNwv27BDLY1b7z9YpYlezVzv.jpg",
+    "backdropPath": "/nvWoBJLgz0A8YCP0qfqK1OEhEbt.jpg",
+    "genreIds": [
+     16,
+     10759
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-03-25",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 7.0,
+    "voteCount": 3,
+    "popularity": 8.0188
    },
    {
     "source": "mgtv",
@@ -5537,21 +5569,6 @@
      "玄幻"
     ],
     "episodeText": "全30集",
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg922464",
-    "title": "举报成凰",
-    "displayTitle": "举报成凰",
-    "teaser": "转身向帝位走去",
-    "tags": [
-     "魔幻"
-    ],
-    "episodeText": "全20集",
     "year": "2026",
     "mediaType": "tv",
     "lastUpdateDate": "2026-12-31",
@@ -5589,21 +5606,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg896161",
-    "title": "我靠模拟人生抽词条无敌了",
-    "displayTitle": "我靠模拟人生抽词条无敌了",
-    "teaser": "陆欢借模拟器携鼎斩魔守护人族",
-    "tags": [
-     "玄幻"
-    ],
-    "episodeText": "全90集",
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg934577",
     "title": "天命烬，凤龙生",
     "displayTitle": "天命烬，凤龙生",
@@ -5616,35 +5618,6 @@
     "mediaType": "tv",
     "lastUpdateDate": "2026-12-31",
     "rating": 0
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg906274",
-    "title": "搜神",
-    "displayTitle": "搜神",
-    "teaser": "改编自干宝小说《搜神记》",
-    "tags": [
-     "冒险",
-     "魔幻"
-    ],
-    "episodeText": "更新至9集",
-    "year": "2026",
-    "tmdbId": 233291,
-    "mediaType": "tv",
-    "posterPath": "/mQqHNwv27BDLY1b7z9YpYlezVzv.jpg",
-    "backdropPath": "/nvWoBJLgz0A8YCP0qfqK1OEhEbt.jpg",
-    "genreIds": [
-     16,
-     10759
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-03-25",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 7.0,
-    "voteCount": 3,
-    "popularity": 8.0188
    },
    {
     "source": "mgtv",
@@ -6326,7 +6299,7 @@
      "国创",
      "动画"
     ],
-    "episodeText": "更新至7话",
+    "episodeText": "更新至8话",
     "mediaType": "tv",
     "rating": 9.8
    },
@@ -6364,7 +6337,7 @@
      "国创",
      "动画"
     ],
-    "episodeText": "更新至4话",
+    "episodeText": "更新至5话",
     "tmdbId": 70923,
     "mediaType": "tv",
     "posterPath": "/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
