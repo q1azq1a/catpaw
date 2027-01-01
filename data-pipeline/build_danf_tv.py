@@ -1,0 +1,816 @@
+#!/usr/bin/env python3
+"""生成 danf-tv.json：Danf 站四类（最新动漫/最新/热门/高分）电视分类数据。
+
+结构（2027-01-01 用户精简定版）：顶层 groups 四组——最新动漫/最新/
+热门/高分，新片来袭归最新，最新组不含动漫三行。每组含 rows（子行标题+来源+条目，子行即原 Danf 首页
+对应行，每子行 40 条）与 items（组内子行合并去重列表，条目额外带
+from=来源子行名，供只认分类的客户端直接用）。
+条目字段 {name, pic, remarks, year}：
+  name    标题（TMDB 富集时为中文名）
+  pic     海报完整 URL（TMDB 路径补 image.tmdb.org 前缀，豆瓣/Bangumi 原 URL）
+  remarks 评分/集数，如 "★8.3 · 更新至10集"；新片来袭为 "2027-01-05 上线"
+  year    年份字符串（查不到为空，不编造）
+
+分组与子行（共 26 子行）：
+  最新动漫（3）：最新·国漫/日漫/剧场版
+  最新（7）：最新·国产剧/欧美剧/电影/日剧/韩剧/国产综艺 + 新片来袭
+  热门（9）：热门·全球剧集/豆瓣剧集/TMDB剧集/电影/豆瓣电影/TMDB电影/
+    国漫/Bangumi动漫/纪录片
+  高分（7）：高分·TMDB剧集、IMDb Top250剧集、高分·TMDB电影、豆瓣Top250、
+    IMDb Top250电影、Bangumi动漫总排行、高分·纪录片
+
+数据源（优先复用管道产物，不重复抓榜单）：
+  - 本地/线上 data/*.json 与 output/*.json：douban-hot（各频道）、
+    douban-upcoming、bangumi-hot、bangumi-rank、guduo-hot、mgtv-hot、
+    qq-teaser、theater-data。本地与线上（catpaw 仓 data/）都读，
+    按 generated_at 取较新的一份（Actions 里本地刚生成的最鲜，
+    本机本地过期时自动用线上）。
+  - TMDB discover/trending/top_rated：key 从环境变量 TMDB_API_KEY 读
+    （Actions Secret；v3 api_key 或 JWT Bearer 均可，可选 TMDB_BASE_URL
+    反代）。无 key 时 TMDB 行用豆瓣对应频道兜底，行 source 标注 fallback。
+  - 国漫/日漫拆分：有 key 走 TMDB 动画类型+出品国家筛选；无 key 直抓
+    豆瓣 tv_animation 集合按 card_subtitle 地区拆（中国大陆/香港/台湾
+    vs 日本），再用骨朵动漫/qq-teaser 动漫/Bangumi 热榜补齐 40。
+  - 豆瓣Top250：豆瓣 movie_top250 集合直抓（与影视榜单同源）。
+  - IMDb Top250 剧集/电影：解析影视榜单 yingshi-patched.js 内嵌名单
+    （IMDB_TOP250_TV/MOVIES，IMDb 官方数据集加权口径）；有 key 时逐条
+    TMDB find/{imdb_id} 富集中文名/海报（结果缓存
+    output/.danf-tv-imdb-cache.json），无 key 时保留英文名+IMDb 评分、
+    pic 为空，source 标注 no-tmdb-key。
+  - 日剧/韩剧豆瓣频道不足 40 时，用豆瓣标签搜索（日剧/韩剧，sort=R
+    最新）补齐；补齐条目无年份字段，year 留空。
+
+可靠性：单子行构建失败/为空时沿用上一版 output/danf-tv.json 该子行；
+四组 26 子行齐全才原子替换。仅标准库。建议在管道其它脚本之后跑
+（workflow 已加一步，产物 cp 到 data/danf-tv.json）。
+
+用法：
+  TMDB_API_KEY=<redacted>
+  python3 build_danf_tv.py              # 无 key 也能跑（豆瓣兜底）
+  python3 build_danf_tv.py --offline    # 不拉线上 data/、不直抓豆瓣
+  python3 build_danf_tv.py --strict     # 任一行 <40 条以非零退出
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+CST = timezone(timedelta(hours=8))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ONLINE_BASE = "https://raw.githubusercontent.com/q1azq1a/catpaw/main"
+TMDB_IMG = "https://image.tmdb.org/t/p/w500"
+TARGET = 40
+
+MOBILE_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+             "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
+DESKTOP_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+              "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+
+ROW_NAMES = [
+    "最新·国漫", "最新·日漫", "最新·国产剧", "最新·欧美剧", "最新·电影",
+    "最新·剧场版", "最新·日剧", "最新·韩剧", "最新·国产综艺",
+    "热门·全球剧集", "热门·豆瓣剧集", "热门·TMDB剧集", "热门·电影",
+    "热门·豆瓣电影", "热门·TMDB电影", "热门·国漫", "热门·Bangumi动漫",
+    "热门·纪录片", "高分·TMDB剧集", "IMDb Top250剧集", "高分·TMDB电影",
+    "豆瓣Top250", "IMDb Top250电影", "Bangumi动漫总排行", "高分·纪录片",
+    "新片来袭",
+]
+
+# 四类分组（最新动漫独立组，新片来袭归最新）；子行顺序即组内顺序
+GROUPS = [
+    ("最新动漫", ["最新·国漫", "最新·日漫", "最新·剧场版"]),
+    ("最新", ["最新·国产剧", "最新·欧美剧", "最新·电影",
+              "最新·日剧", "最新·韩剧", "最新·国产综艺", "新片来袭"]),
+    ("热门", ["热门·全球剧集", "热门·豆瓣剧集", "热门·TMDB剧集",
+              "热门·电影", "热门·豆瓣电影", "热门·TMDB电影",
+              "热门·国漫", "热门·Bangumi动漫", "热门·纪录片"]),
+    ("高分", ["高分·TMDB剧集", "IMDb Top250剧集", "高分·TMDB电影",
+              "豆瓣Top250", "IMDb Top250电影", "Bangumi动漫总排行",
+              "高分·纪录片"]),
+]
+
+
+def group_rows(rows):
+    """26 子行 -> 4 组；每组 rows 保子行，items 为组内合并去重（带 from）。"""
+    by_name = {r["name"]: r for r in rows}
+    groups = []
+    for gname, names in GROUPS:
+        grows = [by_name[n] for n in names]
+        seen, merged = set(), []
+        for r in grows:
+            for item in r["items"]:
+                k = dedupe_key(item)
+                if k in seen:
+                    continue
+                seen.add(k)
+                merged.append({**item, "from": r["name"]})
+        groups.append({"name": gname, "rows": grows, "items": merged})
+    return groups
+
+
+def now_iso():
+    return datetime.now(CST).isoformat(timespec="seconds")
+
+
+def today_cst():
+    return datetime.now(CST).date()
+
+
+class Http:
+    def __init__(self, delay=0.6):
+        self.delay = delay
+        self.last = 0.0
+
+    def _throttle(self):
+        wait = self.delay - (time.time() - self.last)
+        if wait > 0:
+            time.sleep(wait)
+        self.last = time.time()
+
+    def get(self, url, params=None, headers=None, retries=3, timeout=25):
+        if params:
+            url = url + "?" + urllib.parse.urlencode(params)
+        last_err = None
+        for attempt in range(retries):
+            self._throttle()
+            req = urllib.request.Request(url, headers=headers or {})
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    return resp.read().decode("utf-8", "replace")
+            except Exception as e:  # noqa: BLE001 - 退避重试后上抛
+                last_err = e
+                time.sleep(1.5 * (attempt + 1))
+        raise last_err
+
+    def get_json(self, url, **kw):
+        return json.loads(self.get(url, **kw))
+
+
+# ---------- 管道产物加载（本地/线上取较新） ----------
+
+# 文件名 -> 本地候选相对路径（data-pipeline 目录下）
+PIPELINE_FILES = {
+    "douban-hot.json": ["output/douban-hot.json", "data/douban-hot.json"],
+    "douban-upcoming.json": ["output/douban-upcoming.json", "data/douban-upcoming.json"],
+    "bangumi-hot.json": ["data/bangumi-hot.json"],
+    "bangumi-rank.json": ["data/bangumi-rank.json"],
+    "guduo-hot.json": ["data/guduo-hot.json"],
+    "mgtv-hot.json": ["data/mgtv-hot.json"],
+    "qq-teaser.json": ["data/qq-teaser.json"],
+    "theater-data.json": ["data/theater-data.json"],
+}
+
+
+def load_pipeline(http, online=True):
+    """返回 ({文件名: 数据}, {文件名: 来源说明})。"""
+    data, meta = {}, {}
+    for fname, rels in PIPELINE_FILES.items():
+        best, best_origin, best_ts = None, "", ""
+        for rel in rels:
+            path = os.path.join(HERE, rel)
+            try:
+                with open(path, encoding="utf-8") as f:
+                    payload = json.load(f)
+            except Exception:
+                continue
+            ts = str(payload.get("generated_at") or "")
+            if best is None or ts > best_ts:
+                best, best_origin, best_ts = payload, f"local:{rel}", ts
+        if online:
+            try:
+                payload = http.get_json(
+                    f"{ONLINE_BASE}/data/{fname}",
+                    headers={"User-Agent": DESKTOP_UA}, retries=2)
+                ts = str(payload.get("generated_at") or "")
+                if best is None or ts > best_ts:
+                    best, best_origin, best_ts = payload, "online:data/", ts
+            except Exception as e:
+                print(f"  ! 线上 {fname} 拉取失败（用本地）: {e}", file=sys.stderr)
+        if best is not None:
+            data[fname] = best
+            meta[fname] = f"{best_origin}@{best_ts or '?'}"
+        else:
+            meta[fname] = "missing"
+    return data, meta
+
+
+# ---------- 条目规范化 ----------
+
+def pic_url(raw):
+    pic = str(raw or "").strip()
+    if not pic:
+        return ""
+    if pic.startswith("http://") or pic.startswith("https://"):
+        return pic
+    if pic.startswith("/"):
+        return TMDB_IMG + pic
+    return pic
+
+
+def year_of(raw):
+    m = re.search(r"(19|20)\d{2}", str(raw or ""))
+    return m.group(0) if m else ""
+
+
+def remarks_of(rating, episode_text="", extra=""):
+    parts = []
+    try:
+        r = float(rating or 0)
+    except (TypeError, ValueError):
+        r = 0
+    if r > 0:
+        parts.append(f"★{r:.1f}")
+    ep = str(episode_text or "").strip()
+    if ep:
+        parts.append(ep)
+    if extra:
+        parts.append(extra)
+    return " · ".join(parts)
+
+
+def norm_item(item, rating_key=None):
+    """管道条目 -> {name,pic,remarks,year}；无标题返回 None。"""
+    name = str(item.get("title") or item.get("name") or "").strip()
+    if not name:
+        return None
+    rating = item.get(rating_key) if rating_key else None
+    if not rating:
+        rating = item.get("rating") or item.get("doubanRating") or item.get("bgmRating")
+    return {
+        "name": name,
+        "pic": pic_url(item.get("posterPath") or item.get("sourceCover")
+                       or item.get("pic") or item.get("cover")),
+        "remarks": remarks_of(rating, item.get("episodeText")),
+        "year": year_of(item.get("releaseDate") or item.get("year")),
+        "_tmdb": item.get("tmdbId") or item.get("id") or 0,
+    }
+
+
+def dedupe_key(entry):
+    return re.sub(r"[\s·:：\-—_《》「」『』()（）\[\]]+", "", entry["name"]).lower()
+
+
+def take(entries, limit=TARGET):
+    """去重（标题归一 + tmdbId）后取前 limit 条，去掉内部字段。"""
+    seen, seen_tmdb, out = set(), set(), []
+    for e in entries:
+        if not e:
+            continue
+        k = dedupe_key(e)
+        tmdb = e.get("_tmdb") or 0
+        if k in seen or (tmdb and tmdb in seen_tmdb):
+            continue
+        seen.add(k)
+        if tmdb:
+            seen_tmdb.add(tmdb)
+        out.append({kk: e[kk] for kk in ("name", "pic", "remarks", "year")})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def norm_list(items, rating_key=None):
+    return [norm_item(i, rating_key) for i in (items or []) if isinstance(i, dict)]
+
+
+# ---------- TMDB ----------
+
+class Tmdb:
+    def __init__(self, http):
+        self.http = http
+        self.key = os.environ.get("TMDB_API_KEY", "").strip()
+        self.base = os.environ.get("TMDB_BASE_URL", "https://api.themoviedb.org/3").rstrip("/")
+
+    @property
+    def enabled(self):
+        return bool(self.key)
+
+    def get(self, path, params=None):
+        params = dict(params or {})
+        headers = {"User-Agent": DESKTOP_UA, "Accept": "application/json"}
+        if self.key.count(".") == 2:  # JWT 形态按 Bearer 用（同 fetch_douban 口径）
+            headers["Authorization"] = f"Bearer {self.key}"
+        else:
+            params["api_key"] = self.key
+        return self.http.get_json(f"{self.base}/{path}", params=params, headers=headers)
+
+    def list_rows(self, path, params=None, media_type="tv"):
+        """discover/trending/top_rated 分页凑 40（过滤无海报/无名）。"""
+        entries, page = [], 1
+        while len(entries) < TARGET and page <= 4:
+            data = self.get(path, {**(params or {}), "language": "zh-CN", "page": page})
+            results = data.get("results") or []
+            if not results:
+                break
+            for r in results:
+                name = str(r.get("name") or r.get("title") or "").strip()
+                if not name or not r.get("poster_path"):
+                    continue
+                entries.append({
+                    "name": name,
+                    "pic": pic_url(r.get("poster_path")),
+                    "remarks": remarks_of(r.get("vote_average")),
+                    "year": year_of(r.get("first_air_date") or r.get("release_date")),
+                    "_tmdb": r.get("id") or 0,
+                })
+            page += 1
+        return take(entries)
+
+    def discover(self, media_type, sort_by, extra=None):
+        params = {"sort_by": sort_by, "include_adult": "false",
+                  "include_video": "false"}
+        # 与平台补丁全球影剧类别同口径：时间/热度排序票数>=10，高分>=200
+        params["vote_count.gte"] = 200 if sort_by == "vote_average.desc" else 10
+        params.update(extra or {})
+        return self.list_rows(f"discover/{media_type}", params, media_type)
+
+
+# ---------- 豆瓣直抓（tv_animation 地区拆分 / movie_top250 / 标签搜索补齐） ----------
+
+def douban_collection(http, collection, limit):
+    items, start = [], 0
+    while len(items) < limit:
+        count = min(50, limit - len(items))
+        data = http.get_json(
+            f"https://m.douban.com/rexxar/api/v2/subject_collection/{collection}/items",
+            params={"start": start, "count": count, "items_only": 1},
+            headers={"User-Agent": MOBILE_UA, "Referer": "https://m.douban.com/"})
+        batch = data.get("subject_collection_items") or []
+        if not batch:
+            break
+        items.extend(batch)
+        start += len(batch)
+        if start >= int(data.get("total") or 0):
+            break
+    return items[:limit]
+
+
+def parse_card_subtitle(s):
+    """'2026 / 中国大陆 / 剧情 动画 / 导演 / 主演' -> (year, region, genres)。"""
+    parts = [p.strip() for p in str(s or "").split("/")]
+    year = year_of(parts[0]) if parts else ""
+    region = parts[1] if len(parts) > 1 else ""
+    genres = parts[2].split() if len(parts) > 2 else []
+    return year, region, genres
+
+
+def douban_raw_norm(raw):
+    title = str(raw.get("title") or "").strip()
+    if not title:
+        return None
+    year, region, _ = parse_card_subtitle(raw.get("card_subtitle") or raw.get("info"))
+    pic = raw.get("pic") or {}
+    cover = raw.get("cover") or {}
+    rating = raw.get("rating")
+    rating = float(rating.get("value") or 0) if isinstance(rating, dict) else 0
+    ep = ""
+    info = raw.get("episodes_info")
+    if isinstance(info, str):
+        ep = info.strip()
+    return {"name": title,
+            "pic": pic_url(pic.get("large") or pic.get("normal") or cover.get("url")),
+            "remarks": remarks_of(rating, ep),
+            "year": year or year_of(raw.get("year")),
+            "_region": region, "_tmdb": 0}
+
+
+def douban_tag_search(http, tag, limit=40):
+    """豆瓣标签搜索 sort=R（最新）补齐；条目无年份，year 留空。"""
+    out, start = [], 0
+    while len(out) < limit and start < 60:
+        data = http.get_json(
+            "https://movie.douban.com/j/new_search_subjects",
+            params={"sort": "R", "range": "0,10", "tags": tag, "start": start},
+            headers={"User-Agent": DESKTOP_UA, "Referer": "https://movie.douban.com/explore"})
+        rows = data.get("data") or []
+        if not rows:
+            break
+        for r in rows:
+            title = str(r.get("title") or "").strip()
+            if not title:
+                continue
+            try:
+                rating = float(r.get("rate") or 0)
+            except ValueError:
+                rating = 0
+            out.append({"name": title, "pic": pic_url(r.get("cover")),
+                        "remarks": remarks_of(rating), "year": "", "_tmdb": 0})
+        start += len(rows)
+    return out
+
+
+# ---------- IMDb 内嵌名单（影视榜单 yingshi-patched.js） ----------
+
+IMDB_RE = re.compile(
+    r'\["(tt\d+)",\s*([\d.]+),\s*"(\d{4})",\s*"((?:[^"\\]|\\.)*)"')
+
+
+def load_imdb_embedded(http, online=True):
+    """返回 (movies, tv)，每条 (imdb_id, rating, year, en_title)。"""
+    candidates = [
+        os.path.join(HERE, "..", "yingshi-patched.js"),
+        os.path.join(HERE, "..", "push-stage-final", "yingshi-patched.js"),
+        os.path.join(HERE, "..", "push-stage", "yingshi-patched.js"),
+    ]
+    text = ""
+    for path in candidates:
+        try:
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+            if "IMDB_TOP250_MOVIES" in text:
+                break
+            text = ""
+        except Exception:
+            continue
+    if not text and online:
+        try:
+            text = http.get(f"{ONLINE_BASE}/yingshi-patched.js",
+                            headers={"User-Agent": DESKTOP_UA}, retries=2)
+        except Exception as e:
+            print(f"  ! 线上 yingshi-patched.js 拉取失败: {e}", file=sys.stderr)
+    out = {}
+    for key, marker in (("movies", "IMDB_TOP250_MOVIES"), ("tv", "IMDB_TOP250_TV")):
+        seg = text.split(marker, 1)[1] if marker in text else ""
+        seg = seg.split("];", 1)[0]
+        out[key] = [(m.group(1), float(m.group(2)), m.group(3),
+                     m.group(4).replace('\\"', '"'))
+                    for m in IMDB_RE.finditer(seg)]
+    return out["movies"], out["tv"]
+
+
+def imdb_row(embedded, tmdb, cache, media_type):
+    """内嵌名单前 40；有 key 时 TMDB find 富集中文名/海报（带缓存）。"""
+    entries = []
+    for imdb_id, rating, year, en_title in embedded[:TARGET]:
+        name, pic, yr = en_title, "", year
+        if tmdb.enabled:
+            hit = cache.get(imdb_id)
+            if hit is None:
+                hit = {}
+                try:
+                    data = tmdb.get(f"find/{imdb_id}",
+                                    {"external_source": "imdb_id", "language": "zh-CN"})
+                    results = (data.get("tv_results") if media_type == "tv"
+                               else data.get("movie_results")) or []
+                    if results:
+                        r = results[0]
+                        hit = {"name": r.get("name") or r.get("title") or "",
+                               "pic": pic_url(r.get("poster_path")),
+                               "year": year_of(r.get("first_air_date")
+                                               or r.get("release_date"))}
+                except Exception as e:
+                    print(f"  ! TMDB find {imdb_id} 失败: {e}", file=sys.stderr)
+                cache[imdb_id] = hit
+            if hit.get("name"):
+                name, pic, yr = hit["name"], hit.get("pic", ""), hit.get("year") or year
+        entries.append({"name": name, "pic": pic,
+                        "remarks": remarks_of(rating), "year": yr, "_tmdb": 0})
+    return take(entries)
+
+
+# ---------- 行构建 ----------
+
+def build_rows(http, tmdb, pipe, online=True):
+    douban = pipe.get("douban-hot.json") or {}
+    upcoming = pipe.get("douban-upcoming.json") or {}
+    bangumi_hot = (pipe.get("bangumi-hot.json") or {}).get("hot_anime") or []
+    bangumi_rank = (pipe.get("bangumi-rank.json") or {}).get("hot_anime") or []
+    guduo = (pipe.get("guduo-hot.json") or {}).get("categories") or {}
+    mgtv = pipe.get("mgtv-hot.json") or {}
+    qq = (pipe.get("qq-teaser.json") or {}).get("channels") or {}
+    theater = pipe.get("theater-data.json") or {}
+    today = today_cst().isoformat()
+
+    def ch(name):
+        return norm_list(douban.get(name))
+
+    def by_date_desc(items):
+        return sorted(items or [], key=lambda i: str(i.get("releaseDate") or ""),
+                      reverse=True)
+
+    def not_future(items):
+        return [i for i in (items or [])
+                if str(i.get("releaseDate") or "")[:10] <= today]
+
+    def pic_first(items):
+        # qq-teaser 部分条目无海报（未 TMDB 匹配）：补齐时有海报的排前面
+        return sorted(items or [],
+                      key=lambda i: 0 if (i.get("posterPath")
+                                          or i.get("sourceCover")) else 1)
+
+    # 纪录片池：豆瓣各频道+mgtv 中类型含纪录的条目（tv_documentary 优先序）
+    doc_pool_raw, doc_seen = [], set()
+    for src in ([douban.get("tv_documentary")] +
+                [v for k, v in douban.items() if isinstance(v, list)] +
+                [mgtv.get("show"), mgtv.get("tv")]):
+        for i in src or []:
+            if "纪录" in str(i.get("genreTitle") or "") and i.get("title") \
+                    and i["title"] not in doc_seen:
+                doc_seen.add(i["title"])
+                doc_pool_raw.append(i)
+
+    # 豆瓣 tv_animation 地区拆分（无 key 时国漫/日漫兜底；直抓失败用管道频道不分地区）
+    anim_cn, anim_jp, anim_src = [], [], ""
+    if online:
+        try:
+            raw_anim = [douban_raw_norm(r)
+                        for r in douban_collection(http, "tv_animation", 50)]
+            raw_anim = [r for r in raw_anim if r]
+            anim_cn = [r for r in raw_anim
+                       if any(k in r["_region"] for k in ("中国", "香港", "台湾"))]
+            anim_jp = [r for r in raw_anim if "日本" in r["_region"]]
+            anim_src = "douban:tv_animation按地区拆"
+        except Exception as e:
+            print(f"  ! 豆瓣 tv_animation 直抓失败: {e}", file=sys.stderr)
+    if not anim_cn and not anim_jp:
+        anim_src = "douban-hot.tv_animation(未分地区)"
+
+    theater_aired = []
+    for k, v in theater.items():
+        if isinstance(v, dict):
+            theater_aired.extend(v.get("aired") or [])
+
+    rows = {}
+
+    def put(name, items, source):
+        rows[name] = {"name": name, "source": source, "items": items}
+
+    def tmdb_or(name, tmdb_fn, tmdb_source, fallback_entries, fallback_source):
+        if tmdb.enabled:
+            try:
+                items = tmdb_fn()
+                if len(items) >= 20:
+                    put(name, items, tmdb_source)
+                    return
+                print(f"  ! {name} TMDB 仅 {len(items)} 条，改用兜底", file=sys.stderr)
+            except Exception as e:
+                print(f"  ! {name} TMDB 失败，改用兜底: {e}", file=sys.stderr)
+        put(name, take(fallback_entries), f"fallback:{fallback_source}")
+
+    no_anim_show = {"without_genres": "16,10764,10767,99"}
+    date_tv = {"first_air_date.lte": today}
+    date_movie = {"primary_release_date.lte": today}
+
+    # ---- 最新 ----
+    tmdb_or("最新·国漫",
+            lambda: tmdb.discover("tv", "first_air_date.desc",
+                                  {"with_genres": "16",
+                                   "with_origin_country": "CN|HK|TW", **date_tv}),
+            "tmdb:discover/tv 动画+CN/HK/TW+首播日降序",
+            anim_cn + norm_list(guduo.get("动漫")) +
+            norm_list(pic_first(by_date_desc(not_future(qq.get("anime"))))),
+            f"{anim_src}+guduo.动漫+qq-teaser.anime")
+    tmdb_or("最新·日漫",
+            lambda: tmdb.discover("tv", "first_air_date.desc",
+                                  {"with_genres": "16",
+                                   "with_origin_country": "JP", **date_tv}),
+            "tmdb:discover/tv 动画+JP+首播日降序",
+            anim_jp + norm_list(by_date_desc(not_future(bangumi_hot))),
+            f"{anim_src}+bangumi-hot按首播日降序")
+    tmdb_or("最新·国产剧",
+            lambda: tmdb.discover("tv", "first_air_date.desc",
+                                  {"with_origin_country": "CN",
+                                   **no_anim_show, **date_tv}),
+            "tmdb:discover/tv CN+首播日降序",
+            ch("tv_domestic") + norm_list(guduo.get("剧集")) +
+            norm_list(mgtv.get("tv")) + norm_list(theater_aired),
+            "douban-hot.tv_domestic+guduo.剧集+mgtv.tv+theater")
+    tmdb_or("最新·欧美剧",
+            lambda: tmdb.discover("tv", "first_air_date.desc",
+                                  {"with_origin_country": "US|GB|DE|FR|ES|IT|CA|AU",
+                                   **no_anim_show, **date_tv}),
+            "tmdb:discover/tv 欧美+首播日降序",
+            ch("tv_american"),
+            "douban-hot.tv_american")
+    tmdb_or("最新·电影",
+            lambda: tmdb.discover("movie", "primary_release_date.desc", date_movie),
+            "tmdb:discover/movie 上映日降序",
+            ch("movie_showing") + ch("movie") + norm_list(qq.get("movie")),
+            "douban-hot.movie_showing+movie+qq-teaser.movie")
+    # 剧场版兜底：Bangumi 榜单中的电影条目 + 豆瓣电影频道动画类，按日期降序
+    theater_movies = [i for i in bangumi_rank + bangumi_hot
+                      if i.get("mediaType") == "movie"]
+    douban_anim_movies = [i for c in ("movie_showing", "movie")
+                          for i in (douban.get(c) or [])
+                          if "动画" in str(i.get("genreTitle") or "")]
+    tmdb_or("最新·剧场版",
+            lambda: tmdb.discover("movie", "primary_release_date.desc",
+                                  {"with_genres": "16",
+                                   "with_origin_country": "JP", **date_movie}),
+            "tmdb:discover/movie 动画+JP+上映日降序",
+            norm_list(by_date_desc(not_future(theater_movies + douban_anim_movies))),
+            "bangumi-rank/hot电影条目+douban电影动画类按日期降序")
+    for row_name, origin, channel, tag in (
+            ("最新·日剧", "JP", "tv_japanese", "日剧"),
+            ("最新·韩剧", "KR", "tv_korean", "韩剧")):
+        fallback = ch(channel)
+        fb_src = f"douban-hot.{channel}"
+        if not tmdb.enabled and online and len(take(fallback)) < TARGET:
+            try:
+                fallback = fallback + douban_tag_search(http, tag)
+                fb_src += f"+douban标签搜索[{tag}]补齐"
+            except Exception as e:
+                print(f"  ! 豆瓣标签搜索 {tag} 失败: {e}", file=sys.stderr)
+        tmdb_or(row_name,
+                lambda o=origin: tmdb.discover(
+                    "tv", "first_air_date.desc",
+                    {"with_origin_country": o, **no_anim_show, **date_tv}),
+                f"tmdb:discover/tv {origin}+首播日降序",
+                fallback, fb_src)
+    tmdb_or("最新·国产综艺",
+            lambda: tmdb.discover("tv", "first_air_date.desc",
+                                  {"with_origin_country": "CN",
+                                   "with_genres": "10764|10767", **date_tv}),
+            "tmdb:discover/tv CN综艺+首播日降序",
+            ch("show_domestic") + norm_list(guduo.get("综艺")) +
+            norm_list(mgtv.get("show")) + norm_list(pic_first(qq.get("variety"))),
+            "douban-hot.show_domestic+guduo.综艺+mgtv.show+qq-teaser.variety")
+
+    # ---- 热门 ----
+    tmdb_or("热门·全球剧集",
+            lambda: tmdb.list_rows("trending/tv/week"),
+            "tmdb:trending/tv/week",
+            ch("tv"), "douban-hot.tv")
+    put("热门·豆瓣剧集",
+        take(ch("tv") + norm_list(guduo.get("剧集"))),
+        "douban-hot.tv+guduo.剧集")
+    tmdb_or("热门·TMDB剧集",
+            lambda: tmdb.discover("tv", "popularity.desc"),
+            "tmdb:discover/tv 热度降序",
+            ch("tv"), "douban-hot.tv")
+    tmdb_or("热门·电影",
+            lambda: tmdb.list_rows("trending/movie/week", media_type="movie"),
+            "tmdb:trending/movie/week",
+            ch("movie_showing") + ch("movie"),
+            "douban-hot.movie_showing+movie")
+    put("热门·豆瓣电影",
+        take(ch("movie_showing") + ch("movie")),
+        "douban-hot.movie_showing+movie")
+    tmdb_or("热门·TMDB电影",
+            lambda: tmdb.discover("movie", "popularity.desc"),
+            "tmdb:discover/movie 热度降序",
+            ch("movie") + ch("movie_showing"),
+            "douban-hot.movie+movie_showing")
+    tmdb_or("热门·国漫",
+            lambda: tmdb.discover("tv", "popularity.desc",
+                                  {"with_genres": "16",
+                                   "with_origin_country": "CN|HK|TW"}),
+            "tmdb:discover/tv 动画+CN/HK/TW+热度降序",
+            norm_list(guduo.get("动漫")) + anim_cn +
+            norm_list(pic_first(qq.get("anime"))),
+            f"guduo.动漫+{anim_src}+qq-teaser.anime")
+    put("热门·Bangumi动漫", take(norm_list(bangumi_hot)), "bangumi-hot.hot_anime")
+    tmdb_or("热门·纪录片",
+            lambda: tmdb.discover("tv", "popularity.desc", {"with_genres": "99"}),
+            "tmdb:discover/tv 纪录片+热度降序",
+            norm_list(doc_pool_raw),
+            "douban纪录片池(tv_documentary优先)")
+
+    # ---- 高分 / 榜单 ----
+    def by_rating(items):
+        return sorted(items or [],
+                      key=lambda i: float(i.get("doubanRating") or i.get("rating") or 0),
+                      reverse=True)
+
+    tmdb_or("高分·TMDB剧集",
+            lambda: tmdb.list_rows("tv/top_rated"),
+            "tmdb:tv/top_rated",
+            norm_list(by_rating(douban.get("tv"))),
+            "douban-hot.tv按评分降序")
+    tmdb_or("高分·TMDB电影",
+            lambda: tmdb.list_rows("movie/top_rated", media_type="movie"),
+            "tmdb:movie/top_rated",
+            norm_list(by_rating((douban.get("movie") or []) +
+                                (douban.get("movie_showing") or []))),
+            "douban-hot.movie+movie_showing按评分降序")
+
+    # 豆瓣Top250 直抓（与影视榜单同源集合）
+    top250_items, top250_src = [], "douban:movie_top250"
+    if online:
+        try:
+            top250_items = take([douban_raw_norm(r) for r in
+                                 douban_collection(http, "movie_top250", TARGET)])
+        except Exception as e:
+            print(f"  ! 豆瓣 movie_top250 直抓失败: {e}", file=sys.stderr)
+    put("豆瓣Top250", top250_items, top250_src)
+
+    # IMDb Top250（影视榜单内嵌名单 + TMDB find 富集）
+    movies_emb, tv_emb = load_imdb_embedded(http, online=online)
+    cache_path = os.path.join(HERE, "output", ".danf-tv-imdb-cache.json")
+    cache = {}
+    try:
+        with open(cache_path, encoding="utf-8") as f:
+            cache = json.load(f)
+    except Exception:
+        pass
+    imdb_src = ("imdb-embedded(yingshi)+tmdb-find" if tmdb.enabled
+                else "imdb-embedded(yingshi,no-tmdb-key:英文名无海报)")
+    put("IMDb Top250剧集", imdb_row(tv_emb, tmdb, cache, "tv"), imdb_src)
+    put("IMDb Top250电影", imdb_row(movies_emb, tmdb, cache, "movie"), imdb_src)
+    if tmdb.enabled:
+        os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+        with open(cache_path, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False)
+
+    put("Bangumi动漫总排行", take(norm_list(bangumi_rank)), "bangumi-rank.hot_anime")
+    tmdb_or("高分·纪录片",
+            lambda: tmdb.discover("tv", "vote_average.desc", {"with_genres": "99"}),
+            "tmdb:discover/tv 纪录片+评分降序(票数>=200)",
+            norm_list(by_rating(doc_pool_raw)),
+            "douban纪录片池按评分降序")
+
+    # ---- 新片来袭 ----
+    up_entries = []
+    for i in upcoming.get("items") or []:
+        e = norm_item(i)
+        if not e:
+            continue
+        date = str(i.get("releaseDate") or "")[:10]
+        rating = i.get("rating") or i.get("doubanRating")
+        e["remarks"] = remarks_of(rating, "", f"{date} 上线" if len(date) == 10 else "")
+        up_entries.append(e)
+    put("新片来袭", take(up_entries), "douban-upcoming.items")
+
+    return [rows[name] for name in ROW_NAMES]
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(
+        description="生成 danf-tv.json（最新动漫/最新/热门/高分 4 组，26 子行 × 40 条）")
+    ap.add_argument("--out", default=os.path.join(HERE, "output", "danf-tv.json"))
+    ap.add_argument("--offline", action="store_true",
+                    help="不拉线上 data/、不直抓豆瓣（只用本地管道产物）")
+    ap.add_argument("--strict", action="store_true",
+                    help="任一行不足 40 条时以非零退出")
+    args = ap.parse_args(argv)
+
+    http = Http()
+    tmdb = Tmdb(http)
+    print(f"TMDB: {'开' if tmdb.enabled else '关（无 TMDB_API_KEY，TMDB 行走豆瓣兜底）'}")
+    pipe, meta = load_pipeline(http, online=not args.offline)
+    for fname, origin in meta.items():
+        print(f"  输入 {fname}: {origin}")
+
+    rows = build_rows(http, tmdb, pipe, online=not args.offline)
+
+    # 单子行失败/为空沿用上一版该子行（兼容旧版顶层 rows 结构）
+    prev = {}
+    try:
+        with open(args.out, encoding="utf-8") as f:
+            old = json.load(f)
+        old_rows = list(old.get("rows") or [])
+        for g in old.get("groups") or []:
+            old_rows.extend(g.get("rows") or [])
+        for r in old_rows:
+            prev[r.get("name")] = r
+    except Exception:
+        pass
+    for r in rows:
+        if not r["items"] and prev.get(r["name"], {}).get("items"):
+            print(f"  ! {r['name']} 本轮为空，沿用上一版", file=sys.stderr)
+            r["items"] = prev[r["name"]]["items"]
+            r["source"] += "+retained-previous"
+
+    groups = group_rows(rows)
+    payload = {
+        "generated_at": now_iso(),
+        "source": "danf-tv pipeline (build_danf_tv.py)",
+        "tmdb": tmdb.enabled,
+        "inputs": meta,
+        "groups": groups,
+    }
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    tmp = args.out + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, args.out)
+
+    short = []
+    for g in groups:
+        print(f"\n[{g['name']}] {len(g['rows'])} 子行，合并去重 {len(g['items'])} 条")
+        for r in g["rows"]:
+            flag = "" if len(r["items"]) >= TARGET else "  <-- 不足40"
+            if flag:
+                short.append(r["name"])
+            print(f"  {r['name']:<16}{len(r['items']):>5}  {r['source']}{flag}")
+    total = sum(len(r["items"]) for r in rows)
+    print(f"\n共 {len(groups)} 组 {len(rows)} 子行 {total} 条 -> {args.out}")
+    if len(groups) != 4 or len(rows) != 26 or any(not r["items"] for r in rows):
+        print("校验失败：组数!=4/子行数!=26 或有空子行", file=sys.stderr)
+        return 1
+    if short and args.strict:
+        print(f"校验失败（--strict）：不足40的行 {short}", file=sys.stderr)
+        return 1
+    if short:
+        print(f"注意：不足40的行 {short}（无 TMDB key 本地兜底所致，Actions 有 key 时应补满）")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

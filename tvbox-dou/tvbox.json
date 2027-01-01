@@ -1,5 +1,5 @@
 {
-    "spider": "./custom_spider.jar;md5;692bf81c3d246d05390096f8febcb4ae",
+    "spider": "./custom_spider.jar;md5;00dd0e626140bc23829ddebc69122b34",
     "sites": [
         {
             "key": "dmghg",
@@ -9,8 +9,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "timeout": 60,
-            "ext": {"tmdbApiKey": ""}
+            "timeout": 60
         },
         {
             "key": "dongpiandi",
@@ -22,7 +21,11 @@
             "filterable": 1,
             "timeout": 60,
             "ext": {
-                "hosts": ["https://dongpian10.com", "https://dongpiandi.ai", "https://dongpian6.com"],
+                "hosts": [
+                    "https://dongpian10.com",
+                    "https://dongpiandi.ai",
+                    "https://dongpian6.com"
+                ],
                 "username": "",
                 "password": "",
                 "cookie": "",
@@ -42,6 +45,17 @@
             "searchable": 0,
             "quickSearch": 0,
             "filterable": 1,
+            "changeable": 0,
+            "timeout": 30
+        },
+        {
+            "key": "danf",
+            "name": "「荐」Danf",
+            "type": 3,
+            "api": "./danf.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
             "changeable": 0,
             "timeout": 30
         },
