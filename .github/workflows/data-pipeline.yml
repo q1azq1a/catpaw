@@ -24,6 +24,12 @@ jobs:
           cp -f data-pipeline/output/douban-hot.json data/ 2>/dev/null || true
           cp -f data-pipeline/output/douban-upcoming.json data/ 2>/dev/null || true
           cp -f data-pipeline/data/*.json data/ 2>/dev/null || true
+      - name: Build danf TV
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python3 data-pipeline/build_danf_tv.py
+          cp output/danf-tv.json data/
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
