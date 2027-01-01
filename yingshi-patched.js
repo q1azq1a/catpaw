@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.34",
+  version: "1.3.35",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5786,7 +5786,7 @@ const __ysEpisodeInfo = {
   // 单季剧不发（保持 3/12）；cur 为全剧累计集数，按 seasons 换算季内集数；
   // 季集数对不上（TMDB 季数据滞后/占位）不发，模板回退全剧口径。
 
-  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-5 天（UTC+8）
+  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-3 天（UTC+8）
   // 也算 NEW，description 插「新季：YYYY-MM-DD」行供模板红点判定；只在窗口内
   // 发射，旧模板不解析该行、零副作用。季首集日取 seasons 该季 air_date，
   // 缺失时退 last_episode_to_air（仅当其为季首集 episode_number=1），
@@ -5799,7 +5799,7 @@ const __ysEpisodeInfo = {
     const now8 = new Date(Date.now() + 8 * 3600 * 1000);
     const today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
     const diff = Math.round((today - rel) / 86400000);
-    return diff >= 0 && diff <= 5 ? d : "";
+    return diff >= 0 && diff <= 3 ? d : "";
   },
   seasonTag(info, cur, ended) {
     const seasons = (info.seasons || []).filter(p => p[0] > 0 && p[1] > 0).sort((a, b) => a[0] - b[0]);

@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.25",
+  version: "2.2.26",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1668,7 +1668,7 @@ const TmdbInfo = {
   // 单季剧不发（保持 3/12）；cur 为全剧累计集数，按 seasons 换算季内集数；
   // 季集数对不上（TMDB 季数据滞后/占位）不发，模板回退全剧口径。
 
-  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-5 天（UTC+8）
+  // 新季 NEW（2026-12-29 用户定）：最新季（>=2）首集播出距今 0-3 天（UTC+8）
   // 也算 NEW，description 插「新季：YYYY-MM-DD」行供模板红点判定；只在窗口内
   // 发射，旧模板不解析该行、零副作用。季首集日取 seasons 该季 air_date，
   // 缺失时退 last_episode_to_air（仅当其为季首集 episode_number=1），
@@ -1681,7 +1681,7 @@ const TmdbInfo = {
     const now8 = new Date(Date.now() + 8 * 3600 * 1000);
     const today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
     const diff = Math.round((today - rel) / 86400000);
-    return diff >= 0 && diff <= 5 ? d : "";
+    return diff >= 0 && diff <= 3 ? d : "";
   },
   seasonTag(info, cur, ended) {
     const seasons = (info.seasons || []).filter(p => p[0] > 0 && p[1] > 0).sort((a, b) => a[0] - b[0]);

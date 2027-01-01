@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.28",
+    version: "2.2.29",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -1106,7 +1106,7 @@ function newSeasonPremiereDate(m) {
     var now8 = new Date(Date.now() + 8 * 3600 * 1000);
     var today = Date.UTC(now8.getUTCFullYear(), now8.getUTCMonth(), now8.getUTCDate());
     var diff = Math.round((today - rel) / 86400000);
-    return diff >= 0 && diff <= 5 ? d : "";
+    return diff >= 0 && diff <= 3 ? d : "";
 }
 function titleSeasonNumber(title) {
     var t = String(title || "");
