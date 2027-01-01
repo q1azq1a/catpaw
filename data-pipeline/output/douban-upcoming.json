@@ -1,7 +1,55 @@
 {
- "generated_at": "2027-01-01T14:17:47+08:00",
+ "generated_at": "2027-01-01T15:00:39+08:00",
  "source": "douban-public (self-built pipeline)",
  "items": [
+  {
+   "title": "福斯特医生 第三季",
+   "mediaType": "tv",
+   "tmdbId": 63913,
+   "id": 63913,
+   "doubanId": "37854684",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情",
+   "rating": 7.0,
+   "doubanRating": 0.0,
+   "posterPath": "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
+   "backdropPath": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
+   "description": "十年前，在发现丈夫西蒙（伯蒂·卡维尔 Bertie Carvel 饰）出轨后，杰玛·福斯特（苏兰·琼斯 Suranne Jones 饰）策划了一场精妙的复仇。但当她15岁的儿子汤姆（汤姆·泰勒 Tom Taylor 饰）失踪时，这场复仇的余波造成了毁灭性的后果。如今，在第三季中，杰玛依然是全科医生，依然住在同一栋房子里，不过正站在人生新起点上：她遇见了新伴侣，即将步入婚姻殿堂。然而随着婚礼临近，亲朋好友齐聚，过往阴影再度浮现，威胁着她的幸福与声誉。杰玛奋力守护所爱之人，试图揭露蓄意伤害自己的幕后黑手，她能否在为时已晚前，让往事彻底消散，伸张正义，并夺回自己应得的未来？",
+   "episodeText": "",
+   "region": "英国"
+  },
+  {
+   "title": "老派新兽医 第2季",
+   "mediaType": "tv",
+   "tmdbId": 243200,
+   "id": 243200,
+   "doubanId": "37935336",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情,喜剧",
+   "rating": 6.7,
+   "doubanRating": 0.0,
+   "posterPath": "/wbqUd9tEF3ggUOt4388hBOQaVOR.jpg",
+   "backdropPath": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+   "description": "在乡村兽医事业陷入困境之后，Antón 终于迎来了新的机会。位于圣地亚哥-德孔波斯特拉的 Kawanda Urban 宠物业务重新点燃了他的希望，而刚取得动物行为学相关资格的侄女 Uxía 也加入了这项事业。\n在新任经理 Mike 的协助下，他们推出宠物葬礼服务，意外地为虚构小镇 Topomorto 带来繁荣。然而，生意越是兴旺，隐藏在成功背后的秘密就越发令人不安。\n当动物成为生意、情感与生活方式的交汇点，Antón 与 Uxía 也将再次面对传统经验与现代观念的碰撞。在笑料不断的日常之下，这场关于动物、家庭与乡村生存的故事，正走向新的转折。",
+   "episodeText": "",
+   "region": "西班牙"
+  },
+  {
+   "title": "芳名三九",
+   "mediaType": "tv",
+   "tmdbId": 294442,
+   "id": 294442,
+   "doubanId": "37402769",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
+   "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
+   "description": "故事以陈三九跌宕起伏的人生轨迹为主线，讲述了一位坚韧女性在时代变迁中的挣扎与蜕变。从艰难谋生到白手起家，她历经婚姻的坎坷与商海的浮沉，屡次被命运击倒，又屡次从尘埃中爬起。在充满烟火气的人生战场上，她凭借不屈的意志与生存智慧，一次次抓住机遇，实现自我超越。历经半生悲欢与浮沉，她依然保有重新出发的勇气，在命运的起起落落中，走出了一条属于自己的人生道路。",
+   "episodeText": "",
+   "region": "中国大陆"
+  },
   {
    "title": "猫与龙 第二季",
    "mediaType": "tv",
@@ -68,7 +116,7 @@
    "description": "Unforgotten has been recommissioned for a seventh series following the success of series six.",
    "episodeText": "",
    "region": "英国",
-   "wishCount": 328
+   "wishCount": 329
   },
   {
    "title": "陶艺来了 第十季",
@@ -255,7 +303,7 @@
    "description": "一幅肖像画，揭开一段跨越时空的致命秘密。\n贫穷画家尹以浩（金宣虎 饰）受托前往神秘酒店，为神秘美女宋贞华（裴秀智 饰）画肖像，谁知怪事逐一出现。迷人外表的背后，似乎隐藏着一个不为人知的身份……\n该剧改编自同名网漫。",
    "episodeText": "",
    "region": "韩国",
-   "wishCount": 10046
+   "wishCount": 10051
   },
   {
    "title": "新海滩救护队",
@@ -306,7 +354,7 @@
    "description": "这是一部以陈佩斯为主角的纪录电影，但镜头并不只对准他一个人。在这里。你能看到他的坚持与挣扎，他的沉默与爆发。以及那些受他影响的年轻喜剧人，如何在笑声与困境中寻找自己的路。\n这是一部记录“喜剧如何生长”的记录电影，关于前辈的坚守，后辈的突围，以及那些未被听见，却始终回荡的笑声。",
    "episodeText": "",
    "region": "中国大陆",
-   "wishCount": 298
+   "wishCount": 300
   },
   {
    "title": "结界师的一轮华",
@@ -409,7 +457,7 @@
    "description": "故事发生在第二季的数月后的冬天，Robby结束长假、重返急诊室岗位的第一天。",
    "episodeText": "",
    "region": "美国",
-   "wishCount": 6036
+   "wishCount": 6038
   },
   {
    "title": "你是地雷吗？地原同学",
@@ -581,7 +629,7 @@
    "description": "无比热爱二次元的上原同学，梦想是成为一名漫画家。\n然而，他向编辑部投稿的恋爱喜剧漫画却被以“恋爱缺乏真实感”为由一口回绝，深受打击……\n就在他想要放弃梦想的时候，原稿却不小心被同班的辣妹——宫本仁衣奈看到了。\n原以为她只是个光鲜亮丽的辣妹，没想到仁衣奈心里藏着的梦想，竟然也是成为一名漫画家。\n“这简直就是命中注定嘛！你要不要和我交往试试！？”\n就这样，为了画好漫画，一场“秘密的模拟恋爱”拉开了帷幕……！？\n本该毫无交集的两人因此相遇，一段未知的青春物语开始转动！\n梦想×青春，王道恋爱喜剧，正式开幕！！",
    "episodeText": "",
    "region": "日本",
-   "wishCount": 246
+   "wishCount": 247
   },
   {
    "title": "SMELLOCK～嗅觉侦查事件簿～",
@@ -649,7 +697,7 @@
    "description": "杀手的年度挑战：一年不杀人！\n明明是超强杀手，却得努力当个普通人？  好不容易适应平凡生活，全新危机却再度找上门。这回他还能继续低调过日子吗？",
    "episodeText": "",
    "region": "日本",
-   "wishCount": 442
+   "wishCount": 443
   },
   {
    "title": "蝙蝠杀手",
@@ -666,7 +714,7 @@
    "description": "故事围绕前死刑犯小守黑子展开，她在一项特殊法律制度下获准免于服刑，并受国家招募成为一名执行处刑任务的“处刑人”。与她搭档的是外表平凡却拥有惊人驾驶技术的年轻女子户樱日菜子，两人携手迎战潜藏于社会阴影中的各种威胁。",
    "episodeText": "",
    "region": "日本",
-   "wishCount": 387
+   "wishCount": 388
   },
   {
    "title": "笔、手铐和事实婚",
@@ -785,7 +833,7 @@
    "description": "继续讲述彼得·帕克成为蜘蛛侠的历程，这是我们从未见过的一趟旅程，并以忠于这个人物早期漫画根源的风格呈现。",
    "episodeText": "",
    "region": "美国",
-   "wishCount": 1793
+   "wishCount": 1795
   },
   {
    "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季",
@@ -854,7 +902,7 @@
    "description": "本剧是一部法律喜剧，讲述一位凡事想得太多、迟迟无法做出决定的“超级优柔寡断”律师，与一位凡事都想“分出黑白”的前律师组成搭档。\n相原舞在一个平凡而温馨的家庭中长大，父母始终支持女儿做出的选择。她拥有出色的洞察力和共情能力，能够察觉委托人细微的变化，也会关注那些容易被人忽视的微小可能性，是一位善于体察委托人心情、温柔体贴的律师。然而，另一方面，她又是一个能够看到太多不同可能性的人，因此总会接连想到各种选择，变得极度缺乏决断力，显得十分“模棱两可”。由于她总是全心全意地将委托人的利益放在首位，自己的生活反而常常被搁置一旁，而且很少收取律师费用，以至于连律师协会的会费都难以支付，过着贫困的生活。剧中将描绘舞在东京赤羽的“相原舞法律事务所”里，与因某个契机开始同居的竹割文音一起，面对委托人各种烦恼的故事。",
    "episodeText": "",
    "region": "日本",
-   "wishCount": 36
+   "wishCount": 37
   },
   {
    "title": "女帝 第二季",
@@ -905,7 +953,7 @@
    "description": "前政府刺客、现通缉犯亚当·克莱继续开工，对陷害他的人实施报复。",
    "episodeText": "",
    "region": "中国大陆",
-   "wishCount": 2282
+   "wishCount": 2283
   },
   {
    "title": "觉醒",
@@ -923,7 +971,7 @@
    "episodeText": "",
    "region": "韩国",
    "platform": "SBS",
-   "wishCount": 1075
+   "wishCount": 1077
   },
   {
    "title": "金斯敦市长 第五季",
@@ -992,7 +1040,7 @@
    "episodeText": "",
    "region": "韩国",
    "platform": "tvN",
-   "wishCount": 1103
+   "wishCount": 1105
   },
   {
    "title": "神秘先生？",
@@ -1044,57 +1092,6 @@
    "episodeText": "",
    "region": "中国大陆",
    "wishCount": 2
-  },
-  {
-   "title": "坂本日常 第二季",
-   "mediaType": "tv",
-   "tmdbId": 207332,
-   "id": 207332,
-   "doubanId": "38043235",
-   "releaseDate": "2027-01-18",
-   "genreTitle": "喜剧,动作,动画",
-   "rating": 8.0,
-   "doubanRating": 0.0,
-   "posterPath": "/1NyU5jsBDP3qraRs9Mwzw6zZQ09.jpg",
-   "backdropPath": "/blSthAPRbEOJBowdxppeQqNPRh9.jpg",
-   "description": "为守护挚爱家人的平静日常，他再度踏入战场！\n为获取暗中活动的神秘人物X的情报，坂本与信一同展开潜入JCC的搜查行动。\n另一方面，前往京都执行任务的ORDER成员南云、神神回、大佛，在当地遭遇了意料之外的刺客袭击……！\n在阴谋交织、暗流涌动的局势下，年轻时的坂本、南云、莉昂， 以及神秘人物X之间的恩怨纠葛，如今终于揭晓。",
-   "episodeText": "",
-   "region": "日本",
-   "wishCount": 893
-  },
-  {
-   "title": "爱情可以分割吗",
-   "mediaType": "tv",
-   "tmdbId": 341810,
-   "id": 341810,
-   "doubanId": "39054782",
-   "releaseDate": "2027-01-18",
-   "genreTitle": "爱情,同性",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "/xJhN5FAmLr4iCBFChPtdMk9IIKa.jpg",
-   "backdropPath": "/fRtGyrJhCBMY6Jv0slZ00s3bBlq.jpg",
-   "description": "本剧改编自作者一穗ミチ系列累计发行量突破60万部的小说。故事的主人公是被周围的人称为“王子殿下”、拥有完美表相与毒舌真心的人气播音员·国江田计，以及始终自然随性、不加修饰的动画作家·都筑潮。本不该相遇的两人，以采访者与被采访对象的身份相遇了。然而以某件事为契机，情况发生了翻天覆地的变化。计隐藏自己的真实身份，自称“结束”与潮交流的过程中，彼此触及对方的真心与软弱，逐渐心意相通。",
-   "episodeText": "",
-   "region": "日本",
-   "wishCount": 253
-  },
-  {
-   "title": "被禁止的女人",
-   "mediaType": "tv",
-   "tmdbId": 345035,
-   "id": 345035,
-   "doubanId": "39159877",
-   "releaseDate": "2027-01-18",
-   "genreTitle": "吴允儿",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "/sPn4krI2aziARH9us0cZQixwt28.jpg",
-   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2938665076.jpg",
-   "description": "讲述以假身份成为财阀家媳妇的女人，和她那因其世界被摧毁而展开复仇的女儿之间的故事。",
-   "episodeText": "",
-   "region": "韩国",
-   "wishCount": 6
   }
  ]
 }

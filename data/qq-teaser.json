@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:34:06+08:00",
+ "generated_at": "2027-01-01T15:14:31+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -4648,6 +4648,20 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg905413",
+    "title": "乐book之·中场未竟",
+    "displayTitle": "乐book之·中场未竟",
+    "teaser": "以及在不确定里继续生活的方式。",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg934239",
     "title": "创投新势力",
     "displayTitle": "创投新势力",
@@ -4668,20 +4682,6 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.1635
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg905413",
-    "title": "乐book之·中场未竟",
-    "displayTitle": "乐book之·中场未竟",
-    "teaser": "以及在不确定里继续生活的方式。",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 0
    },
    {
     "source": "mgtv",
@@ -5343,16 +5343,30 @@
    },
    {
     "source": "iq",
-    "cid": "iq8648651357836101",
-    "title": "加油小师妹带飞全宗门",
-    "displayTitle": "加油小师妹带飞全宗门",
-    "teaser": "小师妹退婚离宗护同门",
+    "cid": "iq8418429759549801",
+    "title": "七零霜遇良人",
+    "displayTitle": "七零霜遇良人",
+    "teaser": "杀猪姑娘强嫁冷面军官搞事业",
     "tags": [],
-    "episodeText": "全26集",
+    "episodeText": "全35集",
     "year": "2026",
     "mediaType": "tv",
     "releaseDate": "2026-12-23",
     "lastUpdateDate": "2026-12-23",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq8230722951184401",
+    "title": "茵茵的身体秘境",
+    "displayTitle": "茵茵的身体秘境",
+    "teaser": "好奇的茵茵拥有一枚神奇放大镜胸章。",
+    "tags": [],
+    "episodeText": "更新至1集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
     "rating": 0
    },
    {
@@ -5385,20 +5399,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq7064373808628601",
-    "title": "她的山海",
-    "displayTitle": "她的山海",
-    "teaser": "程见月被男友沈知衡哄骗剃光头发。",
-    "tags": [],
-    "episodeText": "更新至15集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0
-   },
-   {
-    "source": "iq",
     "cid": "iq6808482903211101",
     "title": "哈基蜂课间爆笑日常",
     "displayTitle": "哈基蜂课间爆笑日常",
@@ -5413,16 +5413,44 @@
    },
    {
     "source": "iq",
-    "cid": "iq4975533941217701",
-    "title": "我靠盲盒逆风翻盘",
-    "displayTitle": "我靠盲盒逆风翻盘",
-    "teaser": "相亲时主动求嫁踏实肯干的董川。",
+    "cid": "iq6392158828254001",
+    "title": "卡皮巴拉冰雪冒险闯关",
+    "displayTitle": "卡皮巴拉冰雪冒险闯关",
+    "teaser": "却在回声谷听见了无数个方向的呼唤。",
     "tags": [],
-    "episodeText": "更新至6集",
+    "episodeText": "更新至1集",
     "year": "2026",
     "mediaType": "tv",
-    "releaseDate": "2026-12-28",
-    "lastUpdateDate": "2026-12-28",
+    "releaseDate": "2026-12-27",
+    "lastUpdateDate": "2026-12-27",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5739195828227901",
+    "title": "光暗双生绯月神座",
+    "displayTitle": "光暗双生绯月神座",
+    "teaser": "随着叛神噬影吞噬神格、瓦解圣殿。",
+    "tags": [],
+    "episodeText": "更新至15集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
+    "rating": 0
+   },
+   {
+    "source": "iq",
+    "cid": "iq5326882582510701",
+    "title": "拾光小妖",
+    "displayTitle": "拾光小妖",
+    "teaser": "雨夜结伴寻访困在心结里的小妖",
+    "tags": [],
+    "episodeText": "更新至15集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-26",
+    "lastUpdateDate": "2026-12-26",
     "rating": 0
    },
    {
@@ -5455,6 +5483,20 @@
    },
    {
     "source": "iq",
+    "cid": "iq4105183996463401",
+    "title": "两界逢生，山野少女谋生计",
+    "displayTitle": "两界逢生，山野少女谋生计",
+    "teaser": "孤女带弟妹靠巧手撑起山野生计",
+    "tags": [],
+    "episodeText": "更新至20集",
+    "year": "2026",
+    "mediaType": "tv",
+    "releaseDate": "2026-12-25",
+    "lastUpdateDate": "2026-12-25",
+    "rating": 0
+   },
+   {
+    "source": "iq",
     "cid": "iq4030582572630001",
     "title": "一剑开天，剑冢谜局",
     "displayTitle": "一剑开天，剑冢谜局",
@@ -5465,48 +5507,6 @@
     "mediaType": "tv",
     "releaseDate": "2026-12-28",
     "lastUpdateDate": "2026-12-28",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq3974430963290701",
-    "title": "傅你相思棠前旧梦",
-    "displayTitle": "傅你相思棠前旧梦",
-    "teaser": "花魁真女归相府又逢旧爱",
-    "tags": [],
-    "episodeText": "全39集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-23",
-    "lastUpdateDate": "2026-12-23",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq3715331394479901",
-    "title": "督主心上柔",
-    "displayTitle": "督主心上柔",
-    "teaser": "侯府庶女姜婉柔不甘命运摆布。",
-    "tags": [],
-    "episodeText": "更新至15集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-25",
-    "lastUpdateDate": "2026-12-25",
-    "rating": 0
-   },
-   {
-    "source": "iq",
-    "cid": "iq3210769076277301",
-    "title": "人在高武，九大替身助我修炼",
-    "displayTitle": "人在高武，九大替身助我修炼",
-    "teaser": "觉醒武学替身全天修炼",
-    "tags": [],
-    "episodeText": "全42集",
-    "year": "2026",
-    "mediaType": "tv",
-    "releaseDate": "2026-12-24",
-    "lastUpdateDate": "2026-12-24",
     "rating": 0
    },
    {
