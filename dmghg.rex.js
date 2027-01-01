@@ -16,13 +16,20 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.29",
+    version: "2.2.30",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
     description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.20：国漫 native 轮播原生条目；播出角标；Danf 维护）",
     author: "Danf",
     modules: [
+        {id: "loadLatestAnime", title: "最新动漫（合并）", functionName: "loadLatestAnime", type: "video", cacheDuration: 3600, params: [
+            {name: "channel", title: "频道", type: "enumeration", value: "all", enumOptions: [{title: "全部（国漫+日漫+剧场版）", value: "all"}, {title: "国漫", value: "21"}, {title: "日漫", value: "20"}, {title: "剧场版", value: "22"}]},
+            {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
+            {name: "filter_status", title: "状态", type: "enumeration", value: "all", enumOptions: [{title: "全部", value: "all"}, {title: "连载", value: "airing"}, {title: "完结", value: "ended"}]},
+            {name: "filter_year", title: "年份", type: "enumeration", value: "", enumOptions: [{title: "全部年份", value: "" }, {title: "2027", value: "2027" }, {title: "2026", value: "2026" }, {title: "2025", value: "2025" }, {title: "2024", value: "2024" }, {title: "2023", value: "2023" }, {title: "2022", value: "2022" }, {title: "2021", value: "2021" }, {title: "2020", value: "2020" }, {title: "2010年代", value: "2010s" }, {title: "2000年代", value: "2000s" }, {title: "2000年前", value: "before2000" }]},
+            {name: "page", title: "页码", type: "page"}
+        ]},
         {id: "ch21", title: "国漫", functionName: "loadList", type: "video", cacheDuration: 3600, params: [
             {name: "channel", title: "频道", type: "constant", value: "21"},
             {name: "sortBy", title: "排序", type: "enumeration", enumOptions: [{title: "最新更新", value: "addtime"}, {title: "热门", value: "hits"}, {title: "综合排序", value: "default"}]},
@@ -804,7 +811,7 @@ function withAiringBadge(item) {
 }
 
 // ===== 列表 / 搜索 =====
-async function loadList(params) {
+async function loadListRaw(params) {
     params = params || {};
     var channel = String(params.channel || "20");
     var page = Number(params.page) || 1;
@@ -846,7 +853,65 @@ async function loadList(params) {
             return true;
         });
     }
+    return items;
+}
+async function loadList(params) {
+    params = params || {};
+    var items = await loadListRaw(params);
     return await resolveTmdb(items, undefined, airingOn(params), nativeOn(params));
+}
+// ===== 最新动漫合并入口 (v2.2.30): 国漫21+日漫20+剧场版22 交错去重40 =====
+// 分类页 channel 可筛单频道 (走原 loadList 口径逐条一致); all 时三频道原始条目
+// 并行拉取后交错合并, 去重多键 (上游id/归一化标题), 封顶40再统一 resolveTmdb
+// 富集一次 (不做三份40条富集); 富集后再按 TMDB id/标题多键去重兜底
+// (同作跨频道上游id不同、标题写法不同时靠 TMDB id 拦住)。
+function mergeKeysOf(it) {
+    var keys = [];
+    if (!it) return keys;
+    var raw = String(it.link || it.id || "");
+    var m = raw.match(/(?:tv|movie)[:.\/_-](\d+)/);
+    if (m) keys.push("tmdb:" + m[1]);
+    else if (it.type === "tmdb" && /^\d+$/.test(String(it.id))) keys.push("tmdb:" + String(it.id));
+    if (raw) keys.push("id:" + raw);
+    var t = normTitle(it.title || "");
+    if (t) keys.push("t:" + t);
+    return keys;
+}
+function interleaveDedupe(lists, cap) {
+    var seen = {}, out = [], idx = 0, more = true;
+    while (more && out.length < cap) {
+        more = false;
+        for (var li = 0; li < lists.length; li++) {
+            var arr = lists[li] || [];
+            if (idx < arr.length) {
+                more = true;
+                var it = arr[idx];
+                var ks = mergeKeysOf(it);
+                var dup = ks.some(function (k) { return seen[k]; });
+                if (it && it.title && !dup) {
+                    ks.forEach(function (k) { seen[k] = 1; });
+                    out.push(it);
+                    if (out.length >= cap) break;
+                }
+            }
+        }
+        idx++;
+    }
+    return out;
+}
+async function loadLatestAnime(params) {
+    params = params || {};
+    var channel = String(params.channel || "all");
+    if (channel === "21" || channel === "20" || channel === "22") {
+        return await loadList(Object.assign({}, params, {channel: channel}));
+    }
+    var channels = ["21", "20", "22"];
+    var lists = await Promise.all(channels.map(function (ch) {
+        return loadListRaw(Object.assign({}, params, {channel: ch})).catch(function () { return []; });
+    }));
+    var merged = interleaveDedupe(lists, PAGE_SIZE);
+    var resolved = await resolveTmdb(merged, undefined, airingOn(params), nativeOn(params));
+    return interleaveDedupe([resolved], PAGE_SIZE);
 }
 // ===== 搜索 =====
 // 上游搜索实测 (2026-12-05): 标题包含匹配 (另有别名匹配, 如搜海贼王返回航海王剧场版),

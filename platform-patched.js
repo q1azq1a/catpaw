@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.34",
+  version: "2.2.35",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -814,6 +814,42 @@ WidgetMetadata = {
         },
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedLatestJpKr",
+      title: "最新日韩剧（合并）",
+      functionName: "loadMergedLatestJpKr",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（日剧+韩剧）", value: "all" }, { title: "日剧", value: "japanese" }, { title: "韩剧", value: "korean" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedHotShows",
+      title: "热门综艺（合并）",
+      functionName: "loadMergedHotShows",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（国内+国外）", value: "all" }, { title: "国内综艺", value: "domestic" }, { title: "国外综艺", value: "foreign" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedHotAnime",
+      title: "热门动漫（合并）",
+      functionName: "loadMergedHotAnime",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（国漫+Bangumi）", value: "all" }, { title: "国漫", value: "guoman" }, { title: "Bangumi", value: "bangumi" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
       ]
     },
     {
@@ -3050,6 +3086,81 @@ async function _loadCalendar(params = {}) {
   const top = items.slice(0, 40);
   for (const it of top) { delete it._tmdbId; delete it._popularity; delete it._lastAir; delete it._cur; }
   return TmdbInfo.apply(top);
+}
+
+
+// ===== Danf 合并去重入口 (v2.2.35): 最新日韩剧 / 热门综艺 / 热门动漫 =====
+// 交错合并 (各源原序轮转) + 多键去重 (与影视榜单 v1.3.41 同法):
+// TMDB id (含 yingshi-air:tv:123 / douban-airing:tv:123 / tmdb:tv:123 冒号形态、
+// tv.123 点形态、裸数字 id) + 归一化标题, 任一键命中即判重。封顶40。
+// 热门动漫跨模块实现选平台内合并: 国漫侧=骨朵动漫榜 (原「热门国漫」行口径,
+// loadGuduo category=动漫, 含豆瓣动漫榜补齐), Bangumi侧=平台已有
+// bangumi-hot.json 管道 (loadBangumi, 与影视榜单近期热门同源预匹配数据),
+// 两侧都在本模块内, 不跨模块拉取; 影视榜单 Bangumi 入口保留不变。
+function __pfMergeKeys(it) {
+  if (!it) return [];
+  var keys = [];
+  var id = Math.floor(Number(it.tmdb_id || it.tmdbId || 0)) || 0;
+  if (!id && it.type === "tmdb") id = Math.floor(Number(String(it.id || "").replace(/^(?:tv|movie)[.:]/, ""))) || 0;
+  if (!id) { var m = String(it.link || it.url || it.id || "").match(/(?:tv|movie)[:.\/_-](\d+)/); if (m) id = Number(m[1]); }
+  if (id) keys.push("tmdb:" + id);
+  var t = String(it.title || "").replace(/[\s·・:：\-—_]/g, "").toLowerCase();
+  if (t) keys.push("t:" + t);
+  return keys;
+}
+function __pfMergeLists(lists, cap) {
+  var seen = {}, out = [], idx = 0, more = true;
+  while (more && out.length < cap) {
+    more = false;
+    for (var li = 0; li < lists.length; li++) {
+      var arr = lists[li] || [];
+      if (idx < arr.length) {
+        more = true;
+        var it = arr[idx];
+        var ks = __pfMergeKeys(it);
+        var dup = ks.some(function (k) { return seen[k]; });
+        if (it && it.title && !dup) {
+          ks.forEach(function (k) { seen[k] = 1; });
+          out.push(it);
+          if (out.length >= cap) break;
+        }
+      }
+    }
+    idx++;
+  }
+  return out;
+}
+async function __pfMerged(params, defs) {
+  params = params || {};
+  var src = String(params.source || "all");
+  var chosen = defs.filter(function (d) { return src === "all" || src === d[0]; });
+  if (!chosen.length) chosen = defs;
+  var lists = await Promise.all(chosen.map(function (d) {
+    return Promise.resolve().then(d[1]).then(function (a) { return Array.isArray(a) ? a : []; }).catch(function () { return []; });
+  }));
+  if (src !== "all") return lists[0] || [];
+  return __pfMergeLists(lists, 40);
+}
+async function loadMergedLatestJpKr(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "updated", page: page }); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page }); }]
+  ]);
+}
+async function loadMergedHotShows(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["domestic", function () { return loadDouban({ channel: "show_domestic", sort_type: "heat", page: page }); }],
+    ["foreign", function () { return loadDouban({ channel: "show_foreign", sort_type: "heat", page: page }); }]
+  ]);
+}
+async function loadMergedHotAnime(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["guoman", function () { return loadGuduo({ category: "动漫", page: page }); }],
+    ["bangumi", function () { return loadBangumi({ page: page }); }]
+  ]);
 }
 
 // 无播放资源的信息模块：显式声明 stream 入口恒返 []，
