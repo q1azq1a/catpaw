@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.32",
+  version: "1.3.33",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -5176,18 +5176,15 @@ async function __ysBgmPipeline(file, page) {
         "https://raw.githubusercontent.com/q1azq1a/catpaw/main/data/" + file,
         "https://cdn.jsdelivr.net/gh/q1azq1a/catpaw@main/data/" + file
     ];
-    // raw/jsDelivr 竞速取先到（国内 raw 常慢，jsDelivr 有 gzip+CDN）
-    const raced = urls.map(function (url) {
-        return Widget.http.get(url).then(function (resp) {
-            const data = resp && typeof resp.data === "string" ? JSON.parse(resp.data) : (resp && resp.data);
-            const list = (data && (data.hot_anime || data.items)) || [];
-            if (list.filter(function (a) { return a && Number(a.tmdbId || a.id) > 0; }).length < 10) throw new Error("empty");
-            return data;
-        });
-    });
+    // raw 优先保新鲜（jsDelivr 分支缓存可滞后数小时，竞速会命中旧数据），失败切镜像
     let data = null;
-    try { data = await Promise.race(raced); } catch (e) {
-        for (const pr of raced) { try { data = await pr; break; } catch (e2) {} }
+    for (const url of urls) {
+        try {
+            const resp = await Widget.http.get(url);
+            const d = resp && typeof resp.data === "string" ? JSON.parse(resp.data) : (resp && resp.data);
+            const list = (d && (d.hot_anime || d.items)) || [];
+            if (list.filter(function (a) { return a && Number(a.tmdbId || a.id) > 0; }).length >= 10) { data = d; break; }
+        } catch (e) { /* 切镜像 */ }
     }
     if (!data) return null;
     const list = data.hot_anime || data.items || [];
