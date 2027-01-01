@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.30",
+  version: "2.2.31",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -2100,7 +2100,7 @@ async function loadDetail(link) {
     if (raw.releaseDate) meta.push(raw.releaseDate + " 上线");
     return {
       id: tmdbId, type: "tmdb", mediaType,
-      title: stripSeason(raw.title),
+      title: seasonTitle(raw.title),
       description: meta.length
         ? meta.join(" · ") + (raw.description ? "\n" + raw.description : "")
         : raw.description,
@@ -2155,6 +2155,14 @@ function stripSeason(title) {
   return t || String(title || "").trim();
 }
 
+// 新剧来袭标题（2027-01-01 用户定）：新季用第几季显示，不去季数；
+// 英文 Season N 统一写第N季，如“Jet Lag Season 20”→“Jet Lag 第20季”。
+function seasonTitle(title) {
+  var t = String(title || "").trim();
+  t = t.replace(/\s*Season\s*(\d+)\s*$/i, " 第$1季");
+  return t || String(title || "").trim();
+}
+
 // 上线角标文字：今日/明日/后天/M.DD + 上线，有平台再追加平台，
 // 如“今日上线”、“明日上线 · 爱奇艺”、“12.25上线 · 腾讯视频”。
 function upcomingBadge(releaseDate, platform) {
@@ -2178,7 +2186,7 @@ function upcomingBadge(releaseDate, platform) {
 
 // 即将上线条目：保留首播日期、播出平台、想看人数、播出地区，供首页组件用。
 // 没有横图的用海报兜底（首张 16:9 卡）；没有想看人数/平台/地区的不写。
-// 剧名去掉季数后缀，只展示剧名。
+// 剧名保留季数（新季显示第几季，2027-01-01 用户定）。
 function toUpcomingItem(item) {
   if (!item || item.type === "text") return null;
   const id = Number(item.id);
@@ -2187,7 +2195,7 @@ function toUpcomingItem(item) {
   if (!["movie", "tv"].includes(mediaType)) return null;
   const out = {
     id: `${mediaType}.${id}`, type: "tmdb", mediaType,
-    title: stripSeason(item.title), posterPath: item.posterPath,
+    title: seasonTitle(item.title), posterPath: item.posterPath,
     backdropPath: item.backdropPath || item.posterPath,
     description: item.description, genreTitle: item.genreTitle,
     releaseDate: item.releaseDate

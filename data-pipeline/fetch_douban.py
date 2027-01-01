@@ -338,6 +338,47 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=60, pages=3, prev_items=None,
         jobs = failed
         if not jobs:
             break
+    # 豆瓣月度定档片单（2027-01-01 用户定：新剧来袭用豆瓣即将播出数据）：
+    # 桌面搜索 sort=R 只到今天、未来精确日期进不了候选，致 douban-upcoming
+    # 只有今天 11 条。skynet new_playlists 里当月「定档热门新剧/电影推荐」
+    # 片单含明天后条目，逐条核 pubdate 后只留 >=今天。
+    try:
+        now = datetime.now(CST)
+        months = {(now.year, now.month)}
+        nxt = now.replace(day=28) + timedelta(days=4)
+        months.add((nxt.year, nxt.month))
+        for subject_type, media_type in (("tv", "tv"), ("movie", "movie")):
+            try:
+                data = fetcher.get_json(
+                    "https://m.douban.com/rexxar/api/v2/skynet/new_playlists",
+                    params={"subject_type": subject_type})
+            except Exception as e:
+                print(f"  ! 月度片单列表失败 {subject_type}: {e}", file=sys.stderr)
+                continue
+            for group in data.get("data") or []:
+                for entry in group.get("items") or []:
+                    title = str(entry.get("title") or "")
+                    if not any(title.startswith(f"{y}年{m}月") and "定档" in title
+                               for y, m in months):
+                        continue
+                    try:
+                        coll = fetcher.get_json(
+                            f"https://m.douban.com/rexxar/api/v2/subject_collection/{entry['id']}/items",
+                            params={"start": 0, "count": 100})
+                    except Exception as e:
+                        print(f"  ! 月度片单失败 {title}: {e}", file=sys.stderr)
+                        continue
+                    for raw in coll.get("subject_collection_items") or []:
+                        if raw.get("id"):
+                            candidates.setdefault(str(raw["id"]), media_type)
+    except Exception as e:
+        print(f"  ! 月度定档片单失败: {e}", file=sys.stderr)
+    try:  # movie_soon 即将上映电影榜
+        for raw in fetch_channel(fetcher, "movie_soon", 50):
+            if raw.get("id"):
+                candidates.setdefault(str(raw["id"]), "movie")
+    except Exception as e:
+        print(f"  ! movie_soon 候选失败: {e}", file=sys.stderr)
     try:  # movie_showing 实为即将上映电影榜（移动端接口，较稳）
         for raw in fetch_channel(fetcher, "movie_showing", 60):
             if raw.get("id"):
@@ -349,8 +390,13 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=60, pages=3, prev_items=None,
         if (item.get("mediaType") == "tv" and not item.get("episodeText")
                 and not item.get("doubanRating") and item.get("doubanId")):
             candidates.setdefault(item["doubanId"], "tv")
+    # 上一版仍未到期的条目直接保留（下方合并），不再逐条查详情，省请求防超时
+    prev_future_ids = {str(i.get("doubanId")) for i in prev_items or []
+                       if i.get("releaseDate", "") >= today}
     items = []
     for douban_id, media_type in candidates.items():
+        if douban_id in prev_future_ids:
+            continue
         try:
             d = fetcher.get_json(f"https://m.douban.com/rexxar/api/v2/{media_type}/{douban_id}",
                                  retries=2, timeout=15)
@@ -377,7 +423,8 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=60, pages=3, prev_items=None,
         vendors = d.get("vendors") or []
         if vendors and vendors[0].get("title"):
             item["platform"] = vendors[0]["title"]
-        wish = d.get("wish_count") or (d.get("rate_info") or {}).get("wish_count")
+        rate_info = d.get("rate_info") if isinstance(d.get("rate_info"), dict) else {}
+        wish = d.get("wish_count") or rate_info.get("wish_count")
         if isinstance(wish, (int, float)) and wish > 0:
             item["wishCount"] = int(wish)
         tmdb.match(item)
