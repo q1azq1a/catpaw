@@ -12,8 +12,8 @@
       "id": "rex.platform.patched",
       "requiredVersion": "0.0.1",
       "title": "平台剧场（角标补丁版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform.patched.2233.js",
-      "version": "2.2.33"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform.patched.2234.js",
+      "version": "2.2.34"
     },
     {
       "author": "Danf",
@@ -22,8 +22,8 @@
       "id": "rex.ultime.patched",
       "requiredVersion": "0.0.1",
       "title": "终极聚合（角标补丁版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime.patched.1420.js",
-      "version": "1.4.20"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.ultime.patched.1421.js",
+      "version": "1.4.21"
     },
     {
       "author": "Danf",
@@ -32,8 +32,8 @@
       "id": "rex.yingshi.patched",
       "requiredVersion": "0.0.2",
       "title": "影视榜单（修复版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi.patched.1338.js",
-      "version": "1.3.38"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.yingshi.patched.1339.js",
+      "version": "1.3.39"
     },
     {
       "author": "Danf",

@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.38",
+  version: "1.3.39",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1126,6 +1126,14 @@ WidgetMetadata = {
         },
         { name: "page", title: "页码", type: "page", startPage: 1 }
         ]
+    },
+    {
+      id: "loadResource",
+      title: "播放资源",
+      functionName: "loadResource",
+      type: "stream",
+      cacheDuration: 300,
+      params: []
     }
   ]
 };
@@ -6217,3 +6225,7 @@ async function fetchAirtimeRanking_bg(params) { return __ysWrapEntry(__ysOrig_fe
 async function fetchDailyCalendarApi_bg(params) { return __ysWrapEntry(__ysOrig_fetchDailyCalendarApi_bg, params || {}); }
 async function fetchBangumiTagPage_bg(params) { return __ysWrapEntry(__ysOrig_fetchBangumiTagPage_bg, params || {}); }
 
+
+// 无播放资源的信息模块：显式声明 stream 入口恒返 []，
+// 宿主详情页调用得空即不列为播放资源（否则 url 条目来源模块被列「按需解析」假资源）。
+async function loadResource() { return []; }

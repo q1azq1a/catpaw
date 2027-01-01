@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.33",
+  version: "2.2.34",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -815,6 +815,14 @@ WidgetMetadata = {
         { name: "page", title: "頁碼", type: "page", startPage: 1 },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
       ]
+    },
+    {
+      id: "loadResource",
+      title: "播放资源",
+      functionName: "loadResource",
+      type: "stream",
+      cacheDuration: 300,
+      params: []
     }
   ]
 };
@@ -3043,3 +3051,7 @@ async function _loadCalendar(params = {}) {
   for (const it of top) { delete it._tmdbId; delete it._popularity; delete it._lastAir; delete it._cur; }
   return TmdbInfo.apply(top);
 }
+
+// 无播放资源的信息模块：显式声明 stream 入口恒返 []，
+// 宿主详情页调用得空即不列为播放资源（否则 url 条目来源模块被列「按需解析」假资源）。
+async function loadResource() { return []; }
