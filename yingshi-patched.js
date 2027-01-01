@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.39",
+  version: "1.3.41",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1127,6 +1127,7 @@ WidgetMetadata = {
         { name: "page", title: "页码", type: "page", startPage: 1 }
         ]
     },
+    {title:"热门剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotTV",functionName:"loadMergedHotTV",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"全球",value:"global"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"热门电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotMovies",functionName:"loadMergedHotMovies",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"平台",value:"platform"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopTV",functionName:"loadMergedTopTV",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopMovies",functionName:"loadMergedTopMovies",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},
     {
       id: "loadResource",
       title: "播放资源",
@@ -6225,6 +6226,84 @@ async function fetchAirtimeRanking_bg(params) { return __ysWrapEntry(__ysOrig_fe
 async function fetchDailyCalendarApi_bg(params) { return __ysWrapEntry(__ysOrig_fetchDailyCalendarApi_bg, params || {}); }
 async function fetchBangumiTagPage_bg(params) { return __ysWrapEntry(__ysOrig_fetchBangumiTagPage_bg, params || {}); }
 
+
+
+// ===== Danf 合并去重入口（热门/高分多源合并，来源可筛）=====
+function __ysMergeKeys(it){
+  if(!it) return [];
+  var keys=[];
+  var id=Math.floor(Number(it.tmdb_id||it.tmdbId||0))||0;
+  if(!id&&it.type==="tmdb") id=Math.floor(Number(it.id))||0;
+  if(!id){ var m=String(it.link||it.url||it.id||"").match(/(?:tv|movie)[:.\/_-](\d+)/); if(m) id=Number(m[1]); }
+  if(id) keys.push("tmdb:"+id);
+  var t=String(it.title||"").replace(/[\s·・:：\-—_]/g,"").toLowerCase();
+  if(t) keys.push("t:"+t);
+  return keys;
+}
+function __ysMergeLists(lists,cap){
+  var seen={},out=[],idx=0,more=true;
+  while(more&&out.length<cap){ more=false;
+    for(var li=0;li<lists.length;li++){ var arr=lists[li]||[];
+      if(idx<arr.length){ more=true; var it=arr[idx]; var ks=__ysMergeKeys(it);
+        var dup=ks.some(function(k){return seen[k];});
+        if(it&&it.title&&!dup){ ks.forEach(function(k){seen[k]=1;}); out.push(it); if(out.length>=cap)break; } } }
+    idx++; }
+  return out;
+}
+async function __ysTmdbRawList(endpoint,params,kind,mapFn){
+  var page=Math.max(1,parseInt(params&&params.page)||1);
+  var res=await Promise.all([page*2-1,page*2].map(function(pg){
+    return Widget.tmdb.get(endpoint,{params:Object.assign({language:"zh-CN",page:pg},mapFn||{})}).catch(function(){return{results:[]};});
+  }));
+  var items=[]; res.forEach(function(r){(r.results||[]).forEach(function(i){
+    var date=i.release_date||i.first_air_date||"";
+    items.push({id:String(i.id),tmdbId:i.id,type:"tmdb",mediaType:kind,title:i.title||i.name,releaseDate:date,
+      genreTitle:getTmdbGenreTitles(i.genre_ids||[],kind),
+      posterPath:i.poster_path?("https://image.tmdb.org/t/p/w500"+i.poster_path):"",
+      backdropPath:i.backdrop_path?("https://image.tmdb.org/t/p/w780"+i.backdrop_path):"",
+      rating:Number(i.vote_average)||0,description:i.overview||""});
+  });});
+  return __ysWrapEntry(async function(){return items;},{},kind);
+}
+async function __ysMerged(params,defs){
+  params=params||{}; var src=params.source||"all"; var page=Math.max(1,parseInt(params.page)||1);
+  var chosen=defs.filter(function(d){return src==="all"||src===d[0];});
+  var lists=await Promise.all(chosen.map(function(d){return Promise.resolve().then(d[1]).catch(function(){return[];});}));
+  lists=lists.map(function(a){return Array.isArray(a)?a:[];});
+  if(src!=="all") return lists[0]||[];
+  return __ysMergeLists(lists,40);
+}
+async function loadMergedHotTV(params){
+  var page=(params&&params.page)||1;
+  return __ysMerged(params,[
+    ["global",function(){return __ysTmdbRawList("/trending/tv/week",params,"tv");}],
+    ["douban",function(){return loadDoubanHotListWithTmdb({url:"https://www.douban.com/doubanapp/dispatch?uri=/subject_collection/tv_real_time_hotest/&dt_dapp=1",type:"tv",page:page});}],
+    ["tmdb",function(){return loadTodayHotTV({page:page,language:"zh-CN"});}]
+  ]);
+}
+async function loadMergedHotMovies(params){
+  var page=(params&&params.page)||1;
+  return __ysMerged(params,[
+    ["platform",function(){return __ysTmdbRawList("/discover/movie",params,"movie",{sort_by:"popularity.desc","vote_count.gte":10});}],
+    ["douban",function(){return loadDoubanHotListWithTmdb({url:"https://www.douban.com/doubanapp/dispatch?uri=/subject_collection/movie_real_time_hotest/&dt_dapp=1",type:"movie",page:page});}],
+    ["tmdb",function(){return loadTodayHotMovies({page:page,language:"zh-CN"});}]
+  ]);
+}
+async function loadMergedTopTV(params){
+  var page=(params&&params.page)||1;
+  return __ysMerged(params,[
+    ["tmdb",function(){return tmdbTopRated({type:"tv",language:"zh-CN",page:page});}],
+    ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250",limit:"40"});}]
+  ]);
+}
+async function loadMergedTopMovies(params){
+  var page=(params&&params.page)||1;
+  return __ysMerged(params,[
+    ["tmdb",function(){return tmdbTopRated({type:"movie",language:"zh-CN",page:page});}],
+    ["douban",function(){return page>1?[]:loadDoubanItemsFromApi({url:"https://m.douban.com/rexxar/api/v2/subject_collection/movie_top250/items",limit:"40"});}],
+    ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/top/?ref_=nv_mv_250",limit:"40"});}]
+  ]);
+}
 
 // 无播放资源的信息模块：显式声明 stream 入口恒返 []，
 // 宿主详情页调用得空即不列为播放资源（否则 url 条目来源模块被列「按需解析」假资源）。
