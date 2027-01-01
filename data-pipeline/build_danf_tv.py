@@ -91,9 +91,8 @@ GROUPS = [
     ("热门电视剧", ["热门·全球剧集", "热门·豆瓣剧集", "热门·TMDB剧集",
               "热门·国漫", "热门·Bangumi动漫", "热门·纪录片"]),
     ("热门电影", ["热门·电影", "热门·豆瓣电影", "热门·TMDB电影"]),
-    ("高分电视剧", ["高分·TMDB剧集", "IMDb Top250剧集",
-              "Bangumi动漫总排行", "高分·纪录片"]),
-    ("高分电影", ["高分·TMDB电影", "豆瓣Top250", "IMDb Top250电影"]),
+    ("高分电视剧", ["IMDb Top250剧集"]),
+    ("高分电影", ["高分·TMDB电影", "豆瓣Top250"]),
 ]
 
 
@@ -446,11 +445,17 @@ def load_imdb_embedded(http, online=True):
     return out["movies"], out["tv"]
 
 
+# 复用荐豆瓣 Imdb250 现成中文名/海报（jar内嵌，Wikidata+TVmaze）
+IMDB_TV_CN = {'tt0903747': ['绝命毒师', 'https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg'], 'tt0185906': ['兄弟连', 'https://static.tvmaze.com/uploads/images/original_untouched/80/201679.jpg'], 'tt0795176': ['地球脉动', 'https://static.tvmaze.com/uploads/images/original_untouched/6/15320.jpg'], 'tt5491994': ['地球脉动2', 'https://static.tvmaze.com/uploads/images/original_untouched/87/219457.jpg'], 'tt7366338': ['切尔诺贝利', 'https://static.tvmaze.com/uploads/images/original_untouched/193/482599.jpg'], 'tt0417299': ['降世神通：最后的气宗', 'https://static.tvmaze.com/uploads/images/original_untouched/79/199224.jpg'], 'tt0306414': ['火线', 'https://static.tvmaze.com/uploads/images/original_untouched/504/1260189.jpg'], 'tt0944947': ['权力的游戏', 'https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg'], 'tt0141842': ['黑道家族', 'https://static.tvmaze.com/uploads/images/original_untouched/4/11341.jpg'], 'tt12392504': ['Scam 1992: The Harshad Mehta Story', 'https://static.tvmaze.com/uploads/images/original_untouched/521/1304758.jpg'], 'tt2395695': ['宇宙：时空之旅', 'https://static.tvmaze.com/uploads/images/original_untouched/402/1006408.jpg'], 'tt6769208': ['蓝色星球2', 'https://static.tvmaze.com/uploads/images/original_untouched/133/332926.jpg'], 'tt0081846': ['宇宙：个人游记', ''], 'tt2560140': ['进击的巨人', 'https://static.tvmaze.com/uploads/images/original_untouched/632/1582290.jpg'], 'tt30263074': ['Sapne Vs Everyone', 'https://static.tvmaze.com/uploads/images/original_untouched/623/1558934.jpg'], 'tt14392248': ['Aspirants', 'https://static.tvmaze.com/uploads/images/original_untouched/632/1582225.jpg'], 'tt1355642': ['钢之炼金术师FA', 'https://static.tvmaze.com/uploads/images/original_untouched/485/1214095.jpg'], 'tt9253866': ['我们的星球', 'https://static.tvmaze.com/uploads/images/original_untouched/606/1516540.jpg'], 'tt7678620': ['布鲁伊', 'https://static.tvmaze.com/uploads/images/original_untouched/512/1281879.jpg'], 'tt38268282': ['JoJo的奇妙冒险 飙马野郎', 'https://static.tvmaze.com/uploads/images/original_untouched/617/1544931.jpg'], 'tt1475582': ['神探夏洛克', 'https://static.tvmaze.com/uploads/images/original_untouched/171/428042.jpg'], 'tt3032476': ['风骚律师', 'https://static.tvmaze.com/uploads/images/original_untouched/501/1253515.jpg'], 'tt0386676': ['办公室', 'https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg'], 'tt2861424': ['瑞克和莫蒂', 'https://static.tvmaze.com/uploads/images/original_untouched/626/1566363.jpg'], 'tt11126994': ['英雄联盟：双城之战', 'https://static.tvmaze.com/uploads/images/original_untouched/536/1340287.jpg'], 'tt0388629': ['海贼王', 'https://static.tvmaze.com/uploads/images/original_untouched/504/1262497.jpg'], 'tt5622316': ['The Chosen', 'https://static.tvmaze.com/uploads/images/original_untouched/646/1615872.jpg'], 'tt2098220': ['全职猎人', 'https://static.tvmaze.com/uploads/images/original_untouched/223/559165.jpg'], 'tt8420184': ['最后一舞', 'https://static.tvmaze.com/uploads/images/original_untouched/252/632118.jpg'], 'tt0071075': ['战争的世界', 'https://static.tvmaze.com/uploads/images/original_untouched/17/43921.jpg'], 'tt33043892': ['嗜血法医：复活', 'https://static.tvmaze.com/uploads/images/original_untouched/649/1623432.jpg'], 'tt0103359': ['蝙蝠侠动画系列', 'https://static.tvmaze.com/uploads/images/original_untouched/80/202273.jpg'], 'tt12004706': ['Panchayat', 'https://static.tvmaze.com/uploads/images/original_untouched/517/1293627.jpg'], 'tt14986406': ['死神 千年血战篇', 'https://static.tvmaze.com/uploads/images/original_untouched/630/1575962.jpg'], 'tt0052520': ['阴阳魔界', 'https://static.tvmaze.com/uploads/images/original_untouched/398/996733.jpg'], 'tt1533395': ['生命', 'https://static.tvmaze.com/uploads/images/original_untouched/7/18380.jpg'], 'tt1831164': ['Leyla and Mecnun', 'https://static.tvmaze.com/uploads/images/original_untouched/383/959368.jpg'], 'tt9432978': ['Kota Factory', 'https://static.tvmaze.com/uploads/images/original_untouched/521/1304802.jpg'], 'tt10541088': ['克拉克森的农场', 'https://static.tvmaze.com/uploads/images/original_untouched/628/1571785.jpg'], 'tt4742876': ['TVF Pitchers', 'https://static.tvmaze.com/uploads/images/original_untouched/27/67766.jpg']}
+
+
 def imdb_row(embedded, tmdb, cache, media_type):
     """内嵌名单前 40；有 key 时 TMDB find 富集中文名/海报（带缓存）。"""
     entries = []
     for imdb_id, rating, year, en_title in embedded[:TARGET]:
         name, pic, yr = en_title, "", year
+        if media_type == "tv" and imdb_id in IMDB_TV_CN:
+            name, pic = IMDB_TV_CN[imdb_id][0], IMDB_TV_CN[imdb_id][1]
         if tmdb.enabled:
             hit = cache.get(imdb_id)
             if hit is None:
@@ -704,9 +709,7 @@ def build_rows(http, tmdb, pipe, online=True):
     tmdb_or("高分·TMDB电影",
             lambda: tmdb.list_rows("movie/top_rated", media_type="movie"),
             "tmdb:movie/top_rated",
-            norm_list(by_rating((douban.get("movie") or []) +
-                                (douban.get("movie_showing") or []))),
-            "douban-hot.movie+movie_showing按评分降序")
+            [], "无TMDB key不造榜，等Actions top_rated原序")
 
     # 豆瓣Top250 直抓（与影视榜单同源集合）
     top250_items, top250_src = [], "douban:movie_top250"
@@ -857,6 +860,35 @@ def collect_episode_totals(obj, out):
             collect_episode_totals(v, out)
 
 
+def collect_known_fields(obj, ratings, curs):
+    if isinstance(obj, dict):
+        name = str(obj.get("title") or obj.get("name") or "").strip()
+        ep = str(obj.get("episodeText") or obj.get("remarks") or "")
+        if name:
+            m = re.search(r"★\s*([0-9.]+)", ep)
+            if m: ratings.setdefault(title_key(name), m.group(1))
+            m = re.search(r"更新至\s*(\d+)(?:\s*/\s*\d+)?\s*集", ep)
+            if m: curs.setdefault(title_key(name), int(m.group(1)))
+        for v in obj.values(): collect_known_fields(v, ratings, curs)
+    elif isinstance(obj, list):
+        for v in obj: collect_known_fields(v, ratings, curs)
+
+
+def douban_episode(http, name, year):
+    try:
+        url = "https://movie.douban.com/j/subject_suggest?" + urllib.parse.urlencode({"q": SEASON_RE.sub("", name).strip()})
+        req = urllib.request.Request(url, headers={"User-Agent": MOBILE_UA, "Referer": "https://movie.douban.com/"})
+        with urllib.request.urlopen(req, timeout=6) as resp:
+            data = json.loads(resp.read().decode("utf-8", "replace"))
+    except Exception:
+        return 0
+    for d in data or []:
+        if title_key(d.get("title") or "") == title_key(name) and (not year or str(d.get("year") or "") == str(year)):
+            try: return int(d.get("episode") or 0)
+            except Exception: return 0
+    return 0
+
+
 def enrich_posters(rows, pipe, prev_rows, tmdb):
     """海报兜底顺序 TMDB -> IMDb -> 豆瓣/原图；集数补总集数写 cur/total。
 
@@ -980,6 +1012,36 @@ def enrich_posters(rows, pipe, prev_rows, tmdb):
     for r in rows:
         for item in r["items"]:
             item.pop("_tmdb", None)
+    # 全面补齐：评分/集数先跨行复用，集数再豆瓣 suggest（免key），TMDB行同理
+    ratings, curs = {}, {}
+    collect_known_fields(pipe, ratings, curs)
+    collect_known_fields(prev_rows, ratings, curs)
+    collect_known_fields(rows, ratings, curs)
+    ep_cache = {}
+    for r in rows:
+        if r["name"] in MOVIE_ROWS: continue
+        for item in r["items"]:
+            rem = item.get("remarks") or ""
+            if "上线" in rem: continue
+            cur = curs.get(title_key(item["name"]), 0)
+            if not re.search(r"集|期", rem):
+                if not cur:
+                    ck = title_key(item["name"])
+                    if ck not in ep_cache:
+                        ep_cache[ck] = douban_episode(tmdb.http, item["name"], item.get("year") or "")
+                    cur = ep_cache[ck]
+                if cur:
+                    total = totals.get(title_key(item["name"]), 0)
+                    ep = f"更新至{cur}/{total}集" if total and total > cur else (f"全{total}集" if total == cur else f"更新至{cur}集")
+                    item["remarks"] = ep + (" · " + rem if rem else "")
+                    rem = item["remarks"]
+    for r in rows:
+        for item in r["items"]:
+            rem = item.get("remarks") or ""
+            if "★" not in rem:
+                rating = ratings.get(title_key(item["name"]))
+                if rating:
+                    item["remarks"] = (rem + " · " if rem else "") + f"★{rating}"
     stats = {}
     for r in rows:
         for item in r["items"]:
@@ -1031,7 +1093,8 @@ def main(argv=None):
     except Exception:
         pass
     for r in rows:
-        if not r["items"] and prev.get(r["name"], {}).get("items"):
+        if not r["items"] and prev.get(r["name"], {}).get("items") and not (
+                r["name"].startswith("高分") and str(prev[r["name"]].get("source","")).startswith("fallback")):
             print(f"  ! {r['name']} 本轮为空，沿用上一版", file=sys.stderr)
             r["items"] = prev[r["name"]]["items"]
             r["source"] += "+retained-previous"
