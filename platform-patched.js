@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.26",
+  version: "2.2.27",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -2757,8 +2757,34 @@ async function loadQqTeaserMerged(params = {}) {
       && !TEASER_LIVE_ACTION_TITLE.test(String(entry.displayTitle || entry.title || "")));
     const filter = params.tag && params.tag !== "all" ? String(params.tag) : "";
     const sort = ["heat", "updated", "new", "rating"].includes(params.sort) ? params.sort : "heat";
-    const sorted = teaserSort(filterByYear(merged.filter(entry => teaserMatches(entry, filter)), params.filter_year), sort);
-    const teaserItems = Utils.paginate(sorted, Math.max(1, parseInt(params.page, 10) || 1), 12).map(entry => {
+    let sorted = teaserSort(filterByYear(merged.filter(entry => teaserMatches(entry, filter)), params.filter_year), sort);
+    // 国产综艺左拉补齐约40（2027-01-01）：原分页12条/页是左滑少的主因，
+    // 改40条/页与其它行一致；源头去重后仍不足40时（qq-teaser 综艺有效
+    // 约33条+芒果现场匹配），用 TMDB discover 国产综艺（真人秀/脱口秀）
+    // 热门补尾去重，源榜单在前口径不变。带标签/年份筛选时不补。
+    const pageNum = Math.max(1, parseInt(params.page, 10) || 1);
+    if (channel === "variety" && !filter && (!params.filter_year || params.filter_year === "all") && pageNum === 1 && sorted.length < 40) {
+      try {
+        const seen = new Set(sorted.map(e => Number(e.tmdbId)));
+        const extra = [];
+        for (let pg = 1; pg <= 3 && sorted.length + extra.length < 40; pg++) {
+          const d = await Widget.tmdb.get("discover/tv", { params: { language: "zh-CN", sort_by: "popularity.desc", page: pg, "vote_count.gte": 2, with_origin_country: "CN", with_genres: "10764|10767" } });
+          for (const r of (d && d.results) || []) {
+            if (!r || !r.id || seen.has(r.id) || !r.poster_path) continue;
+            seen.add(r.id);
+            extra.push({ source: "tmdb", tmdbId: r.id, mediaType: "tv",
+              title: r.name || r.original_name || "", displayTitle: r.name || r.original_name || "",
+              teaser: "", tags: (r.genre_ids || []).includes(10767) ? ["脱口秀"] : ["真人秀"],
+              episodeText: "", releaseDate: r.first_air_date || "", lastUpdateDate: r.first_air_date || "",
+              rating: r.vote_average || 0, popularity: r.popularity || 0,
+              posterPath: r.poster_path, backdropPath: r.backdrop_path || "" });
+            if (sorted.length + extra.length >= 40) break;
+          }
+        }
+        sorted = [...sorted, ...extra];
+      } catch (e) { /* 补齐失败保留源榜单 */ }
+    }
+    const teaserItems = Utils.paginate(sorted, pageNum, 40).map(entry => {
       const mediaType = entry.mediaType === "movie" ? "movie" : "tv";
       const tmdbId = Number(entry.tmdbId);
       const link = `tmdb:${mediaType}:${tmdbId}`;

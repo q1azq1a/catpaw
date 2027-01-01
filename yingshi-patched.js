@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.35",
+  version: "1.3.36",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -2594,9 +2594,40 @@ async function __ysOrig_loadDoubanHotListWithTmdb(params = {}) {
   });
   
   const processedItemsWithMultiDetection = detectAndAssignTypePreferences(processedItems);
-  
+
   const imdbItems = await fetchImdbItemsForDouban(processedItemsWithMultiDetection);
-  return imdbItems;
+  // 豆瓣实时热榜左拉补齐约40（2027-01-01）：源头固定10条、匹配后更少，
+  // 首页左滑很少。剧集/电影实时热榜在无筛选/默认排序时，用 TMDB
+  // discover 同类热门补尾去重至40，豆瓣榜单在前口径不变；书影音
+  // 综合榜与带筛选/排序时不补。补齐失败保留豆瓣原榜。
+  const hotKind = collectionId === "tv_real_time_hotest" ? "tv"
+    : collectionId === "movie_real_time_hotest" ? "movie" : "";
+  const noLocalFilter = !params.filter_year && (!params.sort_type || params.sort_type === "default");
+  if (!hotKind || params.type !== hotKind || !noLocalFilter || imdbItems.length >= 40) return imdbItems;
+  try {
+    const seen = new Set(imdbItems.map(it => Math.floor(Number(it && it.id)) || 0));
+    const extra = [];
+    for (let pg = 1; pg <= 3 && imdbItems.length + extra.length < 40; pg++) {
+      const d = await Widget.tmdb.get("discover/" + hotKind, { params: { language: "zh-CN", sort_by: "popularity.desc", page: pg, "vote_count.gte": 10, include_adult: false } });
+      for (const r of (d && d.results) || []) {
+        if (!r || !r.id || seen.has(r.id) || !r.poster_path) continue;
+        seen.add(r.id);
+        extra.push({
+          id: r.id, type: "tmdb",
+          title: hotKind === "tv" ? (r.name || r.original_name || "") : (r.title || r.original_title || ""),
+          description: r.overview || "",
+          releaseDate: hotKind === "tv" ? (r.first_air_date || "") : (r.release_date || ""),
+          backdropPath: r.backdrop_path || "", posterPath: r.poster_path,
+          rating: r.vote_average || 0, mediaType: hotKind,
+          genreTitle: (r.genre_ids || []).map(id => mapTmdbGenreIdToChineseName(id)).filter(Boolean).join("•")
+        });
+        if (imdbItems.length + extra.length >= 40) break;
+      }
+    }
+    return filterBlockedItems([...imdbItems, ...extra]).slice(0, 40);
+  } catch (e) {
+    return imdbItems;
+  }
 }
 
 async function __ysOrig_loadDoubanRecommendMovies(params = {}) {
