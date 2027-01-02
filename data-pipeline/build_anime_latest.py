@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Danf「最新·动漫」管道预构建：anime-latest.json。
 
-四源合并（窗口统一过去 180 天含今天，未来日期不进；按首播/上映日期
+四源合并（窗口统一过去 90 天含今天，未来日期不进；按首播/上映日期
 统一降序，同日 popularity（热度）、voteCount（票数）降序；去重
 (mediaType, tmdbId) + 归一化标题（剥季号）；封顶 120）：
   - bangumi：bgm.tv/anime/browser?sort=trends 拉深 10 页（复用
@@ -31,7 +31,7 @@
     .top-douban-cache.json）；releaseDate 取 TMDB 首播日，第 2 季
     起的条目再查 TMDB season air_date 取该季精确首播日（与
     fetch_douban match_upcoming 同款校验：季年份与豆瓣年份差
-    >1 视为季号对不上、不用），再按 180 天窗口过滤。region 按
+    >1 视为季号对不上、不用），再按 90 天窗口过滤。region 按
     TMDB origin / 豆瓣地区文案判 guoman（CN/HK/TW）/ riman
     （JP），其它地区丢弃（本行口径国漫+日漫+剧场版）。
   - tmdb_juchang：TMDB discover/movie with_genres=16 +
@@ -94,7 +94,7 @@ import fetch_douban as fd
 
 HERE = Path(__file__).resolve().parent
 FILENAME = "anime-latest.json"
-WINDOW_DAYS = 180
+WINDOW_DAYS = 90
 CAP = 120
 MIN_MERGED = 30
 BGM_PAGES = 10
