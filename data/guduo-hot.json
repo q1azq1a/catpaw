@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T21:58:37+08:00",
+ "generated_at": "2027-01-02T23:01:32+08:00",
  "source": "骨朵数据 d2.guduomedia.com 公开热度指数排行榜（前20）",
  "days": {
   "剧集": "2027-01-01",
@@ -7,9 +7,7 @@
   "综艺": "2027-01-01",
   "电影": "2027-01-01"
  },
- "category_errors": {
-  "电影": "RemoteDisconnected: Remote end closed connection without response (https://d2.guduomedia.com/api/days?category=MOVIE&sub=NETWORK_MOVIE&type=DAILY)"
- },
+ "category_errors": {},
  "categories": {
   "剧集": [
    {

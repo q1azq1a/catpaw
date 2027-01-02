@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T22:03:18+08:00",
+ "generated_at": "2027-01-02T23:04:32+08:00",
  "total": 290,
  "counts": {
   "tmdb_raw": 250,
@@ -462,11 +462,11 @@
     "mediaType": "tv",
     "releaseDate": "2002-06-02",
     "genreTitle": "犯罪,剧情",
-    "rating": 8.6,
+    "rating": 8.648,
     "posterPath": "/l7IGMf2TJVsDSUgP5rYWy5wjSMR.jpg",
     "backdropPath": "/aQTtua5pG490fMfeKgtYg5B853e.jpg",
     "description": "巴尔的摩的毒品集中地，巴克斯戴尔贩毒集团被卷入一宗谋杀案中，吉米·麦克纳提受命组织一个由杀人犯和贩毒者组成的团队，来对付毒品头子阿文。阿文有一群忠心耿耿的拥护者，而且眼线众多。得到密报后，他们一方面装作与政府合作，另一方面暗中与对手奥尔玛较劲，奥尔玛曾经抢夺过阿文的毒品，并转手倒卖。调查监督员德里克·丹尼尔斯此时正面临因受贿被调查的麻烦。",
-    "voteCount": 2985,
+    "voteCount": 2987,
     "origin": [
      "US"
     ],
@@ -538,7 +538,7 @@
     "posterPath": "/9VqVphrJ7k9k2atBMfNZ0cg5Rdp.jpg",
     "backdropPath": "/smSbK5cd8T9XHcxEUcems23BDEF.jpg",
     "description": "高丽时期的大将军金侁（孔刘 饰）因为受到王的猜忌而遇害，死后获得了诅咒般的能力——“永生”和强大的能力。拥有不死之身的“鬼怪”金侁，为了结束自己无限循环的生活必需找到一位人类新娘，却在寻找途中阴差阳错与失去记忆的阴间使者王黎（李栋旭 饰）开始了奇妙“同居”生活，两人在遇到了传说中的“鬼怪新娘”——一个“命中注定要死”的少女池恩倬（金高银 饰）之后，充满浪漫奇幻的故事就此拉来序幕。",
-    "voteCount": 3161,
+    "voteCount": 3162,
     "origin": [
      "KR"
     ],
@@ -562,24 +562,6 @@
     ],
     "ended": true,
     "lastAirDate": "2001-11-04"
-   },
-   {
-    "tmdbId": 280945,
-    "id": 280945,
-    "title": "暴君的厨师",
-    "mediaType": "tv",
-    "releaseDate": "2025-08-23",
-    "genreTitle": "剧情,科幻奇幻",
-    "rating": 8.61,
-    "posterPath": "/ySzkqF3tyF36lv1VZEHmKCv3XcH.jpg",
-    "backdropPath": "/ttbmzTZHTzqDK4JniKonMrsQath.jpg",
-    "description": "手艺精湛的主厨穿越时空来到朝鲜时代，遇见了一位专横的君王。她的现代料理掳获了他的味蕾，不过各种宫廷挑战正在等着她。",
-    "voteCount": 278,
-    "origin": [
-     "KR"
-    ],
-    "ended": true,
-    "lastAirDate": "2025-09-28"
    },
    {
     "tmdbId": 230923,
@@ -618,22 +600,22 @@
     "lastAirDate": "2012-01-06"
    },
    {
-    "tmdbId": 62914,
-    "id": 62914,
-    "title": "校园哲学家",
+    "tmdbId": 280945,
+    "id": 280945,
+    "title": "暴君的厨师",
     "mediaType": "tv",
-    "releaseDate": "2015-09-14",
-    "genreTitle": "喜剧,剧情",
-    "rating": 8.592,
-    "posterPath": "/wQaGnuwIHhmB1jgY6CM3rJgScYR.jpg",
-    "backdropPath": "/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
-    "description": "故事主角是中年失业、带着儿子投奔老母亲的哲学老师梅利（Merlí）。他性格古怪、自私、毒舌，甚至有点好色，但他走进教室的那一刻，他就是亚里士多德转世。他把他的学生们称为“逍遥学派（Peripatetics）”，每一集都以一位哲学家命名（如：苏格拉底、尼采、叔本华等）。\n\n梅利不教学生怎么考试，他教学生怎么**“反叛”**。他鼓励 Pol（就是衍生剧男主）去面对家庭的贫穷，鼓励他的儿子 Bruno 接受自己的性取向，鼓励所有学生去质疑法律、道德和家庭。这 3 季记录了这群少年从高一到毕业的三年时光，直到最后那个让人心碎又感叹不已的结局。",
-    "voteCount": 1198,
+    "releaseDate": "2025-08-23",
+    "genreTitle": "剧情,科幻奇幻",
+    "rating": 8.611,
+    "posterPath": "/ySzkqF3tyF36lv1VZEHmKCv3XcH.jpg",
+    "backdropPath": "/ttbmzTZHTzqDK4JniKonMrsQath.jpg",
+    "description": "手艺精湛的主厨穿越时空来到朝鲜时代，遇见了一位专横的君王。她的现代料理掳获了他的味蕾，不过各种宫廷挑战正在等着她。",
+    "voteCount": 279,
     "origin": [
-     "ES"
+     "KR"
     ],
     "ended": true,
-    "lastAirDate": "2018-01-15"
+    "lastAirDate": "2025-09-28"
    },
    {
     "tmdbId": 119464,
@@ -654,6 +636,24 @@
     "lastAirDate": "2021-04-27"
    },
    {
+    "tmdbId": 62914,
+    "id": 62914,
+    "title": "校园哲学家",
+    "mediaType": "tv",
+    "releaseDate": "2015-09-14",
+    "genreTitle": "喜剧,剧情",
+    "rating": 8.592,
+    "posterPath": "/wQaGnuwIHhmB1jgY6CM3rJgScYR.jpg",
+    "backdropPath": "/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
+    "description": "故事主角是中年失业、带着儿子投奔老母亲的哲学老师梅利（Merlí）。他性格古怪、自私、毒舌，甚至有点好色，但他走进教室的那一刻，他就是亚里士多德转世。他把他的学生们称为“逍遥学派（Peripatetics）”，每一集都以一位哲学家命名（如：苏格拉底、尼采、叔本华等）。\n\n梅利不教学生怎么考试，他教学生怎么**“反叛”**。他鼓励 Pol（就是衍生剧男主）去面对家庭的贫穷，鼓励他的儿子 Bruno 接受自己的性取向，鼓励所有学生去质疑法律、道德和家庭。这 3 季记录了这群少年从高一到毕业的三年时光，直到最后那个让人心碎又感叹不已的结局。",
+    "voteCount": 1198,
+    "origin": [
+     "ES"
+    ],
+    "ended": true,
+    "lastAirDate": "2018-01-15"
+   },
+   {
     "tmdbId": 2316,
     "id": 2316,
     "title": "办公室",
@@ -664,7 +664,7 @@
     "posterPath": "/mzJ5Mlg7aWN8cFzZrBJ0Z6RNBt9.jpg",
     "backdropPath": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
     "description": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
-    "voteCount": 5886,
+    "voteCount": 5887,
     "origin": [
      "US"
     ],
@@ -7502,7 +7502,7 @@
    "posterPath": "/l7IGMf2TJVsDSUgP5rYWy5wjSMR.jpg",
    "backdropPath": "/aQTtua5pG490fMfeKgtYg5B853e.jpg",
    "description": "巴尔的摩的毒品集中地，巴克斯戴尔贩毒集团被卷入一宗谋杀案中，吉米·麦克纳提受命组织一个由杀人犯和贩毒者组成的团队，来对付毒品头子阿文。阿文有一群忠心耿耿的拥护者，而且眼线众多。得到密报后，他们一方面装作与政府合作，另一方面暗中与对手奥尔玛较劲，奥尔玛曾经抢夺过阿文的毒品，并转手倒卖。调查监督员德里克·丹尼尔斯此时正面临因受贿被调查的麻烦。",
-   "voteCount": 2985,
+   "voteCount": 2987,
    "origin": [
     "US"
    ],
@@ -7852,7 +7852,7 @@
    "posterPath": "/mzJ5Mlg7aWN8cFzZrBJ0Z6RNBt9.jpg",
    "backdropPath": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
    "description": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
-   "voteCount": 5886,
+   "voteCount": 5887,
    "origin": [
     "US"
    ],
@@ -8079,7 +8079,7 @@
    "posterPath": "/9VqVphrJ7k9k2atBMfNZ0cg5Rdp.jpg",
    "backdropPath": "/smSbK5cd8T9XHcxEUcems23BDEF.jpg",
    "description": "高丽时期的大将军金侁（孔刘 饰）因为受到王的猜忌而遇害，死后获得了诅咒般的能力——“永生”和强大的能力。拥有不死之身的“鬼怪”金侁，为了结束自己无限循环的生活必需找到一位人类新娘，却在寻找途中阴差阳错与失去记忆的阴间使者王黎（李栋旭 饰）开始了奇妙“同居”生活，两人在遇到了传说中的“鬼怪新娘”——一个“命中注定要死”的少女池恩倬（金高银 饰）之后，充满浪漫奇幻的故事就此拉来序幕。",
-   "voteCount": 3161,
+   "voteCount": 3162,
    "origin": [
     "KR"
    ],

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T22:04:59+08:00",
+ "generated_at": "2027-01-02T23:05:24+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -2338,31 +2338,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq7639526724287400",
-    "title": "不留活口",
-    "displayTitle": "不留活口",
-    "teaser": "逃兵归来血洗匪窝",
-    "tags": [
-     "犯罪",
-     "喜剧"
-    ],
-    "year": "2026",
-    "tmdbId": 1709565,
-    "mediaType": "movie",
-    "posterPath": "/sePE65oFsMYz6z9MkYV3djRe7yo.jpg",
-    "backdropPath": "/kfBc4yh6DoaoxUCnJNNa4GWe0mI.jpg",
-    "genreIds": [
-     35,
-     80
-    ],
-    "releaseDate": "2026-06-06",
-    "lastUpdateDate": "2026-06-06",
-    "rating": 6.0,
-    "voteCount": 1,
-    "popularity": 1.2464
-   },
-   {
-    "source": "iq",
     "cid": "iq8309335207054800",
     "title": "万米危机",
     "displayTitle": "万米危机",
@@ -2466,6 +2441,31 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.9979
+   },
+   {
+    "source": "iq",
+    "cid": "iq7639526724287400",
+    "title": "不留活口",
+    "displayTitle": "不留活口",
+    "teaser": "逃兵归来血洗匪窝",
+    "tags": [
+     "犯罪",
+     "喜剧"
+    ],
+    "year": "2026",
+    "tmdbId": 1709565,
+    "mediaType": "movie",
+    "posterPath": "/sePE65oFsMYz6z9MkYV3djRe7yo.jpg",
+    "backdropPath": "/kfBc4yh6DoaoxUCnJNNa4GWe0mI.jpg",
+    "genreIds": [
+     35,
+     80
+    ],
+    "releaseDate": "2026-06-06",
+    "lastUpdateDate": "2026-06-06",
+    "rating": 6.0,
+    "voteCount": 1,
+    "popularity": 1.2464
    },
    {
     "source": "iq",
@@ -4135,20 +4135,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg934741",
-    "title": "你好，星期六 2027",
-    "displayTitle": "你好，星期六 2027",
-    "teaser": "棚内周播趣味艺能综艺秀",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2027",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-02",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg930640",
     "title": "2026-2027湖南卫视芒果TV跨年演唱会",
     "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
@@ -4158,6 +4144,20 @@
      "演唱会"
     ],
     "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-02",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg934741",
+    "title": "你好，星期六 2027",
+    "displayTitle": "你好，星期六 2027",
+    "teaser": "棚内周播趣味艺能综艺秀",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2027",
     "mediaType": "tv",
     "lastUpdateDate": "2027-01-02",
     "rating": 0
@@ -4571,6 +4571,20 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg927615",
+    "title": "佩你健康",
+    "displayTitle": "佩你健康",
+    "teaser": "中青年女性专属健康类视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg929769",
     "title": "地球之极·侣行",
     "displayTitle": "地球之极·侣行",
@@ -4615,20 +4629,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg927615",
-    "title": "佩你健康",
-    "displayTitle": "佩你健康",
-    "teaser": "中青年女性专属健康类视频播客",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg935251",
     "title": "热力新舞台",
     "displayTitle": "热力新舞台",
@@ -4657,20 +4657,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg905413",
-    "title": "乐book之·中场未竟",
-    "displayTitle": "乐book之·中场未竟",
-    "teaser": "以及在不确定里继续生活的方式。",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg934239",
     "title": "创投新势力",
     "displayTitle": "创投新势力",
@@ -4691,6 +4677,20 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.1635
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg905413",
+    "title": "乐book之·中场未竟",
+    "displayTitle": "乐book之·中场未竟",
+    "teaser": "以及在不确定里继续生活的方式。",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
    },
    {
     "source": "mgtv",
@@ -6734,6 +6734,33 @@
    },
    {
     "source": "bili",
+    "cid": "bili45962",
+    "title": "将夜",
+    "displayTitle": "将夜",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全19话",
+    "tmdbId": 83612,
+    "mediaType": "tv",
+    "posterPath": "/q8kBDPvFvEOdCqCC2ZkdPpb7xKo.jpg",
+    "backdropPath": "/BEFRywZsOvGloyhPNczhnNlRqw.jpg",
+    "genreIds": [
+     10759,
+     18,
+     10765
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2018-10-31",
+    "rating": 7.5,
+    "voteCount": 38,
+    "popularity": 70.4277
+   },
+   {
+    "source": "bili",
     "cid": "bili1700",
     "title": "王牌御史",
     "displayTitle": "王牌御史",
@@ -6759,33 +6786,6 @@
     "rating": 8.0,
     "voteCount": 2,
     "popularity": 2.8
-   },
-   {
-    "source": "bili",
-    "cid": "bili45962",
-    "title": "将夜",
-    "displayTitle": "将夜",
-    "tags": [
-     "国创",
-     "动画"
-    ],
-    "episodeText": "全19话",
-    "tmdbId": 83612,
-    "mediaType": "tv",
-    "posterPath": "/q8kBDPvFvEOdCqCC2ZkdPpb7xKo.jpg",
-    "backdropPath": "/BEFRywZsOvGloyhPNczhnNlRqw.jpg",
-    "genreIds": [
-     10759,
-     18,
-     10765
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2018-10-31",
-    "rating": 7.5,
-    "voteCount": 38,
-    "popularity": 70.4277
    },
    {
     "source": "bili",
@@ -6816,32 +6816,6 @@
    },
    {
     "source": "bili",
-    "cid": "bili24971",
-    "title": "请吃红小豆吧！",
-    "displayTitle": "请吃红小豆吧！",
-    "tags": [
-     "国创",
-     "动画"
-    ],
-    "episodeText": "全12话",
-    "tmdbId": 126898,
-    "mediaType": "tv",
-    "posterPath": "/i0NMdmLt4PLxORLCT8fmvmru3la.jpg",
-    "backdropPath": "/7u5NSjA4IG9kc8ToX9R8On2SpJ5.jpg",
-    "genreIds": [
-     16,
-     35
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2018-07-05",
-    "rating": 7.2,
-    "voteCount": 5,
-    "popularity": 2.289
-   },
-   {
-    "source": "bili",
     "cid": "bili5885",
     "title": "京剧猫",
     "displayTitle": "京剧猫",
@@ -6867,6 +6841,32 @@
     "rating": 9.0,
     "voteCount": 2,
     "popularity": 96.0703
+   },
+   {
+    "source": "bili",
+    "cid": "bili24971",
+    "title": "请吃红小豆吧！",
+    "displayTitle": "请吃红小豆吧！",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全12话",
+    "tmdbId": 126898,
+    "mediaType": "tv",
+    "posterPath": "/i0NMdmLt4PLxORLCT8fmvmru3la.jpg",
+    "backdropPath": "/7u5NSjA4IG9kc8ToX9R8On2SpJ5.jpg",
+    "genreIds": [
+     16,
+     35
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2018-07-05",
+    "rating": 7.2,
+    "voteCount": 5,
+    "popularity": 2.289
    },
    {
     "source": "bili",
@@ -7097,6 +7097,19 @@
    },
    {
     "source": "bili",
+    "cid": "bili25469",
+    "title": "如果历史是一群喵 1-3季",
+    "displayTitle": "如果历史是一群喵 1-3季",
+    "tags": [
+     "国创",
+     "动画"
+    ],
+    "episodeText": "全38话",
+    "mediaType": "tv",
+    "rating": 9.7
+   },
+   {
+    "source": "bili",
     "cid": "bili43554",
     "title": "凸变英雄X",
     "displayTitle": "凸变英雄X",
@@ -7121,19 +7134,6 @@
     "rating": 8.5,
     "voteCount": 155,
     "popularity": 18.5296
-   },
-   {
-    "source": "bili",
-    "cid": "bili25469",
-    "title": "如果历史是一群喵 1-3季",
-    "displayTitle": "如果历史是一群喵 1-3季",
-    "tags": [
-     "国创",
-     "动画"
-    ],
-    "episodeText": "全38话",
-    "mediaType": "tv",
-    "rating": 9.7
    },
    {
     "source": "bili",
@@ -7164,14 +7164,14 @@
    },
    {
     "source": "bili",
-    "cid": "bili73972",
+    "cid": "bili26194",
     "title": "仙王的日常生活",
     "displayTitle": "仙王的日常生活",
     "tags": [
      "国创",
      "动画"
     ],
-    "episodeText": "全12话",
+    "episodeText": "全15话",
     "tmdbId": 98123,
     "mediaType": "tv",
     "posterPath": "/AqWoHl346Xw6KXi6qqbJqnfeU4B.jpg",
@@ -7192,16 +7192,30 @@
    },
    {
     "source": "bili",
-    "cid": "bili97550",
-    "title": "虫小绿历史为什么之穿越篇",
-    "displayTitle": "虫小绿历史为什么之穿越篇",
+    "cid": "bili118920",
+    "title": "百日成王",
+    "displayTitle": "百日成王",
     "tags": [
      "国创",
      "动画"
     ],
-    "episodeText": "更新至102话",
+    "episodeText": "全25话",
+    "tmdbId": 326844,
     "mediaType": "tv",
-    "rating": 0
+    "posterPath": "/pUQVZGKxODzRNTAD91DK4tu3qZS.jpg",
+    "backdropPath": "/sCiAP45k7IvngU9xXdLobauW17f.jpg",
+    "genreIds": [
+     16,
+     10759,
+     10765
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-07-03",
+    "rating": 6.7,
+    "voteCount": 3,
+    "popularity": 7.6506
    },
    {
     "source": "bili",
