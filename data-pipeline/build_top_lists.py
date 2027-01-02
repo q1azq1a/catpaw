@@ -17,8 +17,14 @@
     status in (Ended, Canceled) -> ended=true；取不到 ended=null。
   - rating/releaseDate/voteCount/genreTitle 供分类页排序，字段恒带
     （值可为 0/空串，覆盖率见 counts.coverage）。
-  items 为三源交错轮转（tmdb->douban->imdb）去重（mediaType+tmdbId /
-  归一化标题）封顶 400；sources 为各源原序全量（过滤/匹配后，供单源分页）。
+  items 为三源加权 RRF 综合排序（2027-01-03 用户定版，取代交错轮转）：
+  score = Σ 权重/(k+名次)，豆瓣 45 / IMDb 35 / TMDB 20，k=10，缺失
+  平台不计项；TMDB 不是官方 250，先贝叶斯修正（m=300，先验=TMDB 池
+  均分）重排名次再进 RRF，豆瓣/IMDb 用原榜名次；单源且首播/上映在
+  近 2 年内的新作进候选尾部（主榜之后按分排），单平台经典不消失。
+  去重 mediaType+tmdbId / 归一化标题，封顶 400；条目带 rrfScore /
+  sourceRanks / candidate? 供核查。sources 为各源原序全量（过滤/匹配
+  后，供单源筛选原序分页），RRF 只改 items 顺序、不动 sources。
 
 口径：
   高分剧集：TMDB tv/top_rated 取深 250（13 页）；豆瓣剧集推荐 sort=S
@@ -90,7 +96,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 TZ = timezone(timedelta(hours=8), "Asia/Shanghai")
@@ -1025,8 +1031,141 @@ def interleave(lists: list[list[dict]], cap: int) -> list[dict]:
     return out
 
 
-def merge_top_tv(sources: dict[str, list[dict]]) -> tuple[list[dict], int]:
-    """高分剧集合并：TMDB 独有且 voteCount<500 排除，多榜重合保留。"""
+# 高分综合 RRF 定版参数（2027-01-03 用户拍板）：豆瓣 45 / IMDb 35 /
+# TMDB 20，k=10；TMDB 贝叶斯 m=300 重排；单源近 2 年新作候选尾部。
+RRF_WEIGHTS = {"douban": 45, "imdb": 35, "tmdb": 20}
+RRF_K = 10
+TMDB_BAYES_M = 300
+CANDIDATE_YEARS = 2
+_FILL_FIELDS = ("doubanRating", "imdbRating", "posterPath",
+                "backdropPath", "description", "genreTitle",
+                "releaseDate", "origin", "ended", "lastAirDate")
+
+
+def tmdb_bayes_ranks(items: list[dict]) -> tuple[dict[int, int], float]:
+    """TMDB 源按贝叶斯修正分重排名次（1 起），返回 {id(item): 名次} 与池均分。
+
+    TMDB top_rated 不是官方 250、小样本高分易冲榜（如 1063 票 9.33 分
+    第 1），先修正再进 RRF；只影响 RRF 用的名次，sources.tmdb 原序不变。
+    B=(v*R+m*C)/(v+m)，C=池内 rating>0 条目均分，m=300；同分保原序。"""
+    rated = [float(it.get("rating") or 0) for it in items
+             if float(it.get("rating") or 0) > 0]
+    mean_c = sum(rated) / len(rated) if rated else 0.0
+    scored = []
+    for idx, it in enumerate(items):
+        v = int(it.get("voteCount") or 0)
+        r = float(it.get("rating") or 0)
+        bayes = (v * r + TMDB_BAYES_M * mean_c) / (v + TMDB_BAYES_M) \
+            if mean_c else r
+        scored.append((-bayes, idx, it))
+    scored.sort(key=lambda x: (x[0], x[1]))
+    return {id(it): rank for rank, (_b, _i, it) in enumerate(scored, 1)}, mean_c
+
+
+def _is_recent(release_date: str, today: date) -> bool:
+    """首播/上映在近 CANDIDATE_YEARS 年内（含未来日期）；日期缺失/非法
+    不判新作（单平台经典不因缺日期被打入候选尾部）。"""
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", str(release_date or ""))
+    if not m:
+        return False
+    try:
+        d = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        cutoff = date(today.year - CANDIDATE_YEARS, today.month, today.day)
+    except ValueError:
+        return False
+    return d >= cutoff
+
+
+def merge_rrf(sources: dict[str, list[dict]], cap: int = MERGED_CAP,
+              today: date | None = None,
+              tmdb_ranks: dict[int, int] | None = None,
+              tmdb_mean: float | None = None) -> tuple[list[dict], dict]:
+    """三源加权 RRF 综合合并（剧集/电影/纪录片共用）。
+
+    score = Σ 权重/(k+名次)，缺失平台不计项；豆瓣/IMDb 名次为原榜序，
+    TMDB 名次为贝叶斯修正重排序。单源且近 2 年新作排主榜之后（候选
+    尾部，内部仍按分排）。不改 sources 各源顺序，代表条目为副本。
+    返回 (items, stats)，stats 供 counts 落盘核查。"""
+    today = today or datetime.now(TZ).date()
+    if tmdb_ranks is None:
+        tmdb_ranks, tmdb_mean = tmdb_bayes_ranks(sources.get("tmdb") or [])
+    elif tmdb_mean is None:
+        tmdb_mean = 0.0
+    records: list[dict] = []          # {item, ranks:{src:rank}}
+    by_key: dict[tuple, dict] = {}
+
+    def absorb(rec: dict, src: dict) -> None:
+        kept = rec["item"]
+        for field in _FILL_FIELDS:
+            if not kept.get(field) and src.get(field):
+                kept[field] = src[field]
+        if (src.get("voteCount") or 0) > (kept.get("voteCount") or 0):
+            kept["voteCount"] = src["voteCount"]
+
+    for name in ("douban", "imdb", "tmdb"):
+        for idx, src in enumerate(sources.get(name) or [], 1):
+            rank = tmdb_ranks.get(id(src), idx) if name == "tmdb" else idx
+            matched = []
+            for k in merge_keys(src):
+                rec = by_key.get(k)
+                if rec is not None and rec not in matched:
+                    matched.append(rec)
+            if not matched:
+                rec = {"item": dict(src), "ranks": {}}
+                records.append(rec)
+                matched = [rec]
+            else:
+                rec = matched[0]
+                for other in matched[1:]:  # 两键命中两条记录时并成一条
+                    absorb(rec, other["item"])
+                    for s, r in other["ranks"].items():
+                        if s not in rec["ranks"] or r < rec["ranks"][s]:
+                            rec["ranks"][s] = r
+                    records.remove(other)
+                    for k, v in list(by_key.items()):
+                        if v is other:
+                            by_key[k] = rec
+                absorb(rec, src)
+            if name not in rec["ranks"] or rank < rec["ranks"][name]:
+                rec["ranks"][name] = rank
+            for k in merge_keys(src):
+                by_key[k] = rec
+
+    for rec in records:
+        rec["score"] = sum(RRF_WEIGHTS[s] / (RRF_K + r)
+                           for s, r in rec["ranks"].items())
+        rec["candidate"] = len(rec["ranks"]) == 1 and _is_recent(
+            rec["item"].get("releaseDate") or "", today)
+
+    def sort_key(rec: dict):
+        return (rec["candidate"], -rec["score"], -len(rec["ranks"]),
+                min(rec["ranks"].values()), rec["item"].get("title") or "")
+
+    records.sort(key=sort_key)
+    out = []
+    for rec in records[:cap]:
+        item = rec["item"]
+        item["rrfScore"] = round(rec["score"], 4)
+        item["sourceRanks"] = dict(rec["ranks"])
+        if rec["candidate"]:
+            item["candidate"] = True
+        out.append(item)
+    stats = {
+        "rrf_weights": dict(RRF_WEIGHTS), "rrf_k": RRF_K,
+        "tmdb_bayes_m": TMDB_BAYES_M,
+        "tmdb_pool_mean": round(tmdb_mean, 3),
+        "rrf_union": len(records),
+        "rrf_candidate_tail": sum(1 for r in records[:cap]
+                                  if r["candidate"]),
+        "rrf_candidate_total": sum(1 for r in records if r["candidate"]),
+    }
+    return out, stats
+
+
+def merge_top_tv(sources: dict[str, list[dict]],
+                 today: date | None = None) -> tuple[list[dict], int, dict]:
+    """高分剧集合并：TMDB 独有且 voteCount<500 排除（2027-01-02 用户定，
+    RRF 下保留），其余三源 RRF 综合排序。"""
     other_keys = set()
     for name in ("douban", "imdb"):
         for it in sources.get(name) or []:
@@ -1038,9 +1177,13 @@ def merge_top_tv(sources: dict[str, list[dict]]) -> tuple[list[dict], int]:
             excluded += 1
             continue
         tmdb_list.append(it)
-    merged = interleave([tmdb_list, sources.get("douban") or [],
-                         sources.get("imdb") or []], cap=MERGED_CAP)
-    return merged, excluded
+    # 贝叶斯名次按 TMDB 全池算，低票排除只影响合并资格、不压缩名次
+    ranks, mean_c = tmdb_bayes_ranks(sources.get("tmdb") or [])
+    merged, stats = merge_rrf(
+        {"tmdb": tmdb_list, "douban": sources.get("douban") or [],
+         "imdb": sources.get("imdb") or []}, today=today,
+        tmdb_ranks=ranks, tmdb_mean=mean_c)
+    return merged, excluded, stats
 
 
 # ---------------------------------------------------------------- 落盘 ----
@@ -1059,6 +1202,11 @@ def emit_item(it: dict) -> dict:
     if it.get("mediaType") == "tv":
         out["ended"] = it.get("ended")
         out["lastAirDate"] = it.get("lastAirDate") or ""
+    if it.get("rrfScore") is not None:  # 仅合并 items 带，sources 原序不带
+        out["rrfScore"] = it["rrfScore"]
+        out["sourceRanks"] = dict(it.get("sourceRanks") or {})
+        if it.get("candidate"):
+            out["candidate"] = True
     return out
 
 
@@ -1221,11 +1369,11 @@ def build_all(out_dir: Path, lists: tuple[str, ...] = tuple(LISTS),
             sources = built[name]["sources"]
             counts = built[name]["counts"]
             if name == "tv":
-                merged, low_excluded = merge_top_tv(sources)
+                merged, low_excluded, rrf_stats = merge_top_tv(sources)
                 counts["tmdb_low_vote_excluded"] = low_excluded
             else:
-                merged = interleave([sources["tmdb"], sources["douban"],
-                                     sources["imdb"]], cap=MERGED_CAP)
+                merged, rrf_stats = merge_rrf(sources)
+            counts.update(rrf_stats)
             counts["merged"] = len(merged)
             counts["region"] = region_distribution(merged)
             counts["coverage"] = coverage_of(merged)
