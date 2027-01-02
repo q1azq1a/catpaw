@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.38",
+  version: "2.2.39",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -2114,6 +2114,9 @@ async function loadDouban(params = {}) {
     page = await loadDerivedList(data, params.channel, params.sort_type, params.page, params.filter_year);
   } else {
     let list = data?.[params.channel] || [];
+    // 剧集频道（国产/欧美/日/韩）排除纪录片/动漫/综艺：热门与最新同理，
+    // 下方已有专行；动漫/纪录片/综艺频道本身不受影响（2027-01-02 用户定）
+    if (["tv_domestic", "tv_american", "tv_japanese", "tv_korean"].includes(params.channel)) list = __pfNoDocAnimeShow(list);
     list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type);
     if ((!params.page || Number(params.page) === 1) && (!params.filter_year || params.filter_year === "all")) list = await __supplementTo40(list, params.channel);
     page = Utils.paginate(list, params.page, __supplementSpec[params.channel] ? 48 : 40);
@@ -3206,29 +3209,40 @@ async function loadMergedHotAnime(params = {}) {
   ]);
 }
 
+// 热门国产/海外剧排除纪录片/动漫/综艺（下方已有专行，2027-01-02 用户定）：
+// TMDB 侧 without_genres=16动画,99纪录片,10764真人秀,10767脱口秀；
+// 豆瓣侧条目类型在 genreTitle，按类型段过滤（综艺含真人秀/脱口秀/综艺）。
+function __pfIsDocAnimeShow(it) {
+  var segs = String((it && it.genreTitle) || "").split(/[,，]|\s\/\s/).map(function (s) { return s.trim(); });
+  return segs.some(function (s) { return ["纪录片", "动画", "真人秀", "脱口秀", "综艺"].includes(s); });
+}
+function __pfNoDocAnimeShow(list) { return (list || []).filter(function (it) { return !__pfIsDocAnimeShow(it); }); }
 async function loadMergedHotDomesticTV(params = {}) {
   var page = params.page || 1;
-  return __pfMerged(params, [
-    ["douban", function () { return loadDouban({ channel: "tv_domestic", sort_type: "heat", page: page }); }],
-    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "cn", order_rule: "popularity", exclude_genres: "16", page: page }); }]
+  var out = await __pfMerged(params, [
+    ["douban", function () { return loadDouban({ channel: "tv_domestic", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
+    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "cn", order_rule: "popularity", exclude_genres: "16,99,10764,10767", page: page }); }]
   ]);
+  return __pfNoDocAnimeShow(out);
 }
 async function loadMergedHotOverseasTV(params = {}) {
   var page = params.page || 1;
-  return __pfMerged(params, [
-    ["western", function () { return loadDouban({ channel: "tv_american", sort_type: "heat", page: page }); }],
-    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "heat", page: page }); }],
-    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "heat", page: page }); }],
-    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "popularity", page: page }); }]
+  var out = await __pfMerged(params, [
+    ["western", function () { return loadDouban({ channel: "tv_american", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
+    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "popularity", exclude_genres: "16,99,10764,10767", page: page }); }]
   ]);
+  return __pfNoDocAnimeShow(out);
 }
 async function loadMergedLatestOverseas(params = {}) {
   var page = params.page || 1;
-  return __pfMerged(params, [
-    ["western", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "time", page: page }); }],
-    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "updated", page: page }); }],
-    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page }); }]
+  var out = await __pfMerged(params, [
+    ["western", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "time", exclude_genres: "16,99,10764,10767", page: page }); }],
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "updated", page: page }).then(__pfNoDocAnimeShow); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page }).then(__pfNoDocAnimeShow); }]
   ]);
+  return __pfNoDocAnimeShow(out);
 }
 
 // 无播放资源的信息模块：显式声明 stream 入口恒返 []，
