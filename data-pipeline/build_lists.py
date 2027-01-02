@@ -32,8 +32,9 @@ anigamer-status.json）。骨朵按分类粒度兜底：单个分类失败时该
 只写状态文件（模块据此走 status.reason 报错路径）。
 
 用法：
-  python3 build_lists.py                 # 三源全跑，输出到 ./data
+  python3 build_lists.py                 # 全跑（含高分三榜 top），输出到 ./data
   python3 build_lists.py --only guduo,bangumi
+  python3 build_lists.py --only top      # 只跑高分三榜（build_top_lists.py）
   TMDB_API_KEY=xxxx python3 build_lists.py --out /path/to/data
 退出码：全部成功 0；任一源失败（已保留上一版）1，方便定时任务告警。
 仅用标准库，Python 3.9+。
@@ -615,13 +616,13 @@ def build_anigamer(matcher: TmdbMatcher, pages: int) -> dict:
 
 
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer")
+SOURCES = ("guduo", "bangumi", "anigamer", "top")
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="骨朵/动画疯/Bangumi 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer")
+                    help="逗号分隔：guduo,bangumi,anigamer,top（top=高分三榜）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -695,6 +696,27 @@ def main(argv: list[str] | None = None) -> int:
         run("anigamer", "anigamer-hot.json", _anigamer,
             lambda p: {k: sum(len(v) for v in pages.values())
                        for k, pages in p["lists"].items()})
+
+    if "top" in only:
+        # Danf V2 高分三榜预构建（top-tv/top-movies/top-documentary.json）：
+        # 失败保留上一版、不拖垮其他源，计入 failures 与 pipeline-status。
+        # 无 TMDB key 时整批跳过且不写文件（本地跑不会冲掉线上榜单）。
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import build_top_lists
+            top_report = build_top_lists.build_all(out)
+            status["sources"]["top"] = {
+                "ok": top_report["ok"],
+                "tmdb_calls": top_report["tmdb_calls"],
+                "lists": {name: {k: v for k, v in info.items()
+                                 if k != "counts"}
+                          for name, info in top_report["lists"].items()},
+            }
+            failures += top_report["failures"]
+        except Exception as e:
+            failures += 1
+            status["sources"]["top"] = {"ok": False, "reason": str(e)}
+            print(f"[top] 失败：{e}（保留上一版三文件）", file=sys.stderr)
 
     matcher.save_cache()
     status["tmdb"] = {"enabled": matcher.enabled, **matcher.stats}

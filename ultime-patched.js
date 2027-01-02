@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.22",
+    version: "1.4.23",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -159,14 +159,14 @@ var WidgetMetadata = {
                     type: "enumeration",
                     value: "imdb",
                     enumOptions: [
-                        { title: "🟡 IMDb 权威榜单", value: "imdb" },
+                        { title: "🌍 全球影视趋势", value: "imdb" },
                         { title: "🍅 烂番茄风向标", value: "rt" },
                         { title: "🌍 Trakt 趋势榜", value: "trakt" },
                         { title: "🟢 豆瓣 国内风向", value: "douban" }
                     ]
                 },
                 {
-                    name: "imdb_sort", title: "IMDb 榜单", type: "enumeration", value: "trending_week",
+                    name: "imdb_sort", title: "趋势榜单", type: "enumeration", value: "trending_week",
                     belongTo: { paramName: "hub_source", value: ["imdb"] },
                     enumOptions: [
                         { title: "📅 本周热榜 (Trending Week)", value: "trending_week" }, { title: "🔥 今日热榜 (Trending Day)", value: "trending_day" }, { title: "🌊 流行趋势 (Popular)", value: "popular" }, { title: "💎 高分神作 (Top Rated)", value: "top_rated" }, { title: "🇨🇳 国产剧热度(模拟)", value: "china_tv" }, { title: "🇨🇳 国产电影热度(模拟)", value: "china_movie" }
