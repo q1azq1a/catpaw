@@ -1,0 +1,1612 @@
+{
+ "tv:245198": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.876,
+  "ended": false,
+  "lastAirDate": "",
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "tv:341099": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 20.1291,
+  "ended": false,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "tv:326247": {
+  "origin": [
+   "JP",
+   "US"
+  ],
+  "popularity": 20.3472,
+  "ended": true,
+  "lastAirDate": "2026-11-26",
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "movie:920167": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.2932,
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "movie:1313587": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 14.1566,
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "tv:328010": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 8.9689,
+  "ended": false,
+  "lastAirDate": "2026-12-25",
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "movie:1526917": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.9776,
+  "checked_at": "2027-01-02T22:04:12+08:00"
+ },
+ "tv:105248": {
+  "origin": [
+   "JP",
+   "PL",
+   "US"
+  ],
+  "popularity": 55.5796,
+  "ended": false,
+  "lastAirDate": "2026-10-20",
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "movie:1553200": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.3729,
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "movie:1614539": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.6342,
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "tv:312359": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 39.7538,
+  "ended": false,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "tv:288588": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 11.1441,
+  "ended": true,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "tv:320909": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 27.6725,
+  "ended": false,
+  "lastAirDate": "2026-12-25",
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "tv:284580": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 7.621,
+  "ended": true,
+  "lastAirDate": "2026-12-25",
+  "checked_at": "2027-01-02T22:04:13+08:00"
+ },
+ "tv:200777": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 26.7155,
+  "ended": true,
+  "lastAirDate": "2026-12-25",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:302020": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.7063,
+  "ended": true,
+  "lastAirDate": "2026-12-18",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:134667": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 25.436,
+  "ended": false,
+  "lastAirDate": "2026-12-24",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:117061": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 28.5535,
+  "ended": true,
+  "lastAirDate": "2026-12-23",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:206630": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 21.1115,
+  "ended": true,
+  "lastAirDate": "2026-12-23",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:321518": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 11.0723,
+  "ended": true,
+  "lastAirDate": "2026-12-23",
+  "checked_at": "2027-01-02T22:04:14+08:00"
+ },
+ "tv:323937": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.7621,
+  "ended": true,
+  "lastAirDate": "2026-12-24",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:313346": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 17.5577,
+  "ended": false,
+  "lastAirDate": "2026-12-23",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:327765": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.5328,
+  "ended": false,
+  "lastAirDate": "2026-12-22",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:316891": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.2955,
+  "ended": false,
+  "lastAirDate": "2026-12-22",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:313068": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 12.3971,
+  "ended": true,
+  "lastAirDate": "2026-12-21",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:316694": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 10.3693,
+  "ended": true,
+  "lastAirDate": "2026-12-21",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:305313": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 7.9868,
+  "ended": false,
+  "lastAirDate": "2026-12-21",
+  "checked_at": "2027-01-02T22:04:15+08:00"
+ },
+ "tv:337277": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 5.5637,
+  "ended": false,
+  "lastAirDate": "2026-12-22",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:207347": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 45.4417,
+  "ended": false,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:126437": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 49.5018,
+  "ended": false,
+  "lastAirDate": "2026-12-20",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:335790": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 16.5859,
+  "ended": true,
+  "lastAirDate": "2026-12-21",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:283692": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.0468,
+  "ended": true,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:334504": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 23.8105,
+  "ended": false,
+  "lastAirDate": "2026-12-07",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:334779": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.0792,
+  "ended": false,
+  "lastAirDate": "2026-12-07",
+  "checked_at": "2027-01-02T22:04:16+08:00"
+ },
+ "tv:336654": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.3439,
+  "ended": false,
+  "lastAirDate": "2026-12-21",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:73223": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 42.1383,
+  "ended": false,
+  "lastAirDate": "2026-12-26",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:259140": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 35.9305,
+  "ended": true,
+  "lastAirDate": "2026-12-20",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:280042": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 19.3889,
+  "ended": true,
+  "lastAirDate": "2026-12-19",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:283938": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 58.642,
+  "ended": true,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:333622": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 10.0453,
+  "ended": true,
+  "lastAirDate": "2026-12-20",
+  "checked_at": "2027-01-02T22:04:17+08:00"
+ },
+ "tv:335194": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 7.9154,
+  "ended": true,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:285899": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 11.7696,
+  "ended": false,
+  "lastAirDate": "2026-12-26",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:301139": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.451,
+  "ended": true,
+  "lastAirDate": "2026-12-26",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:220542": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 101.5904,
+  "ended": false,
+  "lastAirDate": "2026-12-18",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:324502": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 18.3976,
+  "ended": true,
+  "lastAirDate": "2026-12-18",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:283428": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 55.0529,
+  "ended": true,
+  "lastAirDate": "2026-12-24",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:311842": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 6.7895,
+  "ended": true,
+  "lastAirDate": "2026-12-17",
+  "checked_at": "2027-01-02T22:04:18+08:00"
+ },
+ "tv:286345": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 17.8628,
+  "ended": false,
+  "lastAirDate": "2026-09-20",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:312266": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 11.1901,
+  "ended": true,
+  "lastAirDate": "2026-09-27",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:296286": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 15.3667,
+  "ended": true,
+  "lastAirDate": "2026-09-24",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:69346": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 27.4193,
+  "ended": false,
+  "lastAirDate": "2026-09-23",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:255358": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 14.206,
+  "ended": true,
+  "lastAirDate": "2026-09-08",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:285574": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 13.4486,
+  "ended": true,
+  "lastAirDate": "2026-09-29",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:117120": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 11.1353,
+  "ended": true,
+  "lastAirDate": "2026-09-22",
+  "checked_at": "2027-01-02T22:04:19+08:00"
+ },
+ "tv:79166": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 33.5696,
+  "ended": false,
+  "lastAirDate": "2026-09-22",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:309974": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.8692,
+  "ended": true,
+  "lastAirDate": "2026-09-21",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:281235": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 5.4896,
+  "ended": false,
+  "lastAirDate": "2026-12-31",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:337989": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 7.6351,
+  "ended": false,
+  "lastAirDate": "2026-12-27",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:346619": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.998,
+  "ended": false,
+  "lastAirDate": "2026-12-30",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:297921": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 147.7669,
+  "ended": false,
+  "lastAirDate": "2026-12-30",
+  "checked_at": "2027-01-02T22:04:20+08:00"
+ },
+ "tv:261305": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 13.2231,
+  "ended": false,
+  "lastAirDate": "2026-12-25",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:342667": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.9341,
+  "ended": true,
+  "lastAirDate": "2026-12-09",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:341537": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.4454,
+  "ended": false,
+  "lastAirDate": "2026-12-23",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:343700": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.0613,
+  "ended": false,
+  "lastAirDate": "2026-12-17",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:341363": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 3.031,
+  "ended": false,
+  "lastAirDate": "2026-11-02",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:342276": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 13.5824,
+  "ended": false,
+  "lastAirDate": "2026-12-22",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:340258": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.2603,
+  "ended": true,
+  "lastAirDate": "2026-10-19",
+  "checked_at": "2027-01-02T22:04:21+08:00"
+ },
+ "tv:339996": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.547,
+  "ended": false,
+  "lastAirDate": "2026-10-17",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:297924": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.8434,
+  "ended": false,
+  "lastAirDate": "2026-12-03",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:337644": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 10.8669,
+  "ended": false,
+  "lastAirDate": "2027-01-01",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:343873": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.4114,
+  "ended": false,
+  "lastAirDate": "2026-12-20",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:339962": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 5.5419,
+  "ended": false,
+  "lastAirDate": "2026-12-26",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:297923": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 12.7878,
+  "ended": false,
+  "lastAirDate": "2026-12-16",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:336321": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 7.0573,
+  "ended": false,
+  "lastAirDate": "2026-11-29",
+  "checked_at": "2027-01-02T22:04:22+08:00"
+ },
+ "tv:347047": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.2864,
+  "ended": false,
+  "lastAirDate": "2026-08-29",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:339152": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.4762,
+  "ended": false,
+  "lastAirDate": "2026-10-18",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:334413": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 9.241,
+  "ended": false,
+  "lastAirDate": "2026-12-19",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:336946": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 7.9827,
+  "ended": true,
+  "lastAirDate": "2026-10-11",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:332564": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.5147,
+  "ended": false,
+  "lastAirDate": "2026-08-22",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:340346": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.871,
+  "ended": true,
+  "lastAirDate": "2026-08-19",
+  "checked_at": "2027-01-02T22:04:23+08:00"
+ },
+ "tv:338847": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 5.2975,
+  "ended": false,
+  "lastAirDate": "2026-10-12",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:330609": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.4427,
+  "ended": true,
+  "lastAirDate": "2026-11-15",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:339404": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 3.7173,
+  "ended": false,
+  "lastAirDate": "2026-10-25",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:334468": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 9.6665,
+  "ended": false,
+  "lastAirDate": "2026-08-14",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:332020": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.6373,
+  "ended": false,
+  "lastAirDate": "2026-10-23",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:331064": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.0856,
+  "ended": false,
+  "lastAirDate": "2026-11-10",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:322955": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 4.459,
+  "ended": true,
+  "lastAirDate": "2026-11-02",
+  "checked_at": "2027-01-02T22:04:24+08:00"
+ },
+ "tv:280564": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.6597,
+  "ended": true,
+  "lastAirDate": "2026-08-30",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:329026": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.5581,
+  "ended": true,
+  "lastAirDate": "2026-11-11",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:336651": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.4853,
+  "ended": false,
+  "lastAirDate": "2026-10-11",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:303287": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 12.8315,
+  "ended": false,
+  "lastAirDate": "2026-12-07",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:330581": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.1664,
+  "ended": false,
+  "lastAirDate": "2026-07-30",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:329260": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 5.2322,
+  "ended": false,
+  "lastAirDate": "2026-11-24",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:329125": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 3.941,
+  "ended": false,
+  "lastAirDate": "2026-11-07",
+  "checked_at": "2027-01-02T22:04:25+08:00"
+ },
+ "tv:332504": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 10.7376,
+  "ended": false,
+  "lastAirDate": "2026-11-08",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:326695": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 6.9489,
+  "ended": false,
+  "lastAirDate": "2026-12-19",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:323839": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 11.1619,
+  "ended": false,
+  "lastAirDate": "2026-10-22",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:337746": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 4.8055,
+  "ended": true,
+  "lastAirDate": "2026-10-21",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:336084": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 12.2023,
+  "ended": true,
+  "lastAirDate": "2026-09-22",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:326893": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.2642,
+  "ended": false,
+  "lastAirDate": "2026-07-24",
+  "checked_at": "2027-01-02T22:04:26+08:00"
+ },
+ "tv:291074": {
+  "origin": [
+   "US"
+  ],
+  "popularity": 14.571,
+  "ended": false,
+  "lastAirDate": "2026-12-17",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:230246": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 15.9247,
+  "ended": false,
+  "lastAirDate": "2026-12-24",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:70923": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 27.6136,
+  "ended": false,
+  "lastAirDate": "2025-05-09",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:314271": {
+  "origin": [
+   "KR",
+   "US"
+  ],
+  "popularity": 7.163,
+  "ended": true,
+  "lastAirDate": "2026-11-03",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:289892": {
+  "origin": [
+   "US"
+  ],
+  "popularity": 28.6124,
+  "ended": false,
+  "lastAirDate": "2026-10-28",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:284833": {
+  "origin": [
+   "US"
+  ],
+  "popularity": 25.6367,
+  "ended": false,
+  "lastAirDate": "2026-10-30",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:255752": {
+  "origin": [
+   "US"
+  ],
+  "popularity": 11.8974,
+  "ended": false,
+  "lastAirDate": "2026-10-09",
+  "checked_at": "2027-01-02T22:04:27+08:00"
+ },
+ "tv:231801": {
+  "origin": [
+   "US"
+  ],
+  "popularity": 10.3941,
+  "ended": false,
+  "lastAirDate": "2026-11-29",
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "tv:320377": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 7.2455,
+  "ended": false,
+  "lastAirDate": "2026-12-20",
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "tv:333350": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 1.095,
+  "ended": false,
+  "lastAirDate": "2026-09-02",
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "movie:1887136": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.6614,
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "movie:1891830": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.8572,
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "movie:1891787": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 1.6004,
+  "checked_at": "2027-01-02T22:04:28+08:00"
+ },
+ "movie:1424330": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 21.1731,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:659615": {
+  "origin": [
+   "CN",
+   "RU"
+  ],
+  "popularity": 0.7343,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1603976": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.2535,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1843354": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2788,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1566920": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 10.0026,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1875670": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.7833,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1839745": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 1.2266,
+  "checked_at": "2027-01-02T22:04:29+08:00"
+ },
+ "movie:1858073": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.7045,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1858632": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.3525,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1886139": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.4302,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1700953": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.6016,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1663119": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.6496,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1599184": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 10.6136,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1694711": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.3388,
+  "checked_at": "2027-01-02T22:04:30+08:00"
+ },
+ "movie:1837576": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.4981,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1832890": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.5434,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1829110": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.6975,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1822524": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.3739,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1236857": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.3273,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1823534": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.2846,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1613952": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.7131,
+  "checked_at": "2027-01-02T22:04:31+08:00"
+ },
+ "movie:1821231": {
+  "origin": [
+   "JP",
+   "GB",
+   "US"
+  ],
+  "popularity": 3.6224,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1787401": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2693,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1884214": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.0639,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1819630": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.3766,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1797885": {
+  "origin": [
+   "HK",
+   "JP",
+   "GB"
+  ],
+  "popularity": 0.1955,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1821653": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.228,
+  "checked_at": "2027-01-02T22:04:32+08:00"
+ },
+ "movie:1798450": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.516,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1821648": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.3083,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1813314": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2487,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1814090": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.1847,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1811255": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.7739,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1782347": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.5799,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1777750": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 5.4796,
+  "checked_at": "2027-01-02T22:04:33+08:00"
+ },
+ "movie:1802674": {
+  "origin": [
+   "US",
+   "JP"
+  ],
+  "popularity": 1.936,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1847818": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.3962,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1786421": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.8548,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1592548": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.3229,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1632015": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.7205,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1754143": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.3583,
+  "checked_at": "2027-01-02T22:04:34+08:00"
+ },
+ "movie:1781046": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.1613,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1872406": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.0726,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1778675": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.1112,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1828693": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.3961,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1765609": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.3632,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1599191": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 4.0562,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1778310": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.9954,
+  "checked_at": "2027-01-02T22:04:35+08:00"
+ },
+ "movie:1496928": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 5.1218,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1650896": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 5.0565,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1670314": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2815,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1777859": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2691,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1736771": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.5731,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1727196": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.102,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1663937": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.858,
+  "checked_at": "2027-01-02T22:04:36+08:00"
+ },
+ "movie:1494419": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.1933,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:1725074": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.8879,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:1452267": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.4453,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:1746341": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.1772,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:1765806": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.1255,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:822653": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 10.1089,
+  "checked_at": "2027-01-02T22:04:37+08:00"
+ },
+ "movie:1701219": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.0875,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1895094": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.0388,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1755794": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2125,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1661276": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.6031,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1633790": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 3.1336,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1561068": {
+  "origin": [
+   "CN",
+   "SG"
+  ],
+  "popularity": 0.5211,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1598732": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 3.1722,
+  "checked_at": "2027-01-02T22:04:38+08:00"
+ },
+ "movie:1630030": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.1567,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1679730": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 4.4897,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1724637": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.7053,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1727099": {
+  "origin": [
+   "FR",
+   "JP",
+   "DE"
+  ],
+  "popularity": 1.0686,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1748007": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 2.5755,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1737633": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.4587,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1712742": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.2749,
+  "checked_at": "2027-01-02T22:04:39+08:00"
+ },
+ "movie:1729769": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 0.184,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1598766": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 17.1496,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1738083": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.0612,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1737422": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.191,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1586876": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 9.4753,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1634820": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.487,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1758076": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 1.5999,
+  "checked_at": "2027-01-02T22:04:40+08:00"
+ },
+ "movie:1730837": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.3472,
+  "checked_at": "2027-01-02T22:04:41+08:00"
+ },
+ "movie:1793092": {
+  "origin": [
+   "JP"
+  ],
+  "popularity": 2.0113,
+  "checked_at": "2027-01-02T22:04:41+08:00"
+ },
+ "movie:1734734": {
+  "origin": [
+   "CN"
+  ],
+  "popularity": 0.081,
+  "checked_at": "2027-01-02T22:04:41+08:00"
+ },
+ "movie:1780314": {
+  "origin": [
+   "CN",
+   "JP"
+  ],
+  "popularity": 0.0991,
+  "checked_at": "2027-01-02T22:04:41+08:00"
+ }
+}

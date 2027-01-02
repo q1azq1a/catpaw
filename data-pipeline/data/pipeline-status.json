@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T20:36:45+08:00",
+ "generated_at": "2027-01-02T21:56:34+08:00",
  "sources": {
   "guduo": {
    "ok": true,
-   "generated_at": "2027-01-02T20:37:32+08:00",
+   "generated_at": "2027-01-02T21:58:37+08:00",
    "count": {
     "剧集": 20,
     "动漫": 20,
@@ -14,13 +14,13 @@
   },
   "bangumi": {
    "ok": true,
-   "generated_at": "2027-01-02T20:39:05+08:00",
+   "generated_at": "2027-01-02T21:59:39+08:00",
    "count": 120,
    "file": "bangumi-hot.json"
   },
   "bangumi-rank": {
    "ok": true,
-   "generated_at": "2027-01-02T20:40:35+08:00",
+   "generated_at": "2027-01-02T22:00:32+08:00",
    "count": 120,
    "file": "bangumi-rank.json"
   },
@@ -33,13 +33,13 @@
   },
   "top": {
    "ok": true,
-   "tmdb_calls": 2204,
+   "tmdb_calls": 433,
    "lists": {
     "tv": {
      "ok": true,
      "degraded": false,
      "file": "top-tv.json",
-     "count": 288
+     "count": 290
     },
     "movies": {
      "ok": true,
@@ -51,16 +51,22 @@
      "ok": true,
      "degraded": false,
      "file": "top-documentary.json",
-     "count": 348
+     "count": 400
     }
    }
+  },
+  "anime": {
+   "ok": true,
+   "file": "anime-latest.json",
+   "count": 120,
+   "tmdb_calls": 273
   }
  },
  "tmdb": {
   "enabled": true,
-  "matched": 3,
-  "cached": 290,
-  "unmatched": 27,
+  "matched": 14,
+  "cached": 320,
+  "unmatched": 29,
   "skipped": 0
  }
 }

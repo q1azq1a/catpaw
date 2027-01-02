@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T20:46:51+08:00",
- "total": 288,
+ "generated_at": "2027-01-02T22:03:18+08:00",
+ "total": 290,
  "counts": {
   "tmdb_raw": 250,
-  "tmdb_genre_excluded": 145,
-  "tmdb": 104,
+  "tmdb_genre_excluded": 144,
+  "tmdb": 106,
   "douban_raw": 240,
   "douban_merged": 134,
   "douban_genre_excluded": 5,
@@ -15,11 +15,11 @@
   "imdb": 167,
   "imdb_unmatched": 4,
   "tmdb_low_vote_excluded": 29,
-  "merged": 288,
+  "merged": 290,
   "region": {
-   "US": 126,
+   "US": 127,
    "GB": 43,
-   "KR": 28,
+   "KR": 29,
    "CN": 27,
    "IN": 19,
    "JP": 14,
@@ -52,8 +52,8 @@
    "genreTitle": 0.99,
    "ended": 1.0,
    "lastAirDate": 0.993,
-   "_n": 288,
-   "_tv_n": 288
+   "_n": 290,
+   "_tv_n": 290
   }
  },
  "sources": {
@@ -105,7 +105,7 @@
     "posterPath": "/rqliuvX7NdknSHu5qaSDfESplQi.jpg",
     "backdropPath": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
     "description": "高中化学教师沃尔特·怀特被诊断患有晚期癌症，为保障家人经济生活，他与学生杰西制毒贩毒，并逐渐坠落至万劫不复的深渊。",
-    "voteCount": 19461,
+    "voteCount": 19462,
     "origin": [
      "US"
     ],
@@ -1284,17 +1284,35 @@
     "lastAirDate": "2022-01-30"
    },
    {
+    "tmdbId": 89901,
+    "id": 89901,
+    "title": "Dickinson",
+    "mediaType": "tv",
+    "releaseDate": "2019-11-01",
+    "genreTitle": "喜剧,剧情",
+    "rating": 8.485,
+    "posterPath": "/vGL9PdX6DPy4LyvEMIrRgEumkOR.jpg",
+    "backdropPath": "/jrFL1KBSDO5vTM7AB6sXnx6Flc0.jpg",
+    "description": "艾米莉·狄金森是二十世纪现代主义诗歌先驱之一。剧集将设定在她生活的时代，围绕她的家庭、她自我创造诗歌的历程等展开，见证狄金森个人的成长过程。",
+    "voteCount": 1015,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2021-12-23"
+   },
+   {
     "tmdbId": 197067,
     "id": 197067,
     "title": "非常律师禹英禑",
     "mediaType": "tv",
     "releaseDate": "2022-06-29",
     "genreTitle": "剧情",
-    "rating": 8.484,
+    "rating": 8.482,
     "posterPath": "/wsLQqi4ds6ONFDgJT9SO3qi6kTP.jpg",
     "backdropPath": "/tmgtlnBnoFvk52xZBO7Z0pTmN9b.jpg",
     "description": "作为顶级律所的新人和女性自闭症患者，才华横溢的律师禹英禑应对着法庭内外的各种挑战。",
-    "voteCount": 1021,
+    "voteCount": 1022,
     "origin": [
      "KR"
     ],
@@ -1348,7 +1366,7 @@
     "posterPath": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
     "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
     "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-    "voteCount": 4602,
+    "voteCount": 4604,
     "origin": [
      "US"
     ],
@@ -1366,12 +1384,30 @@
     "posterPath": "/38mXOIoDceMzlcbuNClVnVYvSiY.jpg",
     "backdropPath": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
     "description": "改编自乔治·R·R·马丁的奇幻小说系列《冰与火之歌》。维斯特洛大陆上，七大贵族家族为争夺铁王座展开斗争。权谋、战争与背叛不断交织，各方势力为统治七大王国展开生死较量。",
-    "voteCount": 28479,
+    "voteCount": 28484,
     "origin": [
      "US"
     ],
     "ended": true,
     "lastAirDate": "2019-05-19"
+   },
+   {
+    "tmdbId": 154825,
+    "id": 154825,
+    "title": "社内相亲",
+    "mediaType": "tv",
+    "releaseDate": "2022-02-28",
+    "genreTitle": "喜剧,剧情",
+    "rating": 8.469,
+    "posterPath": "/mVqI4tNTjlPFXyPQuvmuxHfhcCa.jpg",
+    "backdropPath": "/9XvDKzoFqDLepuC3K3FFXCuD8jc.jpg",
+    "description": "夏莉假扮闺蜜去相亲，试图将对方吓跑。但出乎意料的是，相亲对象是她任职公司的代表，而且还向她求婚。",
+    "voteCount": 829,
+    "origin": [
+     "KR"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-04-05"
    },
    {
     "tmdbId": 96160,
@@ -1518,24 +1554,6 @@
     "lastAirDate": "2024-05-21"
    },
    {
-    "tmdbId": 34524,
-    "id": 34524,
-    "title": "少狼",
-    "mediaType": "tv",
-    "releaseDate": "2011-06-05",
-    "genreTitle": "科幻奇幻,剧情,喜剧",
-    "rating": 8.437,
-    "posterPath": "/kiGFekHGN6bA9QT49nKZa4XS07o.jpg",
-    "backdropPath": "/1F2RnXLc0fmRt7iWfBK4mNVsjno.jpg",
-    "description": "根据1985年同名电影重新开发。高中生斯科特·麦考尔被狼人咬伤后获得超自然能力，在适应狼人身份的同时，还要面对猎人、狼人及其他超自然生物的威胁，并与朋友们共同守护家乡。",
-    "voteCount": 4865,
-    "origin": [
-     "US"
-    ],
-    "ended": true,
-    "lastAirDate": "2017-09-24"
-   },
-   {
     "tmdbId": 246246,
     "id": 246246,
     "title": "黑色丽人",
@@ -1552,6 +1570,42 @@
     ],
     "ended": false,
     "lastAirDate": "2026-08-27"
+   },
+   {
+    "tmdbId": 213562,
+    "id": 213562,
+    "title": "水晶湖",
+    "mediaType": "tv",
+    "releaseDate": "2026-10-15",
+    "genreTitle": "剧情,悬疑",
+    "rating": 8.437,
+    "posterPath": "/zHxl1KifN0NcbqInngsTApHeWjc.jpg",
+    "backdropPath": "/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
+    "description": "《十三号星期五》系列电影的前传剧集。一年前，单亲母亲帕姆·沃赫斯的年幼儿子杰森在湖中溺亡，她始终无法走出丧子之痛。两名陌生人登门调查她的过去，一连串诡异事件随之发生，令水晶湖镇的居民开始怀疑：帕姆·沃赫斯究竟是什么人？",
+    "voteCount": 443,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-10-15"
+   },
+   {
+    "tmdbId": 34524,
+    "id": 34524,
+    "title": "少狼",
+    "mediaType": "tv",
+    "releaseDate": "2011-06-05",
+    "genreTitle": "科幻奇幻,剧情,喜剧",
+    "rating": 8.437,
+    "posterPath": "/kiGFekHGN6bA9QT49nKZa4XS07o.jpg",
+    "backdropPath": "/1F2RnXLc0fmRt7iWfBK4mNVsjno.jpg",
+    "description": "根据1985年同名电影重新开发。高中生斯科特·麦考尔被狼人咬伤后获得超自然能力，在适应狼人身份的同时，还要面对猎人、狼人及其他超自然生物的威胁，并与朋友们共同守护家乡。",
+    "voteCount": 4865,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2017-09-24"
    },
    {
     "tmdbId": 75006,
@@ -1572,24 +1626,6 @@
     "lastAirDate": "2024-08-08"
    },
    {
-    "tmdbId": 213562,
-    "id": 213562,
-    "title": "水晶湖",
-    "mediaType": "tv",
-    "releaseDate": "2026-10-15",
-    "genreTitle": "剧情,悬疑",
-    "rating": 8.436,
-    "posterPath": "/zHxl1KifN0NcbqInngsTApHeWjc.jpg",
-    "backdropPath": "/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
-    "description": "《十三号星期五》系列电影的前传剧集。一年前，单亲母亲帕姆·沃赫斯的年幼儿子杰森在湖中溺亡，她始终无法走出丧子之痛。两名陌生人登门调查她的过去，一连串诡异事件随之发生，令水晶湖镇的居民开始怀疑：帕姆·沃赫斯究竟是什么人？",
-    "voteCount": 442,
-    "origin": [
-     "US"
-    ],
-    "ended": false,
-    "lastAirDate": "2026-10-15"
-   },
-   {
     "tmdbId": 226529,
     "id": 226529,
     "title": "照明商店",
@@ -1606,24 +1642,6 @@
     ],
     "ended": true,
     "lastAirDate": "2024-12-18"
-   },
-   {
-    "tmdbId": 129888,
-    "id": 129888,
-    "title": "二十五，二十一",
-    "mediaType": "tv",
-    "releaseDate": "2022-02-12",
-    "genreTitle": "剧情",
-    "rating": 8.426,
-    "posterPath": "/g09fwxzbP9JZsld0zTN7Bz2e5rI.jpg",
-    "backdropPath": "/jvFfHNiCKPWRULvkmeocyjm4QtE.jpg",
-    "description": "在梦想似乎遥不可及的时代，志向远大的击剑少女遇见了勤勉的年轻男子，后者正试图重塑自己的人生。",
-    "voteCount": 373,
-    "origin": [
-     "KR"
-    ],
-    "ended": true,
-    "lastAirDate": "2022-04-03"
    },
    {
     "tmdbId": 66330,
@@ -1654,12 +1672,30 @@
     "posterPath": "/qQTf4L3HLnz4L6wMCGPhqdRPGUB.jpg",
     "backdropPath": "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
     "description": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-    "voteCount": 8133,
+    "voteCount": 8135,
     "origin": [
      "DE"
     ],
     "ended": true,
     "lastAirDate": "2020-06-27"
+   },
+   {
+    "tmdbId": 129888,
+    "id": 129888,
+    "title": "二十五，二十一",
+    "mediaType": "tv",
+    "releaseDate": "2022-02-12",
+    "genreTitle": "剧情",
+    "rating": 8.425,
+    "posterPath": "/g09fwxzbP9JZsld0zTN7Bz2e5rI.jpg",
+    "backdropPath": "/jvFfHNiCKPWRULvkmeocyjm4QtE.jpg",
+    "description": "在梦想似乎遥不可及的时代，志向远大的击剑少女遇见了勤勉的年轻男子，后者正试图重塑自己的人生。",
+    "voteCount": 374,
+    "origin": [
+     "KR"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-04-03"
    },
    {
     "tmdbId": 236873,
@@ -1690,7 +1726,7 @@
     "posterPath": "/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
     "backdropPath": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
     "description": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内",
-    "voteCount": 5146,
+    "voteCount": 5149,
     "origin": [
      "US"
     ],
@@ -7523,7 +7559,7 @@
    "posterPath": "/38mXOIoDceMzlcbuNClVnVYvSiY.jpg",
    "backdropPath": "/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
    "description": "改编自乔治·R·R·马丁的奇幻小说系列《冰与火之歌》。维斯特洛大陆上，七大贵族家族为争夺铁王座展开斗争。权谋、战争与背叛不断交织，各方势力为统治七大王国展开生死较量。",
-   "voteCount": 28481,
+   "voteCount": 28484,
    "origin": [
     "US"
    ],
@@ -9515,7 +9551,7 @@
    "posterPath": "/qQTf4L3HLnz4L6wMCGPhqdRPGUB.jpg",
    "backdropPath": "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
    "description": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-   "voteCount": 8134,
+   "voteCount": 8135,
    "origin": [
     "DE"
    ],
@@ -9524,22 +9560,22 @@
    "lastAirDate": "2020-06-27"
   },
   {
-   "tmdbId": 197067,
-   "id": 197067,
-   "title": "非常律师禹英禑",
+   "tmdbId": 89901,
+   "id": 89901,
+   "title": "Dickinson",
    "mediaType": "tv",
-   "releaseDate": "2022-06-29",
-   "genreTitle": "剧情",
-   "rating": 8.484,
-   "posterPath": "/wsLQqi4ds6ONFDgJT9SO3qi6kTP.jpg",
-   "backdropPath": "/tmgtlnBnoFvk52xZBO7Z0pTmN9b.jpg",
-   "description": "作为顶级律所的新人和女性自闭症患者，才华横溢的律师禹英禑应对着法庭内外的各种挑战。",
-   "voteCount": 1021,
+   "releaseDate": "2019-11-01",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.485,
+   "posterPath": "/vGL9PdX6DPy4LyvEMIrRgEumkOR.jpg",
+   "backdropPath": "/jrFL1KBSDO5vTM7AB6sXnx6Flc0.jpg",
+   "description": "艾米莉·狄金森是二十世纪现代主义诗歌先驱之一。剧集将设定在她生活的时代，围绕她的家庭、她自我创造诗歌的历程等展开，见证狄金森个人的成长过程。",
+   "voteCount": 1015,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2022-08-18"
+   "lastAirDate": "2021-12-23"
   },
   {
    "tmdbId": 15621,
@@ -9582,22 +9618,22 @@
    "lastAirDate": "2017-09-01"
   },
   {
-   "tmdbId": 79818,
-   "id": 79818,
-   "title": "流星花园",
+   "tmdbId": 197067,
+   "id": 197067,
+   "title": "非常律师禹英禑",
    "mediaType": "tv",
-   "releaseDate": "2018-07-09",
-   "genreTitle": "剧情,家庭",
-   "rating": 8.5,
-   "posterPath": "/2w62ZrV3iQdVvlOAdrSJ3hUblRT.jpg",
-   "backdropPath": "/omNNoERrtr7AzjxyUIk3NREa54b.jpg",
-   "description": "18岁的平凡女生杉菜转入了精英学校英德大学却与同学们格格不入。学校里有四个外形阳光帅气，家境富裕的学生：道明寺，花泽类，西门和美作。因为杉菜看不惯道明寺飞扬跋扈的模样，仗义的杉菜与他产生了争执，从此之后，道明寺常常恶作剧作弄杉菜。之后一系列的事情发生，使杉菜与道明寺之间的误会逐渐的加深。但每到危急时刻，花泽类都会出现帮助杉菜并帮其解围。杉菜凭借其杂草般顽强的生命力逐渐改变了这四个男生对其不好的印象，与他们的关系也逐渐缓和，变成了朋友，从平凡女生变成了全校同学的榜样。道明寺也因为在恶作剧杉菜的过程中，被她不屈不挠的乐观天性所吸引，不知不觉的爱上了杉菜。两个人经历了重重阻碍，最终走在了一起，收获了",
-   "voteCount": 625,
+   "releaseDate": "2022-06-29",
+   "genreTitle": "剧情",
+   "rating": 8.482,
+   "posterPath": "/wsLQqi4ds6ONFDgJT9SO3qi6kTP.jpg",
+   "backdropPath": "/tmgtlnBnoFvk52xZBO7Z0pTmN9b.jpg",
+   "description": "作为顶级律所的新人和女性自闭症患者，才华横溢的律师禹英禑应对着法庭内外的各种挑战。",
+   "voteCount": 1022,
    "origin": [
-    "CN"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2018-08-29"
+   "lastAirDate": "2022-08-18"
   },
   {
    "tmdbId": 2902,
@@ -9638,22 +9674,22 @@
    "lastAirDate": "2026-10-06"
   },
   {
-   "tmdbId": 124364,
-   "id": 124364,
-   "title": "梦魇绝镇",
+   "tmdbId": 79818,
+   "id": 79818,
+   "title": "流星花园",
    "mediaType": "tv",
-   "releaseDate": "2022-02-20",
-   "genreTitle": "悬疑,剧情,科幻奇幻",
-   "rating": 8.478,
-   "posterPath": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-   "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-   "voteCount": 4602,
+   "releaseDate": "2018-07-09",
+   "genreTitle": "剧情,家庭",
+   "rating": 8.5,
+   "posterPath": "/2w62ZrV3iQdVvlOAdrSJ3hUblRT.jpg",
+   "backdropPath": "/omNNoERrtr7AzjxyUIk3NREa54b.jpg",
+   "description": "18岁的平凡女生杉菜转入了精英学校英德大学却与同学们格格不入。学校里有四个外形阳光帅气，家境富裕的学生：道明寺，花泽类，西门和美作。因为杉菜看不惯道明寺飞扬跋扈的模样，仗义的杉菜与他产生了争执，从此之后，道明寺常常恶作剧作弄杉菜。之后一系列的事情发生，使杉菜与道明寺之间的误会逐渐的加深。但每到危急时刻，花泽类都会出现帮助杉菜并帮其解围。杉菜凭借其杂草般顽强的生命力逐渐改变了这四个男生对其不好的印象，与他们的关系也逐渐缓和，变成了朋友，从平凡女生变成了全校同学的榜样。道明寺也因为在恶作剧杉菜的过程中，被她不屈不挠的乐观天性所吸引，不知不觉的爱上了杉菜。两个人经历了重重阻碍，最终走在了一起，收获了",
+   "voteCount": 625,
    "origin": [
-    "US"
+    "CN"
    ],
-   "ended": false,
-   "lastAirDate": "2026-06-28"
+   "ended": true,
+   "lastAirDate": "2018-08-29"
   },
   {
    "tmdbId": 41692,
@@ -9692,6 +9728,24 @@
    "imdbRating": 8.8,
    "ended": false,
    "lastAirDate": ""
+  },
+  {
+   "tmdbId": 124364,
+   "id": 124364,
+   "title": "梦魇绝镇",
+   "mediaType": "tv",
+   "releaseDate": "2022-02-20",
+   "genreTitle": "悬疑,剧情,科幻奇幻",
+   "rating": 8.478,
+   "posterPath": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+   "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+   "voteCount": 4604,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-06-28"
   },
   {
    "tmdbId": 43982,
@@ -9734,24 +9788,6 @@
    "lastAirDate": "2015-05-17"
   },
   {
-   "tmdbId": 96160,
-   "id": 96160,
-   "title": "我的全息恋人",
-   "mediaType": "tv",
-   "releaseDate": "2020-02-07",
-   "genreTitle": "剧情,科幻奇幻",
-   "rating": 8.5,
-   "posterPath": "/AldimT3KWRlCDIxRuqdzzQvPKso.jpg",
-   "backdropPath": "/x2qrI0gQ1tK1NXuSALhZk6Eq4mG.jpg",
-   "description": "　　该剧讲述一个寂寞的女人遇到了一个一直只望着她、拥护着她的完美人工智能（Holo）“一个人”后展开的故事。将讲述通过人工智能Holo“一个人”，从一个人孤单寂寞冷，到经历撕心裂肺的爱情哭到眼睛肿，逐步成长的过程。高澜都，他是IT企业的老板，是一个天才开发者，公司推出的所有项目几乎都是他开发的。但只有公司的官方代表知道他的存在，因为10年前的大型黑客事件，他被追击，无奈伪装成“死亡”状态。韩素妍，她是眼镜公司的代理，负责品牌推广和新店开业庆贺派对等业务，是一个站在业界潮流先锋的职业女性。工作时非常为客户着想，细心谨慎，但私下却避开他人眼神，也不参加聚会，看上去很高傲。这是因为她有着“人脸识别障",
-   "voteCount": 893,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2020-02-07"
-  },
-  {
    "tmdbId": 92920,
    "id": 92920,
    "title": "福贵",
@@ -9771,22 +9807,22 @@
    "lastAirDate": "2006-01-01"
   },
   {
-   "tmdbId": 1600,
-   "id": 1600,
-   "title": "耐德的中学校园生存手册",
+   "tmdbId": 154825,
+   "id": 154825,
+   "title": "社内相亲",
    "mediaType": "tv",
-   "releaseDate": "2004-09-12",
-   "genreTitle": "喜剧,儿童",
-   "rating": 8.465,
-   "posterPath": "/3kUXoJFmj6vOdmqMMoiYZj0eY2F.jpg",
-   "backdropPath": "/uxpYsuTkfSMdTzR2LIkkjMiaybv.jpg",
-   "description": "奈德·比格比和他最好的伙伴莫兹、库奇在詹姆斯·K·波尔克中学的荒诞冒险就此展开——身为“普通男孩”的奈德打破第四面墙，分享应对初中各种难关的妙招诀窍。奈德不算超级酷，也没有超能力，但他机智风趣、干净利落、乐观向上且有自知之明。更重要的是，在两位挚友的鼎力相助下，他已然做好准备，去攻克初中生涯里的重重雷区。无论是对抗校园霸凌、懵懂悸动的暗恋心事，还是应付古灵精怪、严苛刻薄又气场十足的老师，亦或是突击测验、学生选举、留校惩罚这些烦心事，奈德都明白，哪怕是七年级的种种挑战，也并非像看上去那般糟糕，而友谊才是重中之重。",
-   "voteCount": 1020,
+   "releaseDate": "2022-02-28",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.469,
+   "posterPath": "/mVqI4tNTjlPFXyPQuvmuxHfhcCa.jpg",
+   "backdropPath": "/9XvDKzoFqDLepuC3K3FFXCuD8jc.jpg",
+   "description": "夏莉假扮闺蜜去相亲，试图将对方吓跑。但出乎意料的是，相亲对象是她任职公司的代表，而且还向她求婚。",
+   "voteCount": 829,
    "origin": [
-    "US"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2007-06-08"
+   "lastAirDate": "2022-04-05"
   },
   {
    "tmdbId": 47039,
@@ -9827,22 +9863,22 @@
    "lastAirDate": "2017-09-03"
   },
   {
-   "tmdbId": 2004,
-   "id": 2004,
-   "title": "马尔科姆的一家",
+   "tmdbId": 96160,
+   "id": 96160,
+   "title": "我的全息恋人",
    "mediaType": "tv",
-   "releaseDate": "2000-01-09",
-   "genreTitle": "喜剧",
-   "rating": 8.458,
-   "posterPath": "/nxpQKv7ZxUF4NaifDQr4klP8ydH.jpg",
-   "backdropPath": "/si3OheCrSpEyK2JUtZOThsZPUR4.jpg",
-   "description": "这部剧以幽默和讽刺的方式展现了一个工薪阶层家庭混乱、荒诞却充满温情的日常生活，深入探讨了家庭成员之间的关系和沟通问题。\n\n其是一部非常经典的美国情景喜剧，于2000年至2006年在福克斯电视台播出。之所以称之为经典，是因为它打破了传统情景喜剧“父慈子孝”的假象。它展示了贫穷、压力、不公和疯狂，但在这个家里，即使彼此间互相折磨、互相算计，当外界来袭时，他们永远是一致对外的整体。",
-   "voteCount": 5095,
+   "releaseDate": "2020-02-07",
+   "genreTitle": "剧情,科幻奇幻",
+   "rating": 8.5,
+   "posterPath": "/AldimT3KWRlCDIxRuqdzzQvPKso.jpg",
+   "backdropPath": "/x2qrI0gQ1tK1NXuSALhZk6Eq4mG.jpg",
+   "description": "　　该剧讲述一个寂寞的女人遇到了一个一直只望着她、拥护着她的完美人工智能（Holo）“一个人”后展开的故事。将讲述通过人工智能Holo“一个人”，从一个人孤单寂寞冷，到经历撕心裂肺的爱情哭到眼睛肿，逐步成长的过程。高澜都，他是IT企业的老板，是一个天才开发者，公司推出的所有项目几乎都是他开发的。但只有公司的官方代表知道他的存在，因为10年前的大型黑客事件，他被追击，无奈伪装成“死亡”状态。韩素妍，她是眼镜公司的代理，负责品牌推广和新店开业庆贺派对等业务，是一个站在业界潮流先锋的职业女性。工作时非常为客户着想，细心谨慎，但私下却避开他人眼神，也不参加聚会，看上去很高傲。这是因为她有着“人脸识别障",
+   "voteCount": 893,
    "origin": [
-    "US"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2006-05-14"
+   "lastAirDate": "2020-02-07"
   },
   {
    "tmdbId": 4426,
@@ -9884,22 +9920,22 @@
    "lastAirDate": "2015-11-08"
   },
   {
-   "tmdbId": 218539,
-   "id": 218539,
-   "title": "与恶魔有约",
+   "tmdbId": 1600,
+   "id": 1600,
+   "title": "耐德的中学校园生存手册",
    "mediaType": "tv",
-   "releaseDate": "2023-11-24",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.5,
-   "posterPath": "/96VpU1zI4Oy8fbiU4ZmsRMTrvbQ.jpg",
-   "backdropPath": "/eSB0fD6CbNW3LT8Z55V07fmYFpo.jpg",
-   "description": "在与一名高冷的女继承人发生纠葛后，这个无情的恶魔失去了力量。女继承人可能是他恢复能力的关键 — 还可能是他心之所属。",
-   "voteCount": 703,
+   "releaseDate": "2004-09-12",
+   "genreTitle": "喜剧,儿童",
+   "rating": 8.465,
+   "posterPath": "/3kUXoJFmj6vOdmqMMoiYZj0eY2F.jpg",
+   "backdropPath": "/uxpYsuTkfSMdTzR2LIkkjMiaybv.jpg",
+   "description": "奈德·比格比和他最好的伙伴莫兹、库奇在詹姆斯·K·波尔克中学的荒诞冒险就此展开——身为“普通男孩”的奈德打破第四面墙，分享应对初中各种难关的妙招诀窍。奈德不算超级酷，也没有超能力，但他机智风趣、干净利落、乐观向上且有自知之明。更重要的是，在两位挚友的鼎力相助下，他已然做好准备，去攻克初中生涯里的重重雷区。无论是对抗校园霸凌、懵懂悸动的暗恋心事，还是应付古灵精怪、严苛刻薄又气场十足的老师，亦或是突击测验、学生选举、留校惩罚这些烦心事，奈德都明白，哪怕是七年级的种种挑战，也并非像看上去那般糟糕，而友谊才是重中之重。",
+   "voteCount": 1020,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2024-01-20"
+   "lastAirDate": "2007-06-08"
   },
   {
    "tmdbId": 89525,
@@ -9940,22 +9976,22 @@
    "lastAirDate": "1990-07-06"
   },
   {
-   "tmdbId": 136283,
-   "id": 136283,
-   "title": "黑暗荣耀",
+   "tmdbId": 2004,
+   "id": 2004,
+   "title": "马尔科姆的一家",
    "mediaType": "tv",
-   "releaseDate": "2022-12-30",
-   "genreTitle": "剧情,犯罪",
-   "rating": 8.457,
-   "posterPath": "/4ANJBZETwHOmtofE5D0QjpCWB9w.jpg",
-   "backdropPath": "/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
-   "description": "一名女子上高中时遭受过可怕的虐待。时隔多年，她将精心制定的复仇计划付诸实施，要让施害者为自己的罪行付出代价。",
-   "voteCount": 992,
+   "releaseDate": "2000-01-09",
+   "genreTitle": "喜剧",
+   "rating": 8.458,
+   "posterPath": "/nxpQKv7ZxUF4NaifDQr4klP8ydH.jpg",
+   "backdropPath": "/si3OheCrSpEyK2JUtZOThsZPUR4.jpg",
+   "description": "这部剧以幽默和讽刺的方式展现了一个工薪阶层家庭混乱、荒诞却充满温情的日常生活，深入探讨了家庭成员之间的关系和沟通问题。\n\n其是一部非常经典的美国情景喜剧，于2000年至2006年在福克斯电视台播出。之所以称之为经典，是因为它打破了传统情景喜剧“父慈子孝”的假象。它展示了贫穷、压力、不公和疯狂，但在这个家里，即使彼此间互相折磨、互相算计，当外界来袭时，他们永远是一致对外的整体。",
+   "voteCount": 5095,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2023-03-10"
+   "lastAirDate": "2006-05-14"
   },
   {
    "tmdbId": 790,
@@ -9997,22 +10033,22 @@
    "lastAirDate": "2007-03-25"
   },
   {
-   "tmdbId": 71712,
-   "id": 71712,
-   "title": "良医",
+   "tmdbId": 218539,
+   "id": 218539,
+   "title": "与恶魔有约",
    "mediaType": "tv",
-   "releaseDate": "2017-09-25",
-   "genreTitle": "剧情",
-   "rating": 8.448,
-   "posterPath": "/cGc371dk5H9PMg0FHaM2YeOrvUt.jpg",
-   "backdropPath": "/f3cin9kOz4nOrlYEMxGFQhv4bdN.jpg",
-   "description": "才华横溢的外科医生在一所知名医院就职，患有自闭症和学者综合症的他在工作中面临病患和同事的怀疑。",
-   "voteCount": 13030,
+   "releaseDate": "2023-11-24",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.5,
+   "posterPath": "/96VpU1zI4Oy8fbiU4ZmsRMTrvbQ.jpg",
+   "backdropPath": "/eSB0fD6CbNW3LT8Z55V07fmYFpo.jpg",
+   "description": "在与一名高冷的女继承人发生纠葛后，这个无情的恶魔失去了力量。女继承人可能是他恢复能力的关键 — 还可能是他心之所属。",
+   "voteCount": 703,
    "origin": [
-    "US"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2024-05-21"
+   "lastAirDate": "2024-01-20"
   },
   {
    "tmdbId": 32294,
@@ -10055,22 +10091,22 @@
    "lastAirDate": "2009-03-20"
   },
   {
-   "tmdbId": 34524,
-   "id": 34524,
-   "title": "少狼",
+   "tmdbId": 136283,
+   "id": 136283,
+   "title": "黑暗荣耀",
    "mediaType": "tv",
-   "releaseDate": "2011-06-05",
-   "genreTitle": "科幻奇幻,剧情,喜剧",
-   "rating": 8.437,
-   "posterPath": "/kiGFekHGN6bA9QT49nKZa4XS07o.jpg",
-   "backdropPath": "/1F2RnXLc0fmRt7iWfBK4mNVsjno.jpg",
-   "description": "根据1985年同名电影重新开发。高中生斯科特·麦考尔被狼人咬伤后获得超自然能力，在适应狼人身份的同时，还要面对猎人、狼人及其他超自然生物的威胁，并与朋友们共同守护家乡。",
-   "voteCount": 4865,
+   "releaseDate": "2022-12-30",
+   "genreTitle": "剧情,犯罪",
+   "rating": 8.457,
+   "posterPath": "/4ANJBZETwHOmtofE5D0QjpCWB9w.jpg",
+   "backdropPath": "/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
+   "description": "一名女子上高中时遭受过可怕的虐待。时隔多年，她将精心制定的复仇计划付诸实施，要让施害者为自己的罪行付出代价。",
+   "voteCount": 992,
    "origin": [
-    "US"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2017-09-24"
+   "lastAirDate": "2023-03-10"
   },
   {
    "tmdbId": 213439,
@@ -10092,22 +10128,22 @@
    "lastAirDate": "2024-02-25"
   },
   {
-   "tmdbId": 75006,
-   "id": 75006,
-   "title": "伞学院",
+   "tmdbId": 71712,
+   "id": 71712,
+   "title": "良医",
    "mediaType": "tv",
-   "releaseDate": "2019-02-15",
-   "genreTitle": "动作冒险,科幻奇幻,剧情",
-   "rating": 8.436,
-   "posterPath": "/AdTOkb3C5ywsGSS54eG0oD0kZHN.jpg",
-   "backdropPath": "/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg",
-   "description": "这群疏远已久的超能力兄弟姐妹因父亲过世而团聚，并发现了惊人的家族秘密和迫近人类的潜在威胁。",
-   "voteCount": 10281,
+   "releaseDate": "2017-09-25",
+   "genreTitle": "剧情",
+   "rating": 8.448,
+   "posterPath": "/cGc371dk5H9PMg0FHaM2YeOrvUt.jpg",
+   "backdropPath": "/f3cin9kOz4nOrlYEMxGFQhv4bdN.jpg",
+   "description": "才华横溢的外科医生在一所知名医院就职，患有自闭症和学者综合症的他在工作中面临病患和同事的怀疑。",
+   "voteCount": 13030,
    "origin": [
     "US"
    ],
    "ended": true,
-   "lastAirDate": "2024-08-08"
+   "lastAirDate": "2024-05-21"
   },
   {
    "tmdbId": 68187,
@@ -10148,22 +10184,22 @@
    "lastAirDate": "2005-08-21"
   },
   {
-   "tmdbId": 66330,
-   "id": 66330,
-   "title": "W-两个世界",
+   "tmdbId": 34524,
+   "id": 34524,
+   "title": "少狼",
    "mediaType": "tv",
-   "releaseDate": "2016-07-20",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.4,
-   "posterPath": "/6EEuutv4vyiybp3T08SZ8JQ1pw4.jpg",
-   "backdropPath": "/9DZMO2mhNwVKzfluBUoIdezBTHb.jpg",
-   "description": "身为菜鸟医生的吴妍珠（韩孝周饰）是热门漫画《W》主人公姜哲（李钟硕饰）的粉丝，然而漫画连载还剩最后一回，她的父亲、《W》的作者吴成务（金义城饰）却忽然失踪。吴妍珠在寻找父亲的过程中，意外通过父亲作画的数位板，来到了漫画《W》的世界，遇到了奄奄一息的姜哲，而此时吴成务在现实世界中也现身了。一边是吴成务在构思框架、意图迅速杀死姜哲；一边则是吴妍珠想尽办法拯救姜哲、摸索回到现实世界的方法。",
-   "voteCount": 992,
+   "releaseDate": "2011-06-05",
+   "genreTitle": "科幻奇幻,剧情,喜剧",
+   "rating": 8.437,
+   "posterPath": "/kiGFekHGN6bA9QT49nKZa4XS07o.jpg",
+   "backdropPath": "/1F2RnXLc0fmRt7iWfBK4mNVsjno.jpg",
+   "description": "根据1985年同名电影重新开发。高中生斯科特·麦考尔被狼人咬伤后获得超自然能力，在适应狼人身份的同时，还要面对猎人、狼人及其他超自然生物的威胁，并与朋友们共同守护家乡。",
+   "voteCount": 4865,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2016-09-14"
+   "lastAirDate": "2017-09-24"
   },
   {
    "tmdbId": 58420,
@@ -10204,6 +10240,24 @@
    "lastAirDate": "2000-10-17"
   },
   {
+   "tmdbId": 75006,
+   "id": 75006,
+   "title": "伞学院",
+   "mediaType": "tv",
+   "releaseDate": "2019-02-15",
+   "genreTitle": "动作冒险,科幻奇幻,剧情",
+   "rating": 8.436,
+   "posterPath": "/AdTOkb3C5ywsGSS54eG0oD0kZHN.jpg",
+   "backdropPath": "/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg",
+   "description": "这群疏远已久的超能力兄弟姐妹因父亲过世而团聚，并发现了惊人的家族秘密和迫近人类的潜在威胁。",
+   "voteCount": 10281,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2024-08-08"
+  },
+  {
    "tmdbId": 655,
    "id": 655,
    "title": "星际迷航：下一代",
@@ -10223,22 +10277,22 @@
    "lastAirDate": "1994-05-23"
   },
   {
-   "tmdbId": 5920,
-   "id": 5920,
-   "title": "超感神探",
+   "tmdbId": 66330,
+   "id": 66330,
+   "title": "W-两个世界",
    "mediaType": "tv",
-   "releaseDate": "2008-09-23",
-   "genreTitle": "犯罪,剧情,悬疑",
-   "rating": 8.424,
-   "posterPath": "/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
-   "backdropPath": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-   "description": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内",
-   "voteCount": 5146,
+   "releaseDate": "2016-07-20",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.4,
+   "posterPath": "/6EEuutv4vyiybp3T08SZ8JQ1pw4.jpg",
+   "backdropPath": "/9DZMO2mhNwVKzfluBUoIdezBTHb.jpg",
+   "description": "身为菜鸟医生的吴妍珠（韩孝周饰）是热门漫画《W》主人公姜哲（李钟硕饰）的粉丝，然而漫画连载还剩最后一回，她的父亲、《W》的作者吴成务（金义城饰）却忽然失踪。吴妍珠在寻找父亲的过程中，意外通过父亲作画的数位板，来到了漫画《W》的世界，遇到了奄奄一息的姜哲，而此时吴成务在现实世界中也现身了。一边是吴成务在构思框架、意图迅速杀死姜哲；一边则是吴妍珠想尽办法拯救姜哲、摸索回到现实世界的方法。",
+   "voteCount": 992,
    "origin": [
-    "US"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2015-02-18"
+   "lastAirDate": "2016-09-14"
   },
   {
    "tmdbId": 22726,
@@ -10279,24 +10333,6 @@
    "lastAirDate": "2026-11-20"
   },
   {
-   "tmdbId": 63174,
-   "id": 63174,
-   "title": "路西法",
-   "mediaType": "tv",
-   "releaseDate": "2016-01-25",
-   "genreTitle": "犯罪,科幻奇幻",
-   "rating": 8.423,
-   "posterPath": "/5aD77yy7DRw5DOvL5CivU4XPuv6.jpg",
-   "backdropPath": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
-   "description": "在《哥谭》作为蝙蝠侠的衍生剧播出后，DC继续决定将旗下的Lucifer也改编成电视剧。这位无聊的地狱之王在王座上过得可是一点也不开心。他下定决心抛弃他的地狱王国，来到洛杉矶成了位酒吧老板，追寻娱乐之都的刺激生活并协助洛杉矶的警察一起惩治罪犯。",
-   "voteCount": 15871,
-   "origin": [
-    "US"
-   ],
-   "ended": true,
-   "lastAirDate": "2021-09-10"
-  },
-  {
    "tmdbId": 2349,
    "id": 2349,
    "title": "绅士联盟",
@@ -10335,22 +10371,22 @@
    "lastAirDate": "2003-02-23"
   },
   {
-   "tmdbId": 215720,
-   "id": 215720,
-   "title": "泪之女王",
+   "tmdbId": 5920,
+   "id": 5920,
+   "title": "超感神探",
    "mediaType": "tv",
-   "releaseDate": "2024-03-09",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.421,
-   "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
-   "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
-   "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
-   "voteCount": 542,
+   "releaseDate": "2008-09-23",
+   "genreTitle": "犯罪,剧情,悬疑",
+   "rating": 8.424,
+   "posterPath": "/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
+   "backdropPath": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+   "description": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内",
+   "voteCount": 5149,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2024-04-28"
+   "lastAirDate": "2015-02-18"
   },
   {
    "tmdbId": 96826,
@@ -10372,23 +10408,22 @@
    "lastAirDate": "2021-10-25"
   },
   {
-   "tmdbId": 126308,
-   "id": 126308,
-   "title": "Shōgun",
+   "tmdbId": 63174,
+   "id": 63174,
+   "title": "路西法",
    "mediaType": "tv",
-   "releaseDate": "2024-02-27",
-   "genreTitle": "剧情,战争政治",
-   "rating": 8.42,
-   "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
-   "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
-   "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
-   "voteCount": 2062,
+   "releaseDate": "2016-01-25",
+   "genreTitle": "犯罪,科幻奇幻",
+   "rating": 8.423,
+   "posterPath": "/5aD77yy7DRw5DOvL5CivU4XPuv6.jpg",
+   "backdropPath": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
+   "description": "在《哥谭》作为蝙蝠侠的衍生剧播出后，DC继续决定将旗下的Lucifer也改编成电视剧。这位无聊的地狱之王在王座上过得可是一点也不开心。他下定决心抛弃他的地狱王国，来到洛杉矶成了位酒吧老板，追寻娱乐之都的刺激生活并协助洛杉矶的警察一起惩治罪犯。",
+   "voteCount": 15871,
    "origin": [
     "US"
    ],
-   "imdbRating": 8.6,
-   "ended": false,
-   "lastAirDate": "2024-04-23"
+   "ended": true,
+   "lastAirDate": "2021-09-10"
   },
   {
    "tmdbId": 39651,
@@ -10430,23 +10465,22 @@
    "lastAirDate": "2008-11-25"
   },
   {
-   "tmdbId": 87739,
-   "id": 87739,
-   "title": "后翼弃兵",
+   "tmdbId": 215720,
+   "id": 215720,
+   "title": "泪之女王",
    "mediaType": "tv",
-   "releaseDate": "2020-10-23",
-   "genreTitle": "剧情",
-   "rating": 8.42,
-   "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
-   "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
-   "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
-   "voteCount": 6072,
+   "releaseDate": "2024-03-09",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.421,
+   "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
+   "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
+   "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
+   "voteCount": 542,
    "origin": [
-    "US"
+    "KR"
    ],
-   "imdbRating": 8.5,
    "ended": true,
-   "lastAirDate": "2020-10-23"
+   "lastAirDate": "2024-04-28"
   },
   {
    "tmdbId": 32962,
@@ -10488,22 +10522,23 @@
    "lastAirDate": "2026-12-26"
   },
   {
-   "tmdbId": 58841,
-   "id": 58841,
-   "title": "芝加哥警署",
+   "tmdbId": 126308,
+   "id": 126308,
+   "title": "Shōgun",
    "mediaType": "tv",
-   "releaseDate": "2014-01-08",
-   "genreTitle": "犯罪,剧情",
-   "rating": 8.415,
-   "posterPath": "/xItCI9QZ1RmnL0zy2mTT03eHJpW.jpg",
-   "backdropPath": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
-   "description": "芝加哥警署的第21辖区有两组完全不同的警察。其中一组是穿制服的警察，负责在街道上巡逻，直接打击和处理街头犯罪行为。另一组被称作情报组，负责打击危害这座城市的主要毒瘤——黑帮犯罪、毒品走私、高级别谋杀案，诸如此类。负责领导情报组的的是Hank Voight警官（Jason Beghe）。他是一个不怕破坏规矩的人——只要能维护正义，哪怕和法律对着干他也在所不惜。他为人强悍，要求严格，只有那些能上得刀山下得火海的人才能在他的手下当差。就拿Antonio Dawson侦探（Jon Seda）来说——尽管他与上司有过一段复杂的历史，但他对于指挥这样一个团队充满雄心。即便那意味着他每天都要和Voight闹",
-   "voteCount": 2670,
+   "releaseDate": "2024-02-27",
+   "genreTitle": "剧情,战争政治",
+   "rating": 8.42,
+   "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
+   "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+   "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
+   "voteCount": 2062,
    "origin": [
     "US"
    ],
+   "imdbRating": 8.6,
    "ended": false,
-   "lastAirDate": "2026-12-09"
+   "lastAirDate": "2024-04-23"
   },
   {
    "tmdbId": 225008,
@@ -10544,23 +10579,23 @@
    "lastAirDate": "1990-06-24"
   },
   {
-   "tmdbId": 76479,
-   "id": 76479,
-   "title": "黑袍纠察队",
+   "tmdbId": 87739,
+   "id": 87739,
+   "title": "后翼弃兵",
    "mediaType": "tv",
-   "releaseDate": "2019-07-25",
-   "genreTitle": "科幻奇幻,动作冒险",
-   "rating": 8.416,
-   "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
-   "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-   "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-   "voteCount": 13864,
+   "releaseDate": "2020-10-23",
+   "genreTitle": "剧情",
+   "rating": 8.42,
+   "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
+   "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
+   "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
+   "voteCount": 6072,
    "origin": [
     "US"
    ],
    "imdbRating": 8.5,
    "ended": true,
-   "lastAirDate": "2026-05-20"
+   "lastAirDate": "2020-10-23"
   },
   {
    "tmdbId": 81166,
@@ -10582,22 +10617,22 @@
    "lastAirDate": "2024-08-16"
   },
   {
-   "tmdbId": 100834,
-   "id": 100834,
-   "title": "毒药",
+   "tmdbId": 58841,
+   "id": 58841,
+   "title": "芝加哥警署",
    "mediaType": "tv",
-   "releaseDate": "2020-03-29",
-   "genreTitle": "剧情",
-   "rating": 8.4,
-   "posterPath": "/cXVbEJ88JmIkibl84F80irRVe6.jpg",
-   "backdropPath": "/yjpmy5JIjH1wzKgkVIyt44WSnuA.jpg",
-   "description": "　　艺名“毒药”（Veneno）的克里斯蒂娜·奥尔蒂斯（Cristina Ortiz）是西班牙九十年代最知名的跨性别电视艺人、LGBT偶像。她在童年时期就意识到自己的性别身份，却也因此在家乡小镇遭受了多年的歧视和攻击。1992年，28岁的克里斯蒂娜前往马德里追寻新生活，并于 不久后正式开始了性别过渡。1996年，知名电视人佩佩·纳瓦罗（Pepe Navarro）正在为他的夜间秀《今夜我们穿越密西西比》寻找新专题，当时还在马德里西部公园做妓女的克里斯蒂娜因为出众的外型、独特的言谈和率真的性格被纳瓦罗的节目组发掘，“毒药”一夜成名。而各种悲剧也在几年后接踵而至。“毒药”克里斯蒂娜于2016年10月",
-   "voteCount": 1434,
+   "releaseDate": "2014-01-08",
+   "genreTitle": "犯罪,剧情",
+   "rating": 8.415,
+   "posterPath": "/xItCI9QZ1RmnL0zy2mTT03eHJpW.jpg",
+   "backdropPath": "/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+   "description": "芝加哥警署的第21辖区有两组完全不同的警察。其中一组是穿制服的警察，负责在街道上巡逻，直接打击和处理街头犯罪行为。另一组被称作情报组，负责打击危害这座城市的主要毒瘤——黑帮犯罪、毒品走私、高级别谋杀案，诸如此类。负责领导情报组的的是Hank Voight警官（Jason Beghe）。他是一个不怕破坏规矩的人——只要能维护正义，哪怕和法律对着干他也在所不惜。他为人强悍，要求严格，只有那些能上得刀山下得火海的人才能在他的手下当差。就拿Antonio Dawson侦探（Jon Seda）来说——尽管他与上司有过一段复杂的历史，但他对于指挥这样一个团队充满雄心。即便那意味着他每天都要和Voight闹",
+   "voteCount": 2670,
    "origin": [
-    "ES"
+    "US"
    ],
-   "ended": true,
-   "lastAirDate": "2020-10-25"
+   "ended": false,
+   "lastAirDate": "2026-12-09"
   },
   {
    "tmdbId": 64197,
@@ -10619,22 +10654,23 @@
    "lastAirDate": "2018-02-12"
   },
   {
-   "tmdbId": 12637,
-   "id": 12637,
-   "title": "反叛",
+   "tmdbId": 76479,
+   "id": 76479,
+   "title": "黑袍纠察队",
    "mediaType": "tv",
-   "releaseDate": "2004-10-04",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.413,
-   "posterPath": "/kQHXg2BOiODkF4yVI75NcodMmAJ.jpg",
-   "backdropPath": "/coHgKyLRwhbMktEWr6dwSYUg2BH.jpg",
-   "description": "该系列的背景是 精英之路学校 ，这是墨西哥城一所着名的私立寄宿高中，主要情节围绕一群学生组成流行乐队展开。 其他子情节涉及学校的教职员工和学生的家长。 该节目的一个标志是随意使用fresa字符经常使用的英语单词和短语。",
-   "voteCount": 5231,
+   "releaseDate": "2019-07-25",
+   "genreTitle": "科幻奇幻,动作冒险",
+   "rating": 8.416,
+   "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
+   "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+   "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
+   "voteCount": 13864,
    "origin": [
-    "MX"
+    "US"
    ],
+   "imdbRating": 8.5,
    "ended": true,
-   "lastAirDate": "2006-06-09"
+   "lastAirDate": "2026-05-20"
   },
   {
    "tmdbId": 215197,
@@ -10656,23 +10692,22 @@
    "lastAirDate": "2023-03-12"
   },
   {
-   "tmdbId": 224372,
-   "id": 224372,
-   "title": "七王国的骑士",
+   "tmdbId": 100834,
+   "id": 100834,
+   "title": "毒药",
    "mediaType": "tv",
-   "releaseDate": "2026-01-18",
-   "genreTitle": "剧情,科幻奇幻,动作冒险",
-   "rating": 8.409,
-   "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
-   "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
-   "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-   "voteCount": 1390,
+   "releaseDate": "2020-03-29",
+   "genreTitle": "剧情",
+   "rating": 8.4,
+   "posterPath": "/cXVbEJ88JmIkibl84F80irRVe6.jpg",
+   "backdropPath": "/yjpmy5JIjH1wzKgkVIyt44WSnuA.jpg",
+   "description": "　　艺名“毒药”（Veneno）的克里斯蒂娜·奥尔蒂斯（Cristina Ortiz）是西班牙九十年代最知名的跨性别电视艺人、LGBT偶像。她在童年时期就意识到自己的性别身份，却也因此在家乡小镇遭受了多年的歧视和攻击。1992年，28岁的克里斯蒂娜前往马德里追寻新生活，并于 不久后正式开始了性别过渡。1996年，知名电视人佩佩·纳瓦罗（Pepe Navarro）正在为他的夜间秀《今夜我们穿越密西西比》寻找新专题，当时还在马德里西部公园做妓女的克里斯蒂娜因为出众的外型、独特的言谈和率真的性格被纳瓦罗的节目组发掘，“毒药”一夜成名。而各种悲剧也在几年后接踵而至。“毒药”克里斯蒂娜于2016年10月",
+   "voteCount": 1434,
    "origin": [
-    "US"
+    "ES"
    ],
-   "imdbRating": 8.6,
-   "ended": false,
-   "lastAirDate": "2026-02-22"
+   "ended": true,
+   "lastAirDate": "2020-10-25"
   },
   {
    "tmdbId": 207333,
@@ -10713,22 +10748,22 @@
    "lastAirDate": "1985-03-31"
   },
   {
-   "tmdbId": 79460,
-   "id": 79460,
-   "title": "吸血鬼后裔",
+   "tmdbId": 12637,
+   "id": 12637,
+   "title": "反叛",
    "mediaType": "tv",
-   "releaseDate": "2018-10-25",
-   "genreTitle": "科幻奇幻,剧情",
-   "rating": 8.405,
-   "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
-   "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
-   "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
-   "voteCount": 3081,
+   "releaseDate": "2004-10-04",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.413,
+   "posterPath": "/kQHXg2BOiODkF4yVI75NcodMmAJ.jpg",
+   "backdropPath": "/coHgKyLRwhbMktEWr6dwSYUg2BH.jpg",
+   "description": "该系列的背景是 精英之路学校 ，这是墨西哥城一所着名的私立寄宿高中，主要情节围绕一群学生组成流行乐队展开。 其他子情节涉及学校的教职员工和学生的家长。 该节目的一个标志是随意使用fresa字符经常使用的英语单词和短语。",
+   "voteCount": 5231,
    "origin": [
-    "US"
+    "MX"
    ],
    "ended": true,
-   "lastAirDate": "2022-06-16"
+   "lastAirDate": "2006-06-09"
   },
   {
    "tmdbId": 87428,
@@ -10769,22 +10804,23 @@
    "lastAirDate": "2011-02-09"
   },
   {
-   "tmdbId": 44006,
-   "id": 44006,
-   "title": "芝加哥烈焰",
+   "tmdbId": 224372,
+   "id": 224372,
+   "title": "七王国的骑士",
    "mediaType": "tv",
-   "releaseDate": "2012-10-10",
-   "genreTitle": "剧情",
-   "rating": 8.404,
-   "posterPath": "/uRXA22gQvsFSkyp1DF9NjBR0Ohp.jpg",
-   "backdropPath": "/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
-   "description": "该剧以主要讲述了芝加哥51号消防站应急救援队的故事。这一群英勇的消费队员们包括：副队长Kelly、队长Walter、急救员Gabriella，对自己的工作十分忠诚、资深消防员Christopher、玩命消防员Matthew、准消防员Peter等。这群勇敢无惧的男女却义无反顾地冲进最危险的地方，每天都要和死神打交道，要在最紧张的时候做出最重要选择，每天都要面对自尊与自负的考验，工作的责任和压力给他们的性格带来了巨大影响。",
-   "voteCount": 2490,
+   "releaseDate": "2026-01-18",
+   "genreTitle": "剧情,科幻奇幻,动作冒险",
+   "rating": 8.409,
+   "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
+   "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
+   "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
+   "voteCount": 1390,
    "origin": [
     "US"
    ],
+   "imdbRating": 8.6,
    "ended": false,
-   "lastAirDate": "2026-12-09"
+   "lastAirDate": "2026-02-22"
   },
   {
    "tmdbId": 87969,
@@ -10806,22 +10842,22 @@
    "lastAirDate": "2025-07-05"
   },
   {
-   "tmdbId": 218230,
-   "id": 218230,
-   "title": "死期将至",
+   "tmdbId": 79460,
+   "id": 79460,
+   "title": "吸血鬼后裔",
    "mediaType": "tv",
-   "releaseDate": "2023-12-15",
-   "genreTitle": "剧情,科幻奇幻",
-   "rating": 8.4,
-   "posterPath": "/26QWmR3TsNZWbXSY0fBFfD21HAI.jpg",
-   "backdropPath": "/icy4p7Nb33UU2S5eHvlBcE0Dvmi.jpg",
-   "description": "经过数年备战，原本对未来生活有着无限憧憬的青年人崔以才（徐仁国饰）在某大型企业的面试中铩羽而归，祸不单行，生活中接二连三的打击令他彻底失去了活下去的勇气，随后他走上楼顶，结束了短暂的一生。可是他死前的一番言论惹恼了坏脾气的女死神（林素丹饰），于是作为处罚，死神给了以才12次重生的机会。所谓重生，实则是附体在12个必死之人的身体上，充分体会着他们死前的痛苦。当然，如果以才能够逆天改命，那么就能以这个人的身份继续活下去。在此之后，他先后附体富二代、极限运动员、高中生废柴乃至小婴儿的身上，而不同的人生也给了以才前所未有的触动……本片根据同名人气漫画改编。@死期将至，又名：我死了又死，现在快死了。",
-   "voteCount": 699,
+   "releaseDate": "2018-10-25",
+   "genreTitle": "科幻奇幻,剧情",
+   "rating": 8.405,
+   "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
+   "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
+   "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
+   "voteCount": 3081,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2024-01-05"
+   "lastAirDate": "2022-06-16"
   },
   {
    "tmdbId": 80937,
@@ -10862,6 +10898,24 @@
    "lastAirDate": "2015-12-16"
   },
   {
+   "tmdbId": 44006,
+   "id": 44006,
+   "title": "芝加哥烈焰",
+   "mediaType": "tv",
+   "releaseDate": "2012-10-10",
+   "genreTitle": "剧情",
+   "rating": 8.404,
+   "posterPath": "/uRXA22gQvsFSkyp1DF9NjBR0Ohp.jpg",
+   "backdropPath": "/otaBZzLIqrKdXcovbAvVONJCnb4.jpg",
+   "description": "该剧以主要讲述了芝加哥51号消防站应急救援队的故事。这一群英勇的消费队员们包括：副队长Kelly、队长Walter、急救员Gabriella，对自己的工作十分忠诚、资深消防员Christopher、玩命消防员Matthew、准消防员Peter等。这群勇敢无惧的男女却义无反顾地冲进最危险的地方，每天都要和死神打交道，要在最紧张的时候做出最重要选择，每天都要面对自尊与自负的考验，工作的责任和压力给他们的性格带来了巨大影响。",
+   "voteCount": 2490,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-12-09"
+  },
+  {
    "tmdbId": 2288,
    "id": 2288,
    "title": "越狱",
@@ -10898,6 +10952,24 @@
    "imdbRating": 8.6,
    "ended": true,
    "lastAirDate": "2013-09-22"
+  },
+  {
+   "tmdbId": 218230,
+   "id": 218230,
+   "title": "死期将至",
+   "mediaType": "tv",
+   "releaseDate": "2023-12-15",
+   "genreTitle": "剧情,科幻奇幻",
+   "rating": 8.4,
+   "posterPath": "/26QWmR3TsNZWbXSY0fBFfD21HAI.jpg",
+   "backdropPath": "/icy4p7Nb33UU2S5eHvlBcE0Dvmi.jpg",
+   "description": "经过数年备战，原本对未来生活有着无限憧憬的青年人崔以才（徐仁国饰）在某大型企业的面试中铩羽而归，祸不单行，生活中接二连三的打击令他彻底失去了活下去的勇气，随后他走上楼顶，结束了短暂的一生。可是他死前的一番言论惹恼了坏脾气的女死神（林素丹饰），于是作为处罚，死神给了以才12次重生的机会。所谓重生，实则是附体在12个必死之人的身体上，充分体会着他们死前的痛苦。当然，如果以才能够逆天改命，那么就能以这个人的身份继续活下去。在此之后，他先后附体富二代、极限运动员、高中生废柴乃至小婴儿的身上，而不同的人生也给了以才前所未有的触动……本片根据同名人气漫画改编。@死期将至，又名：我死了又死，现在快死了。",
+   "voteCount": 699,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2024-01-05"
   },
   {
    "tmdbId": 82856,

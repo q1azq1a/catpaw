@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T20:24:29+08:00",
+ "generated_at": "2027-01-02T21:44:13+08:00",
  "source": "douban-public (self-built pipeline)",
  "tv": [
   {
@@ -153,6 +153,21 @@
    "episodeText": "40集全"
   },
   {
+   "title": "芳名三九",
+   "mediaType": "tv",
+   "tmdbId": 294442,
+   "id": 294442,
+   "doubanId": "37402769",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
+   "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
+   "description": "故事以陈三九跌宕起伏的人生轨迹为主线，讲述了一位坚韧女性在时代变迁中的挣扎与蜕变。从艰难谋生到白手起家，她历经婚姻的坎坷与商海的浮沉，屡次被命运击倒，又屡次从尘埃中爬起。在充满烟火气的人生战场上，她凭借不屈的意志与生存智慧，一次次抓住机遇，实现自我超越。历经半生悲欢与浮沉，她依然保有重新出发的勇气，在命运的起起落落中，走出了一条属于自己的人生道路。",
+   "episodeText": "更新至6集"
+  },
+  {
    "title": "云初令",
    "mediaType": "tv",
    "tmdbId": 310818,
@@ -198,34 +213,19 @@
    "episodeText": ""
   },
   {
-   "title": "芳名三九",
+   "title": "隐瞒之事",
    "mediaType": "tv",
-   "tmdbId": 294442,
-   "id": 294442,
-   "doubanId": "37402769",
-   "releaseDate": "2027-01-01",
-   "genreTitle": "剧情",
-   "rating": 0.0,
+   "tmdbId": 254364,
+   "id": 254364,
+   "doubanId": "36528284",
+   "releaseDate": "2026-12-17",
+   "genreTitle": "剧情,爱情,悬疑,犯罪",
+   "rating": 9.0,
    "doubanRating": 0.0,
-   "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
-   "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
-   "description": "故事以陈三九跌宕起伏的人生轨迹为主线，讲述了一位坚韧女性在时代变迁中的挣扎与蜕变。从艰难谋生到白手起家，她历经婚姻的坎坷与商海的浮沉，屡次被命运击倒，又屡次从尘埃中爬起。在充满烟火气的人生战场上，她凭借不屈的意志与生存智慧，一次次抓住机遇，实现自我超越。历经半生悲欢与浮沉，她依然保有重新出发的勇气，在命运的起起落落中，走出了一条属于自己的人生道路。",
-   "episodeText": "更新至6集"
-  },
-  {
-   "title": "两京十五日",
-   "mediaType": "tv",
-   "tmdbId": 203483,
-   "id": 203483,
-   "doubanId": "35235320",
-   "releaseDate": "2026-11-20",
-   "genreTitle": "剧情,古装",
-   "rating": 6.9,
-   "doubanRating": 6.5,
-   "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-   "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-   "description": "该剧改编自马伯庸的同名小说，以《明史》“夏四月，以南京地屡震，命往居守” 的记载为灵感，讲述了大明洪熙元年，太子朱瞻基在南京遭遇爆炸案后，与小捕快吴定缘、女医苏荆溪、小官于谦结伴，沿京杭大运河躲避层层追捕，在十五日内奔袭两千两百余里返回北京继承皇位的惊险历程。历经水牢危机、民众风波与幕后黑手围剿，朱瞻基在极限逃亡中完成自我觉醒与命运抗争，守护大明政局稳定的故事。",
-   "episodeText": ""
+   "posterPath": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
+   "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
+   "description": "杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？",
+   "episodeText": "更新至20集"
   },
   {
    "title": "蒸蒸日上",
@@ -243,6 +243,21 @@
    "episodeText": ""
   },
   {
+   "title": "两京十五日",
+   "mediaType": "tv",
+   "tmdbId": 203483,
+   "id": 203483,
+   "doubanId": "35235320",
+   "releaseDate": "2026-11-20",
+   "genreTitle": "剧情,古装",
+   "rating": 6.9,
+   "doubanRating": 6.5,
+   "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+   "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+   "description": "该剧改编自马伯庸的同名小说，以《明史》“夏四月，以南京地屡震，命往居守” 的记载为灵感，讲述了大明洪熙元年，太子朱瞻基在南京遭遇爆炸案后，与小捕快吴定缘、女医苏荆溪、小官于谦结伴，沿京杭大运河躲避层层追捕，在十五日内奔袭两千两百余里返回北京继承皇位的惊险历程。历经水牢危机、民众风波与幕后黑手围剿，朱瞻基在极限逃亡中完成自我觉醒与命运抗争，守护大明政局稳定的故事。",
+   "episodeText": ""
+  },
+  {
    "title": "艾米丽在巴黎 第六季",
    "mediaType": "tv",
    "tmdbId": 82596,
@@ -256,21 +271,6 @@
    "backdropPath": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
    "description": "沿途风景慢慢看，终点竟如此美好，干杯！",
    "episodeText": ""
-  },
-  {
-   "title": "隐瞒之事",
-   "mediaType": "tv",
-   "tmdbId": 254364,
-   "id": 254364,
-   "doubanId": "36528284",
-   "releaseDate": "2026-12-17",
-   "genreTitle": "剧情,爱情,悬疑,犯罪",
-   "rating": 9.0,
-   "doubanRating": 0.0,
-   "posterPath": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
-   "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
-   "description": "杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？",
-   "episodeText": "更新至20集"
   },
   {
    "title": "今天是太阳雨",
@@ -318,21 +318,6 @@
    "episodeText": "30集全"
   },
   {
-   "title": "伟大的长征",
-   "mediaType": "tv",
-   "tmdbId": 297253,
-   "id": 297253,
-   "doubanId": "36155236",
-   "releaseDate": "2026-10-09",
-   "genreTitle": "剧情,历史,战争",
-   "rating": 8.0,
-   "doubanRating": 8.8,
-   "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
-   "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
-   "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
-   "episodeText": ""
-  },
-  {
    "title": "嫁金钗",
    "mediaType": "tv",
    "tmdbId": 300146,
@@ -345,6 +330,21 @@
    "posterPath": "/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
    "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
    "description": "阿丑原是街上倒夜香的低贱少女，人人皆可践踏欺凌，只因一张酷似侯府千金魏娆的面容，意外成为国公府世子陆濯的冲喜新娘。阿丑野心勃勃，一心借机上位，然而濒死的新婚丈夫忽然苏醒，鸠占鹊巢引来连绵灾祸。魏娆（君黛）恨她鸠占鹊巢，急欲除之后快；陆濯以她为蛇蝎妇人，百般提防谋算。国公府明面一团和气，实则陷阱重重、步步杀机。阿丑稳扎稳打精心谋划，手段百出获得丈夫痴爱，更查出了自己身世的秘密，与至亲最终团圆，从底层夜香妇一路逆袭上位，过出光芒万丈的锦绣人生。",
+   "episodeText": ""
+  },
+  {
+   "title": "伟大的长征",
+   "mediaType": "tv",
+   "tmdbId": 297253,
+   "id": 297253,
+   "doubanId": "36155236",
+   "releaseDate": "2026-10-09",
+   "genreTitle": "剧情,历史,战争",
+   "rating": 8.0,
+   "doubanRating": 8.8,
+   "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
+   "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
+   "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
    "episodeText": ""
   },
   {
@@ -361,6 +361,21 @@
    "backdropPath": "/zo6Oph8PGivee8bcJv58MEoFK4y.jpg",
    "description": "清代广州十三行是中国与世界贸易、文化交流的窗口，向世界各地传播着东方文明。以林炳元为首的粤商和粤海关监督佶善斗智斗勇，与东印度公司、美利坚合众国进行友好贸易来往，在内忧外患的时代中依然坚守自我、救世济民，扬中华独立风骨的故事。",
    "episodeText": "36集全"
+  },
+  {
+   "title": "库比蒂诺 第一季",
+   "mediaType": "tv",
+   "tmdbId": 303630,
+   "id": 303630,
+   "doubanId": "37017952",
+   "releaseDate": "2026-10-08",
+   "genreTitle": "剧情",
+   "rating": 5.8,
+   "doubanRating": 8.7,
+   "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+   "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+   "description": "故事发生在美国加利福尼亚州众多硅谷科技巨头公司总部所在地库比蒂诺市，讲述律师Michael被其前雇主一家科技初创公司骗走股票期权后拒绝退缩，并与另一位与他有相同遭遇的女律师Olivia联手，代表那些被科技精英利用的人并帮助他们在与控制硅谷的科技巨头 公司之间高风险斗争中反击。",
+   "episodeText": ""
   },
   {
    "title": "余红旧事",
@@ -393,18 +408,63 @@
    "episodeText": ""
   },
   {
-   "title": "库比蒂诺 第一季",
+   "title": "请再好好活1次",
    "mediaType": "tv",
-   "tmdbId": 303630,
-   "id": 303630,
-   "doubanId": "37017952",
-   "releaseDate": "2026-10-08",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "37561649",
+   "releaseDate": "2026",
+   "genreTitle": "喜剧,科幻",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938341779.jpg",
+   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2938316814.jpg",
+   "description": "本剧以全新科幻概念为基底，构建了一个缤纷多彩的元宇宙“群星”世界，讲述惊雷小队在重重危机下互相帮扶、对抗自救，最终层层揭开“群星”背后隐秘真相的少年热血冒险故事。其中融入多个「短剧化、多类型、强爽感」的单元副本，酣畅体验副本百态，共赴跌宕炽热的多维人生！",
+   "episodeText": "30集全"
+  },
+  {
+   "title": "嗜血法医：杀魔复生 第二季",
+   "mediaType": "tv",
+   "tmdbId": 259909,
+   "id": 259909,
+   "doubanId": "37412992",
+   "releaseDate": "2025-07-13",
+   "genreTitle": "剧情,犯罪",
+   "rating": 8.6,
+   "doubanRating": 9.0,
+   "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+   "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "description": "Dexter Morgan被夹在两个杀手之间——一个臭名昭著，另一个则以没人能预料的方式在纽约制造恐慌。与此同时，Dexter还必须面对自己迄今为止最大的敌人：中年危机。当父子二人面临人生最黑暗的篇章时，Harrison仍在坚持追求正义。",
+   "episodeText": ""
+  },
+  {
+   "title": "雪中悍刀行",
+   "mediaType": "tv",
+   "tmdbId": 297921,
+   "id": 297921,
+   "doubanId": "35170007",
+   "releaseDate": "2026-12-17",
+   "genreTitle": "剧情,动作,动画,武侠,古装",
+   "rating": 9.0,
+   "doubanRating": 0.0,
+   "posterPath": "/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+   "backdropPath": "/4fZU4OJM9WThYgE8PaG1AnywzvO.jpg",
+   "description": "三年六千里苦旅，天下第一纨绔徐凤年重返北凉。面对父亲徐骁，他明自这把北凉刀终归要握在自己手中。这一次，仆从老黄以命为帖，恭请世子入江湖。徐凤年不再藏锋，而是悍然出刀，直面庙堂与江湖的双重杀局，铺开自己的谋篇布局。",
+   "episodeText": "更新至6集"
+  },
+  {
+   "title": "Doctor X：白色黑手党时代",
+   "mediaType": "tv",
+   "tmdbId": 293610,
+   "id": 293610,
+   "doubanId": "37235560",
+   "releaseDate": "2026-10-09",
    "genreTitle": "剧情",
-   "rating": 5.8,
-   "doubanRating": 8.7,
-   "posterPath": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-   "backdropPath": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-   "description": "故事发生在美国加利福尼亚州众多硅谷科技巨头公司总部所在地库比蒂诺市，讲述律师Michael被其前雇主一家科技初创公司骗走股票期权后拒绝退缩，并与另一位与他有相同遭遇的女律师Olivia联手，代表那些被科技精英利用的人并帮助他们在与控制硅谷的科技巨头 公司之间高风险斗争中反击。",
+   "rating": 8.5,
+   "doubanRating": 7.9,
+   "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
+   "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
+   "description": "在一间充斥着自负与腐败的医院里，一名神秘却医术高超的外科医生现身。她不顾重重阻挠，接手一个又一个看似无解的病例。\n该剧改编自日本电视剧《X医生：外科医生大门未知子》。",
    "episodeText": ""
   },
   {
@@ -423,21 +483,6 @@
    "episodeText": "更新至19集"
   },
   {
-   "title": "雪中悍刀行",
-   "mediaType": "tv",
-   "tmdbId": 297921,
-   "id": 297921,
-   "doubanId": "35170007",
-   "releaseDate": "2026-12-17",
-   "genreTitle": "剧情,动作,动画,武侠,古装",
-   "rating": 9.0,
-   "doubanRating": 0.0,
-   "posterPath": "/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
-   "backdropPath": "/4fZU4OJM9WThYgE8PaG1AnywzvO.jpg",
-   "description": "三年六千里苦旅，天下第一纨绔徐凤年重返北凉。面对父亲徐骁，他明自这把北凉刀终归要握在自己手中。这一次，仆从老黄以命为帖，恭请世子入江湖。徐凤年不再藏锋，而是悍然出刀，直面庙堂与江湖的双重杀局，铺开自己的谋篇布局。",
-   "episodeText": "更新至6集"
-  },
-  {
    "title": "百日谎言",
    "mediaType": "tv",
    "tmdbId": 293607,
@@ -451,51 +496,6 @@
    "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
    "description": "向往自由的顶尖扒手李佳景（金裕贞 饰），为窃取日本殖民政府的机密而成为密探，却偏偏爱上敌人的养子（朴珍荣 饰）。",
    "episodeText": ""
-  },
-  {
-   "title": "Doctor X：白色黑手党时代",
-   "mediaType": "tv",
-   "tmdbId": 293610,
-   "id": 293610,
-   "doubanId": "37235560",
-   "releaseDate": "2026-10-09",
-   "genreTitle": "剧情",
-   "rating": 8.5,
-   "doubanRating": 7.9,
-   "posterPath": "/3vdziRiueKXLnyxFjKCQH5mEQ6B.jpg",
-   "backdropPath": "/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg",
-   "description": "在一间充斥着自负与腐败的医院里，一名神秘却医术高超的外科医生现身。她不顾重重阻挠，接手一个又一个看似无解的病例。\n该剧改编自日本电视剧《X医生：外科医生大门未知子》。",
-   "episodeText": ""
-  },
-  {
-   "title": "傀戏",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38529526",
-   "releaseDate": "2026",
-   "genreTitle": "悬疑,古装",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933527869.jpg",
-   "backdropPath": "https://img2.doubanio.com/view/photo/m/public/p2938752821.jpg",
-   "description": "建昶元年，大祁都城武华城上元夜祈天灯仪式突发淬毒机关，寿王妃当场殒命，直指皇权的刺杀阴谋骤然揭幕，牵出横跨十年的连环旧案。晋宁公主赵知雪、侍卫岳峰白、少年厨子鹿半夏、大理寺捕头杨欢四个身份迥异、各怀心结的人，因这场席卷全城的傀儡凶案被命运绑定。四人从彼此戒备到生死相托，在追查真相的过程中，牵扯出傀儡秘术、戏班秘辛、鬼市暗流与宫廷权谋的层层纠葛，也在迷局中直面心魔、挣脱桎梏，完成各自的成长与救赎。\n本剧根据张硕原著小说《大宋巡检房：鬼作》改编，全片运用AIGC技术创作并呈现。",
-   "episodeText": "12集全"
-  },
-  {
-   "title": "请再好好活1次",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "37561649",
-   "releaseDate": "2026",
-   "genreTitle": "喜剧,科幻",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938341779.jpg",
-   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2938316814.jpg",
-   "description": "本剧以全新科幻概念为基底，构建了一个缤纷多彩的元宇宙“群星”世界，讲述惊雷小队在重重危机下互相帮扶、对抗自救，最终层层揭开“群星”背后隐秘真相的少年热血冒险故事。其中融入多个「短剧化、多类型、强爽感」的单元副本，酣畅体验副本百态，共赴跌宕炽热的多维人生！",
-   "episodeText": "30集全"
   },
   {
    "title": "青春共体 第一季",
@@ -528,21 +528,6 @@
    "episodeText": "20集全"
   },
   {
-   "title": "嗜血法医：杀魔复生 第二季",
-   "mediaType": "tv",
-   "tmdbId": 259909,
-   "id": 259909,
-   "doubanId": "37412992",
-   "releaseDate": "2025-07-13",
-   "genreTitle": "剧情,犯罪",
-   "rating": 8.6,
-   "doubanRating": 9.0,
-   "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-   "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "description": "Dexter Morgan被夹在两个杀手之间——一个臭名昭著，另一个则以没人能预料的方式在纽约制造恐慌。与此同时，Dexter还必须面对自己迄今为止最大的敌人：中年危机。当父子二人面临人生最黑暗的篇章时，Harrison仍在坚持追求正义。",
-   "episodeText": ""
-  },
-  {
    "title": "谷雨",
    "mediaType": "tv",
    "tmdbId": 279155,
@@ -570,6 +555,21 @@
    "posterPath": "/r5N8g3WEes9x1z76Sil614Do9Bv.jpg",
    "backdropPath": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
    "description": "该剧改编自灵希同名小说。民国乱世中，少帅虞昶轩（丞磊 饰）与女学生叶平君（徐若晗 饰）因一场邂逅深陷爱恨漩涡，彻底改写二人的人生轨迹。纵然身份悬殊、前路艰险，人仍毅然冲破一切阻隔，在战火与命运的洪流中坚定携手，沙场硝烟与儿女情长交织，将热血、信仰与挚爱，共同谱写成一段荡气回肠的传奇。",
+   "episodeText": ""
+  },
+  {
+   "title": "宝珠",
+   "mediaType": "tv",
+   "tmdbId": 318349,
+   "id": 318349,
+   "doubanId": "38356260",
+   "releaseDate": "2026-11-18",
+   "genreTitle": "爱情,古装",
+   "rating": 8.4,
+   "doubanRating": 6.7,
+   "posterPath": "/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg",
+   "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
+   "description": "屠户之女金宝珠是个俗人，贪财好色，锱铢必较，毕生梦想不过穿金佩银，享尽荣华。父亲病故，家人的压榨更加变本加厉。金宝珠为摆脱剥削，毛遂自荐嫁与漕运世家嫡子谢砚为妾，本以为自此便能享尽富贵，谁知谢砚最恨俗物。\n谢砚年少成名，恃才傲物，却因一场意外双腿尽废，声名狼藉。此后谢砚自暴自弃，常年与纨绔子弟厮混，为让谢砚收心立业，家中强将金宝珠嫁与谢砚，岂料事与愿违，两人此后日日针锋相对。\n初入谢家，金宝珠腹背受敌：丈夫顽劣不堪，打！亲戚野心勃勃，斗！权贵冷嘲热讽，争！日子危机四伏，过！金宝珠与谢砚朝夕共处，同仇敌忾，渐渐暗生情愫……各方势力轮番登场，谢家岌岌可危，金宝珠与谢砚奋力一搏，终为谢家谋得生机，两人终成眷属。\n谢砚，你可知我当年为何毛遂自荐？\n你是俗人，贪财好色。\n普年你骑马游街，我在街边摆摊，匆匆一督。\n只此一眼，一眼万年。",
    "episodeText": ""
   },
   {
@@ -603,34 +603,19 @@
    "episodeText": ""
   },
   {
-   "title": "宝珠",
+   "title": "傀戏",
    "mediaType": "tv",
-   "tmdbId": 318349,
-   "id": 318349,
-   "doubanId": "38356260",
-   "releaseDate": "2026-11-18",
-   "genreTitle": "爱情,古装",
-   "rating": 8.4,
-   "doubanRating": 6.7,
-   "posterPath": "/p1MA5VQyjZhWmelyRC75RuRu1CG.jpg",
-   "backdropPath": "/4YguelPz6c9zzGfh29HYHVOsyyN.jpg",
-   "description": "屠户之女金宝珠是个俗人，贪财好色，锱铢必较，毕生梦想不过穿金佩银，享尽荣华。父亲病故，家人的压榨更加变本加厉。金宝珠为摆脱剥削，毛遂自荐嫁与漕运世家嫡子谢砚为妾，本以为自此便能享尽富贵，谁知谢砚最恨俗物。\n谢砚年少成名，恃才傲物，却因一场意外双腿尽废，声名狼藉。此后谢砚自暴自弃，常年与纨绔子弟厮混，为让谢砚收心立业，家中强将金宝珠嫁与谢砚，岂料事与愿违，两人此后日日针锋相对。\n初入谢家，金宝珠腹背受敌：丈夫顽劣不堪，打！亲戚野心勃勃，斗！权贵冷嘲热讽，争！日子危机四伏，过！金宝珠与谢砚朝夕共处，同仇敌忾，渐渐暗生情愫……各方势力轮番登场，谢家岌岌可危，金宝珠与谢砚奋力一搏，终为谢家谋得生机，两人终成眷属。\n谢砚，你可知我当年为何毛遂自荐？\n你是俗人，贪财好色。\n普年你骑马游街，我在街边摆摊，匆匆一督。\n只此一眼，一眼万年。",
-   "episodeText": ""
-  },
-  {
-   "title": "有人刚好提起我吗？",
-   "mediaType": "tv",
-   "tmdbId": 300527,
-   "id": 300527,
-   "doubanId": "36961929",
-   "releaseDate": "2026-10-22",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.1,
-   "doubanRating": 8.3,
-   "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
-   "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
-   "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
-   "episodeText": ""
+   "tmdbId": 347857,
+   "id": 347857,
+   "doubanId": "38529526",
+   "releaseDate": "2026-12-30",
+   "genreTitle": "悬疑,古装",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/4fEKuWYggFvnKpe9WT5a8tveyr8.jpg",
+   "backdropPath": "/1YQdRZrfvZpZGfB2oDiUyeEyfsV.jpg",
+   "description": "建昶元年，大祁都城武华城上元夜祈天灯仪式突发淬毒机关，寿王妃当场殒命，直指皇权的刺杀阴谋骤然揭幕，牵出横跨十年的连环旧案。晋宁公主赵知雪、侍卫岳峰白、少年厨子鹿半夏、大理寺捕头杨欢四个身份迥异、各怀心结的人，因这场席卷全城的傀儡凶案被命运绑定。四人从彼此戒备到生死相托，在追查真相的过程中，牵扯出傀儡秘术、戏班秘辛、鬼市暗流与宫廷权谋的层层纠葛，也在迷局中直面心魔、挣脱桎梏，完成各自的成长与救赎。\n本剧根据张硕原著小说《大宋巡检房：鬼作》改编，全片运用AIGC技术创作并呈现。",
+   "episodeText": "12集全"
   },
   {
    "title": "学生会也有洞！",
@@ -663,19 +648,19 @@
    "episodeText": ""
   },
   {
-   "title": "冰之城墙 第2季",
+   "title": "三体短篇集：平行之境",
    "mediaType": "tv",
-   "tmdbId": 283428,
-   "id": 283428,
-   "doubanId": "38540867",
-   "releaseDate": "2026-04-02",
-   "genreTitle": "喜剧,爱情,动画",
-   "rating": 8.7,
-   "doubanRating": 8.3,
-   "posterPath": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
-   "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-   "description": "不擅长与人接触，在自己与他人之间筑起心墙的高中生——冰川小雪。除了青梅竹马的安昙美姬外，她不与任何人来往，过着平静的日子。然而，一个不知为何拼命拉近距离的男生——雨宫凑，出现在了她的面前——？\n在逐渐加深交往的过程中，小雪和凑互相产生了超越朋友的感情。阳太也向美姬传达了长年以来的心意。有的人表达心意，有的人将其深藏心底，各自的情感箭头交织，让彼此的擦肩而过不断加速。\n孤高的女生小雪、前校园偶像美姬、毫无距离感的男生凑、温柔稳重的篮球部成员阳太。笨拙、令人着急，却又无比可爱。由青春的交错交织而成的群像剧，仍在继续。",
-   "episodeText": ""
+   "tmdbId": 346619,
+   "id": 346619,
+   "doubanId": "38594602",
+   "releaseDate": "2026-12-23",
+   "genreTitle": "科幻,动画,奇幻",
+   "rating": 7.0,
+   "doubanRating": 0.0,
+   "posterPath": "/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
+   "backdropPath": "/7rkB5byA59JRj5PZukIonWYZ0ZX.jpg",
+   "description": "作品基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代中普通人的视角探求文明前路，进一步拓展国创科幻的内容边界。",
+   "episodeText": "更新至3集"
   },
   {
    "title": "伦敦只有谋杀 第六季",
@@ -693,19 +678,19 @@
    "episodeText": ""
   },
   {
-   "title": "十万狂花入梦来",
+   "title": "有人刚好提起我吗？",
    "mediaType": "tv",
-   "tmdbId": 261315,
-   "id": 261315,
-   "doubanId": "36977822",
-   "releaseDate": "2026-11-15",
-   "genreTitle": "剧情,爱情,古装",
-   "rating": 8.5,
-   "doubanRating": 6.5,
-   "posterPath": "/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg",
-   "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
-   "description": "“万恶之源”的魔头岐凤殷邂逅“唐僧肉”体质的少女鸭毛，被迫绑定的二人相互厌弃又相互救赎，历经长发枯骨、昼人夜妖、化蛟为龙、血池还魂、红妆剜心、金鱼花火六件诡案，破解幕后阴谋，终洗清彼此污名，还此间世界自由，令有情人得以相守。",
-   "episodeText": "30集全"
+   "tmdbId": 300527,
+   "id": 300527,
+   "doubanId": "36961929",
+   "releaseDate": "2026-10-22",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.1,
+   "doubanRating": 8.3,
+   "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
+   "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
+   "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
+   "episodeText": ""
   },
   {
    "title": "我不是大师",
@@ -723,21 +708,6 @@
    "episodeText": ""
   },
   {
-   "title": "警是个大佬",
-   "mediaType": "tv",
-   "tmdbId": 341265,
-   "id": 341265,
-   "doubanId": "38394537",
-   "releaseDate": "2026-12-14",
-   "genreTitle": "喜剧,奇幻",
-   "rating": 7.9,
-   "doubanRating": 7.9,
-   "posterPath": "/e86mfRew8DoKjbXgZswNQivm4BH.jpg",
-   "backdropPath": "/hOPpy9nT6civPqq2wLvaLyVaHrE.jpg",
-   "description": "社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……",
-   "episodeText": ""
-  },
-  {
    "title": "尚公主",
    "mediaType": "tv",
    "tmdbId": 286171,
@@ -750,6 +720,36 @@
    "posterPath": "/bgPVGcFIlY2vetjneDXQ1WQbJRD.jpg",
    "backdropPath": "/ccG6WAuf2XBC808HFaeIjvk2hXW.jpg",
    "description": "不甘命运的天家嫡女暮晚摇与智谋无双的寒门才俊言尚在岭南相逢、于盛安入局，携手步步破局，共筑清平天下的故事。一群少年各怀心事、各有所求，在乱世惊涛中搅动风云，奔赴理想。\n该剧改编自伊人睽睽的同名小说。",
+   "episodeText": ""
+  },
+  {
+   "title": "制作魔法：走进《哈利·波特与魔法石》",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39159417",
+   "releaseDate": "2026",
+   "genreTitle": "纪录片",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938662935.jpg",
+   "backdropPath": "https://img2.doubanio.com/view/photo/m/public/p2938672481.jpg",
+   "description": "这部8集纪录剧将带粉丝们独家探秘HBO《哈利·波特与魔法石》的幕后制作过程，展现将每一集呈现于荧屏所需的宏大制作规模、精湛工艺以及复杂制作流程。",
+   "episodeText": ""
+  },
+  {
+   "title": "午夜规则",
+   "mediaType": "tv",
+   "tmdbId": 330613,
+   "id": 330613,
+   "doubanId": "39018014",
+   "releaseDate": "2026-10-28",
+   "genreTitle": "剧情,恐怖",
+   "rating": 8.7,
+   "doubanRating": 7.2,
+   "posterPath": "/kCg4qUkikRPhjutwb3Y4TuGZDrJ.jpg",
+   "backdropPath": "/VgW1XPEFiwEZgYuR2Wl204DxGL.jpg",
+   "description": "Metha是一个拥有深厚过去的人，那段过去是无法抹去的。他独自与女儿一起过着艰难的生活。在失去了整个家庭以及原本属于他的未来之后，金钱问题迫使他不得不接受任何能维持生计的工作，只为让女儿能拥有更好的生活。被过去困扰的Metha在一家神秘便利店上夜班，违反其奇怪规则会导致超自然死亡，迫使他面对店内黑暗的秘密和自己的罪孽。",
    "episodeText": ""
   }
  ],
@@ -860,6 +860,21 @@
    "episodeText": "40集全"
   },
   {
+   "title": "芳名三九",
+   "mediaType": "tv",
+   "tmdbId": 294442,
+   "id": 294442,
+   "doubanId": "37402769",
+   "releaseDate": "2027-01-01",
+   "genreTitle": "剧情",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
+   "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
+   "description": "故事以陈三九跌宕起伏的人生轨迹为主线，讲述了一位坚韧女性在时代变迁中的挣扎与蜕变。从艰难谋生到白手起家，她历经婚姻的坎坷与商海的浮沉，屡次被命运击倒，又屡次从尘埃中爬起。在充满烟火气的人生战场上，她凭借不屈的意志与生存智慧，一次次抓住机遇，实现自我超越。历经半生悲欢与浮沉，她依然保有重新出发的勇气，在命运的起起落落中，走出了一条属于自己的人生道路。",
+   "episodeText": "更新至6集"
+  },
+  {
    "title": "云初令",
    "mediaType": "tv",
    "tmdbId": 310818,
@@ -890,34 +905,19 @@
    "episodeText": ""
   },
   {
-   "title": "芳名三九",
+   "title": "隐瞒之事",
    "mediaType": "tv",
-   "tmdbId": 294442,
-   "id": 294442,
-   "doubanId": "37402769",
-   "releaseDate": "2027-01-01",
-   "genreTitle": "剧情",
-   "rating": 0.0,
+   "tmdbId": 254364,
+   "id": 254364,
+   "doubanId": "36528284",
+   "releaseDate": "2026-12-17",
+   "genreTitle": "剧情,爱情,悬疑,犯罪",
+   "rating": 9.0,
    "doubanRating": 0.0,
-   "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
-   "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
-   "description": "故事以陈三九跌宕起伏的人生轨迹为主线，讲述了一位坚韧女性在时代变迁中的挣扎与蜕变。从艰难谋生到白手起家，她历经婚姻的坎坷与商海的浮沉，屡次被命运击倒，又屡次从尘埃中爬起。在充满烟火气的人生战场上，她凭借不屈的意志与生存智慧，一次次抓住机遇，实现自我超越。历经半生悲欢与浮沉，她依然保有重新出发的勇气，在命运的起起落落中，走出了一条属于自己的人生道路。",
-   "episodeText": "更新至6集"
-  },
-  {
-   "title": "两京十五日",
-   "mediaType": "tv",
-   "tmdbId": 203483,
-   "id": 203483,
-   "doubanId": "35235320",
-   "releaseDate": "2026-11-20",
-   "genreTitle": "剧情,古装",
-   "rating": 6.9,
-   "doubanRating": 6.5,
-   "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
-   "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-   "description": "该剧改编自马伯庸的同名小说，以《明史》“夏四月，以南京地屡震，命往居守” 的记载为灵感，讲述了大明洪熙元年，太子朱瞻基在南京遭遇爆炸案后，与小捕快吴定缘、女医苏荆溪、小官于谦结伴，沿京杭大运河躲避层层追捕，在十五日内奔袭两千两百余里返回北京继承皇位的惊险历程。历经水牢危机、民众风波与幕后黑手围剿，朱瞻基在极限逃亡中完成自我觉醒与命运抗争，守护大明政局稳定的故事。",
-   "episodeText": ""
+   "posterPath": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
+   "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
+   "description": "杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？",
+   "episodeText": "更新至20集"
   },
   {
    "title": "蒸蒸日上",
@@ -935,19 +935,19 @@
    "episodeText": ""
   },
   {
-   "title": "隐瞒之事",
+   "title": "两京十五日",
    "mediaType": "tv",
-   "tmdbId": 254364,
-   "id": 254364,
-   "doubanId": "36528284",
-   "releaseDate": "2026-12-17",
-   "genreTitle": "剧情,爱情,悬疑,犯罪",
-   "rating": 9.0,
-   "doubanRating": 0.0,
-   "posterPath": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
-   "backdropPath": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
-   "description": "杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？",
-   "episodeText": "更新至20集"
+   "tmdbId": 203483,
+   "id": 203483,
+   "doubanId": "35235320",
+   "releaseDate": "2026-11-20",
+   "genreTitle": "剧情,古装",
+   "rating": 6.9,
+   "doubanRating": 6.5,
+   "posterPath": "/oqHkgdVFO9LpGnwTx0zXZcUJ82p.jpg",
+   "backdropPath": "/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
+   "description": "该剧改编自马伯庸的同名小说，以《明史》“夏四月，以南京地屡震，命往居守” 的记载为灵感，讲述了大明洪熙元年，太子朱瞻基在南京遭遇爆炸案后，与小捕快吴定缘、女医苏荆溪、小官于谦结伴，沿京杭大运河躲避层层追捕，在十五日内奔袭两千两百余里返回北京继承皇位的惊险历程。历经水牢危机、民众风波与幕后黑手围剿，朱瞻基在极限逃亡中完成自我觉醒与命运抗争，守护大明政局稳定的故事。",
+   "episodeText": ""
   },
   {
    "title": "今天是太阳雨",
@@ -995,21 +995,6 @@
    "episodeText": "30集全"
   },
   {
-   "title": "伟大的长征",
-   "mediaType": "tv",
-   "tmdbId": 297253,
-   "id": 297253,
-   "doubanId": "36155236",
-   "releaseDate": "2026-10-09",
-   "genreTitle": "剧情,历史,战争",
-   "rating": 8.0,
-   "doubanRating": 8.8,
-   "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
-   "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
-   "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
-   "episodeText": ""
-  },
-  {
    "title": "嫁金钗",
    "mediaType": "tv",
    "tmdbId": 300146,
@@ -1022,6 +1007,21 @@
    "posterPath": "/nKhiK99WZohc3fJsTXJLf4SrSEY.jpg",
    "backdropPath": "/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
    "description": "阿丑原是街上倒夜香的低贱少女，人人皆可践踏欺凌，只因一张酷似侯府千金魏娆的面容，意外成为国公府世子陆濯的冲喜新娘。阿丑野心勃勃，一心借机上位，然而濒死的新婚丈夫忽然苏醒，鸠占鹊巢引来连绵灾祸。魏娆（君黛）恨她鸠占鹊巢，急欲除之后快；陆濯以她为蛇蝎妇人，百般提防谋算。国公府明面一团和气，实则陷阱重重、步步杀机。阿丑稳扎稳打精心谋划，手段百出获得丈夫痴爱，更查出了自己身世的秘密，与至亲最终团圆，从底层夜香妇一路逆袭上位，过出光芒万丈的锦绣人生。",
+   "episodeText": ""
+  },
+  {
+   "title": "伟大的长征",
+   "mediaType": "tv",
+   "tmdbId": 297253,
+   "id": 297253,
+   "doubanId": "36155236",
+   "releaseDate": "2026-10-09",
+   "genreTitle": "剧情,历史,战争",
+   "rating": 8.0,
+   "doubanRating": 8.8,
+   "posterPath": "/a9omtYBq4ViiIClL9PjGUk6JB4b.jpg",
+   "backdropPath": "/8G0SQhC1zwKIRbgaxx4HTRakVpO.jpg",
+   "description": "该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。\n1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。",
    "episodeText": ""
   },
   {
@@ -1055,36 +1055,6 @@
    "episodeText": ""
   },
   {
-   "title": "大王别慌张2",
-   "mediaType": "tv",
-   "tmdbId": 247291,
-   "id": 247291,
-   "doubanId": "37006325",
-   "releaseDate": "2024-02-24",
-   "genreTitle": "喜剧,古装",
-   "rating": 7.0,
-   "doubanRating": 0.0,
-   "posterPath": "/1YEa3RWCv6R5fuTtBU2hJaxjcQG.jpg",
-   "backdropPath": "/7M6AtguJVl67PyWSXDp3qaS5ziC.jpg",
-   "description": "全体妖员强势回归！重振花脖子山，誓吃唐僧肉。",
-   "episodeText": "更新至19集"
-  },
-  {
-   "title": "傀戏",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38529526",
-   "releaseDate": "2026",
-   "genreTitle": "悬疑,古装",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933527869.jpg",
-   "backdropPath": "https://img2.doubanio.com/view/photo/m/public/p2938752821.jpg",
-   "description": "建昶元年，大祁都城武华城上元夜祈天灯仪式突发淬毒机关，寿王妃当场殒命，直指皇权的刺杀阴谋骤然揭幕，牵出横跨十年的连环旧案。晋宁公主赵知雪、侍卫岳峰白、少年厨子鹿半夏、大理寺捕头杨欢四个身份迥异、各怀心结的人，因这场席卷全城的傀儡凶案被命运绑定。四人从彼此戒备到生死相托，在追查真相的过程中，牵扯出傀儡秘术、戏班秘辛、鬼市暗流与宫廷权谋的层层纠葛，也在迷局中直面心魔、挣脱桎梏，完成各自的成长与救赎。\n本剧根据张硕原著小说《大宋巡检房：鬼作》改编，全片运用AIGC技术创作并呈现。",
-   "episodeText": "12集全"
-  },
-  {
    "title": "请再好好活1次",
    "mediaType": "tv",
    "tmdbId": 0,
@@ -1098,6 +1068,21 @@
    "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2938316814.jpg",
    "description": "本剧以全新科幻概念为基底，构建了一个缤纷多彩的元宇宙“群星”世界，讲述惊雷小队在重重危机下互相帮扶、对抗自救，最终层层揭开“群星”背后隐秘真相的少年热血冒险故事。其中融入多个「短剧化、多类型、强爽感」的单元副本，酣畅体验副本百态，共赴跌宕炽热的多维人生！",
    "episodeText": "30集全"
+  },
+  {
+   "title": "大王别慌张2",
+   "mediaType": "tv",
+   "tmdbId": 247291,
+   "id": 247291,
+   "doubanId": "37006325",
+   "releaseDate": "2024-02-24",
+   "genreTitle": "喜剧,古装",
+   "rating": 7.0,
+   "doubanRating": 0.0,
+   "posterPath": "/1YEa3RWCv6R5fuTtBU2hJaxjcQG.jpg",
+   "backdropPath": "/7M6AtguJVl67PyWSXDp3qaS5ziC.jpg",
+   "description": "全体妖员强势回归！重振花脖子山，誓吃唐僧肉。",
+   "episodeText": "更新至19集"
   },
   {
    "title": "火场追凶",
@@ -1145,21 +1130,6 @@
    "episodeText": ""
   },
   {
-   "title": "醉梦",
-   "mediaType": "tv",
-   "tmdbId": 279923,
-   "id": 279923,
-   "doubanId": "37042229",
-   "releaseDate": "2026-10-16",
-   "genreTitle": "剧情,犯罪",
-   "rating": 7.4,
-   "doubanRating": 7.4,
-   "posterPath": "/3GNpPFZM6cuLMJCpuOFY0sgxHwf.jpg",
-   "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
-   "description": "多年前，记者沈乐水用摄像机记录了老松江啤酒厂的厂工生活，这里的故事，像一杯久藏的啤酒, 酝酿着复杂的情感，也氤氲着一个名叫刘雪梅的女人的死亡之谜。啤酒厂曾是这座城市的骄傲，没落多年后，却成为众多命案的舞台。刘雪梅的生与死，紧密缠绕在一个被野心和贪婪驱使的阴谋之中。每一个人都如同棋子，被无情地操纵和牺牲。真相总是隐藏在最不起眼的角落。一个潜伏多年的幽灵，策划着一场血色的复仇 。他的怒火和绝望，化作连环杀人案的阴影，笼罩着松江。命运的轮回终于在一起突如其来又似乎源自宿命的意外中到达终点。沈乐水也再次扛起摄像机，记录下这其中跨越了时间的人性挣扎。",
-   "episodeText": ""
-  },
-  {
    "title": "宝珠",
    "mediaType": "tv",
    "tmdbId": 318349,
@@ -1175,19 +1145,34 @@
    "episodeText": ""
   },
   {
-   "title": "十万狂花入梦来",
+   "title": "醉梦",
    "mediaType": "tv",
-   "tmdbId": 261315,
-   "id": 261315,
-   "doubanId": "36977822",
-   "releaseDate": "2026-11-15",
-   "genreTitle": "剧情,爱情,古装",
-   "rating": 8.5,
-   "doubanRating": 6.5,
-   "posterPath": "/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg",
-   "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
-   "description": "“万恶之源”的魔头岐凤殷邂逅“唐僧肉”体质的少女鸭毛，被迫绑定的二人相互厌弃又相互救赎，历经长发枯骨、昼人夜妖、化蛟为龙、血池还魂、红妆剜心、金鱼花火六件诡案，破解幕后阴谋，终洗清彼此污名，还此间世界自由，令有情人得以相守。",
-   "episodeText": "30集全"
+   "tmdbId": 279923,
+   "id": 279923,
+   "doubanId": "37042229",
+   "releaseDate": "2026-10-16",
+   "genreTitle": "剧情,犯罪",
+   "rating": 7.4,
+   "doubanRating": 7.4,
+   "posterPath": "/3GNpPFZM6cuLMJCpuOFY0sgxHwf.jpg",
+   "backdropPath": "/sQi1ZDSvFEslAEKn5QHfx5zKbIt.jpg",
+   "description": "多年前，记者沈乐水用摄像机记录了老松江啤酒厂的厂工生活，这里的故事，像一杯久藏的啤酒, 酝酿着复杂的情感，也氤氲着一个名叫刘雪梅的女人的死亡之谜。啤酒厂曾是这座城市的骄傲，没落多年后，却成为众多命案的舞台。刘雪梅的生与死，紧密缠绕在一个被野心和贪婪驱使的阴谋之中。每一个人都如同棋子，被无情地操纵和牺牲。真相总是隐藏在最不起眼的角落。一个潜伏多年的幽灵，策划着一场血色的复仇 。他的怒火和绝望，化作连环杀人案的阴影，笼罩着松江。命运的轮回终于在一起突如其来又似乎源自宿命的意外中到达终点。沈乐水也再次扛起摄像机，记录下这其中跨越了时间的人性挣扎。",
+   "episodeText": ""
+  },
+  {
+   "title": "傀戏",
+   "mediaType": "tv",
+   "tmdbId": 347857,
+   "id": 347857,
+   "doubanId": "38529526",
+   "releaseDate": "2026-12-30",
+   "genreTitle": "悬疑,古装",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/4fEKuWYggFvnKpe9WT5a8tveyr8.jpg",
+   "backdropPath": "/1YQdRZrfvZpZGfB2oDiUyeEyfsV.jpg",
+   "description": "建昶元年，大祁都城武华城上元夜祈天灯仪式突发淬毒机关，寿王妃当场殒命，直指皇权的刺杀阴谋骤然揭幕，牵出横跨十年的连环旧案。晋宁公主赵知雪、侍卫岳峰白、少年厨子鹿半夏、大理寺捕头杨欢四个身份迥异、各怀心结的人，因这场席卷全城的傀儡凶案被命运绑定。四人从彼此戒备到生死相托，在追查真相的过程中，牵扯出傀儡秘术、戏班秘辛、鬼市暗流与宫廷权谋的层层纠葛，也在迷局中直面心魔、挣脱桎梏，完成各自的成长与救赎。\n本剧根据张硕原著小说《大宋巡检房：鬼作》改编，全片运用AIGC技术创作并呈现。",
+   "episodeText": "12集全"
   },
   {
    "title": "我不是大师",
@@ -1202,21 +1187,6 @@
    "posterPath": "/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
    "backdropPath": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
    "description": "上官诚明全家惨遭天相派设局灭门，他化名潜伏，以牙还牙，以眼还眼，联手身陷泥淖却势要逆天改命的江飞燕，用连环骗局反噬仇敌，一路揭露骗术黑幕，最终瓦解天相派，解救受控者，惩恶扬善终彰善念。\n改编自易之小说《我是个算命先生》。",
-   "episodeText": ""
-  },
-  {
-   "title": "警是个大佬",
-   "mediaType": "tv",
-   "tmdbId": 341265,
-   "id": 341265,
-   "doubanId": "38394537",
-   "releaseDate": "2026-12-14",
-   "genreTitle": "喜剧,奇幻",
-   "rating": 7.9,
-   "doubanRating": 7.9,
-   "posterPath": "/e86mfRew8DoKjbXgZswNQivm4BH.jpg",
-   "backdropPath": "/hOPpy9nT6civPqq2wLvaLyVaHrE.jpg",
-   "description": "社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……",
    "episodeText": ""
   },
   {
@@ -1235,6 +1205,21 @@
    "episodeText": ""
   },
   {
+   "title": "十万狂花入梦来",
+   "mediaType": "tv",
+   "tmdbId": 261315,
+   "id": 261315,
+   "doubanId": "36977822",
+   "releaseDate": "2026-11-15",
+   "genreTitle": "剧情,爱情,古装",
+   "rating": 8.5,
+   "doubanRating": 6.5,
+   "posterPath": "/A5LbZohCVL7O4x5H6Q2Xbw4w3mv.jpg",
+   "backdropPath": "/msJpPeZiqSxXXKJ0IiuOOOv7s9p.jpg",
+   "description": "“万恶之源”的魔头岐凤殷邂逅“唐僧肉”体质的少女鸭毛，被迫绑定的二人相互厌弃又相互救赎，历经长发枯骨、昼人夜妖、化蛟为龙、血池还魂、红妆剜心、金鱼花火六件诡案，破解幕后阴谋，终洗清彼此污名，还此间世界自由，令有情人得以相守。",
+   "episodeText": "30集全"
+  },
+  {
    "title": "不为人知的故事",
    "mediaType": "tv",
    "tmdbId": 292044,
@@ -1250,19 +1235,19 @@
    "episodeText": "21集全"
   },
   {
-   "title": "无声的回响",
+   "title": "警是个大佬",
    "mediaType": "tv",
-   "tmdbId": 270429,
-   "id": 270429,
-   "doubanId": "36618936",
-   "releaseDate": "2026-11-20",
-   "genreTitle": "剧情,犯罪",
-   "rating": 8.0,
-   "doubanRating": 7.0,
-   "posterPath": "/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
-   "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
-   "description": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与考验。",
-   "episodeText": "14集全"
+   "tmdbId": 341265,
+   "id": 341265,
+   "doubanId": "38394537",
+   "releaseDate": "2026-12-14",
+   "genreTitle": "喜剧,奇幻",
+   "rating": 7.9,
+   "doubanRating": 7.9,
+   "posterPath": "/e86mfRew8DoKjbXgZswNQivm4BH.jpg",
+   "backdropPath": "/hOPpy9nT6civPqq2wLvaLyVaHrE.jpg",
+   "description": "社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……",
+   "episodeText": ""
   },
   {
    "title": "美人余",
@@ -1278,6 +1263,21 @@
    "backdropPath": "/hU6M4Ao9bEqwSz3qyMu9qgLHm3v.jpg",
    "description": "好命富家女余梦险遭赘婿丈夫吃绝户，她设计钓出寄生虫夫妇展开反击，最终夺回人生主动权完成复仇，上演清醒自由即好命的人生逆袭。\n本剧根据伊北同名小说改编。",
    "episodeText": ""
+  },
+  {
+   "title": "无声的回响",
+   "mediaType": "tv",
+   "tmdbId": 270429,
+   "id": 270429,
+   "doubanId": "36618936",
+   "releaseDate": "2026-11-20",
+   "genreTitle": "剧情,犯罪",
+   "rating": 8.0,
+   "doubanRating": 7.0,
+   "posterPath": "/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
+   "backdropPath": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
+   "description": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与考验。",
+   "episodeText": "14集全"
   },
   {
    "title": "走马上任",
@@ -1310,6 +1310,21 @@
    "episodeText": "34集全"
   },
   {
+   "title": "玫瑰战争",
+   "mediaType": "tv",
+   "tmdbId": 299276,
+   "id": 299276,
+   "doubanId": "37070530",
+   "releaseDate": "2026-11-06",
+   "genreTitle": "剧情",
+   "rating": 5.5,
+   "doubanRating": 7.0,
+   "posterPath": "/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
+   "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
+   "description": "影后关子盈「自杀」，其挚友夏无双在七年后得她日记，始知「好姐妹」黎绮云、蓝凤仪、梁菲雅、林安安的背叛，遂以一封令四女心虚的信，拉开追查死亡真相的序幕。\n无双博取老板陈云生的信任，联合子盈的秘密情人李德龙，以和四女合拍电影《玫瑰》为契机，借连串复刻当年子盈遭遇的「意外」挑动四女互撕。随着局面发酵，子盈当年遭资本势力胁迫、招致杀身之祸的真相逐渐浮现，在权力漩涡与欲望博弈下，牵出众人或因妒成恨、或因利忘情，皆曾对她施以伤害、助推死亡。无双借力打力推动局面走向内斗反噬，誓要找出真凶、惩戒所有与子盈之死相关的人。\n娱乐圈如带刺玫瑰，权力与欲望吞噬人性；真正的复仇是以真相刺破虚伪，在茎刺间回望初心，唤醒良知。",
+   "episodeText": ""
+  },
+  {
    "title": "听银",
    "mediaType": "tv",
    "tmdbId": 324290,
@@ -1325,18 +1340,18 @@
    "episodeText": ""
   },
   {
-   "title": "玫瑰战争",
+   "title": "无可替代",
    "mediaType": "tv",
-   "tmdbId": 299276,
-   "id": 299276,
-   "doubanId": "37070530",
-   "releaseDate": "2026-11-06",
+   "tmdbId": 297982,
+   "id": 297982,
+   "doubanId": "36117379",
+   "releaseDate": "2026-09-28",
    "genreTitle": "剧情",
-   "rating": 5.5,
-   "doubanRating": 7.0,
-   "posterPath": "/jXn1BymqkQhc4cAQ79diSJmo0KD.jpg",
-   "backdropPath": "/idx5Alvalsje6j85BueoQc3OwHj.jpg",
-   "description": "影后关子盈「自杀」，其挚友夏无双在七年后得她日记，始知「好姐妹」黎绮云、蓝凤仪、梁菲雅、林安安的背叛，遂以一封令四女心虚的信，拉开追查死亡真相的序幕。\n无双博取老板陈云生的信任，联合子盈的秘密情人李德龙，以和四女合拍电影《玫瑰》为契机，借连串复刻当年子盈遭遇的「意外」挑动四女互撕。随着局面发酵，子盈当年遭资本势力胁迫、招致杀身之祸的真相逐渐浮现，在权力漩涡与欲望博弈下，牵出众人或因妒成恨、或因利忘情，皆曾对她施以伤害、助推死亡。无双借力打力推动局面走向内斗反噬，誓要找出真凶、惩戒所有与子盈之死相关的人。\n娱乐圈如带刺玫瑰，权力与欲望吞噬人性；真正的复仇是以真相刺破虚伪，在茎刺间回望初心，唤醒良知。",
+   "rating": 7.5,
+   "doubanRating": 6.1,
+   "posterPath": "/gLbtMLqbN6fgYsTuHFvzJu7Hopi.jpg",
+   "backdropPath": "/o91jmFILQk1UAqPbpEjT3D3OxoO.jpg",
+   "description": "讲述禀承“这一生绝对不能被别人替代”理念的女白领徐迟，在职场上过关斩将，与公司合伙人叶信之一路携手厮杀，最终成为无可替代之人的故事。 “黑莲花”徐迟与“精狐狸”叶信之互相扶持又相爱相杀！金牌编剧张巍全新都市力作，快节奏爽情节短剧模式，直击当下年轻人痛点，带你职场打怪升级通关！",
    "episodeText": ""
   },
   {
@@ -1355,33 +1370,33 @@
    "episodeText": ""
   },
   {
-   "title": "不羡鸳鸯只羡仙",
+   "title": "她们的罪名",
    "mediaType": "tv",
-   "tmdbId": 347120,
-   "id": 347120,
-   "doubanId": "38904557",
-   "releaseDate": "2026-12-30",
-   "genreTitle": "剧情,爱情,古装",
+   "tmdbId": 346024,
+   "id": 346024,
+   "doubanId": "38243039",
+   "releaseDate": "2026-12-19",
+   "genreTitle": "剧情,悬疑,犯罪",
    "rating": 0.0,
    "doubanRating": 0.0,
-   "posterPath": "/f5obrnUuZWmvrOJ8YACB3WIjUfQ.jpg",
-   "backdropPath": "/tgCP5I9NVOPIS70Y1YMcM71QAEZ.jpg",
-   "description": "救世少年遇上灭世魔女，两大魔丸携手对抗仙门，揭开绵延万年的惊天阴谋\n超1000分钟真人出演AI剧，演员真人实拍，AI辅助制作，探索仙侠视觉新表达，体验不一样的国风仙侠！",
-   "episodeText": "更新至13集"
+   "posterPath": "/kzB13WFFoqpsiLTkxfNMM6QzxE5.jpg",
+   "backdropPath": "/mKpqVWX9xWv3z1NKbRonNKl7MQU.jpg",
+   "description": "犯罪心理侧写师李沐玄为解开童年梦魇的秘密调往江城公安局，和铁娘子刑警白凡成为搭档，两人联手破获一桩桩奇案：鱼中尸、焚恶火、美人皮、裙上血、夜有鬼、梁下魂，守护正义和法理的同时也逐渐接近更大的真相……",
+   "episodeText": "26集全"
   },
   {
-   "title": "无可替代",
+   "title": "折月亮",
    "mediaType": "tv",
-   "tmdbId": 297982,
-   "id": 297982,
-   "doubanId": "36117379",
-   "releaseDate": "2026-09-28",
-   "genreTitle": "剧情",
-   "rating": 7.5,
-   "doubanRating": 6.1,
-   "posterPath": "/gLbtMLqbN6fgYsTuHFvzJu7Hopi.jpg",
-   "backdropPath": "/o91jmFILQk1UAqPbpEjT3D3OxoO.jpg",
-   "description": "讲述禀承“这一生绝对不能被别人替代”理念的女白领徐迟，在职场上过关斩将，与公司合伙人叶信之一路携手厮杀，最终成为无可替代之人的故事。 “黑莲花”徐迟与“精狐狸”叶信之互相扶持又相爱相杀！金牌编剧张巍全新都市力作，快节奏爽情节短剧模式，直击当下年轻人痛点，带你职场打怪升级通关！",
+   "tmdbId": 270431,
+   "id": 270431,
+   "doubanId": "36809913",
+   "releaseDate": "2026-11-05",
+   "genreTitle": "剧情,爱情",
+   "rating": 7.6,
+   "doubanRating": 4.7,
+   "posterPath": "/3RrrTbz5zYmv8nZEj4PDXX47axi.jpg",
+   "backdropPath": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
+   "description": "傅识则（林一饰）与云厘（卢昱晓饰）在南芜重逢，作为社恐少女的云厘面对自己的高中\"白月光”，在一干人等的助攻下，突破社恐追求傅识则，凭“小太阳”般的光芒打动他，两人甜蜜相恋。后又因认知分歧阴差阳错二人分手，云厘出国，傅识则选择重振旗鼓带队登顶科研领域，待云厘回国后花式追妻，二人终解芥蒂、再续前缘。\n该剧改编自竹已的小说《折月亮》，属“南芜三部曲”终章。",
    "episodeText": ""
   },
   {
@@ -1400,19 +1415,19 @@
    "episodeText": ""
   },
   {
-   "title": "她们的罪名",
+   "title": "不羡鸳鸯只羡仙",
    "mediaType": "tv",
-   "tmdbId": 346024,
-   "id": 346024,
-   "doubanId": "38243039",
-   "releaseDate": "2026-12-19",
-   "genreTitle": "剧情,悬疑,犯罪",
+   "tmdbId": 347120,
+   "id": 347120,
+   "doubanId": "38904557",
+   "releaseDate": "2026-12-30",
+   "genreTitle": "剧情,爱情,古装",
    "rating": 0.0,
    "doubanRating": 0.0,
-   "posterPath": "/kzB13WFFoqpsiLTkxfNMM6QzxE5.jpg",
-   "backdropPath": "/mKpqVWX9xWv3z1NKbRonNKl7MQU.jpg",
-   "description": "犯罪心理侧写师李沐玄为解开童年梦魇的秘密调往江城公安局，和铁娘子刑警白凡成为搭档，两人联手破获一桩桩奇案：鱼中尸、焚恶火、美人皮、裙上血、夜有鬼、梁下魂，守护正义和法理的同时也逐渐接近更大的真相……",
-   "episodeText": "26集全"
+   "posterPath": "/f5obrnUuZWmvrOJ8YACB3WIjUfQ.jpg",
+   "backdropPath": "/tgCP5I9NVOPIS70Y1YMcM71QAEZ.jpg",
+   "description": "救世少年遇上灭世魔女，两大魔丸携手对抗仙门，揭开绵延万年的惊天阴谋\n超1000分钟真人出演AI剧，演员真人实拍，AI辅助制作，探索仙侠视觉新表达，体验不一样的国风仙侠！",
+   "episodeText": "更新至13集"
   },
   {
    "title": "消失的裂痕",
@@ -1428,36 +1443,6 @@
    "backdropPath": "/ndewFqwioUF7o9iKoxtUm67Reum.jpg",
    "description": "一名母亲（杨谨华 饰）在儿子失踪三年后深陷创伤。因长期精神压力，她开始在家中看见异常幻觉，并透过“镜子”发现现实与平行时空的惊人裂口，展开一场虚实交错的悬疑烧脑救援。",
    "episodeText": ""
-  },
-  {
-   "title": "折月亮",
-   "mediaType": "tv",
-   "tmdbId": 270431,
-   "id": 270431,
-   "doubanId": "36809913",
-   "releaseDate": "2026-11-05",
-   "genreTitle": "剧情,爱情",
-   "rating": 7.6,
-   "doubanRating": 4.7,
-   "posterPath": "/3RrrTbz5zYmv8nZEj4PDXX47axi.jpg",
-   "backdropPath": "/Agg3jHAbPAnKdTEfBcESa6hefdW.jpg",
-   "description": "傅识则（林一饰）与云厘（卢昱晓饰）在南芜重逢，作为社恐少女的云厘面对自己的高中\"白月光”，在一干人等的助攻下，突破社恐追求傅识则，凭“小太阳”般的光芒打动他，两人甜蜜相恋。后又因认知分歧阴差阳错二人分手，云厘出国，傅识则选择重振旗鼓带队登顶科研领域，待云厘回国后花式追妻，二人终解芥蒂、再续前缘。\n该剧改编自竹已的小说《折月亮》，属“南芜三部曲”终章。",
-   "episodeText": ""
-  },
-  {
-   "title": "守护大三巴",
-   "mediaType": "tv",
-   "tmdbId": 346678,
-   "id": 346678,
-   "doubanId": "39166353",
-   "releaseDate": "2026-12-27",
-   "genreTitle": "纪录片",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "/noHvkW98bMZMhciiiE1I4DKamLl.jpg",
-   "backdropPath": "/xiRA0VK8mz8UgSItZAjkU44qMho.jpg",
-   "description": "守护新篇，中国澳门。在澳门回归祖国27周年之际，澳门特别行政区保安司司长办公室、澳门特别行政区海关、澳门特别行政区治安警察局、澳门特别行政区司法警察局、澳门特别行政区消防局全程指导，首档中国澳门全景式警务纪实，以多维角度，多线故事展现守护新故事。节目将深入各大警务场景，驻守大三巴、金光大道等地标场地，用警察视角讲述澳门特色风情，大都市的文化碰撞，回归二十七载的时代变迁，记录真实而生动的警务日常，呈现多元化的澳门故事。节目延续IP纪实底色和鲜活表达，沉浸式跟警拍摄，第一视角展现不同警组、不同年龄、不同经历的澳门警察，为守护繁荣和平安而奔赴向前！",
-   "episodeText": "更新至1集"
   },
   {
    "title": "魅影神捕",
@@ -1488,6 +1473,21 @@
    "backdropPath": "/swHY5aWgMIkM3Jrq7t26UuTXbXm.jpg",
    "description": "妖妃苏清清意外听见暴君萧祁的心声，却没想到自己的心声也被萧祁听见！一个表面乖巧、内心疯狂吐槽，一个表面冷酷、心里另有盘算。两人凭借双向读心斗后宫、破阴谋，携手改写注定的结局，玩转荒诞后宫。",
    "episodeText": "24集全"
+  },
+  {
+   "title": "守护大三巴",
+   "mediaType": "tv",
+   "tmdbId": 346678,
+   "id": 346678,
+   "doubanId": "39166353",
+   "releaseDate": "2026-12-27",
+   "genreTitle": "纪录片",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/noHvkW98bMZMhciiiE1I4DKamLl.jpg",
+   "backdropPath": "/xiRA0VK8mz8UgSItZAjkU44qMho.jpg",
+   "description": "守护新篇，中国澳门。在澳门回归祖国27周年之际，澳门特别行政区保安司司长办公室、澳门特别行政区海关、澳门特别行政区治安警察局、澳门特别行政区司法警察局、澳门特别行政区消防局全程指导，首档中国澳门全景式警务纪实，以多维角度，多线故事展现守护新故事。节目将深入各大警务场景，驻守大三巴、金光大道等地标场地，用警察视角讲述澳门特色风情，大都市的文化碰撞，回归二十七载的时代变迁，记录真实而生动的警务日常，呈现多元化的澳门故事。节目延续IP纪实底色和鲜活表达，沉浸式跟警拍摄，第一视角展现不同警组、不同年龄、不同经历的澳门警察，为守护繁荣和平安而奔赴向前！",
+   "episodeText": "更新至1集"
   }
  ],
  "tv_american": [
@@ -1552,21 +1552,6 @@
    "episodeText": ""
   },
   {
-   "title": "幻视任务",
-   "mediaType": "tv",
-   "tmdbId": 213375,
-   "id": 213375,
-   "doubanId": "36137784",
-   "releaseDate": "2026-10-13",
-   "genreTitle": "剧情,动作,科幻,冒险",
-   "rating": 8.1,
-   "doubanRating": 8.5,
-   "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-   "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-   "description": "被重启的幻视，逃脱了那些试图将他武器化的人，一直在隐藏行踪。为了寻找新的意义，他咨询了嵌入他程序中的AI人格，包括F.R.I.D.A.Y.、E.D.I.T.H.、J.A.R.V.I.S.，以及臭名昭著的奥创。他低调的生存方式被一份悬赏令终结，这份悬赏令他被迫与托马斯·谢泼德，一个可能是幻视转世之子的神秘男孩一起逃亡。在躲避追捕的过程中，幻视必须直面自己的本性，抵抗奥创的侵蚀影响，并揭开这位年轻同伴身上的谜团。",
-   "episodeText": ""
-  },
-  {
    "title": "库比蒂诺 第一季",
    "mediaType": "tv",
    "tmdbId": 303630,
@@ -1582,18 +1567,18 @@
    "episodeText": ""
   },
   {
-   "title": "青春共体 第一季",
+   "title": "幻视任务",
    "mediaType": "tv",
-   "tmdbId": 291507,
-   "id": 291507,
-   "doubanId": "30145677",
-   "releaseDate": "2026-11-11",
-   "genreTitle": "剧情,惊悚",
+   "tmdbId": 213375,
+   "id": 213375,
+   "doubanId": "36137784",
+   "releaseDate": "2026-10-13",
+   "genreTitle": "剧情,动作,科幻,冒险",
    "rating": 8.1,
-   "doubanRating": 7.5,
-   "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-   "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-   "description": "一场万圣节入会仪式彻底失控，让一支全女生舞蹈队深陷宗教罪疚、邪恶欲望与幽灵幻象的漩涡。",
+   "doubanRating": 8.5,
+   "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
+   "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
+   "description": "被重启的幻视，逃脱了那些试图将他武器化的人，一直在隐藏行踪。为了寻找新的意义，他咨询了嵌入他程序中的AI人格，包括F.R.I.D.A.Y.、E.D.I.T.H.、J.A.R.V.I.S.，以及臭名昭著的奥创。他低调的生存方式被一份悬赏令终结，这份悬赏令他被迫与托马斯·谢泼德，一个可能是幻视转世之子的神秘男孩一起逃亡。在躲避追捕的过程中，幻视必须直面自己的本性，抵抗奥创的侵蚀影响，并揭开这位年轻同伴身上的谜团。",
    "episodeText": ""
   },
   {
@@ -1609,6 +1594,21 @@
    "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
    "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
    "description": "Dexter Morgan被夹在两个杀手之间——一个臭名昭著，另一个则以没人能预料的方式在纽约制造恐慌。与此同时，Dexter还必须面对自己迄今为止最大的敌人：中年危机。当父子二人面临人生最黑暗的篇章时，Harrison仍在坚持追求正义。",
+   "episodeText": ""
+  },
+  {
+   "title": "青春共体 第一季",
+   "mediaType": "tv",
+   "tmdbId": 291507,
+   "id": 291507,
+   "doubanId": "30145677",
+   "releaseDate": "2026-11-11",
+   "genreTitle": "剧情,惊悚",
+   "rating": 8.1,
+   "doubanRating": 7.5,
+   "posterPath": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+   "backdropPath": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+   "description": "一场万圣节入会仪式彻底失控，让一支全女生舞蹈队深陷宗教罪疚、邪恶欲望与幽灵幻象的漩涡。",
    "episodeText": ""
   },
   {
@@ -1702,21 +1702,6 @@
    "episodeText": ""
   },
   {
-   "title": "蓝色星球 第三季",
-   "mediaType": "tv",
-   "tmdbId": 208929,
-   "id": 208929,
-   "doubanId": "36283032",
-   "releaseDate": "2026-11-01",
-   "genreTitle": "纪录片",
-   "rating": 9.2,
-   "doubanRating": 9.5,
-   "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
-   "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
-   "description": "全新一季将带领观众继续探索地球上至关重要却鲜为人知的海洋栖息地，揭开一个个前所未见的生命故事。借助新一代尖端拍摄技术，包括水面拍摄无人机、可长期运行的水下遥控摄像系统以及创新的微型拍摄装置，记录下诸多前所未见或近期才被发现的奇妙动物行为与震撼奇观。",
-   "episodeText": ""
-  },
-  {
    "title": "塔尔萨之王 第四季",
    "mediaType": "tv",
    "tmdbId": 153312,
@@ -1732,6 +1717,51 @@
    "episodeText": ""
   },
   {
+   "title": "蓝色星球 第三季",
+   "mediaType": "tv",
+   "tmdbId": 208929,
+   "id": 208929,
+   "doubanId": "36283032",
+   "releaseDate": "2026-11-01",
+   "genreTitle": "纪录片",
+   "rating": 9.2,
+   "doubanRating": 9.5,
+   "posterPath": "/cKZm1Hz8mpFvHZPjc8M8aG4F2U9.jpg",
+   "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+   "description": "全新一季将带领观众继续探索地球上至关重要却鲜为人知的海洋栖息地，揭开一个个前所未见的生命故事。借助新一代尖端拍摄技术，包括水面拍摄无人机、可长期运行的水下遥控摄像系统以及创新的微型拍摄装置，记录下诸多前所未见或近期才被发现的奇妙动物行为与震撼奇观。",
+   "episodeText": ""
+  },
+  {
+   "title": "槲寄生谋杀案 第三季",
+   "mediaType": "tv",
+   "tmdbId": 261317,
+   "id": 261317,
+   "doubanId": "38351748",
+   "releaseDate": "2024-10-31",
+   "genreTitle": "剧情,悬疑",
+   "rating": 6.7,
+   "doubanRating": 7.4,
+   "posterPath": "/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
+   "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
+   "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
+   "episodeText": ""
+  },
+  {
+   "title": "指环王：力量之戒 第三季",
+   "mediaType": "tv",
+   "tmdbId": 84773,
+   "id": 84773,
+   "doubanId": "36801678",
+   "releaseDate": "2022-09-01",
+   "genreTitle": "剧情,动作,奇幻,冒险",
+   "rating": 7.2,
+   "doubanRating": 7.4,
+   "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+   "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+   "description": "故事发生在第二季事件的数年之后，正值精灵与索伦之战的高潮时期。“黑暗魔君”索伦试图打造出那枚至尊戒，以获得赢得战争所需的关键优势，将所有人束缚于他的意志之下，并最终统治整个中土世界。",
+   "episodeText": ""
+  },
+  {
    "title": "伊甸园之东",
    "mediaType": "tv",
    "tmdbId": 258165,
@@ -1744,6 +1774,21 @@
    "posterPath": "/slYjlpkFnaCSZJICqj2G158Eoqg.jpg",
    "backdropPath": "/ksZFWORVomRg1ereXM2FsQHxFQ8.jpg",
    "description": "讲述特拉斯克家族跨越几代的故事，这次更将焦点放在令人难忘的反英雄人物凯西（弗洛伦丝·皮尤 饰）身上。\n该剧改编自约翰·斯坦贝克的同名经典小说。",
+   "episodeText": ""
+  },
+  {
+   "title": "12 12 12",
+   "mediaType": "tv",
+   "tmdbId": 254630,
+   "id": 254630,
+   "doubanId": "36894893",
+   "releaseDate": "2026-11-12",
+   "genreTitle": "剧情,惊悚,犯罪",
+   "rating": 6.2,
+   "doubanRating": 6.5,
+   "posterPath": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+   "backdropPath": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+   "description": "该剧聚焦苏黎世一起银行金库大劫案：12个月的谋划，12小时的抢劫以及劫后12天的逃脱。一名失意的FBI特工（安东尼·麦凯 饰）和一名美国职业罪犯（詹米·多南 饰）由此在欧洲各地展开一场殊死对决。",
    "episodeText": ""
   },
   {
@@ -1777,51 +1822,6 @@
    "episodeText": ""
   },
   {
-   "title": "槲寄生谋杀案 第三季",
-   "mediaType": "tv",
-   "tmdbId": 261317,
-   "id": 261317,
-   "doubanId": "38351748",
-   "releaseDate": "2024-10-31",
-   "genreTitle": "剧情,悬疑",
-   "rating": 6.7,
-   "doubanRating": 7.4,
-   "posterPath": "/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
-   "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
-   "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
-   "episodeText": ""
-  },
-  {
-   "title": "12 12 12",
-   "mediaType": "tv",
-   "tmdbId": 254630,
-   "id": 254630,
-   "doubanId": "36894893",
-   "releaseDate": "2026-11-12",
-   "genreTitle": "剧情,惊悚,犯罪",
-   "rating": 6.2,
-   "doubanRating": 6.5,
-   "posterPath": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-   "backdropPath": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-   "description": "该剧聚焦苏黎世一起银行金库大劫案：12个月的谋划，12小时的抢劫以及劫后12天的逃脱。一名失意的FBI特工（安东尼·麦凯 饰）和一名美国职业罪犯（詹米·多南 饰）由此在欧洲各地展开一场殊死对决。",
-   "episodeText": ""
-  },
-  {
-   "title": "指环王：力量之戒 第三季",
-   "mediaType": "tv",
-   "tmdbId": 84773,
-   "id": 84773,
-   "doubanId": "36801678",
-   "releaseDate": "2022-09-01",
-   "genreTitle": "剧情,动作,奇幻,冒险",
-   "rating": 7.2,
-   "doubanRating": 7.4,
-   "posterPath": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-   "backdropPath": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-   "description": "故事发生在第二季事件的数年之后，正值精灵与索伦之战的高潮时期。“黑暗魔君”索伦试图打造出那枚至尊戒，以获得赢得战争所需的关键优势，将所有人束缚于他的意志之下，并最终统治整个中土世界。",
-   "episodeText": ""
-  },
-  {
    "title": "银翼杀手2099",
    "mediaType": "tv",
    "tmdbId": 171802,
@@ -1852,21 +1852,6 @@
    "episodeText": ""
   },
   {
-   "title": "夜行杀机 第一季",
-   "mediaType": "tv",
-   "tmdbId": 292741,
-   "id": 292741,
-   "doubanId": "36229588",
-   "releaseDate": "2026-10-29",
-   "genreTitle": "剧情,动作,悬疑,惊悚,犯罪",
-   "rating": 7.5,
-   "doubanRating": 6.7,
-   "posterPath": "/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
-   "backdropPath": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-   "description": "厌倦了费城街头残酷生活的退役军人兼警探Jonah Lynn（列维·施瑞博尔 饰），搬到宾夕法尼亚州西部的小镇寻求平静生活。然而，当臭名昭著且本应被关押的连环杀手Jurek Walter（斯蒂芬·格拉汉姆 饰）再次对他的家庭和当地小镇发动袭击时，Jonah必须保护挚爱的人，并被迫将FBI探员Saga Bauer（莎姬·贝兹 饰）推向风口浪尖，与杀手展开生死较量。\n该剧改编自Lars Kepler的小说《拉撒路》和《睡魔》。",
-   "episodeText": ""
-  },
-  {
    "title": "贵族高中：我们之间的鸿沟 第三季",
    "mediaType": "tv",
    "tmdbId": 250670,
@@ -1879,6 +1864,21 @@
    "posterPath": "/wwbkgshCd8uKslOG5iEyI4gPQMg.jpg",
    "backdropPath": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
    "description": "《贵族高中：我们之间的鸿沟》最终季。",
+   "episodeText": ""
+  },
+  {
+   "title": "夜行杀机 第一季",
+   "mediaType": "tv",
+   "tmdbId": 292741,
+   "id": 292741,
+   "doubanId": "36229588",
+   "releaseDate": "2026-10-29",
+   "genreTitle": "剧情,动作,悬疑,惊悚,犯罪",
+   "rating": 7.5,
+   "doubanRating": 6.7,
+   "posterPath": "/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+   "backdropPath": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+   "description": "厌倦了费城街头残酷生活的退役军人兼警探Jonah Lynn（列维·施瑞博尔 饰），搬到宾夕法尼亚州西部的小镇寻求平静生活。然而，当臭名昭著且本应被关押的连环杀手Jurek Walter（斯蒂芬·格拉汉姆 饰）再次对他的家庭和当地小镇发动袭击时，Jonah必须保护挚爱的人，并被迫将FBI探员Saga Bauer（莎姬·贝兹 饰）推向风口浪尖，与杀手展开生死较量。\n该剧改编自Lars Kepler的小说《拉撒路》和《睡魔》。",
    "episodeText": ""
   },
   {
@@ -1897,21 +1897,6 @@
    "episodeText": ""
   },
   {
-   "title": "校园接送恋曲 第一季",
-   "mediaType": "tv",
-   "tmdbId": 303044,
-   "id": 303044,
-   "doubanId": "38360996",
-   "releaseDate": "2026-11-06",
-   "genreTitle": "剧情,爱情",
-   "rating": 7.6,
-   "doubanRating": 6.7,
-   "posterPath": "/iKvLvUrwLo34FeNVH72y6ONGChS.jpg",
-   "backdropPath": "/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
-   "description": "Lois成功考入知名的贝尔罗斯大学，本来准备和挚爱男友Max开启校园新生活。\nLane是校园爆火 App「Campus Drivers」的创始人，长相迷人，但害怕稳定的亲密关系。\n一场失恋风波，心碎的Lois意外来到Lane家门口，两人开启\"意外同居\"。来自两个完全不同世界的男女，产生无法抵挡的吸引力。这场相遇唤醒两人深埋的过往伤痛，当爱情不请自来，一切都充满变数。",
-   "episodeText": ""
-  },
-  {
    "title": "水晶湖 第一季",
    "mediaType": "tv",
    "tmdbId": 213562,
@@ -1924,21 +1909,6 @@
    "posterPath": "/zHxl1KifN0NcbqInngsTApHeWjc.jpg",
    "backdropPath": "/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
    "description": "在美国新泽西州一座宁静的小镇，水晶湖营地曾是人们度过夏日时光的地方，却因一场意外蒙上了恐怖阴影。单亲母亲帕姆始终无法走出失去儿子的悲痛，努力维持着看似平静的生活。直到两名陌生人突然出现，开始追查她不愿提及的过往，湖畔小镇也接连发生令人不安的诡异事件。流言、猜疑与恐惧在人群中蔓延，原本平静的生活逐渐被打破。随着尘封的秘密一点点浮现，每个人都开始意识到，这座看似宁静的小镇，远没有表面那么简单……",
-   "episodeText": ""
-  },
-  {
-   "title": "好女儿",
-   "mediaType": "tv",
-   "tmdbId": 249565,
-   "id": 249565,
-   "doubanId": "36820520",
-   "releaseDate": "2026-11-12",
-   "genreTitle": "剧情,惊悚,犯罪",
-   "rating": 7.4,
-   "doubanRating": 7.7,
-   "posterPath": "/1UT0k4zzGpO43dAbo6ZSzFn4rzr.jpg",
-   "backdropPath": "/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
-   "description": "THE GOOD DAUGHTER is a suspenseful thriller wrapped in a deeply emotional story about love, family and resilience. Sisters Charlotte (Meghann Fahy) and Samantha (Rose Byrne) Quinn have spent the last 20 years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte – now a lawyer like her father – is the first witness on the scene. As the case unfolds and twists through painful memories and buried s",
    "episodeText": ""
   },
   {
@@ -1957,6 +1927,36 @@
    "episodeText": ""
   },
   {
+   "title": "好女儿",
+   "mediaType": "tv",
+   "tmdbId": 249565,
+   "id": 249565,
+   "doubanId": "36820520",
+   "releaseDate": "2026-11-12",
+   "genreTitle": "剧情,惊悚,犯罪",
+   "rating": 7.4,
+   "doubanRating": 7.7,
+   "posterPath": "/1UT0k4zzGpO43dAbo6ZSzFn4rzr.jpg",
+   "backdropPath": "/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
+   "description": "THE GOOD DAUGHTER is a suspenseful thriller wrapped in a deeply emotional story about love, family and resilience. Sisters Charlotte (Meghann Fahy) and Samantha (Rose Byrne) Quinn have spent the last 20 years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte – now a lawyer like her father – is the first witness on the scene. As the case unfolds and twists through painful memories and buried s",
+   "episodeText": ""
+  },
+  {
+   "title": "校园接送恋曲 第一季",
+   "mediaType": "tv",
+   "tmdbId": 303044,
+   "id": 303044,
+   "doubanId": "38360996",
+   "releaseDate": "2026-11-06",
+   "genreTitle": "剧情,爱情",
+   "rating": 7.6,
+   "doubanRating": 6.7,
+   "posterPath": "/iKvLvUrwLo34FeNVH72y6ONGChS.jpg",
+   "backdropPath": "/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
+   "description": "Lois成功考入知名的贝尔罗斯大学，本来准备和挚爱男友Max开启校园新生活。\nLane是校园爆火 App「Campus Drivers」的创始人，长相迷人，但害怕稳定的亲密关系。\n一场失恋风波，心碎的Lois意外来到Lane家门口，两人开启\"意外同居\"。来自两个完全不同世界的男女，产生无法抵挡的吸引力。这场相遇唤醒两人深埋的过往伤痛，当爱情不请自来，一切都充满变数。",
+   "episodeText": ""
+  },
+  {
    "title": "头条背后：琼贝妮·拉姆齐谋杀案",
    "mediaType": "tv",
    "tmdbId": 270596,
@@ -1969,6 +1969,21 @@
    "posterPath": "/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
    "backdropPath": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
    "description": "1996年圣诞节的一场灾难让一对富裕夫妇看似田园诗般的生活轰然崩塌。该剧讲述了在一切发生改变之前，他们的关系、养育子女的方式，以及他们精心塑造的完美形象。",
+   "episodeText": ""
+  },
+  {
+   "title": "福斯特医生 第三季",
+   "mediaType": "tv",
+   "tmdbId": 63913,
+   "id": 63913,
+   "doubanId": "37854684",
+   "releaseDate": "2015-09-09",
+   "genreTitle": "剧情",
+   "rating": 7.0,
+   "doubanRating": 0.0,
+   "posterPath": "/7xJvnUXjyIodNphAdZeqj3sYG3Q.jpg",
+   "backdropPath": "/xlTMX5GMqe2LIPbUwKJ5dHFhVyv.jpg",
+   "description": "十年前，在发现丈夫西蒙（伯蒂·卡维尔 Bertie Carvel 饰）出轨后，杰玛·福斯特（苏兰·琼斯 Suranne Jones 饰）策划了一场精妙的复仇。但当她15岁的儿子汤姆（汤姆·泰勒 Tom Taylor 饰）失踪时，这场复仇的余波造成了毁灭性的后果。如今，在第三季中，杰玛依然是全科医生，依然住在同一栋房子里，不过正站在人生新起点上：她遇见了新伴侣，即将步入婚姻殿堂。然而随着婚礼临近，亲朋好友齐聚，过往阴影再度浮现，威胁着她的幸福与声誉。杰玛奋力守护所爱之人，试图揭露蓄意伤害自己的幕后黑手，她能否在为时已晚前，让往事彻底消散，伸张正义，并夺回自己应得的未来？",
    "episodeText": ""
   },
   {
@@ -1987,18 +2002,33 @@
    "episodeText": ""
   },
   {
-   "title": "造雨人 第二季",
+   "title": "头号外交官 第四季",
    "mediaType": "tv",
-   "tmdbId": 256711,
-   "id": 256711,
-   "doubanId": "37806465",
-   "releaseDate": "2025-08-15",
-   "genreTitle": "剧情,惊悚,犯罪",
-   "rating": 7.8,
-   "doubanRating": 8.1,
-   "posterPath": "/vGS1c4kCI4NnWGsDiflgq8EGyQx.jpg",
-   "backdropPath": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
-   "description": "USA Network续订第二季。",
+   "tmdbId": 203857,
+   "id": 203857,
+   "doubanId": "37354420",
+   "releaseDate": "2023-04-20",
+   "genreTitle": "剧情,惊悚",
+   "rating": 7.7,
+   "doubanRating": 8.2,
+   "posterPath": "/rRIpfUcXlHl2fiI8pOOAqJUPGVv.jpg",
+   "backdropPath": "/zJRp5YP2K5NiEbaUPpccFpiCi5T.jpg",
+   "description": "故事继续聚焦于复杂的国际政治危机与高风险的权力博弈。",
+   "episodeText": ""
+  },
+  {
+   "title": "波西·杰克逊 第三季",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "37273884",
+   "releaseDate": "2026",
+   "genreTitle": "动作,家庭,奇幻,冒险",
+   "rating": 7.0,
+   "doubanRating": 7.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937383983.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2929308020.jpg",
+   "description": "古老的诅咒被唤醒，半神人们将面临更加黑暗、沉重的危机。\n奥林匹亚众神也将再次卷入这场惊心动魄的冒险。",
    "episodeText": ""
   },
   {
@@ -2032,48 +2062,18 @@
    "episodeText": ""
   },
   {
-   "title": "波西·杰克逊 第三季",
+   "title": "谁是爱丽丝",
    "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "37273884",
-   "releaseDate": "2026",
-   "genreTitle": "动作,家庭,奇幻,冒险",
+   "tmdbId": 339992,
+   "id": 339992,
+   "doubanId": "37386802",
+   "releaseDate": "2026-11-11",
+   "genreTitle": "悬疑,惊悚",
    "rating": 7.0,
-   "doubanRating": 7.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937383983.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2929308020.jpg",
-   "description": "古老的诅咒被唤醒，半神人们将面临更加黑暗、沉重的危机。\n奥林匹亚众神也将再次卷入这场惊心动魄的冒险。",
-   "episodeText": ""
-  },
-  {
-   "title": "头号外交官 第四季",
-   "mediaType": "tv",
-   "tmdbId": 203857,
-   "id": 203857,
-   "doubanId": "37354420",
-   "releaseDate": "2023-04-20",
-   "genreTitle": "剧情,惊悚",
-   "rating": 7.7,
-   "doubanRating": 8.2,
-   "posterPath": "/rRIpfUcXlHl2fiI8pOOAqJUPGVv.jpg",
-   "backdropPath": "/zJRp5YP2K5NiEbaUPpccFpiCi5T.jpg",
-   "description": "故事继续聚焦于复杂的国际政治危机与高风险的权力博弈。",
-   "episodeText": ""
-  },
-  {
-   "title": "美国恐怖故事 第十三季",
-   "mediaType": "tv",
-   "tmdbId": 1413,
-   "id": 1413,
-   "doubanId": "34942479",
-   "releaseDate": "2011-10-05",
-   "genreTitle": "剧情,惊悚,恐怖",
-   "rating": 8.1,
-   "doubanRating": 4.0,
-   "posterPath": "/j2Uix4JYiunJhoiS2DLPYSkOZ8Q.jpg",
-   "backdropPath": "/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
-   "description": "精神病院、女巫集会、鬼屋和畸形秀跨季梦幻联动，经典惊悚元素将重返第十三季的恐怖殿堂，新的诡计即将降临。",
+   "doubanRating": 7.2,
+   "posterPath": "/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
+   "backdropPath": "/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
+   "description": "前护士爱丽丝·贝尔曾是臭名昭著的麻醉医生连环杀手的情人与帮凶。如今，她早已改名换姓，隐藏身份生活在英国。\n然而，一名叫弗兰·达席尔瓦的普通女性却突然在网络上被指认成\"爱丽丝·贝尔\"，原本幸福的家庭瞬间陷入铺天盖地的网络暴力与舆论围攻。\n很快，弗兰发现自己并非唯一的受害者。多名被误认为\"爱丽丝·贝尔\"的女性决定联手查明真相，为自己洗清冤屈。然而，随着调查不断深入，一个更可怕的疑问浮出水面——真正的爱丽丝·贝尔可能就藏在她们之中。",
    "episodeText": ""
   },
   {
@@ -2092,33 +2092,18 @@
    "episodeText": ""
   },
   {
-   "title": "核潜密令",
+   "title": "美国恐怖故事 第十三季",
    "mediaType": "tv",
-   "tmdbId": 294607,
-   "id": 294607,
-   "doubanId": "37404933",
-   "releaseDate": "2026-12-01",
-   "genreTitle": "剧情,惊悚",
-   "rating": 6.0,
-   "doubanRating": 5.2,
-   "posterPath": "/57HDehyGb3HDLah0infmvT8padS.jpg",
-   "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-   "description": "英勇的海军军官、核潜艇副指挥官凯瑟琳与魅力十足的国防部长韦伯产生交集，发现后者可能是一场危险阴谋的核心人物。",
-   "episodeText": ""
-  },
-  {
-   "title": "暗潮之下",
-   "mediaType": "tv",
-   "tmdbId": 285322,
-   "id": 285322,
-   "doubanId": "37253431",
-   "releaseDate": "2026-10-08",
+   "tmdbId": 1413,
+   "id": 1413,
+   "doubanId": "34942479",
+   "releaseDate": "2011-10-05",
    "genreTitle": "剧情,惊悚,恐怖",
-   "rating": 7.0,
-   "doubanRating": 5.6,
-   "posterPath": "/zalCOSxzRZgmZLE7PxYZ9nD6J9z.jpg",
-   "backdropPath": "/cn0feYcDvVzVjUDoXa1O8sRgzz.jpg",
-   "description": "在加拿大纽芬兰的一个偏远小渔村，海洋深处出现神秘的巨大未知生物，开始攻击并摧毁沿海城镇。一名渔夫和一名海洋生物学家携手合作，试图找出水面下的恐怖秘密与生存之道。",
+   "rating": 8.1,
+   "doubanRating": 4.0,
+   "posterPath": "/j2Uix4JYiunJhoiS2DLPYSkOZ8Q.jpg",
+   "backdropPath": "/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+   "description": "精神病院、女巫集会、鬼屋和畸形秀跨季梦幻联动，经典惊悚元素将重返第十三季的恐怖殿堂，新的诡计即将降临。",
    "episodeText": ""
   },
   {
@@ -2137,18 +2122,48 @@
    "episodeText": ""
   },
   {
-   "title": "谁是爱丽丝",
+   "title": "明暗谜案录",
    "mediaType": "tv",
-   "tmdbId": 339992,
-   "id": 339992,
-   "doubanId": "37386802",
+   "tmdbId": 336243,
+   "id": 336243,
+   "doubanId": "37383611",
    "releaseDate": "2026-11-11",
-   "genreTitle": "悬疑,惊悚",
-   "rating": 7.0,
+   "genreTitle": "喜剧,犯罪",
+   "rating": 7.7,
    "doubanRating": 7.2,
-   "posterPath": "/ehfyA0hBCAWHTGH2tlGO922ASUr.jpg",
-   "backdropPath": "/hlGmzeIIExFrRQ0XUO4oXjTpFqM.jpg",
-   "description": "前护士爱丽丝·贝尔曾是臭名昭著的麻醉医生连环杀手的情人与帮凶。如今，她早已改名换姓，隐藏身份生活在英国。\n然而，一名叫弗兰·达席尔瓦的普通女性却突然在网络上被指认成\"爱丽丝·贝尔\"，原本幸福的家庭瞬间陷入铺天盖地的网络暴力与舆论围攻。\n很快，弗兰发现自己并非唯一的受害者。多名被误认为\"爱丽丝·贝尔\"的女性决定联手查明真相，为自己洗清冤屈。然而，随着调查不断深入，一个更可怕的疑问浮出水面——真正的爱丽丝·贝尔可能就藏在她们之中。",
+   "posterPath": "/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
+   "backdropPath": "/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
+   "description": "罗马国家美术馆最重要的展厅里，馆长的尸体静静躺在大理石地面上 —— 被刻意摆放成阿尔泰米西娅·真蒂莱斯基一幅名画中死者的姿态，仿佛一幅活过来的画。警探安杰洛·蒂贝里面对这桩诡异的谋杀案一筹莫展，直到体制外的艺术顾问科斯莫・斯佩兰扎出现在案发现场。这个不用手机、穿定制西装、拥有 \"绝对之眼\" 的男人，能从画作的笔触中读出凶手的灵魂。一个是出身工人家庭的热血警探，一个是俯瞰竞技场的孤傲艺术天才 —— 他们截然不同，却不得不并肩走入罗马艺术界的阴影深处。\n随着模仿名画的谋杀案接连发生，科斯莫成为安杰洛的固定顾问，并与同父异母妹妹莱达联手追捕一个从世界名画中汲取杀人灵感的连环杀手。每一幅画都是一个密码，每一次谋杀都是一次复刻。而当线索最终指向科斯莫的父亲鲁福·斯佩兰扎(他那个时代最伟大的艺术伪造者)时，科斯莫发现自己一生都在鉴定真伪，却从未看清自己家族的真相。在明与暗的交界处，真与伪的界限开始模糊，而凶手就藏在最完美的那幅画里。",
+   "episodeText": ""
+  },
+  {
+   "title": "造雨人 第二季",
+   "mediaType": "tv",
+   "tmdbId": 256711,
+   "id": 256711,
+   "doubanId": "37806465",
+   "releaseDate": "2025-08-15",
+   "genreTitle": "剧情,惊悚,犯罪",
+   "rating": 7.8,
+   "doubanRating": 8.1,
+   "posterPath": "/vGS1c4kCI4NnWGsDiflgq8EGyQx.jpg",
+   "backdropPath": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
+   "description": "USA Network续订第二季。",
+   "episodeText": ""
+  },
+  {
+   "title": "核潜密令",
+   "mediaType": "tv",
+   "tmdbId": 294607,
+   "id": 294607,
+   "doubanId": "37404933",
+   "releaseDate": "2026-12-01",
+   "genreTitle": "剧情,惊悚",
+   "rating": 6.0,
+   "doubanRating": 5.2,
+   "posterPath": "/57HDehyGb3HDLah0infmvT8padS.jpg",
+   "backdropPath": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+   "description": "英勇的海军军官、核潜艇副指挥官凯瑟琳与魅力十足的国防部长韦伯产生交集，发现后者可能是一场危险阴谋的核心人物。",
    "episodeText": ""
   },
   {
@@ -2167,21 +2182,6 @@
    "episodeText": ""
   },
   {
-   "title": "魔鬼时刻 第三季",
-   "mediaType": "tv",
-   "tmdbId": 157061,
-   "id": 157061,
-   "doubanId": "36166404",
-   "releaseDate": "2022-10-28",
-   "genreTitle": "剧情,科幻,悬疑,惊悚",
-   "rating": 7.2,
-   "doubanRating": 0.0,
-   "posterPath": "/56OqzBFmwLKncUoiIPcwCfxxHf9.jpg",
-   "backdropPath": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
-   "description": "Prime Video续订《魔鬼时刻》第二、三季。",
-   "episodeText": ""
-  },
-  {
    "title": "奇思妙探 第四季",
    "mediaType": "tv",
    "tmdbId": 226285,
@@ -2197,67 +2197,52 @@
    "episodeText": ""
   },
   {
-   "title": "明暗谜案录",
+   "title": "暗潮之下",
    "mediaType": "tv",
-   "tmdbId": 336243,
-   "id": 336243,
-   "doubanId": "37383611",
-   "releaseDate": "2026-11-11",
-   "genreTitle": "喜剧,犯罪",
-   "rating": 7.7,
-   "doubanRating": 7.2,
-   "posterPath": "/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
-   "backdropPath": "/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
-   "description": "罗马国家美术馆最重要的展厅里，馆长的尸体静静躺在大理石地面上 —— 被刻意摆放成阿尔泰米西娅·真蒂莱斯基一幅名画中死者的姿态，仿佛一幅活过来的画。警探安杰洛·蒂贝里面对这桩诡异的谋杀案一筹莫展，直到体制外的艺术顾问科斯莫・斯佩兰扎出现在案发现场。这个不用手机、穿定制西装、拥有 \"绝对之眼\" 的男人，能从画作的笔触中读出凶手的灵魂。一个是出身工人家庭的热血警探，一个是俯瞰竞技场的孤傲艺术天才 —— 他们截然不同，却不得不并肩走入罗马艺术界的阴影深处。\n随着模仿名画的谋杀案接连发生，科斯莫成为安杰洛的固定顾问，并与同父异母妹妹莱达联手追捕一个从世界名画中汲取杀人灵感的连环杀手。每一幅画都是一个密码，每一次谋杀都是一次复刻。而当线索最终指向科斯莫的父亲鲁福·斯佩兰扎(他那个时代最伟大的艺术伪造者)时，科斯莫发现自己一生都在鉴定真伪，却从未看清自己家族的真相。在明与暗的交界处，真与伪的界限开始模糊，而凶手就藏在最完美的那幅画里。",
+   "tmdbId": 285322,
+   "id": 285322,
+   "doubanId": "37253431",
+   "releaseDate": "2026-10-08",
+   "genreTitle": "剧情,惊悚,恐怖",
+   "rating": 7.0,
+   "doubanRating": 5.6,
+   "posterPath": "/zalCOSxzRZgmZLE7PxYZ9nD6J9z.jpg",
+   "backdropPath": "/cn0feYcDvVzVjUDoXa1O8sRgzz.jpg",
+   "description": "在加拿大纽芬兰的一个偏远小渔村，海洋深处出现神秘的巨大未知生物，开始攻击并摧毁沿海城镇。一名渔夫和一名海洋生物学家携手合作，试图找出水面下的恐怖秘密与生存之道。",
    "episodeText": ""
   },
   {
-   "title": "马修·派瑞：老友最后的传记",
+   "title": "魔鬼时刻 第三季",
    "mediaType": "tv",
-   "tmdbId": 333533,
-   "id": 333533,
-   "doubanId": "38639602",
-   "releaseDate": "2026-10-27",
-   "genreTitle": "纪录片,传记",
-   "rating": 7.4,
-   "doubanRating": 7.7,
-   "posterPath": "/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
-   "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-   "description": "纪录片主要聚焦于亲友的私密讲述，派瑞的妹妹米娅·派瑞·鲍威克是这部纪录片的主要配音演员，片中还收录了派瑞家族档案馆中从未公开过的照片和视频。这部纪录片回顾了凭借钱德勒这一经典角色成为备受喜爱的喜剧明星的历程，也直面了他药物与酒精成瘾的隐秘挣扎。",
+   "tmdbId": 157061,
+   "id": 157061,
+   "doubanId": "36166404",
+   "releaseDate": "2022-10-28",
+   "genreTitle": "剧情,科幻,悬疑,惊悚",
+   "rating": 7.2,
+   "doubanRating": 0.0,
+   "posterPath": "/56OqzBFmwLKncUoiIPcwCfxxHf9.jpg",
+   "backdropPath": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+   "description": "Prime Video续订《魔鬼时刻》第二、三季。",
    "episodeText": ""
   },
   {
-   "title": "天作不合的我们 第三季",
+   "title": "小学风云 第六季",
    "mediaType": "tv",
-   "tmdbId": 250923,
-   "id": 250923,
-   "doubanId": "37806552",
-   "releaseDate": "2024-09-26",
+   "tmdbId": 125935,
+   "id": 125935,
+   "doubanId": "38351272",
+   "releaseDate": "2021-12-07",
    "genreTitle": "喜剧",
-   "rating": 7.3,
-   "doubanRating": 7.2,
-   "posterPath": "/wcbAJF0nN2wlT3hNNzHGYkq6Are.jpg",
-   "backdropPath": "/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
-   "description": "Joanne和Noah的关系终于稳固下来，两人开始同居，体验共同生活带来的每一个“第一次”。",
+   "rating": 7.6,
+   "doubanRating": 9.1,
+   "posterPath": "/mak4nEPSbDqoGpfPfL3yp7MywvY.jpg",
+   "backdropPath": "/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
+   "description": "历经关停危机，雅培小学艰难保住了校门，新学年再度开启。詹妮特与一众教师继续在经费短缺、学区各种奇葩规定的夹缝里坚守讲台。格雷戈里开始认真筹划向詹妮特求婚，两人的感情迎来关键转折；艾娃依旧状况百出地打理校务，梅丽莎、芭芭拉、雅各布、约翰逊先生也各自迎来生活与职业上的新考验。一边是课堂上啼笑皆非的日常闹剧，一边是公立教育现实带来的重重压力，这群吵吵闹闹却彼此扶持的教职工，继续用热忱守护着学校里的孩子们，本剧也迎来全剧第100集里程碑时刻。",
    "episodeText": ""
   }
  ],
  "tv_japanese": [
-  {
-   "title": "有人刚好提起我吗？",
-   "mediaType": "tv",
-   "tmdbId": 300527,
-   "id": 300527,
-   "doubanId": "36961929",
-   "releaseDate": "2026-10-22",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.1,
-   "doubanRating": 8.3,
-   "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
-   "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
-   "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
-   "episodeText": ""
-  },
   {
    "title": "深夜食堂6",
    "mediaType": "tv",
@@ -2271,6 +2256,21 @@
    "posterPath": "/huBx3EVuTG5lbol7QMHXXA4miiE.jpg",
    "backdropPath": "/gjSzBHbV1qZPTvGYEnl5yxKTaZq.jpg",
    "description": "故事围绕一家位于繁华街巷弄中、营业时间为午夜12点到早上7点的食堂展开。\n老板（小林薰 饰）店里的固定菜单虽然只有猪肉味噌汤定食、啤酒、清酒和烧酒，但只要是客人想吃、且备有食材的料理，他都会尽量为客人制作。\n每集以一道家常菜肴为线索，串联起不同都市边缘人群、常客们的人生故事与心事，在深夜的微光中给予彼此温暖和治愈。",
+   "episodeText": ""
+  },
+  {
+   "title": "有人刚好提起我吗？",
+   "mediaType": "tv",
+   "tmdbId": 300527,
+   "id": 300527,
+   "doubanId": "36961929",
+   "releaseDate": "2026-10-22",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.1,
+   "doubanRating": 8.3,
+   "posterPath": "/l0YkFVmSt1LgsiraDXBgp3OFJ2k.jpg",
+   "backdropPath": "/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
+   "description": "舞台剧演员高濑川玄（役所广司 饰）曾在英国伦敦莎士比亚环球剧院实现日本人首次主演的荣耀，却因某些原因无法回国，时隔约两年终于回到日本。然而，对于极度需要外界认可的高濑川玄来说，最大的悲剧降临了——他彻底被全世界遗忘。",
    "episodeText": ""
   },
   {
@@ -2289,21 +2289,6 @@
    "episodeText": ""
   },
   {
-   "title": "人生交换",
-   "mediaType": "tv",
-   "tmdbId": 333359,
-   "id": 333359,
-   "doubanId": "38630282",
-   "releaseDate": "2026-10-08",
-   "genreTitle": "椿本庆次郎,武居正能,越知靖",
-   "rating": 5.0,
-   "doubanRating": 6.7,
-   "posterPath": "/wQxziim1O4577TaKOF6zUN5ccI.jpg",
-   "backdropPath": "/6oGPrA82ioCLQq9Jtg6SSGdYfNw.jpg",
-   "description": "故事讲述因屡次与客人发生纠纷而被解雇、流落街头的陪酒女杏子，与身处富裕家庭却长期饱受丈夫精神控制及叛逆期女儿冷眼的全职主妇玲，在一个雷雨夜遭遇雷击后互换灵魂。两人在暗中维系对方身份的同时，意外使各自跌入谷底的生活迎来转机，进而展开一段交织着秘密、困境与彼此扶持的奇幻人生互换之旅。",
-   "episodeText": ""
-  },
-  {
    "title": "政盗鲁邦",
    "mediaType": "tv",
    "tmdbId": 332261,
@@ -2319,18 +2304,18 @@
    "episodeText": ""
   },
   {
-   "title": "LOST10",
+   "title": "人生交换",
    "mediaType": "tv",
-   "tmdbId": 329490,
-   "id": 329490,
-   "doubanId": "38563383",
-   "releaseDate": "2026-10-16",
-   "genreTitle": "剧情,悬疑",
-   "rating": 8.3,
-   "doubanRating": 6.8,
-   "posterPath": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
-   "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
-   "description": "该作品为完全原创故事，是一部以北海道广袤壮阔的大地为舞台展开的人性悬疑剧。故事以登山旅行团中发生的遇难事故——“支桦岳事件”为契机，围绕这一事件展开的人物与故事逐渐彼此交织。",
+   "tmdbId": 333359,
+   "id": 333359,
+   "doubanId": "38630282",
+   "releaseDate": "2026-10-08",
+   "genreTitle": "椿本庆次郎,武居正能,越知靖",
+   "rating": 5.0,
+   "doubanRating": 6.7,
+   "posterPath": "/wQxziim1O4577TaKOF6zUN5ccI.jpg",
+   "backdropPath": "/6oGPrA82ioCLQq9Jtg6SSGdYfNw.jpg",
+   "description": "故事讲述因屡次与客人发生纠纷而被解雇、流落街头的陪酒女杏子，与身处富裕家庭却长期饱受丈夫精神控制及叛逆期女儿冷眼的全职主妇玲，在一个雷雨夜遭遇雷击后互换灵魂。两人在暗中维系对方身份的同时，意外使各自跌入谷底的生活迎来转机，进而展开一段交织着秘密、困境与彼此扶持的奇幻人生互换之旅。",
    "episodeText": ""
   },
   {
@@ -2346,6 +2331,21 @@
    "posterPath": "/1cA5ysVK1C4W5KRtxxNkW2zTBqF.jpg",
    "backdropPath": "/iWeUBHcVZANmKptWXAwm7BG2q5K.jpg",
    "description": "故事以连续两年无缘箱根驿传正式比赛的老牌名校“明诚学院大学”为主轴，从田径部选手、教练，以及负责现场直播的电视台职员等多重视角，揭开箱根驿传的幕后故事，此外还将真实出现青山学院大学等常客校名，并讲述了为何只有“小涌园前”是以旅馆命名的中继点，以及在直播现场代代传承的“播报手形”等鲜为人知的趣闻。\n本剧改编自池井户润的同名原著小说。",
+   "episodeText": ""
+  },
+  {
+   "title": "LOST10",
+   "mediaType": "tv",
+   "tmdbId": 329490,
+   "id": 329490,
+   "doubanId": "38563383",
+   "releaseDate": "2026-10-16",
+   "genreTitle": "剧情,悬疑",
+   "rating": 8.3,
+   "doubanRating": 6.8,
+   "posterPath": "/xNYh0RLebPsb9noMdctjKTeqe0v.jpg",
+   "backdropPath": "/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
+   "description": "该作品为完全原创故事，是一部以北海道广袤壮阔的大地为舞台展开的人性悬疑剧。故事以登山旅行团中发生的遇难事故——“支桦岳事件”为契机，围绕这一事件展开的人物与故事逐渐彼此交织。",
    "episodeText": ""
   },
   {
@@ -2409,21 +2409,6 @@
    "episodeText": ""
   },
   {
-   "title": "工地恋歌",
-   "mediaType": "tv",
-   "tmdbId": 332635,
-   "id": 332635,
-   "doubanId": "38625783",
-   "releaseDate": "2026-10-09",
-   "genreTitle": "剧情,爱情",
-   "rating": 10.0,
-   "doubanRating": 7.5,
-   "posterPath": "/3KzSjN9MJfgGOrjwsN8AumN1VDn.jpg",
-   "backdropPath": "/hcbJIOv31UPuHlJjcVN5RwP9ZXZ.jpg",
-   "description": "住在父母家、过着自甘堕落生活的无业废柴男· 柳川智史（黑崎煌代 饰），每天都被当地的不良少年勒索钱财，过着窝囊不堪的日子。为了摆脱这样的生活，他开始做交通引导员的兼职。在工作现场挥舞着红色指挥灯、忍受蛮横司机嘲弄的他，遇见了与自己截然相反的金发、脾气火爆的不良少女· 秋山智子（鸣海唯 饰）。\n“既然道歉了，就多少拿出点骨气来啊。”面对性格强势的智子，智史一开始被吓得不敢反抗，但随着逐渐了解到她温柔善良的一面，也越来越被她吸引。后来，明明是个窝囊废的智史，还是开始努力想要保护她。那份直率而笨拙的心意，也渐渐成为智子无法替代的重要存在……以充满人情味与风情的大阪为舞台，一对最笨拙、却又让人怜爱的反差情侣，就此展开一段纯粹的爱情故事。\n本剧改编自きらたかし的同名原作漫画。",
-   "episodeText": ""
-  },
-  {
    "title": "绑架游戏",
    "mediaType": "tv",
    "tmdbId": 320513,
@@ -2436,6 +2421,21 @@
    "posterPath": "/tInO0uymj6FgJoOP3RNu4AYkz9v.jpg",
    "backdropPath": "/f2XoQ4503j04kyPFIA6qqweZaRE.jpg",
    "description": "亚洲七个城市，同时发生七宗轰天绑架案。当全球媒体陷入疯狂，一封令人不寒而栗的电邮，悄然送抵被掳者家属收件箱：“为救所爱，你可以牺牲多少？最终生还，只得一人。”\n七位毫无关联的陌生人，来自不同国籍、背景与信仰，命运纠缠在一起，各自肩负截然不同的任务指令。在这场极限游戏中，最残忍的敌人是时间。幕后黑手究竟是谁？注定六死一生的杀戮，最终目的是什么？",
+   "episodeText": ""
+  },
+  {
+   "title": "工地恋歌",
+   "mediaType": "tv",
+   "tmdbId": 332635,
+   "id": 332635,
+   "doubanId": "38625783",
+   "releaseDate": "2026-10-09",
+   "genreTitle": "剧情,爱情",
+   "rating": 10.0,
+   "doubanRating": 7.5,
+   "posterPath": "/3KzSjN9MJfgGOrjwsN8AumN1VDn.jpg",
+   "backdropPath": "/hcbJIOv31UPuHlJjcVN5RwP9ZXZ.jpg",
+   "description": "住在父母家、过着自甘堕落生活的无业废柴男· 柳川智史（黑崎煌代 饰），每天都被当地的不良少年勒索钱财，过着窝囊不堪的日子。为了摆脱这样的生活，他开始做交通引导员的兼职。在工作现场挥舞着红色指挥灯、忍受蛮横司机嘲弄的他，遇见了与自己截然相反的金发、脾气火爆的不良少女· 秋山智子（鸣海唯 饰）。\n“既然道歉了，就多少拿出点骨气来啊。”面对性格强势的智子，智史一开始被吓得不敢反抗，但随着逐渐了解到她温柔善良的一面，也越来越被她吸引。后来，明明是个窝囊废的智史，还是开始努力想要保护她。那份直率而笨拙的心意，也渐渐成为智子无法替代的重要存在……以充满人情味与风情的大阪为舞台，一对最笨拙、却又让人怜爱的反差情侣，就此展开一段纯粹的爱情故事。\n本剧改编自きらたかし的同名原作漫画。",
    "episodeText": ""
   },
   {
@@ -2484,6 +2484,21 @@
    "episodeText": ""
   },
   {
+   "title": "兄妹",
+   "mediaType": "tv",
+   "tmdbId": 334856,
+   "id": 334856,
+   "doubanId": "38584453",
+   "releaseDate": "2026-10-17",
+   "genreTitle": "剧情,爱情,悬疑",
+   "rating": 8.7,
+   "doubanRating": 5.3,
+   "posterPath": "/m5aaGOQlEajuANYNfyGonTHVQo0.jpg",
+   "backdropPath": "/3JsUQdsI3LgZ1MAikoZbe5KUjUJ.jpg",
+   "description": "梦想成为医生的春木奈绪（荣仓奈奈 饰）终于在地方港口城市的医院任职，尽管她一直被身为“问题哥哥”的家人所困扰。某天，她结识了为照顾重病妹妹而倾尽一切的园田修司（赤楚卫二 饰），两人分别作为医生与患者家属相遇，并在彼此的陪伴中逐渐产生感情。随着各自复杂的兄妹关系和隐藏的秘密不断浮出水面，这段注定无法轻易实现的爱情也陷入重重考验。故事分为描绘两人相遇与离别的“地方篇”，以及三年后在东京重逢的“东京篇”，围绕未解的疑团、被压抑的情感与命运交织的两组兄妹，展开一段融合爱情、悬疑与伦理抉择的原创故事。",
+   "episodeText": ""
+  },
+  {
    "title": "天狗的厨房 第三季",
    "mediaType": "tv",
    "tmdbId": 232412,
@@ -2511,21 +2526,6 @@
    "posterPath": "/qSPkcewEjsuEcG168Wo5pbeECvC.jpg",
    "backdropPath": "/tTy21VBrZrjxtTNIpx8TY5QWlf2.jpg",
    "description": "本作讲述了站在人生岔路口的人们，通过食物迈出人生下一步的故事。\n水桥英二是一名技艺精湛的厨师，却因被名门餐厅解雇而与人保持距离、封闭自己的内心，最终辗转来到一家养老院。另一方面，在一家负责发布食谱视频的公司工作的导演大泽加奈，突然得知祖父真路去世，以及经营多年、深受人们喜爱的西餐馆“Kitchen大泽”即将关门的消息，陷入了深深的悲痛之中。\n加奈的祖母智子在成为独自一人的老人后，也离开了自己住惯的家，入住养老院。然而，她已经失去了生活的动力，沉浸在连吃饭都无法感受到乐趣的失意日子里。\n一天，智子品尝到了水桥做的料理，被其美味深深打动，脸上逐渐重新恢复了笑容。更令她惊讶的是，水桥制作的香煎猪排，其味道竟然与“Kitchen大泽”的招牌菜一模一样。\n智子立刻联系加奈，让她前来确认味道。加奈品尝后，也感动地发现，这正是祖父的味道。感到不可思议的加奈经过调查，发现水桥竟然出身于与祖父曾经任职的同一家名门餐厅。\n为了守护祖父留下的味道与餐馆，加奈和智子向水桥提出了一个“特别的提议”。",
-   "episodeText": ""
-  },
-  {
-   "title": "兄妹",
-   "mediaType": "tv",
-   "tmdbId": 334856,
-   "id": 334856,
-   "doubanId": "38584453",
-   "releaseDate": "2026-10-17",
-   "genreTitle": "剧情,爱情,悬疑",
-   "rating": 8.7,
-   "doubanRating": 5.3,
-   "posterPath": "/m5aaGOQlEajuANYNfyGonTHVQo0.jpg",
-   "backdropPath": "/3JsUQdsI3LgZ1MAikoZbe5KUjUJ.jpg",
-   "description": "梦想成为医生的春木奈绪（荣仓奈奈 饰）终于在地方港口城市的医院任职，尽管她一直被身为“问题哥哥”的家人所困扰。某天，她结识了为照顾重病妹妹而倾尽一切的园田修司（赤楚卫二 饰），两人分别作为医生与患者家属相遇，并在彼此的陪伴中逐渐产生感情。随着各自复杂的兄妹关系和隐藏的秘密不断浮出水面，这段注定无法轻易实现的爱情也陷入重重考验。故事分为描绘两人相遇与离别的“地方篇”，以及三年后在东京重逢的“东京篇”，围绕未解的疑团、被压抑的情感与命运交织的两组兄妹，展开一段融合爱情、悬疑与伦理抉择的原创故事。",
    "episodeText": ""
   },
   {
@@ -2606,6 +2606,21 @@
    "episodeText": ""
   },
   {
+   "title": "High Korea：药瘾者",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39095791",
+   "releaseDate": "2026",
+   "genreTitle": "纪录片",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937945911.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2937945940.jpg",
+   "description": "Netflix推出的韩国社会调查纪录片，揭露了曾被视为“毒品净土”的韩国如今触目惊心的毒品泛滥现状。",
+   "episodeText": ""
+  },
+  {
    "title": "我的有罪之人",
    "mediaType": "tv",
    "tmdbId": 303745,
@@ -2618,21 +2633,6 @@
    "posterPath": "/mYHOyGFCQXOZClvDiMfxVJQJzyi.jpg",
    "backdropPath": "/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
    "description": "该剧改编自同名小说和网漫，讲述大韩民国首屈一指的企业财阀三世兼女秘书杀人事件的嫌疑人尹伊俊，和以比一般男性更优越的力量，特殊部队出身的警察姜在熙，女扮男装的浪漫喜剧。\n任时完饰演虽然是温室里长大的财阀三代，但也是杀人事件的嫌疑人尹伊俊一角，是一个四次元的角色。\n薛仁雅饰演女扮男装，伪装成尹伊俊的随行秘书兼警卫员就业，紧密调查他的Girl Crush铁壁女姜在熙一角。",
-   "episodeText": ""
-  },
-  {
-   "title": "百日谎言",
-   "mediaType": "tv",
-   "tmdbId": 293607,
-   "id": 293607,
-   "doubanId": "37069670",
-   "releaseDate": "2026-10-10",
-   "genreTitle": "剧情,动作,悬疑",
-   "rating": 8.9,
-   "doubanRating": 8.0,
-   "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
-   "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-   "description": "向往自由的顶尖扒手李佳景（金裕贞 饰），为窃取日本殖民政府的机密而成为密探，却偏偏爱上敌人的养子（朴珍荣 饰）。",
    "episodeText": ""
   },
   {
@@ -2651,18 +2651,18 @@
    "episodeText": ""
   },
   {
-   "title": "代考风暴",
+   "title": "百日谎言",
    "mediaType": "tv",
-   "tmdbId": 303552,
-   "id": 303552,
-   "doubanId": "37441663",
-   "releaseDate": "2026-11-23",
-   "genreTitle": "惊悚,犯罪",
-   "rating": 8.0,
-   "doubanRating": 7.2,
-   "posterPath": "/c775zg0vCuRUkwcHbJXoxT9kMtu.jpg",
-   "backdropPath": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
-   "description": "该剧以韩国大学入学考试为背景，讲述一名江南私立名门高中“正庆高中”的全校第一名兼低收入层特别奖学金获得者，因遭到掌握自己弱点的恐吓犯威胁，从而被迫代替他人参加高考。在人生攸关的关键时刻，各自身处的匮乏与欲望互相碰撞，进而引发充满欺骗、背叛与心理博弈的生存高考大战。",
+   "tmdbId": 293607,
+   "id": 293607,
+   "doubanId": "37069670",
+   "releaseDate": "2026-10-10",
+   "genreTitle": "剧情,动作,悬疑",
+   "rating": 8.9,
+   "doubanRating": 8.0,
+   "posterPath": "/xNE0eyVaBy4vfj2K8EjjmHR6Xbb.jpg",
+   "backdropPath": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+   "description": "向往自由的顶尖扒手李佳景（金裕贞 饰），为窃取日本殖民政府的机密而成为密探，却偏偏爱上敌人的养子（朴珍荣 饰）。",
    "episodeText": ""
   },
   {
@@ -2678,6 +2678,21 @@
    "posterPath": "/34Z1vlsow72njbGBNYCaxqFFGjP.jpg",
    "backdropPath": "/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
    "description": "债务缠身的年轻男子（李宰旭 饰）从神秘机构接下高报酬兼差，原本只想兼职多赚点钱，却演变成活生生的恶梦。",
+   "episodeText": ""
+  },
+  {
+   "title": "代考风暴",
+   "mediaType": "tv",
+   "tmdbId": 303552,
+   "id": 303552,
+   "doubanId": "37441663",
+   "releaseDate": "2026-11-23",
+   "genreTitle": "惊悚,犯罪",
+   "rating": 8.0,
+   "doubanRating": 7.2,
+   "posterPath": "/c775zg0vCuRUkwcHbJXoxT9kMtu.jpg",
+   "backdropPath": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+   "description": "该剧以韩国大学入学考试为背景，讲述一名江南私立名门高中“正庆高中”的全校第一名兼低收入层特别奖学金获得者，因遭到掌握自己弱点的恐吓犯威胁，从而被迫代替他人参加高考。在人生攸关的关键时刻，各自身处的匮乏与欲望互相碰撞，进而引发充满欺骗、背叛与心理博弈的生存高考大战。",
    "episodeText": ""
   },
   {
@@ -2771,21 +2786,6 @@
    "episodeText": ""
   },
   {
-   "title": "罪蓝之路",
-   "mediaType": "tv",
-   "tmdbId": 300523,
-   "id": 300523,
-   "doubanId": "37172429",
-   "releaseDate": "2026-11-20",
-   "genreTitle": "剧情,悬疑,犯罪",
-   "rating": 7.9,
-   "doubanRating": 6.4,
-   "posterPath": "/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
-   "backdropPath": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-   "description": "某天，在东京发现一具怪异扭曲的尸体，尸体周围用鲜血书写的韩文震惊日本社会。不久之后，韩国也传出类似事件的消息，这次尸体扭曲变形并且出现了日文。韩国和日本都意识到这是连环杀人案，于是两国的刑警为揭开这起神秘案件的真相而展开联合调查。\n该剧改编自漫画《擒凶记-青色的路》。",
-   "episodeText": ""
-  },
-  {
    "title": "心动制造所",
    "mediaType": "tv",
    "tmdbId": 311648,
@@ -2798,6 +2798,21 @@
    "posterPath": "/cMP8A1sjqICttLHpzoN5eizV7U0.jpg",
    "backdropPath": "/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg",
    "description": "是一部将东方经典《论语》中的哲学与性喜剧相结合的浪漫喜剧。该剧讲述在保守家庭长大的妍秀与一名卖情趣用品的男人相遇并共同成长的故事。",
+   "episodeText": ""
+  },
+  {
+   "title": "罪蓝之路",
+   "mediaType": "tv",
+   "tmdbId": 300523,
+   "id": 300523,
+   "doubanId": "37172429",
+   "releaseDate": "2026-11-20",
+   "genreTitle": "剧情,悬疑,犯罪",
+   "rating": 7.9,
+   "doubanRating": 6.4,
+   "posterPath": "/cQ8pU9IimyWiLqP0e0qZqtktbma.jpg",
+   "backdropPath": "/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+   "description": "某天，在东京发现一具怪异扭曲的尸体，尸体周围用鲜血书写的韩文震惊日本社会。不久之后，韩国也传出类似事件的消息，这次尸体扭曲变形并且出现了日文。韩国和日本都意识到这是连环杀人案，于是两国的刑警为揭开这起神秘案件的真相而展开联合调查。\n该剧改编自漫画《擒凶记-青色的路》。",
    "episodeText": ""
   },
   {
@@ -2861,21 +2876,6 @@
    "episodeText": ""
   },
   {
-   "title": "爱上草莓的季节",
-   "mediaType": "tv",
-   "tmdbId": 305551,
-   "id": 305551,
-   "doubanId": "37835653",
-   "releaseDate": "2026-10-07",
-   "genreTitle": "喜剧,爱情",
-   "rating": 7.2,
-   "doubanRating": 6.1,
-   "posterPath": "/epa5dI3OECLcm6mxgSPNgUxpCmj.jpg",
-   "backdropPath": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-   "description": "事业受挫的韩国空间设计师李有彬（池昌旭 饰），在经历失败后前往日本一座风景秀丽的偏远小岛重新开始人生。在那里，他邂逅了专心种植草莓、身患神秘疾病的年轻农女白滨夏凛（今田美樱 饰）。性格与背景迥异的两人，在跨越语言与文化隔阂的过程中，逐渐走近彼此，展开了一段治愈而浪漫的爱情故事。",
-   "episodeText": ""
-  },
-  {
    "title": "朝九晚六",
    "mediaType": "tv",
    "tmdbId": 310209,
@@ -2888,6 +2888,21 @@
    "posterPath": "/3kDdxXirDJwfQEmm0FbxuW9PtCM.jpg",
    "backdropPath": "/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
    "description": "讲述一名长久埋首于工作而忽略爱情的女人，在遇到一名温柔体贴的男人后开始学习如何去爱，彼此在职场与生活中共同成长的故事。\n该剧改编自2021年华语剧集《理智派生活》。",
+   "episodeText": ""
+  },
+  {
+   "title": "爱上草莓的季节",
+   "mediaType": "tv",
+   "tmdbId": 305551,
+   "id": 305551,
+   "doubanId": "37835653",
+   "releaseDate": "2026-10-07",
+   "genreTitle": "喜剧,爱情",
+   "rating": 7.2,
+   "doubanRating": 6.1,
+   "posterPath": "/epa5dI3OECLcm6mxgSPNgUxpCmj.jpg",
+   "backdropPath": "/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
+   "description": "事业受挫的韩国空间设计师李有彬（池昌旭 饰），在经历失败后前往日本一座风景秀丽的偏远小岛重新开始人生。在那里，他邂逅了专心种植草莓、身患神秘疾病的年轻农女白滨夏凛（今田美樱 饰）。性格与背景迥异的两人，在跨越语言与文化隔阂的过程中，逐渐走近彼此，展开了一段治愈而浪漫的爱情故事。",
    "episodeText": ""
   },
   {
@@ -2921,18 +2936,18 @@
    "episodeText": ""
   },
   {
-   "title": "神之珠",
+   "title": "再次奔向你",
    "mediaType": "tv",
-   "tmdbId": 258862,
-   "id": 258862,
-   "doubanId": "36833253",
-   "releaseDate": "2026-12-05",
-   "genreTitle": "剧情,奇幻,古装",
-   "rating": 6.9,
-   "doubanRating": 6.5,
-   "posterPath": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg",
-   "backdropPath": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
-   "description": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事。",
+   "tmdbId": 316197,
+   "id": 316197,
+   "doubanId": "37249353",
+   "releaseDate": "2026-09-26",
+   "genreTitle": "剧情,喜剧,爱情,奇幻",
+   "rating": 6.8,
+   "doubanRating": 5.5,
+   "posterPath": "/hRbCgDHNgkRXvIrmjLCc8D8Cwx0.jpg",
+   "backdropPath": "/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg",
+   "description": "尹夏娜（金知妍 饰）是备受亚洲瞩目的顶级女星，事业巅峰时过着光鲜亮丽的生活。一场神秘意外导致她的灵魂与双胞胎哥哥尹夏路（张世赫 饰）互换，她竟被卷入往昔时光。面对改写命运的第二次机会，夏娜决心拯救初恋郑宇宰（朴栖含 饰）——这位前柔道天才出身的保镖，曾为保护她而牺牲生命。\n在突如其来的混乱中，夏娜努力梳理过往，而夏路则必须应对在妹妹身体里醒来这一现实，由此引发一系列难以预料的事情。与他们相伴的是徐艺朗（文昇攸 饰）——夏娜的强势经纪公司代表兼夏路的挚爱。",
    "episodeText": ""
   },
   {
@@ -2951,21 +2966,6 @@
    "episodeText": ""
   },
   {
-   "title": "再次奔向你",
-   "mediaType": "tv",
-   "tmdbId": 316197,
-   "id": 316197,
-   "doubanId": "37249353",
-   "releaseDate": "2026-09-26",
-   "genreTitle": "剧情,喜剧,爱情,奇幻",
-   "rating": 6.8,
-   "doubanRating": 5.5,
-   "posterPath": "/hRbCgDHNgkRXvIrmjLCc8D8Cwx0.jpg",
-   "backdropPath": "/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg",
-   "description": "尹夏娜（金知妍 饰）是备受亚洲瞩目的顶级女星，事业巅峰时过着光鲜亮丽的生活。一场神秘意外导致她的灵魂与双胞胎哥哥尹夏路（张世赫 饰）互换，她竟被卷入往昔时光。面对改写命运的第二次机会，夏娜决心拯救初恋郑宇宰（朴栖含 饰）——这位前柔道天才出身的保镖，曾为保护她而牺牲生命。\n在突如其来的混乱中，夏娜努力梳理过往，而夏路则必须应对在妹妹身体里醒来这一现实，由此引发一系列难以预料的事情。与他们相伴的是徐艺朗（文昇攸 饰）——夏娜的强势经纪公司代表兼夏路的挚爱。",
-   "episodeText": ""
-  },
-  {
    "title": "最后一桌",
    "mediaType": "tv",
    "tmdbId": 316702,
@@ -2978,6 +2978,21 @@
    "posterPath": "/wUmX9siOEJEHGUFD80xaQdYzHqC.jpg",
    "backdropPath": "/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
    "description": "该剧以争夺韩国顶尖厨师头衔的料理大赛为背景，并采用电视剧结合综艺实境节目的独特形式呈现；讲述姜澖（安孝燮 饰）、崔松怡（洪华莲 饰）与车宇镇（张栗 饰）等多位全球韩国厨师争夺全国最佳主厨头衔的过程。聚焦于厨艺竞争，并呈现参赛者透过烹饪达成情感疗愈与成长。",
+   "episodeText": ""
+  },
+  {
+   "title": "神之珠",
+   "mediaType": "tv",
+   "tmdbId": 258862,
+   "id": 258862,
+   "doubanId": "36833253",
+   "releaseDate": "2026-12-05",
+   "genreTitle": "剧情,奇幻,古装",
+   "rating": 6.9,
+   "doubanRating": 6.5,
+   "posterPath": "/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg",
+   "backdropPath": "/sq3p0mhsTk7WBfZlVQC4t4JPEpV.jpg",
+   "description": "讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事。",
    "episodeText": ""
   }
  ],
@@ -3028,21 +3043,6 @@
    "episodeText": ""
   },
   {
-   "title": "冰之城墙 第2季",
-   "mediaType": "tv",
-   "tmdbId": 283428,
-   "id": 283428,
-   "doubanId": "38540867",
-   "releaseDate": "2026-04-02",
-   "genreTitle": "喜剧,爱情,动画",
-   "rating": 8.7,
-   "doubanRating": 8.3,
-   "posterPath": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
-   "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-   "description": "不擅长与人接触，在自己与他人之间筑起心墙的高中生——冰川小雪。除了青梅竹马的安昙美姬外，她不与任何人来往，过着平静的日子。然而，一个不知为何拼命拉近距离的男生——雨宫凑，出现在了她的面前——？\n在逐渐加深交往的过程中，小雪和凑互相产生了超越朋友的感情。阳太也向美姬传达了长年以来的心意。有的人表达心意，有的人将其深藏心底，各自的情感箭头交织，让彼此的擦肩而过不断加速。\n孤高的女生小雪、前校园偶像美姬、毫无距离感的男生凑、温柔稳重的篮球部成员阳太。笨拙、令人着急，却又无比可爱。由青春的交错交织而成的群像剧，仍在继续。",
-   "episodeText": ""
-  },
-  {
    "title": "三体短篇集：平行之境",
    "mediaType": "tv",
    "tmdbId": 346619,
@@ -3056,6 +3056,36 @@
    "backdropPath": "/7rkB5byA59JRj5PZukIonWYZ0ZX.jpg",
    "description": "作品基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代中普通人的视角探求文明前路，进一步拓展国创科幻的内容边界。",
    "episodeText": "更新至3集"
+  },
+  {
+   "title": "业物语 火怜逢我",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "38230764",
+   "releaseDate": "2026",
+   "genreTitle": "动画",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937838307.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937838307.jpg",
+   "description": "升入高中的阿良良木火怜。\n虽然她的空手道实力已经得到了师父的认可，但为了迈向更高的境界，火怜还是被师父命令前往深山修行。\n她此行的目的地，是由鬼会山、千针岳和咔嗒咔嗒山组成的逢我三山。\n这是一场为了直面真正的自我而展开的深山修行。\n历经重重磨难之后，等待着她的究竟会是谁呢？",
+   "episodeText": ""
+  },
+  {
+   "title": "冰之城墙 第2季",
+   "mediaType": "tv",
+   "tmdbId": 283428,
+   "id": 283428,
+   "doubanId": "38540867",
+   "releaseDate": "2026-04-02",
+   "genreTitle": "喜剧,爱情,动画",
+   "rating": 8.7,
+   "doubanRating": 8.3,
+   "posterPath": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
+   "backdropPath": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+   "description": "不擅长与人接触，在自己与他人之间筑起心墙的高中生——冰川小雪。除了青梅竹马的安昙美姬外，她不与任何人来往，过着平静的日子。然而，一个不知为何拼命拉近距离的男生——雨宫凑，出现在了她的面前——？\n在逐渐加深交往的过程中，小雪和凑互相产生了超越朋友的感情。阳太也向美姬传达了长年以来的心意。有的人表达心意，有的人将其深藏心底，各自的情感箭头交织，让彼此的擦肩而过不断加速。\n孤高的女生小雪、前校园偶像美姬、毫无距离感的男生凑、温柔稳重的篮球部成员阳太。笨拙、令人着急，却又无比可爱。由青春的交错交织而成的群像剧，仍在继续。",
+   "episodeText": ""
   },
   {
    "title": "愚者之夜",
@@ -3073,18 +3103,18 @@
    "episodeText": ""
   },
   {
-   "title": "业物语 火怜逢我",
+   "title": "FX战士久留美",
    "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38230764",
-   "releaseDate": "2026",
+   "tmdbId": 311842,
+   "id": 311842,
+   "doubanId": "37923549",
+   "releaseDate": "2026-10-01",
    "genreTitle": "动画",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937838307.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937838307.jpg",
-   "description": "升入高中的阿良良木火怜。\n虽然她的空手道实力已经得到了师父的认可，但为了迈向更高的境界，火怜还是被师父命令前往深山修行。\n她此行的目的地，是由鬼会山、千针岳和咔嗒咔嗒山组成的逢我三山。\n这是一场为了直面真正的自我而展开的深山修行。\n历经重重磨难之后，等待着她的究竟会是谁呢？",
+   "rating": 7.9,
+   "doubanRating": 7.8,
+   "posterPath": "/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
+   "backdropPath": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
+   "description": "终于实现梦想，踏入 FX（外汇保证金交易）世界的大学生久留美。\n而她这么做的理由，是为了夺回已故母亲在 FX 上赔光的 2000 万日圆。\n「区区 2000 万，我一定要变得能轻松赚回来！」\n如此发誓的她，一头栽进的是一个一夜之间就能在天堂与地狱之间翻转的世界。\n未实现亏损、强制平仓，以及停不下来的心跳……\n即使如此，还是想买、想卖、想赚钱！\n萌智子、芽吹、安子——\n一群个性鲜明的 FX 战士也陆续加入，盘势越烧越旺！\n随着走势图起伏而时喜时忧，可爱却又有点（!?）危险的金钱游戏。\n久留美等人，究竟能否在这个狂乱的世界中生存下去——！ ？",
    "episodeText": ""
   },
   {
@@ -3115,21 +3145,6 @@
    "posterPath": "/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
    "backdropPath": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
    "description": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Esperion FC」，是培育高中时期的「青年队」的主教练。\n\n福田在拥有某种特殊才能的青井身上发现了无限的可能性，开始讲述自己的野心。\n\n“我的野心。是我建立的俱乐部，掌握世界。不是走向世界的垫脚石。我认为我的俱乐部才是世界。这就是肩负着所有野心的培养“青年军”。\n\n接受福田的邀请，青井决定去东京参加选拔考试。",
-   "episodeText": ""
-  },
-  {
-   "title": "FX战士久留美",
-   "mediaType": "tv",
-   "tmdbId": 311842,
-   "id": 311842,
-   "doubanId": "37923549",
-   "releaseDate": "2026-10-01",
-   "genreTitle": "动画",
-   "rating": 7.9,
-   "doubanRating": 7.8,
-   "posterPath": "/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
-   "backdropPath": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-   "description": "终于实现梦想，踏入 FX（外汇保证金交易）世界的大学生久留美。\n而她这么做的理由，是为了夺回已故母亲在 FX 上赔光的 2000 万日圆。\n「区区 2000 万，我一定要变得能轻松赚回来！」\n如此发誓的她，一头栽进的是一个一夜之间就能在天堂与地狱之间翻转的世界。\n未实现亏损、强制平仓，以及停不下来的心跳……\n即使如此，还是想买、想卖、想赚钱！\n萌智子、芽吹、安子——\n一群个性鲜明的 FX 战士也陆续加入，盘势越烧越旺！\n随着走势图起伏而时喜时忧，可爱却又有点（!?）危险的金钱游戏。\n久留美等人，究竟能否在这个狂乱的世界中生存下去——！ ？",
    "episodeText": ""
   },
   {
@@ -3193,6 +3208,21 @@
    "episodeText": ""
   },
   {
+   "title": "某暗部的少女共栖",
+   "mediaType": "tv",
+   "tmdbId": 284580,
+   "id": 284580,
+   "doubanId": "37247391",
+   "releaseDate": "2026-10-09",
+   "genreTitle": "剧情,喜剧,科幻,动画",
+   "rating": 7.5,
+   "doubanRating": 7.4,
+   "posterPath": "/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
+   "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
+   "description": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力（Level 0）”到“超能力（Level 5）”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。\n“道具（Item）”是由四名少女组成的精锐部队：能够自由操控氮气，构筑铁壁防御的绢旗最爱；善用爆炸物与陷阱，将战场玩弄于股掌之间的芙兰达·塞维伦；能够读取并追踪能力者所释放的微弱力量的泷壶理后；在学园都市中仅有的七位“超能力者（Level 5）”之一的麦野沉利。出现在她们面前的第五位少女，这份相遇将“道具”引向了新的黑暗深渊……\n这是一个描绘暴力、不义与背德交织，一群相当特立独行的超能力少女们的日常、羁绊，以及那深邃无边的“黑暗”的故事。",
+   "episodeText": ""
+  },
+  {
    "title": "人生想的美",
    "mediaType": "tv",
    "tmdbId": 0,
@@ -3208,18 +3238,18 @@
    "episodeText": ""
   },
   {
-   "title": "某暗部的少女共栖",
+   "title": "乱马1/2 第三季",
    "mediaType": "tv",
-   "tmdbId": 284580,
-   "id": 284580,
-   "doubanId": "37247391",
-   "releaseDate": "2026-10-09",
-   "genreTitle": "剧情,喜剧,科幻,动画",
-   "rating": 7.5,
-   "doubanRating": 7.4,
-   "posterPath": "/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
-   "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
-   "description": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力（Level 0）”到“超能力（Level 5）”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。\n“道具（Item）”是由四名少女组成的精锐部队：能够自由操控氮气，构筑铁壁防御的绢旗最爱；善用爆炸物与陷阱，将战场玩弄于股掌之间的芙兰达·塞维伦；能够读取并追踪能力者所释放的微弱力量的泷壶理后；在学园都市中仅有的七位“超能力者（Level 5）”之一的麦野沉利。出现在她们面前的第五位少女，这份相遇将“道具”引向了新的黑暗深渊……\n这是一个描绘暴力、不义与背德交织，一群相当特立独行的超能力少女们的日常、羁绊，以及那深邃无边的“黑暗”的故事。",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "38396475",
+   "releaseDate": "2026",
+   "genreTitle": "动画",
+   "rating": 8.7,
+   "doubanRating": 8.7,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2936363392.jpg",
+   "description": "",
    "episodeText": ""
   },
   {
@@ -3253,21 +3283,6 @@
    "episodeText": ""
   },
   {
-   "title": "乱马1/2 第三季",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38396475",
-   "releaseDate": "2026",
-   "genreTitle": "动画",
-   "rating": 8.7,
-   "doubanRating": 8.7,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2936363392.jpg",
-   "description": "",
-   "episodeText": ""
-  },
-  {
    "title": "钻石王牌 第四季 Part 2",
    "mediaType": "tv",
    "tmdbId": 0,
@@ -3280,21 +3295,6 @@
    "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935631297.jpg",
    "backdropPath": "https://img2.doubanio.com/view/photo/m/public/p2934981131.jpg",
    "description": "钻石王牌actII 第二季将于今年10月开播第二季度的内容。",
-   "episodeText": ""
-  },
-  {
-   "title": "闹鬼酒店 第二季",
-   "mediaType": "tv",
-   "tmdbId": 255752,
-   "id": 255752,
-   "doubanId": "37570011",
-   "releaseDate": "2025-09-19",
-   "genreTitle": "喜剧,动画,恐怖",
-   "rating": 8.2,
-   "doubanRating": 8.6,
-   "posterPath": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
-   "backdropPath": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
-   "description": "Netflix续订第二季。",
    "episodeText": ""
   },
   {
@@ -3313,6 +3313,36 @@
    "episodeText": ""
   },
   {
+   "title": "镇魂街 第五季",
+   "mediaType": "tv",
+   "tmdbId": 70923,
+   "id": 70923,
+   "doubanId": "37660601",
+   "releaseDate": "2016-04-28",
+   "genreTitle": "动作,动画,奇幻",
+   "rating": 7.9,
+   "doubanRating": 0.0,
+   "posterPath": "/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
+   "backdropPath": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
+   "description": "镇魂街世界纷争四起，各方势力蠢蠢欲动，曹、孙、刘三方精诚合作势不可挡，群英殿遭遇重创，灵域统治岌岌可危，无数英雄崭露头角，而新的危机在王国组织的野心之下即将爆发。在镇魂街的世界，谁都敢说“不！”曹焱兵的称王之路就此正式开启！",
+   "episodeText": "更新至4集"
+  },
+  {
+   "title": "闹鬼酒店 第二季",
+   "mediaType": "tv",
+   "tmdbId": 255752,
+   "id": 255752,
+   "doubanId": "37570011",
+   "releaseDate": "2025-09-19",
+   "genreTitle": "喜剧,动画,恐怖",
+   "rating": 8.2,
+   "doubanRating": 8.6,
+   "posterPath": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
+   "backdropPath": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
+   "description": "Netflix续订第二季。",
+   "episodeText": ""
+  },
+  {
    "title": "世界最强魔女，始动",
    "mediaType": "tv",
    "tmdbId": 321518,
@@ -3325,6 +3355,21 @@
    "posterPath": "/pw9Ha86plPe344JED6ij85UPZKZ.jpg",
    "backdropPath": "/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
    "description": "「…… 攻略维基？」\n某天，被丢弃在森林里的吊车尾少女罗娜，终于摸清了自己那来历不明的固有技能【互联网】的使用方法。\n这是一项堪称外挂的技能 —— 不仅能获取名为 “地球” 的异世界的知识，甚至还能浏览这个世界的『攻略网站』。\n她试着按照网站上写的攻略方法操作，结果神话级的武器就轻而易举地落入了手中 ——\n「—— 果然，互联网上写的内容，全都是正确的情报啊！」\n装备与技能的获取途径自不必说，就连这个世界的 “隐藏秘技”—— 只要有【互联网】，就能尽数掌握。\n就这样，一名原本平平无奇的少女骤然登顶世界最强，她心心念念的悠闲旅途（心愿），就此拉开了帷幕 ——",
+   "episodeText": ""
+  },
+  {
+   "title": "罗梅莉亚战记",
+   "mediaType": "tv",
+   "tmdbId": 305313,
+   "id": 305313,
+   "doubanId": "37037766",
+   "releaseDate": "2026-10-05",
+   "genreTitle": "动画",
+   "rating": 7.6,
+   "doubanRating": 7.0,
+   "posterPath": "/47NrmoMEaZ2noGQeYgkU6crWora.jpg",
+   "backdropPath": "/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+   "description": "#罗梅莉亚战记# 动画化官宣",
    "episodeText": ""
   },
   {
@@ -3343,36 +3388,6 @@
    "episodeText": ""
   },
   {
-   "title": "镇魂街 第五季",
-   "mediaType": "tv",
-   "tmdbId": 70923,
-   "id": 70923,
-   "doubanId": "37660601",
-   "releaseDate": "2016-04-28",
-   "genreTitle": "动作,动画,奇幻",
-   "rating": 7.9,
-   "doubanRating": 0.0,
-   "posterPath": "/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
-   "backdropPath": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
-   "description": "镇魂街世界纷争四起，各方势力蠢蠢欲动，曹、孙、刘三方精诚合作势不可挡，群英殿遭遇重创，灵域统治岌岌可危，无数英雄崭露头角，而新的危机在王国组织的野心之下即将爆发。在镇魂街的世界，谁都敢说“不！”曹焱兵的称王之路就此正式开启！",
-   "episodeText": "更新至4集"
-  },
-  {
-   "title": "罗梅莉亚战记",
-   "mediaType": "tv",
-   "tmdbId": 305313,
-   "id": 305313,
-   "doubanId": "37037766",
-   "releaseDate": "2026-10-05",
-   "genreTitle": "动画",
-   "rating": 7.6,
-   "doubanRating": 7.0,
-   "posterPath": "/47NrmoMEaZ2noGQeYgkU6crWora.jpg",
-   "backdropPath": "/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-   "description": "#罗梅莉亚战记# 动画化官宣",
-   "episodeText": ""
-  },
-  {
    "title": "第一序列 第二季",
    "mediaType": "tv",
    "tmdbId": 230246,
@@ -3388,21 +3403,6 @@
    "episodeText": "更新至4集"
   },
   {
-   "title": "借出去的魔力要用【分期还款】强制收回",
-   "mediaType": "tv",
-   "tmdbId": 333622,
-   "id": 333622,
-   "doubanId": "37835446",
-   "releaseDate": "2026-10-04",
-   "genreTitle": "动画,奇幻,冒险",
-   "rating": 6.8,
-   "doubanRating": 4.7,
-   "posterPath": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
-   "backdropPath": "/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
-   "description": "这是一个被创世神赐予的“天赋”所主宰命运的世界。在边境村庄生活的善良少年伦特，获得了能将自身魔力借给同伴的稀有辅助能力“魔藏库”，与村里的青梅竹马们共同组建了名为“断空之剑”的冒险小队，怀抱着作为支援者的使命踏上了冒险旅程。\n然而始终弱小的伦特被视作累赘，竟被队伍无情驱逐！在熊熊怒火与复仇之心的浇灌下，伦特的天赋完成蜕变，终将绽放真正的力量——那竟是能将长期外借的庞大魔力【强制回收】的特殊技能。\n被昔日同伴背叛的伦特，如今开始向那些背信弃义者追讨魔力，以此为养分不断变强的复仇故事，就此拉开序幕！",
-   "episodeText": ""
-  },
-  {
    "title": "泰迪熊：动画版",
    "mediaType": "tv",
    "tmdbId": 291074,
@@ -3415,6 +3415,21 @@
    "posterPath": "/uezZrL4WvJx0cdMmPJESa5WHW97.jpg",
    "backdropPath": "/gs9wen73Ct7IIEADgYmEa5viOVt.jpg",
    "description": "该剧为电影《泰迪熊》的续集，设定在十二年后，泰迪和约翰这对好友邻居都有家庭，日常婚姻、育儿、成年人生活充满挑战。",
+   "episodeText": ""
+  },
+  {
+   "title": "借出去的魔力要用【分期还款】强制收回",
+   "mediaType": "tv",
+   "tmdbId": 333622,
+   "id": 333622,
+   "doubanId": "37835446",
+   "releaseDate": "2026-10-04",
+   "genreTitle": "动画,奇幻,冒险",
+   "rating": 6.8,
+   "doubanRating": 4.7,
+   "posterPath": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
+   "backdropPath": "/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
+   "description": "这是一个被创世神赐予的“天赋”所主宰命运的世界。在边境村庄生活的善良少年伦特，获得了能将自身魔力借给同伴的稀有辅助能力“魔藏库”，与村里的青梅竹马们共同组建了名为“断空之剑”的冒险小队，怀抱着作为支援者的使命踏上了冒险旅程。\n然而始终弱小的伦特被视作累赘，竟被队伍无情驱逐！在熊熊怒火与复仇之心的浇灌下，伦特的天赋完成蜕变，终将绽放真正的力量——那竟是能将长期外借的庞大魔力【强制回收】的特殊技能。\n被昔日同伴背叛的伦特，如今开始向那些背信弃义者追讨魔力，以此为养分不断变强的复仇故事，就此拉开序幕！",
    "episodeText": ""
   },
   {
@@ -3433,18 +3448,18 @@
    "episodeText": "更新至3集"
   },
   {
-   "title": "女友的朋友",
+   "title": "七龙珠超：比鲁斯",
    "mediaType": "tv",
-   "tmdbId": 336654,
-   "id": 336654,
-   "doubanId": "37926041",
-   "releaseDate": "2026-10-05",
-   "genreTitle": "爱情,动画",
-   "rating": 5.7,
-   "doubanRating": 5.5,
-   "posterPath": "/7BlZ0aKGPHiP6KKzqikU0Z9NsSR.jpg",
-   "backdropPath": "/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-   "description": "我人生中第一次交到了一个可爱的女友。\n但是她的朋友，却用比女友更丰满的身体诱惑我……\n如果被女友的朋友这样逼迫，你会怎么做？",
+   "tmdbId": 312359,
+   "id": 312359,
+   "doubanId": "38221205",
+   "releaseDate": "2026-10-11",
+   "genreTitle": "剧情,动作,动画",
+   "rating": 9.6,
+   "doubanRating": 8.3,
+   "posterPath": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
+   "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+   "description": "宇宙中最强大的生物醒了过来，毁灭之神比鲁斯却紧紧地望着大地！",
    "episodeText": ""
   },
   {
@@ -3493,6 +3508,21 @@
    "episodeText": ""
   },
   {
+   "title": "女友的朋友",
+   "mediaType": "tv",
+   "tmdbId": 336654,
+   "id": 336654,
+   "doubanId": "37926041",
+   "releaseDate": "2026-10-05",
+   "genreTitle": "爱情,动画",
+   "rating": 5.7,
+   "doubanRating": 5.5,
+   "posterPath": "/7BlZ0aKGPHiP6KKzqikU0Z9NsSR.jpg",
+   "backdropPath": "/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+   "description": "我人生中第一次交到了一个可爱的女友。\n但是她的朋友，却用比女友更丰满的身体诱惑我……\n如果被女友的朋友这样逼迫，你会怎么做？",
+   "episodeText": ""
+  },
+  {
    "title": "魔法★探险家",
    "mediaType": "tv",
    "tmdbId": 335194,
@@ -3538,36 +3568,6 @@
    "episodeText": ""
   },
   {
-   "title": "极恶老大 第三季",
-   "mediaType": "tv",
-   "tmdbId": 289892,
-   "id": 289892,
-   "doubanId": "37322148",
-   "releaseDate": "2020-10-31",
-   "genreTitle": "剧情,喜剧,动画,冒险",
-   "rating": 7.5,
-   "doubanRating": 6.8,
-   "posterPath": "/2amGMjIx3kXNUIFPVZZBVBTu6PS.jpg",
-   "backdropPath": "/20OP4f0xDbPttORm9OyIbNu3cNN.jpg",
-   "description": "第三季的核心主题是“家庭”",
-   "episodeText": ""
-  },
-  {
-   "title": "七龙珠超：比鲁斯",
-   "mediaType": "tv",
-   "tmdbId": 312359,
-   "id": 312359,
-   "doubanId": "38221205",
-   "releaseDate": "2026-10-11",
-   "genreTitle": "剧情,动作,动画",
-   "rating": 9.6,
-   "doubanRating": 8.3,
-   "posterPath": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
-   "backdropPath": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-   "description": "宇宙中最强大的生物醒了过来，毁灭之神比鲁斯却紧紧地望着大地！",
-   "episodeText": ""
-  },
-  {
    "title": "巴斯X机甲",
    "mediaType": "tv",
    "tmdbId": 314271,
@@ -3580,6 +3580,21 @@
    "posterPath": "/uMieZ89nDXd1Vx1FwT3uvgDthqp.jpg",
    "backdropPath": "/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
    "description": "故事背景设定在一个无法无天的蒸汽朋克西部世界，那里充斥着残暴的亡命徒、机械装置以及超自然恐怖事物。一位父亲被迫集法官、陪审团和行刑者于一身——他深知，为了保护家人而采取的每一次“正义”行动，最终都可能让他失去他拼尽全力想要守护的至亲。",
+   "episodeText": ""
+  },
+  {
+   "title": "极恶老大 第三季",
+   "mediaType": "tv",
+   "tmdbId": 289892,
+   "id": 289892,
+   "doubanId": "37322148",
+   "releaseDate": "2020-10-31",
+   "genreTitle": "剧情,喜剧,动画,冒险",
+   "rating": 7.5,
+   "doubanRating": 6.8,
+   "posterPath": "/2amGMjIx3kXNUIFPVZZBVBTu6PS.jpg",
+   "backdropPath": "/20OP4f0xDbPttORm9OyIbNu3cNN.jpg",
+   "description": "第三季的核心主题是“家庭”",
    "episodeText": ""
   },
   {
@@ -3610,6 +3625,21 @@
    "posterPath": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
    "backdropPath": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
    "description": "故事背景为近未来的洛杉矶，整座城市被“美食秩序”彻底掌控：顶级主厨的权势堪比黑帮大佬，餐厅就是各方势力的权力中心，为了拿下顶级餐厅的一席位，有人不惜突破底线，不同的烹饪理念更是分化出针锋相对的派系。",
+   "episodeText": ""
+  },
+  {
+   "title": "降世神通：七净土 第一季",
+   "mediaType": "tv",
+   "tmdbId": 284833,
+   "id": 284833,
+   "doubanId": "37242516",
+   "releaseDate": "2026-10-09",
+   "genreTitle": "动作,动画,冒险",
+   "rating": 8.8,
+   "doubanRating": 7.1,
+   "posterPath": "/mSm9v7Gz6eCaK21jljNXfpC84PO.jpg",
+   "backdropPath": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+   "description": "年轻的御土师帕薇，在得知自己是科拉之后的新任神通后，命运随之改变。遭到人类与灵界势力追捕的她，与失散多年的双胞胎姊妹踏上旅程，试图揭开自身神秘的身世，同时拯救因末日浩劫后建立、支撑文明存续的七净土。然而，在这个时代，神通已不再被视为救世主，而是毁灭世界的象征。",
    "episodeText": ""
   }
  ],
@@ -3658,6 +3688,21 @@
    "backdropPath": "/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
    "description": "全新一季将带领观众继续探索地球上至关重要却鲜为人知的海洋栖息地，揭开一个个前所未见的生命故事。借助新一代尖端拍摄技术，包括水面拍摄无人机、可长期运行的水下遥控摄像系统以及创新的微型拍摄装置，记录下诸多前所未见或近期才被发现的奇妙动物行为与震撼奇观。",
    "episodeText": ""
+  },
+  {
+   "title": "赴昆仑",
+   "mediaType": "tv",
+   "tmdbId": 347371,
+   "id": 347371,
+   "doubanId": "39023563",
+   "releaseDate": "2026-10-29",
+   "genreTitle": "纪录片",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/ivY6JJQzQTjiQPzcnpmBa0HsCYO.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937216148.jpg",
+   "description": "退役中校何苦因为《最后的棒棒》一片成名之后，被“铁粉”以投资记录“德都蒙古”游牧人的名义，诱骗到昆仑山下一个叫诺木洪的地方。在一片戈壁荒原、一座废弃监狱和一个无法开业的酒店之间，颠沛沉浮整整三年，阴差阳错的拍出了《最后的棒棒》姊妹篇——《赴昆仑》。这是一个由导演亲历讲述的十万只羊和十万个人奔赴宿命的故事：戈壁荒原，空旷而绝望。17岁的德都蒙古牧羊少女“玉花”，正在懵懂的憧憬羊圈外面的世界，她的18岁生日还有240天，她梦想着长大成年之后，可以撞破居无定所世代游牧的宿命，头也不回的去城里打工。240天之后，玉花...",
+   "episodeText": "更新至20集"
   },
   {
    "title": "人生一串 第四季",
@@ -3750,33 +3795,18 @@
    "episodeText": ""
   },
   {
-   "title": "赴昆仑",
+   "title": "我的美食向导 第二季",
    "mediaType": "tv",
-   "tmdbId": 347371,
-   "id": 347371,
-   "doubanId": "39023563",
-   "releaseDate": "2026-10-29",
+   "tmdbId": 242201,
+   "id": 242201,
+   "doubanId": "37090664",
+   "releaseDate": "2023-12-23",
    "genreTitle": "纪录片",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "/ivY6JJQzQTjiQPzcnpmBa0HsCYO.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937216148.jpg",
-   "description": "退役中校何苦因为《最后的棒棒》一片成名之后，被“铁粉”以投资记录“德都蒙古”游牧人的名义，诱骗到昆仑山下一个叫诺木洪的地方。在一片戈壁荒原、一座废弃监狱和一个无法开业的酒店之间，颠沛沉浮整整三年，阴差阳错的拍出了《最后的棒棒》姊妹篇——《赴昆仑》。这是一个由导演亲历讲述的十万只羊和十万个人奔赴宿命的故事：戈壁荒原，空旷而绝望。17岁的德都蒙古牧羊少女“玉花”，正在懵懂的憧憬羊圈外面的世界，她的18岁生日还有240天，她梦想着长大成年之后，可以撞破居无定所世代游牧的宿命，头也不回的去城里打工。240天之后，玉花...",
-   "episodeText": "更新至20集"
-  },
-  {
-   "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
-   "mediaType": "tv",
-   "tmdbId": 277640,
-   "id": 277640,
-   "doubanId": "38508636",
-   "releaseDate": "2026-07-22",
-   "genreTitle": "剧情,纪录片,历史",
-   "rating": 7.4,
-   "doubanRating": 7.5,
-   "posterPath": "/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
-   "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
-   "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？\n跟着汤姆·希德勒斯顿重返灾难前的最后一天。\n结合尖端考古学与历史推演，层层揭开尘封千年的真相。\n见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
+   "rating": 8.5,
+   "doubanRating": 7.7,
+   "posterPath": "/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
+   "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
+   "description": "第二季延续第一季陈晓卿个性化的“吃货”视角，记录他和老友新朋的城市美食探索。节目挣脱被算法展示的城市和美食，带领观众看到算法之外，不同城市日常烟火的滋味。",
    "episodeText": ""
   },
   {
@@ -3795,33 +3825,18 @@
    "episodeText": ""
   },
   {
-   "title": "我的美食向导 第二季",
+   "title": "寻迹庞贝古城：与汤姆·希德勒斯顿同行",
    "mediaType": "tv",
-   "tmdbId": 242201,
-   "id": 242201,
-   "doubanId": "37090664",
-   "releaseDate": "2023-12-23",
-   "genreTitle": "纪录片",
-   "rating": 8.5,
-   "doubanRating": 7.7,
-   "posterPath": "/9rZZi0R7ydagQ96eZBZIKeU8jCD.jpg",
-   "backdropPath": "/vBJ0DDk9ZvSaUJSrrNx5n5I1t36.jpg",
-   "description": "第二季延续第一季陈晓卿个性化的“吃货”视角，记录他和老友新朋的城市美食探索。节目挣脱被算法展示的城市和美食，带领观众看到算法之外，不同城市日常烟火的滋味。",
-   "episodeText": ""
-  },
-  {
-   "title": "一支叫西班牙的球队：世界冠军",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "39110075",
-   "releaseDate": "2026",
-   "genreTitle": "纪录片,运动",
-   "rating": 8.7,
-   "doubanRating": 8.7,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938235972.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2938714218.jpg",
-   "description": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯的征程。这是一段充满紧张感、压力与重大抉择的旅程，最终指向一场梦寐以求的决赛：对阵阿根廷队。",
+   "tmdbId": 277640,
+   "id": 277640,
+   "doubanId": "38508636",
+   "releaseDate": "2026-07-22",
+   "genreTitle": "剧情,纪录片,历史",
+   "rating": 7.4,
+   "doubanRating": 7.5,
+   "posterPath": "/9Her3G05m7FAwmU2edYpsiLx6zn.jpg",
+   "backdropPath": "/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg",
+   "description": "火山吞噬庞贝的那天，是否有人躲过死神降临？\n跟着汤姆·希德勒斯顿重返灾难前的最后一天。\n结合尖端考古学与历史推演，层层揭开尘封千年的真相。\n见证人们在分秒必争之际，如何做出攸关生死的关键抉择。",
    "episodeText": ""
   },
   {
@@ -3838,6 +3853,21 @@
    "backdropPath": "/9rPTYIeIdAbFV1dQt9diGtBBxzb.jpg",
    "description": "该作品以当事人真实心愿为载体，记录吴克群走进6位重疾患者的家庭，并搭建一个表达爱与消解遗憾的时空结界。",
    "episodeText": "7集全"
+  },
+  {
+   "title": "一支叫西班牙的球队：世界冠军",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39110075",
+   "releaseDate": "2026",
+   "genreTitle": "纪录片,运动",
+   "rating": 8.7,
+   "doubanRating": 8.7,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938235972.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2938714218.jpg",
+   "description": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯的征程。这是一段充满紧张感、压力与重大抉择的旅程，最终指向一场梦寐以求的决赛：对阵阿根廷队。",
+   "episodeText": ""
   },
   {
    "title": "第二次世界大战：敌后战线",
@@ -3870,21 +3900,6 @@
    "episodeText": "6集全"
   },
   {
-   "title": "马修·派瑞：老友最后的传记",
-   "mediaType": "tv",
-   "tmdbId": 333533,
-   "id": 333533,
-   "doubanId": "38639602",
-   "releaseDate": "2026-10-27",
-   "genreTitle": "纪录片,传记",
-   "rating": 7.4,
-   "doubanRating": 7.7,
-   "posterPath": "/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
-   "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-   "description": "纪录片主要聚焦于亲友的私密讲述，派瑞的妹妹米娅·派瑞·鲍威克是这部纪录片的主要配音演员，片中还收录了派瑞家族档案馆中从未公开过的照片和视频。这部纪录片回顾了凭借钱德勒这一经典角色成为备受喜爱的喜剧明星的历程，也直面了他药物与酒精成瘾的隐秘挣扎。",
-   "episodeText": ""
-  },
-  {
    "title": "前浪 第二季",
    "mediaType": "tv",
    "tmdbId": 257765,
@@ -3898,6 +3913,21 @@
    "backdropPath": "/gVBhbbkBHPk9ceezQjv24VMrgSs.jpg",
    "description": "前浪，也无风雨也无晴。\n第二季拍了六段这样的路。有人等了十八年，没等来一句承诺，最后毅然决定自己走。有人一生未婚，无儿无女，与亲戚断了联系。她签好意定监护，住进养老院，以为有了终局。但四十天后猝然离世，只留下五百万无人继承的遗产。有的人失去了爱妻，万分悲痛，但拖把、无线电悄无声息地接住了他的生活。老年过于宏大，我们却还年轻。所以，我们经常是在谈自己并不懂的东西——不懂何为衰老，何为死亡，爱到底又是什么？这些终极命题，在《前浪》之中，不会有明确的答案。每一个主人公，无一不处在困惑之中。就像里尔克说的那样，到了老年，“苦难没有认清，爱也没有学成，远远在死乡的事物，没有揭开了面目。”这正是纪录片出发的起点。从困惑出发，以困惑结束，也无风雨也无晴。这是挣扎的过程，也是超越的所在。大地上升起歌声，在颂扬，在庆祝。",
    "episodeText": "更新至6集"
+  },
+  {
+   "title": "马修·派瑞：老友最后的传记",
+   "mediaType": "tv",
+   "tmdbId": 333533,
+   "id": 333533,
+   "doubanId": "38639602",
+   "releaseDate": "2026-10-27",
+   "genreTitle": "纪录片,传记",
+   "rating": 7.4,
+   "doubanRating": 7.7,
+   "posterPath": "/1Qyvh2Aa4kSd3OD5eJWEzJGhfQU.jpg",
+   "backdropPath": "/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
+   "description": "纪录片主要聚焦于亲友的私密讲述，派瑞的妹妹米娅·派瑞·鲍威克是这部纪录片的主要配音演员，片中还收录了派瑞家族档案馆中从未公开过的照片和视频。这部纪录片回顾了凭借钱德勒这一经典角色成为备受喜爱的喜剧明星的历程，也直面了他药物与酒精成瘾的隐秘挣扎。",
+   "episodeText": ""
   },
   {
    "title": "一路前行 第三季",
@@ -3915,21 +3945,6 @@
    "episodeText": "8集全"
   },
   {
-   "title": "泰森",
-   "mediaType": "tv",
-   "tmdbId": 335536,
-   "id": 335536,
-   "doubanId": "37163614",
-   "releaseDate": "2026-10-13",
-   "genreTitle": "纪录片",
-   "rating": 8.1,
-   "doubanRating": 8.5,
-   "posterPath": "/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
-   "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
-   "description": "Explores Mike Tyson's rise as a boxing champion, his personal struggles including incarceration, substance abuse, and controversies, and his eventual redemption looking at his polarizing life through the lens of his growth and maturity.",
-   "episodeText": ""
-  },
-  {
    "title": "风起今朝",
    "mediaType": "tv",
    "tmdbId": 346286,
@@ -3945,18 +3960,18 @@
    "episodeText": "1集全"
   },
   {
-   "title": "看见豹之地·寻护者第二季",
+   "title": "泰森",
    "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "39003871",
-   "releaseDate": "2026",
+   "tmdbId": 335536,
+   "id": 335536,
+   "doubanId": "37163614",
+   "releaseDate": "2026-10-13",
    "genreTitle": "纪录片",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936882300.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2937634629.jpg",
-   "description": "由野生救援WildAid和蚂蚁森林联合出品的公益纪录片《看见豹之地·寻护者第二季》@看见豹之地_寻护者2 官宣定档10月24日起（周六）@腾讯视频 独家播出🎉和野生救援公益大使@王一博·YIBO 一起踏上三江源头的寻豹之旅，在青海玉树的东仲公益保护地，追寻“隐秘”的华北豹，也追寻人与自然和谐共生的真谛。",
+   "rating": 8.1,
+   "doubanRating": 8.5,
+   "posterPath": "/bHyUKbN8My4burTpJkls5IPNKYK.jpg",
+   "backdropPath": "/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
+   "description": "Explores Mike Tyson's rise as a boxing champion, his personal struggles including incarceration, substance abuse, and controversies, and his eventual redemption looking at his polarizing life through the lens of his growth and maturity.",
    "episodeText": ""
   },
   {
@@ -3972,6 +3987,21 @@
    "posterPath": "/ioar0bFoR9dgzvuIkCzlON5G2EY.jpg",
    "backdropPath": "/7t86NTgEu82yVM8fef1J9BAlrAe.jpg",
    "description": "一场极具冲击力、直击人心的视觉之旅，讲述地球长达40亿年的生命史诗。影片选取五种极具标志性的生物作为叙事主线，每种生物背后，都承载着凝练厚重、引人深思的核心命题。本片以我们熟知的现代动物为切入点，铺展震撼人心的远古图景，带领观众穿梭亿万年地质时光，踏上恢弘探险，探寻驱动生命演化的根本力量，见证这颗生机盎然的星球如何诞生。",
+   "episodeText": ""
+  },
+  {
+   "title": "看见豹之地·寻护者第二季",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39003871",
+   "releaseDate": "2026",
+   "genreTitle": "纪录片",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936882300.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m/public/p2937634629.jpg",
+   "description": "由野生救援WildAid和蚂蚁森林联合出品的公益纪录片《看见豹之地·寻护者第二季》@看见豹之地_寻护者2 官宣定档10月24日起（周六）@腾讯视频 独家播出🎉和野生救援公益大使@王一博·YIBO 一起踏上三江源头的寻豹之旅，在青海玉树的东仲公益保护地，追寻“隐秘”的华北豹，也追寻人与自然和谐共生的真谛。",
    "episodeText": ""
   },
   {
@@ -4002,21 +4032,6 @@
    "posterPath": "/5S8gaSgbFnNe3u8DuplqLCvmIux.jpg",
    "backdropPath": "/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
    "description": "这部三集真实犯罪纪录剧集聚焦米卡・米勒的人生与离奇离世。米卡是南卡罗来纳州默特尔比奇教会牧师约翰‑保罗・米勒的妻子。剧集采用从未公开的影像素材，以及亲友首次公开发声的一手证词，围绕有关控制与精神操控的多项指控，回溯米卡猝然离世前后的重重事件，记录家属至今仍在不懈追寻真相的抗争过程。",
-   "episodeText": ""
-  },
-  {
-   "title": "美丽的执念",
-   "mediaType": "tv",
-   "tmdbId": 331946,
-   "id": 331946,
-   "doubanId": "38586438",
-   "releaseDate": "2026-08-19",
-   "genreTitle": "纪录片",
-   "rating": 8.2,
-   "doubanRating": 8.3,
-   "posterPath": "/sMGr6FeYhA799ZU50r4wjt5HVdV.jpg",
-   "backdropPath": "/kqaqrGjVthqrK2kcjQEIeDYAAdH.jpg",
-   "description": "这部纪录片由获得BAFTA大奖的导演凯文·麦克唐纳（Kevin Macdonald）执导，曼城官方将其描述为“一部毫不妥协的四集纪录片系列”，通过“前所未有的更衣室幕后画面”和“董事会的决策过程”，记录了瓜迪奥拉在曼城执教最后两个赛季的幕后故事，是他十年曼城生涯的终章。",
    "episodeText": ""
   },
   {
@@ -4097,6 +4112,21 @@
    "episodeText": ""
   },
   {
+   "title": "王牌对王牌 第十季",
+   "mediaType": "tv",
+   "tmdbId": 88580,
+   "id": 88580,
+   "doubanId": "39078139",
+   "releaseDate": "2016-01-29",
+   "genreTitle": "真人秀",
+   "rating": 5.6,
+   "doubanRating": 0.0,
+   "posterPath": "/kogycCzsTOcR6B6i0sGOdlVmXgb.jpg",
+   "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
+   "description": "新朋旧友已就位，《王牌对王牌》十周年嘉年华即将开场！",
+   "episodeText": ""
+  },
+  {
    "title": "女子推理社 第三季",
    "mediaType": "tv",
    "tmdbId": 295423,
@@ -4172,21 +4202,6 @@
    "episodeText": ""
   },
   {
-   "title": "脱口秀和Ta的朋友们 第三季",
-   "mediaType": "tv",
-   "tmdbId": 261471,
-   "id": 261471,
-   "doubanId": "37817070",
-   "releaseDate": "2024-08-20",
-   "genreTitle": "脱口秀",
-   "rating": 6.0,
-   "doubanRating": 7.3,
-   "posterPath": "/j0HNHpQzWZPVUjjmBULIvG6oCWq.jpg",
-   "backdropPath": "/sGK1f1Y2dnExqpjRnsHpI4ZWqJr.jpg",
-   "description": "第三季集结54组脱口秀演员，聚集资深老人和新锐潜力新人，阵容多元丰富。本季节目首次引入“竞演+合宿”的双线叙事，演员们不仅在这里同台竞演，还要在一起合宿生活，并在过程中找到志同道合的朋友，相互帮助、相互治愈，完成自我和解与身份认同。",
-   "episodeText": ""
-  },
-  {
    "title": "哈哈哈哈哈 特别篇",
    "mediaType": "tv",
    "tmdbId": 344809,
@@ -4202,18 +4217,33 @@
    "episodeText": ""
   },
   {
-   "title": "喜剧之王单口季 第三季",
+   "title": "脱口秀和Ta的朋友们 第三季",
    "mediaType": "tv",
-   "tmdbId": 261391,
-   "id": 261391,
-   "doubanId": "37937537",
-   "releaseDate": "2024-08-16",
-   "genreTitle": "喜剧,脱口秀",
-   "rating": 8.2,
-   "doubanRating": 6.3,
-   "posterPath": "/cmFj3DOPyBaSBQKRGdiOFhTdcN0.jpg",
-   "backdropPath": "/ecwTVZZ7AZBGvVfBeVqBiDp48eG.jpg",
-   "description": "节目将延续从小人物到喜剧之王的故事，汇聚来自全国各地脱口秀俱乐部的优秀单口喜剧演员和漫才组合。每一位“小人物”都将带着真实感与鲜活的生命力站上舞台，他们不设限不被定义，在喜剧的世界里野蛮生长，成为独一无二的喜剧之王。",
+   "tmdbId": 261471,
+   "id": 261471,
+   "doubanId": "37817070",
+   "releaseDate": "2024-08-20",
+   "genreTitle": "脱口秀",
+   "rating": 6.0,
+   "doubanRating": 7.3,
+   "posterPath": "/j0HNHpQzWZPVUjjmBULIvG6oCWq.jpg",
+   "backdropPath": "/sGK1f1Y2dnExqpjRnsHpI4ZWqJr.jpg",
+   "description": "第三季集结54组脱口秀演员，聚集资深老人和新锐潜力新人，阵容多元丰富。本季节目首次引入“竞演+合宿”的双线叙事，演员们不仅在这里同台竞演，还要在一起合宿生活，并在过程中找到志同道合的朋友，相互帮助、相互治愈，完成自我和解与身份认同。",
+   "episodeText": ""
+  },
+  {
+   "title": "一饭封神2",
+   "mediaType": "tv",
+   "tmdbId": 296217,
+   "id": 296217,
+   "doubanId": "37814254",
+   "releaseDate": "2025-07-17",
+   "genreTitle": "真人秀",
+   "rating": 6.3,
+   "doubanRating": 6.9,
+   "posterPath": "/9dyojjMqquQX30ombDixuZsBISl.jpg",
+   "backdropPath": "/jxChaoOfoEu29nRrasBH7R32YbS.jpg",
+   "description": "这是一档大型美食竞技综艺。备受观众期待的“封神厨房”再度启幕，从厨艺竞技进化为“点燃城市与大众味蕾的内容超级引擎”，以更大舞台、更强对决、更真人物、更热市场为支点，寻找最会表达中国美食宝藏的“封神者”。",
    "episodeText": ""
   },
   {
@@ -4232,18 +4262,18 @@
    "episodeText": ""
   },
   {
-   "title": "一饭封神2",
+   "title": "喜剧之王单口季 第三季",
    "mediaType": "tv",
-   "tmdbId": 296217,
-   "id": 296217,
-   "doubanId": "37814254",
-   "releaseDate": "2025-07-17",
-   "genreTitle": "真人秀",
-   "rating": 6.3,
-   "doubanRating": 6.9,
-   "posterPath": "/9dyojjMqquQX30ombDixuZsBISl.jpg",
-   "backdropPath": "/jxChaoOfoEu29nRrasBH7R32YbS.jpg",
-   "description": "这是一档大型美食竞技综艺。备受观众期待的“封神厨房”再度启幕，从厨艺竞技进化为“点燃城市与大众味蕾的内容超级引擎”，以更大舞台、更强对决、更真人物、更热市场为支点，寻找最会表达中国美食宝藏的“封神者”。",
+   "tmdbId": 261391,
+   "id": 261391,
+   "doubanId": "37937537",
+   "releaseDate": "2024-08-16",
+   "genreTitle": "喜剧,脱口秀",
+   "rating": 8.2,
+   "doubanRating": 6.3,
+   "posterPath": "/cmFj3DOPyBaSBQKRGdiOFhTdcN0.jpg",
+   "backdropPath": "/ecwTVZZ7AZBGvVfBeVqBiDp48eG.jpg",
+   "description": "节目将延续从小人物到喜剧之王的故事，汇聚来自全国各地脱口秀俱乐部的优秀单口喜剧演员和漫才组合。每一位“小人物”都将带着真实感与鲜活的生命力站上舞台，他们不设限不被定义，在喜剧的世界里野蛮生长，成为独一无二的喜剧之王。",
    "episodeText": ""
   },
   {
@@ -4277,6 +4307,21 @@
    "episodeText": ""
   },
   {
+   "title": "奔跑吧·大湾区篇",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "38993119",
+   "releaseDate": "2026",
+   "genreTitle": "真人秀",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937626988.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937626988.jpg",
+   "description": "风起大湾区，奔跑正当时！\n缤纷色彩勾勒多元风貌，岭南风韵与城市活力交相辉映。迎着大湾区的风，一起感受这片热土的蓬勃生机。",
+   "episodeText": ""
+  },
+  {
    "title": "日落时分说爱你2",
    "mediaType": "tv",
    "tmdbId": 309015,
@@ -4304,21 +4349,6 @@
    "posterPath": "/hB5wJgHi7g04zcTTn92bshEKkQ4.jpg",
    "backdropPath": "/ySzItvbTqSJ3feKiueMFwAlH17y.jpg",
    "description": "《披荆斩棘2026》以「点燃」为核心主题，诠释新时代披荆斩棘内核，结合户外试炼与舞台公演，从“一个人的点燃到一群人的共燃”，记录嘉宾点燃自我、彼此照亮、群体共燃的成长历程，向外传递破局勇气与正向暖意的积极价值观。",
-   "episodeText": ""
-  },
-  {
-   "title": "奔跑吧·大湾区篇",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38993119",
-   "releaseDate": "2026",
-   "genreTitle": "真人秀",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937626988.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937626988.jpg",
-   "description": "风起大湾区，奔跑正当时！\n缤纷色彩勾勒多元风貌，岭南风韵与城市活力交相辉映。迎着大湾区的风，一起感受这片热土的蓬勃生机。",
    "episodeText": ""
   },
   {
@@ -4352,48 +4382,18 @@
    "episodeText": ""
   },
   {
-   "title": "音乐缘计划3",
+   "title": "旷野地图加载中",
    "mediaType": "tv",
-   "tmdbId": 261394,
-   "id": 261394,
-   "doubanId": "38436964",
-   "releaseDate": "2024-08-18",
-   "genreTitle": "真人秀",
-   "rating": 6.5,
-   "doubanRating": 0.0,
-   "posterPath": "/dhSsanINXfStQ00kJzHm2jCmGSb.jpg",
-   "backdropPath": "/mpFRrNixFPHHjEvWJxcCx62711s.jpg",
-   "description": "国民级顶配音综重磅回归！延续实力歌手与宝藏音乐人双向碰撞，极限共创的王牌模式，全维度升级创作体验与舞台质感，继续为每一首优质原创音乐打造更具传播力，更有国民度的主流音综！",
-   "episodeText": ""
-  },
-  {
-   "title": "骑有此理 第四季",
-   "mediaType": "tv",
-   "tmdbId": 341233,
-   "id": 341233,
-   "doubanId": "38900231",
-   "releaseDate": "2022-02-04",
+   "tmdbId": 342259,
+   "id": 342259,
+   "doubanId": "38903490",
+   "releaseDate": "2026-12-19",
    "genreTitle": "真人秀",
    "rating": 0.0,
    "doubanRating": 0.0,
-   "posterPath": "/zS7WnI9qhArlxOTNBZiGN8QJzAs.jpg",
-   "backdropPath": "/exPoW50bYd47ipBEwFBTWs2CgNk.jpg",
-   "description": "演员吴磊的个人骑行视频IP栏目。第四季之环海南岛篇，吴磊穿行烈日海风用车轮标记环岛公路，记录一场由“未完成”展开的自我对话......",
-   "episodeText": ""
-  },
-  {
-   "title": "心动的信号 第九季",
-   "mediaType": "tv",
-   "tmdbId": 103147,
-   "id": 103147,
-   "doubanId": "37815941",
-   "releaseDate": "2018-08-26",
-   "genreTitle": "爱情,真人秀",
-   "rating": 6.1,
-   "doubanRating": 6.5,
-   "posterPath": "/7PuIc34ONGP9YOfUy3fMbgDiLu6.jpg",
-   "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
-   "description": "节目以“坦荡心动，爱意直行”为核心主题，聚焦真诚直白的新式恋爱，告别无效拉扯，走进心动小屋，见证单身青年之间萌生的浪漫情愫。",
+   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
+   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
+   "description": "核心概念：6位玩家组成旅行搭子，以飞行棋投骰子推进旅行地图，随机解锁当地特色文化、隐藏美食与绝美风景。\n无剧本设定：骰子决定游戏类型、难度及下一个打卡点，每一步都是未知。\n节目板块：设有心眼大乱斗、抽象翻译官、团战破防局、社交疯人院等互动环节。",
    "episodeText": ""
   },
   {
@@ -4412,33 +4412,48 @@
    "episodeText": ""
   },
   {
-   "title": "旷野地图加载中",
+   "title": "音乐缘计划3",
    "mediaType": "tv",
-   "tmdbId": 342259,
-   "id": 342259,
-   "doubanId": "38903490",
-   "releaseDate": "2026-12-19",
+   "tmdbId": 261394,
+   "id": 261394,
+   "doubanId": "38436964",
+   "releaseDate": "2024-08-18",
    "genreTitle": "真人秀",
-   "rating": 0.0,
+   "rating": 6.5,
    "doubanRating": 0.0,
-   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
-   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
-   "description": "核心概念：6位玩家组成旅行搭子，以飞行棋投骰子推进旅行地图，随机解锁当地特色文化、隐藏美食与绝美风景。\n无剧本设定：骰子决定游戏类型、难度及下一个打卡点，每一步都是未知。\n节目板块：设有心眼大乱斗、抽象翻译官、团战破防局、社交疯人院等互动环节。",
+   "posterPath": "/dhSsanINXfStQ00kJzHm2jCmGSb.jpg",
+   "backdropPath": "/mpFRrNixFPHHjEvWJxcCx62711s.jpg",
+   "description": "国民级顶配音综重磅回归！延续实力歌手与宝藏音乐人双向碰撞，极限共创的王牌模式，全维度升级创作体验与舞台质感，继续为每一首优质原创音乐打造更具传播力，更有国民度的主流音综！",
    "episodeText": ""
   },
   {
-   "title": "2026腾讯视频星光大赏",
+   "title": "心动的信号 第九季",
    "mediaType": "tv",
-   "tmdbId": 346422,
-   "id": 346422,
-   "doubanId": "39014518",
-   "releaseDate": "2026-12-20",
+   "tmdbId": 103147,
+   "id": 103147,
+   "doubanId": "37815941",
+   "releaseDate": "2018-08-26",
+   "genreTitle": "爱情,真人秀",
+   "rating": 6.1,
+   "doubanRating": 6.5,
+   "posterPath": "/7PuIc34ONGP9YOfUy3fMbgDiLu6.jpg",
+   "backdropPath": "/eoky4vypEBIWCoY3lMLvEOShVLy.jpg",
+   "description": "节目以“坦荡心动，爱意直行”为核心主题，聚焦真诚直白的新式恋爱，告别无效拉扯，走进心动小屋，见证单身青年之间萌生的浪漫情愫。",
+   "episodeText": ""
+  },
+  {
+   "title": "骑有此理 第四季",
+   "mediaType": "tv",
+   "tmdbId": 341233,
+   "id": 341233,
+   "doubanId": "38900231",
+   "releaseDate": "2022-02-04",
    "genreTitle": "真人秀",
    "rating": 0.0,
    "doubanRating": 0.0,
-   "posterPath": "/4PT3bMlJqiVeXwO43Y4UAg4UTns.jpg",
-   "backdropPath": "/iJOSsDRwwb37z9hl1qlDJEiQbx0.jpg",
-   "description": "🌟「星光大赏」：因同频，而相见\n2026年12月20日｜📍海口，为荣誉加冕，见证群星闪耀时刻。",
+   "posterPath": "/zS7WnI9qhArlxOTNBZiGN8QJzAs.jpg",
+   "backdropPath": "/exPoW50bYd47ipBEwFBTWs2CgNk.jpg",
+   "description": "演员吴磊的个人骑行视频IP栏目。第四季之环海南岛篇，吴磊穿行烈日海风用车轮标记环岛公路，记录一场由“未完成”展开的自我对话......",
    "episodeText": ""
   },
   {
@@ -4457,18 +4472,18 @@
    "episodeText": ""
   },
   {
-   "title": "说唱巅峰对决2026",
+   "title": "2026腾讯视频星光大赏",
    "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "37561085",
-   "releaseDate": "2026",
-   "genreTitle": "音乐,真人秀",
-   "rating": 5.3,
-   "doubanRating": 5.3,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925550010.jpg",
-   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925550010.jpg",
-   "description": "#2026爱桃综快乐不重样# #说唱十周年巅峰对决#全新升级归来，这次不止比技术，更要玩灵魂共振！最顶的舞台+最真的故事，让每个beat都成为年轻态度的发生器。十年巅峰，全新篇章，等你来见证！",
+   "tmdbId": 346422,
+   "id": 346422,
+   "doubanId": "39014518",
+   "releaseDate": "2026-12-20",
+   "genreTitle": "真人秀",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/4PT3bMlJqiVeXwO43Y4UAg4UTns.jpg",
+   "backdropPath": "/iJOSsDRwwb37z9hl1qlDJEiQbx0.jpg",
+   "description": "🌟「星光大赏」：因同频，而相见\n2026年12月20日｜📍海口，为荣誉加冕，见证群星闪耀时刻。",
    "episodeText": ""
   },
   {
@@ -4487,18 +4502,18 @@
    "episodeText": ""
   },
   {
-   "title": "令人心动的offer 第八季",
+   "title": "说唱巅峰对决2026",
    "mediaType": "tv",
-   "tmdbId": 106621,
-   "id": 106621,
-   "doubanId": "37814643",
-   "releaseDate": "2019-10-30",
-   "genreTitle": "真人秀",
-   "rating": 7.9,
-   "doubanRating": 0.0,
-   "posterPath": "/y3Hh8P4maWEK00F3K6IC7D8buor.jpg",
-   "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
-   "description": "少年行医路，笃行见微光。时隔五年，节目再度回归医学季，聚焦神经外科、整形外科、创伤骨科三大外科科室，记录来自不同院校、专业和性格的医学生，在为期一月的真实医疗职场中历经临床试炼，践行职业坚守，传递人文关怀，真实呈现新“医”代的医者风貌。",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "37561085",
+   "releaseDate": "2026",
+   "genreTitle": "音乐,真人秀",
+   "rating": 5.3,
+   "doubanRating": 5.3,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925550010.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925550010.jpg",
+   "description": "#2026爱桃综快乐不重样# #说唱十周年巅峰对决#全新升级归来，这次不止比技术，更要玩灵魂共振！最顶的舞台+最真的故事，让每个beat都成为年轻态度的发生器。十年巅峰，全新篇章，等你来见证！",
    "episodeText": ""
   },
   {
@@ -4515,9 +4530,54 @@
    "backdropPath": "/ullxyYDWmmAoNj7jdtnT4hOONcI.jpg",
    "description": "只要在一起，就会开怀大笑！学长们送来一份神秘邀约，字里行间暗藏玄机，等待大家一探究竟。",
    "episodeText": ""
+  },
+  {
+   "title": "令人心动的offer 第八季",
+   "mediaType": "tv",
+   "tmdbId": 106621,
+   "id": 106621,
+   "doubanId": "37814643",
+   "releaseDate": "2019-10-30",
+   "genreTitle": "真人秀",
+   "rating": 7.9,
+   "doubanRating": 0.0,
+   "posterPath": "/y3Hh8P4maWEK00F3K6IC7D8buor.jpg",
+   "backdropPath": "/8XUHiYXA0ieA6khiNvlhltVON3m.jpg",
+   "description": "少年行医路，笃行见微光。时隔五年，节目再度回归医学季，聚焦神经外科、整形外科、创伤骨科三大外科科室，记录来自不同院校、专业和性格的医学生，在为期一月的真实医疗职场中历经临床试炼，践行职业坚守，传递人文关怀，真实呈现新“医”代的医者风貌。",
+   "episodeText": ""
+  },
+  {
+   "title": "兰香如故·花胜秋宴",
+   "mediaType": "tv",
+   "tmdbId": 341851,
+   "id": 341851,
+   "doubanId": "39004014",
+   "releaseDate": "2026-10-29",
+   "genreTitle": "真人秀",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "/8lmUfNAki8Gkkee51FE8h5xKoEu.jpg",
+   "backdropPath": "/dsrLYLsoVJwrKP7h3tR3pvmCZId.jpg",
+   "description": "#兰香如故# 故友再会，这顿家宴热闹可不止一点！才艺展示蓄力满满，美食美景品味不断，还有比景更美的各位～是不是已经迫不及待啦？10月29日，#兰香如故团综# 「兰香如故·花胜秋宴」静候大家到来！",
+   "episodeText": ""
   }
  ],
  "show_foreign": [
+  {
+   "title": "大逃脱：都市怪谈",
+   "mediaType": "tv",
+   "tmdbId": 341627,
+   "id": 341627,
+   "doubanId": "38365862",
+   "releaseDate": "2026-12-02",
+   "genreTitle": "真人秀",
+   "rating": 8.0,
+   "doubanRating": 8.0,
+   "posterPath": "/w8vD3vjiwZdPropSyEU7uFtFkdv.jpg",
+   "backdropPath": "/q6mTIyx8L0kxgK41pA84pFwWX4.jpg",
+   "description": "今年正式进入制作和拍摄。",
+   "episodeText": ""
+  },
   {
    "title": "扯淡电影史",
    "mediaType": "tv",
@@ -4531,21 +4591,6 @@
    "posterPath": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
    "backdropPath": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
    "description": "专家们的噩梦恐怖袭来！Philomena向专家们询问电影的历史，从相机的发明，到60年代的新浪潮电影制作人，一直到CGI的入口，以及AI的未来。",
-   "episodeText": ""
-  },
-  {
-   "title": "大逃脱：都市怪谈",
-   "mediaType": "tv",
-   "tmdbId": 341627,
-   "id": 341627,
-   "doubanId": "38365862",
-   "releaseDate": "2026-12-02",
-   "genreTitle": "真人秀",
-   "rating": 7.9,
-   "doubanRating": 7.9,
-   "posterPath": "/w8vD3vjiwZdPropSyEU7uFtFkdv.jpg",
-   "backdropPath": "/q6mTIyx8L0kxgK41pA84pFwWX4.jpg",
-   "description": "今年正式进入制作和拍摄。",
    "episodeText": ""
   },
   {
@@ -4654,21 +4699,6 @@
    "episodeText": ""
   },
   {
-   "title": "孤单又灿烂的神：鬼怪十周年特辑",
-   "mediaType": "tv",
-   "tmdbId": 325828,
-   "id": 325828,
-   "doubanId": "38397649",
-   "releaseDate": "2026-07-04",
-   "genreTitle": "真人秀",
-   "rating": 8.5,
-   "doubanRating": 9.0,
-   "posterPath": "/h65WDxm6GjdPKf78B30zm4Y3xoC.jpg",
-   "backdropPath": "/gadfd2JM9gMnHLEk2HhxJS3zMKQ.jpg",
-   "description": "为纪念开播十周年，剧中主演睽违多年再度聚首，展开特別旅行，重访经典场景、回顾难忘台词，并分享拍摄幕后故事，带领观众再次感受《鬼怪》孤单又灿烂的魅力。",
-   "episodeText": ""
-  },
-  {
    "title": "街头餐厅斗士",
    "mediaType": "tv",
    "tmdbId": 325056,
@@ -4684,18 +4714,18 @@
    "episodeText": ""
   },
   {
-   "title": "只是异性朋友",
+   "title": "孤单又灿烂的神：鬼怪十周年特辑",
    "mediaType": "tv",
-   "tmdbId": 340978,
-   "id": 340978,
-   "doubanId": "38674674",
-   "releaseDate": "2026-11-27",
+   "tmdbId": 325828,
+   "id": 325828,
+   "doubanId": "38397649",
+   "releaseDate": "2026-07-04",
    "genreTitle": "真人秀",
-   "rating": 9.0,
-   "doubanRating": 8.2,
-   "posterPath": "/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg",
-   "backdropPath": "/t0mlVTdcexJcZkd2fh0zDQhp0j4.jpg",
-   "description": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。\n六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松自在的相处中分享彼此的故事与心情，展现多年友情累积的深厚默契，以及如家人般温暖又真挚的情谊。",
+   "rating": 8.5,
+   "doubanRating": 9.0,
+   "posterPath": "/h65WDxm6GjdPKf78B30zm4Y3xoC.jpg",
+   "backdropPath": "/gadfd2JM9gMnHLEk2HhxJS3zMKQ.jpg",
+   "description": "为纪念开播十周年，剧中主演睽违多年再度聚首，展开特別旅行，重访经典场景、回顾难忘台词，并分享拍摄幕后故事，带领观众再次感受《鬼怪》孤单又灿烂的魅力。",
    "episodeText": ""
   },
   {
@@ -4714,18 +4744,18 @@
    "episodeText": ""
   },
   {
-   "title": "交换生活的我们",
+   "title": "只是异性朋友",
    "mediaType": "tv",
-   "tmdbId": 342869,
-   "id": 342869,
-   "doubanId": "39025316",
-   "releaseDate": "2026",
-   "genreTitle": "纪录片,真人秀",
-   "rating": 8.0,
-   "doubanRating": 8.0,
-   "posterPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937363944.jpg",
-   "backdropPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937363944.jpg",
-   "description": "在遇到对方之前，\n如果我们先生活在他的空间里，我们能更快地接近他吗？\n\n两个不认识也不知道名字的人交换彼此的空间生活了3天。\n\n用他用过的东西，\n睡在对方的床上，\n发现自己喜欢的东西和生活习惯，\n先认识还没见过的人。\n\n仅凭笔记和物品、喜好和痕迹想象的人。\n三天后，两人第一次见面。\n\n如果空间之外的彼此还好奇呢？\n\n家庭Exchange罗曼史《换着生活的关系》",
+   "tmdbId": 340978,
+   "id": 340978,
+   "doubanId": "38674674",
+   "releaseDate": "2026-11-27",
+   "genreTitle": "真人秀",
+   "rating": 9.0,
+   "doubanRating": 8.2,
+   "posterPath": "/m7tPU2jmjL58RTWeEIfl0TxNWtP.jpg",
+   "backdropPath": "/t0mlVTdcexJcZkd2fh0zDQhp0j4.jpg",
+   "description": "金牌PD罗映锡与申健俊共同执导，邀请李瑞镇与韩志旼、金容建与朴正淑、李周宪与俞定延三组演艺圈异性好友，展开一场合计85年的友情之旅。\n六人一同踏上充满欢笑与回忆的旅程，从日常斗嘴到真心交流，在轻松自在的相处中分享彼此的故事与心情，展现多年友情累积的深厚默契，以及如家人般温暖又真挚的情谊。",
    "episodeText": ""
   },
   {
@@ -4744,21 +4774,6 @@
    "episodeText": ""
   },
   {
-   "title": "奇案84的奇趣民宿 第二季",
-   "mediaType": "tv",
-   "tmdbId": 256355,
-   "id": 256355,
-   "doubanId": "37480823",
-   "releaseDate": "2025-04-08",
-   "genreTitle": "真人秀",
-   "rating": 8.1,
-   "doubanRating": 7.9,
-   "posterPath": "/9YoS9ytnlx6EQj78HQZix9pPXpl.jpg",
-   "backdropPath": "/iPiacwH8UK9Jnt9U27lhwdpU2cE.jpg",
-   "description": "在充满旗安浪漫的大关岭旗安场，旗安84、金软景、李俊昊、kazuha与房客展开异想天开的新概念民宿综艺节目",
-   "episodeText": ""
-  },
-  {
    "title": "卧底厨神：来自远方的朋友",
    "mediaType": "tv",
    "tmdbId": 0,
@@ -4774,63 +4789,18 @@
    "episodeText": ""
   },
   {
-   "title": "卡戴珊家族 第八季",
+   "title": "交换生活的我们",
    "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "38682687",
+   "tmdbId": 342869,
+   "id": 342869,
+   "doubanId": "39025316",
    "releaseDate": "2026",
-   "genreTitle": "真人秀",
-   "rating": 0.0,
-   "doubanRating": 0.0,
-   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935919020.jpg",
-   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2937320005.jpg",
-   "description": "话题女王们回来了！这一季，一切都跟“家人”有关。",
-   "episodeText": ""
-  },
-  {
-   "title": "血战X",
-   "mediaType": "tv",
-   "tmdbId": 327298,
-   "id": 327298,
-   "doubanId": "38500927",
-   "releaseDate": "2026-07-03",
-   "genreTitle": "真人秀",
-   "rating": 6.7,
-   "doubanRating": 6.7,
-   "posterPath": "/jRPyEJh0e83bmDcCAbkps5dczYH.jpg",
-   "backdropPath": "/db3I5k8izrdGnYCyegjyxUhiemy.jpg",
-   "description": "一场极限生存游戏，在脑力和体力最强的玩家之间回归团战",
-   "episodeText": ""
-  },
-  {
-   "title": "不良一族寻爱记 第二季",
-   "mediaType": "tv",
-   "tmdbId": 305379,
-   "id": 305379,
-   "doubanId": "38061818",
-   "releaseDate": "2025-12-09",
-   "genreTitle": "真人秀",
-   "rating": 7.9,
-   "doubanRating": 7.2,
-   "posterPath": "/1TLvJgz5y0W1Yf79uHROdnLNycQ.jpg",
-   "backdropPath": "/fdszgz2M8FLECQ0rECa5Y2V1t07.jpg",
-   "description": "本季将舞台搬到了阳光明媚的冲绳，来自日本各地的暴走族与不良男女齐聚新学校。他们将带着各自复杂的过去在海边展开共同生活，不仅直面碰撞的火花与羁绊，也在真挚的恋爱中寻求“人生重启”的蜕变。",
-   "episodeText": ""
-  },
-  {
-   "title": "你为什么要爬山？",
-   "mediaType": "tv",
-   "tmdbId": 326901,
-   "id": 326901,
-   "doubanId": "37932658",
-   "releaseDate": "2026-08-18",
-   "genreTitle": "真人秀",
-   "rating": 9.0,
-   "doubanRating": 7.9,
-   "posterPath": "/iHE1AhjPfwMf0a5sDOp96P3WUwd.jpg",
-   "backdropPath": "/giJzZvC9p6QdSi9tCgcOJZcw2hY.jpg",
-   "description": "Netflix《到底为什么要登山?》(Take a Hike!）是一生对登山不感兴趣的非自愿登山者4人组，生平第一次在寒冬踏上雪山长征而展开的“自足自山”登山综艺节目，从未主动尝试过登山运动的他们，向具有一旦陷入就无法自拔魅力的韩国最严酷美丽的雪山发起挑战。正如标题“到底为什么要登山”，将成为回答这个问题的综艺而备受期待，决心挑战K-登山的出演者包括演员李彩玟、歌手 Car, the Garden、DAY6 成员度云，以及混生团团体 ALLDAY PROJECT 成员 Tarzzan。在至今为止从未见过的新概念中，无法预测的化学反应激起了人们的好奇心，以苦行自居的四人组笑容与眼泪交织的攀登旅程，将给观众带来乐趣和感动\n这是罗䁐锡PD继 《三傻游肯亚》后，再度与 Netflix 合作。本次节目由他与曾执导《Biong Biong地球娱乐室》第一到三季的朴贤熔PD共同打造。朴PD表示：「正如俗话说的『一起吃苦就会很快亲近』，四位原本素未谋面的男子，在零下20度的雪山上攀登时，彼此关系迅速拉近，这将是节目的最大看点。」他还透露：「大家可以期待看到他们如何感受 K-登山的乐趣，并在过程中成长！",
+   "genreTitle": "纪录片,真人秀",
+   "rating": 8.0,
+   "doubanRating": 8.0,
+   "posterPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937363944.jpg",
+   "backdropPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937363944.jpg",
+   "description": "在遇到对方之前，\n如果我们先生活在他的空间里，我们能更快地接近他吗？\n\n两个不认识也不知道名字的人交换彼此的空间生活了3天。\n\n用他用过的东西，\n睡在对方的床上，\n发现自己喜欢的东西和生活习惯，\n先认识还没见过的人。\n\n仅凭笔记和物品、喜好和痕迹想象的人。\n三天后，两人第一次见面。\n\n如果空间之外的彼此还好奇呢？\n\n家庭Exchange罗曼史《换着生活的关系》",
    "episodeText": ""
   },
   {
@@ -4849,18 +4819,63 @@
    "episodeText": ""
   },
   {
-   "title": "我剩下的恋爱",
+   "title": "奇案84的奇趣民宿 第二季",
    "mediaType": "tv",
-   "tmdbId": 329703,
-   "id": 329703,
-   "doubanId": "38545558",
-   "releaseDate": "2026-08-03",
+   "tmdbId": 256355,
+   "id": 256355,
+   "doubanId": "37480823",
+   "releaseDate": "2025-04-08",
+   "genreTitle": "真人秀",
+   "rating": 8.1,
+   "doubanRating": 7.9,
+   "posterPath": "/9YoS9ytnlx6EQj78HQZix9pPXpl.jpg",
+   "backdropPath": "/iPiacwH8UK9Jnt9U27lhwdpU2cE.jpg",
+   "description": "在充满旗安浪漫的大关岭旗安场，旗安84、金软景、李俊昊、kazuha与房客展开异想天开的新概念民宿综艺节目",
+   "episodeText": ""
+  },
+  {
+   "title": "血战X",
+   "mediaType": "tv",
+   "tmdbId": 327298,
+   "id": 327298,
+   "doubanId": "38500927",
+   "releaseDate": "2026-07-03",
+   "genreTitle": "真人秀",
+   "rating": 6.7,
+   "doubanRating": 6.7,
+   "posterPath": "/jRPyEJh0e83bmDcCAbkps5dczYH.jpg",
+   "backdropPath": "/db3I5k8izrdGnYCyegjyxUhiemy.jpg",
+   "description": "一场极限生存游戏，在脑力和体力最强的玩家之间回归团战",
+   "episodeText": ""
+  },
+  {
+   "title": "卡戴珊家族 第八季",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "38682687",
+   "releaseDate": "2026",
+   "genreTitle": "真人秀",
+   "rating": 0.0,
+   "doubanRating": 0.0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935919020.jpg",
+   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2937320005.jpg",
+   "description": "话题女王们回来了！这一季，一切都跟“家人”有关。",
+   "episodeText": ""
+  },
+  {
+   "title": "你为什么要爬山？",
+   "mediaType": "tv",
+   "tmdbId": 326901,
+   "id": 326901,
+   "doubanId": "37932658",
+   "releaseDate": "2026-08-18",
    "genreTitle": "真人秀",
    "rating": 9.0,
-   "doubanRating": 7.3,
-   "posterPath": "/umXrq6v4D6PDhYSgLfK3j22bT4z.jpg",
-   "backdropPath": "/sNJuYvCA5R1NrLJ4AqiJ7jjklAi.jpg",
-   "description": "讲述了20至30岁左右的年轻人在经历人生终点后，寻找真爱的故事。",
+   "doubanRating": 7.9,
+   "posterPath": "/iHE1AhjPfwMf0a5sDOp96P3WUwd.jpg",
+   "backdropPath": "/giJzZvC9p6QdSi9tCgcOJZcw2hY.jpg",
+   "description": "Netflix《到底为什么要登山?》(Take a Hike!）是一生对登山不感兴趣的非自愿登山者4人组，生平第一次在寒冬踏上雪山长征而展开的“自足自山”登山综艺节目，从未主动尝试过登山运动的他们，向具有一旦陷入就无法自拔魅力的韩国最严酷美丽的雪山发起挑战。正如标题“到底为什么要登山”，将成为回答这个问题的综艺而备受期待，决心挑战K-登山的出演者包括演员李彩玟、歌手 Car, the Garden、DAY6 成员度云，以及混生团团体 ALLDAY PROJECT 成员 Tarzzan。在至今为止从未见过的新概念中，无法预测的化学反应激起了人们的好奇心，以苦行自居的四人组笑容与眼泪交织的攀登旅程，将给观众带来乐趣和感动\n这是罗䁐锡PD继 《三傻游肯亚》后，再度与 Netflix 合作。本次节目由他与曾执导《Biong Biong地球娱乐室》第一到三季的朴贤熔PD共同打造。朴PD表示：「正如俗话说的『一起吃苦就会很快亲近』，四位原本素未谋面的男子，在零下20度的雪山上攀登时，彼此关系迅速拉近，这将是节目的最大看点。」他还透露：「大家可以期待看到他们如何感受 K-登山的乐趣，并在过程中成长！",
    "episodeText": ""
   },
   {
@@ -4879,18 +4894,18 @@
    "episodeText": ""
   },
   {
-   "title": "体能之巅：百人大挑战：墨西哥篇",
+   "title": "老大哥(美版) 第二十八季",
    "mediaType": "tv",
-   "tmdbId": 332282,
-   "id": 332282,
-   "doubanId": "38226301",
-   "releaseDate": "2026-09-16",
-   "genreTitle": "运动,真人秀",
-   "rating": 8.4,
-   "doubanRating": 8.1,
-   "posterPath": "/1XlmHy8pD2XQg0cttKA5xHt5sYh.jpg",
-   "backdropPath": "/u1D8LJejEZA0HqoPYKg9MAgHfYc.jpg",
-   "description": "来自不同背景、从事不同职业的 100 名参赛者将迎接一系列高强度体能挑战，争夺墨西哥终极运动健将的桂冠。",
+   "tmdbId": 10160,
+   "id": 10160,
+   "doubanId": "38540916",
+   "releaseDate": "2000-07-05",
+   "genreTitle": "真人秀",
+   "rating": 4.8,
+   "doubanRating": 8.0,
+   "posterPath": "/kvuNuOJSiPSBY1FDQHFGz1PIWUe.jpg",
+   "backdropPath": "/oBUwRT7TbhTeFFTguY1s8RmmJpW.jpg",
+   "description": "《老大哥》（美国版，以下简称美版）是一档美国真人秀节目，改编自制作人小约翰·第摩尔于1997年创造的荷兰同名电视节目[1] 。 在本节目中，一群年龄、职业、家庭背景......等不同的人（称为房客）会共同住在一间特殊设计的房子，他们没有任何联络工具及方法，与外界完全隔离。 这些房客将透过每周的比赛及淘汰来决定最终的赢家，获胜者可以获得五十万美金（第二十三季为七十五万美金）。本节目的名称取自乔治·欧威尔的小说《1984》，因节目组甚至观众可透过屋中的摄影机监视房客的一举一动，犹如书中的老大哥而得此名。本节目在2000年的七月五日甫首播虽获得极大成功，但却不断地遭受负面评价及大众批评，导致节目在第二季时规则大改，变得更具竞争性。《老大哥》一直以来便是CBS旗下的热门节目，也为继《老大哥西班牙版》后，现今世界各地的《老大哥》中第二长寿的改编版本。",
    "episodeText": ""
   },
   {
@@ -4909,63 +4924,18 @@
    "episodeText": ""
   },
   {
-   "title": "老大哥(美版) 第二十八季",
+   "title": "体能之巅：百人大挑战：墨西哥篇",
    "mediaType": "tv",
-   "tmdbId": 10160,
-   "id": 10160,
-   "doubanId": "38540916",
-   "releaseDate": "2000-07-05",
-   "genreTitle": "真人秀",
-   "rating": 4.8,
-   "doubanRating": 8.0,
-   "posterPath": "/kvuNuOJSiPSBY1FDQHFGz1PIWUe.jpg",
-   "backdropPath": "/oBUwRT7TbhTeFFTguY1s8RmmJpW.jpg",
-   "description": "《老大哥》（美国版，以下简称美版）是一档美国真人秀节目，改编自制作人小约翰·第摩尔于1997年创造的荷兰同名电视节目[1] 。 在本节目中，一群年龄、职业、家庭背景......等不同的人（称为房客）会共同住在一间特殊设计的房子，他们没有任何联络工具及方法，与外界完全隔离。 这些房客将透过每周的比赛及淘汰来决定最终的赢家，获胜者可以获得五十万美金（第二十三季为七十五万美金）。本节目的名称取自乔治·欧威尔的小说《1984》，因节目组甚至观众可透过屋中的摄影机监视房客的一举一动，犹如书中的老大哥而得此名。本节目在2000年的七月五日甫首播虽获得极大成功，但却不断地遭受负面评价及大众批评，导致节目在第二季时规则大改，变得更具竞争性。《老大哥》一直以来便是CBS旗下的热门节目，也为继《老大哥西班牙版》后，现今世界各地的《老大哥》中第二长寿的改编版本。",
-   "episodeText": ""
-  },
-  {
-   "title": "叛徒：英版(名人版) 第二季",
-   "mediaType": "tv",
-   "tmdbId": 0,
-   "id": 0,
-   "doubanId": "37834542",
-   "releaseDate": "2026",
-   "genreTitle": "真人秀",
-   "rating": 7.9,
-   "doubanRating": 7.9,
-   "posterPath": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937300921.jpg",
-   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2936956856.jpg",
-   "description": "A psychological game show that follows celebrities where the contestants are trying to outwit, outplay, and outlast the challenge.",
-   "episodeText": ""
-  },
-  {
-   "title": "恋爱实验室",
-   "mediaType": "tv",
-   "tmdbId": 325001,
-   "id": 325001,
-   "doubanId": "36996227",
-   "releaseDate": "2026-06-17",
-   "genreTitle": "爱情,真人秀",
-   "rating": 7.4,
-   "doubanRating": 7.4,
-   "posterPath": "/2rfdldWqk1PpdrBfik5Ar0Wp8rH.jpg",
-   "backdropPath": "/skJakvxpq6I6LgNvhjNDswiY7Yd.jpg",
-   "description": "单身男女参加超乎想象的荒唐相亲，从第一次见面开始，脑停止的情况就接连不断。在如此异想天开的情境中，爱情真的能绽放吗？\n以16名参加者为对象，共进行4次实验，捕捉恋爱细胞的观察实验真人秀，参加者们将面临“床上相亲”和“孤立恋爱”等无法预测的情况，表现出与众不同的情感波动。",
-   "episodeText": ""
-  },
-  {
-   "title": "街头世界斗士：表演导演之战",
-   "mediaType": "tv",
-   "tmdbId": 332179,
-   "id": 332179,
-   "doubanId": "38596430",
-   "releaseDate": "2026-08-18",
-   "genreTitle": "歌舞,真人秀",
-   "rating": 6.8,
-   "doubanRating": 6.8,
-   "posterPath": "/ihciyUa2BwS5I26pkOA7rwt6i1X.jpg",
-   "backdropPath": "/vwqeZwHtsdqsoTPMWfwFfcxc16E.jpg",
-   "description": "用头脑战斗，用身体证明的编舞家们的作品战争。最终谁将赢得表演导演署名权？",
+   "tmdbId": 332282,
+   "id": 332282,
+   "doubanId": "38226301",
+   "releaseDate": "2026-09-16",
+   "genreTitle": "运动,真人秀",
+   "rating": 8.4,
+   "doubanRating": 8.1,
+   "posterPath": "/1XlmHy8pD2XQg0cttKA5xHt5sYh.jpg",
+   "backdropPath": "/u1D8LJejEZA0HqoPYKg9MAgHfYc.jpg",
+   "description": "来自不同背景、从事不同职业的 100 名参赛者将迎接一系列高强度体能挑战，争夺墨西哥终极运动健将的桂冠。",
    "episodeText": ""
   },
   {
@@ -4984,6 +4954,66 @@
    "episodeText": ""
   },
   {
+   "title": "叛徒：英版(名人版) 第二季",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "37834542",
+   "releaseDate": "2026",
+   "genreTitle": "真人秀",
+   "rating": 7.9,
+   "doubanRating": 7.9,
+   "posterPath": "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937300921.jpg",
+   "backdropPath": "https://img9.doubanio.com/view/photo/m/public/p2936956856.jpg",
+   "description": "A psychological game show that follows celebrities where the contestants are trying to outwit, outplay, and outlast the challenge.",
+   "episodeText": ""
+  },
+  {
+   "title": "不良一族寻爱记 第二季",
+   "mediaType": "tv",
+   "tmdbId": 305379,
+   "id": 305379,
+   "doubanId": "38061818",
+   "releaseDate": "2025-12-09",
+   "genreTitle": "真人秀",
+   "rating": 7.9,
+   "doubanRating": 7.2,
+   "posterPath": "/1TLvJgz5y0W1Yf79uHROdnLNycQ.jpg",
+   "backdropPath": "/fdszgz2M8FLECQ0rECa5Y2V1t07.jpg",
+   "description": "本季将舞台搬到了阳光明媚的冲绳，来自日本各地的暴走族与不良男女齐聚新学校。他们将带着各自复杂的过去在海边展开共同生活，不仅直面碰撞的火花与羁绊，也在真挚的恋爱中寻求“人生重启”的蜕变。",
+   "episodeText": ""
+  },
+  {
+   "title": "我剩下的恋爱",
+   "mediaType": "tv",
+   "tmdbId": 329703,
+   "id": 329703,
+   "doubanId": "38545558",
+   "releaseDate": "2026-08-03",
+   "genreTitle": "真人秀",
+   "rating": 9.0,
+   "doubanRating": 7.3,
+   "posterPath": "/umXrq6v4D6PDhYSgLfK3j22bT4z.jpg",
+   "backdropPath": "/sNJuYvCA5R1NrLJ4AqiJ7jjklAi.jpg",
+   "description": "讲述了20至30岁左右的年轻人在经历人生终点后，寻找真爱的故事。",
+   "episodeText": ""
+  },
+  {
+   "title": "恋爱实验室",
+   "mediaType": "tv",
+   "tmdbId": 325001,
+   "id": 325001,
+   "doubanId": "36996227",
+   "releaseDate": "2026-06-17",
+   "genreTitle": "爱情,真人秀",
+   "rating": 7.4,
+   "doubanRating": 7.4,
+   "posterPath": "/2rfdldWqk1PpdrBfik5Ar0Wp8rH.jpg",
+   "backdropPath": "/skJakvxpq6I6LgNvhjNDswiY7Yd.jpg",
+   "description": "单身男女参加超乎想象的荒唐相亲，从第一次见面开始，脑停止的情况就接连不断。在如此异想天开的情境中，爱情真的能绽放吗？\n以16名参加者为对象，共进行4次实验，捕捉恋爱细胞的观察实验真人秀，参加者们将面临“床上相亲”和“孤立恋爱”等无法预测的情况，表现出与众不同的情感波动。",
+   "episodeText": ""
+  },
+  {
    "title": "母胎单身恋爱大作战2",
    "mediaType": "tv",
    "tmdbId": 288912,
@@ -4996,6 +5026,21 @@
    "posterPath": "/5zgcBnzXjH8LoTcEZGxRkztsJdk.jpg",
    "backdropPath": "/20mj4IUFIEwnZzAeQUR5UKBbMUt.jpg",
    "description": "帮助改造恋爱生涩的母胎单身们人生第一次恋爱的恋爱真人秀",
+   "episodeText": ""
+  },
+  {
+   "title": "云画的月光10周年综艺特辑",
+   "mediaType": "tv",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "38518829",
+   "releaseDate": "2026",
+   "genreTitle": "真人秀",
+   "rating": 7.6,
+   "doubanRating": 7.6,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935605230.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935605230.jpg",
+   "description": "演员朴宝剑、金裕贞、振永、蔡秀彬、郭东延为纪念电视剧《云画的月光》播出10周年而特别策划的这档综艺节目，将展现五位演员共同度过的两天一夜旅行记。\n综艺《云再次画的月光》共两集，将于9月16日和9月23日在KBS2播出。",
    "episodeText": ""
   }
  ],
@@ -6205,48 +6250,52 @@
  ],
  "comments": {
   "tv.286160": {
-   "text": "描写不等于美化，呈现不等于认同。描写战争中的爱情，不等于美化战争。描写贫困中的亲情，不等于歌颂贫困。描写犯罪者的人性，不等于为犯罪行为辩护。描写包办婚姻中产生的感情，也不必然意味看提倡包办婚姻。如果故事聚焦在爱上，请某些人不要把什么事情都扯上性别对立和物质。",
-   "author": "wAZersion"
+   "text": "放在当下很难不被骂，但是其实拍得不错",
+   "author": "不见森林"
   },
   "tv.290897": {
-   "text": "我这是祖上积德了，第一次遇到这么尊重原著的剧，演员气质和演技也适合，而且应该是用了虚拟拍摄的特效技术，末日氛围很特别，不是死气沉沉，是有生机的、宁静的、孤独的，人类消失了，但整个南京城都变成了动植物的乐园，半夏就这么孤独地像个异类一样行走在人类的城市，好在，她遇到了二十年前的白杨，不然真的无法想象她会怎么度过漫长而孤独的时间",
-   "author": "momo"
+   "text": "能感受到主创是沉下心做东西的，视效不廉价，设定经得起琢磨，逻辑链条清晰，三样都在线，这种均衡度在国产科幻里真的少见",
+   "author": "淡淡茶香"
   },
   "tv.224377": {
-   "text": "打一星二星的到底看了没 就抱着你那个“审美降级””太美式了”和影版过去吧 还说“再怎么还原原著都没有用”搞笑吗？没有原著哪来的影版和剧版 反正我在这个演技很好的哈利和还原原著的剧版很不想你😅",
-   "author": "SpringKnife"
+   "text": "看完第一集可以说很值得期待，那些开播不到一个小时就打分的在干嘛😅看完了吗",
+   "author": "还没等到晴天吗"
   },
   "tv.347135": {
-   "text": "一口气看三集直接跳过黑化，这设定比第一季还好：哪怕没有遇见好师傅，，哪怕是在一片黑暗里，车秀贤也会蜕变成一个正直又强大的人TvT",
-   "author": "猫咪建筑师"
+   "text": "裴金柱完全本季高光人物。演技太好了正峰欧巴",
+   "author": "风清扬Ivy"
   },
   "tv.294484": {
-   "text": "ai味好重 为什么现在特效都直接用ai来做啊 用ai做也去去ai味不行吗🥲 \n男主也是加了好多戏 且又油又装",
-   "author": "momo"
+   "text": "难得，冲国内第一部女频无限流，我真的会溺爱几集",
+   "author": "𝒌𝒐𝒎𝒐𝒓𝒆𝒃𝒊"
   },
   "tv.256726": {
-   "text": "挺灾难的、精准踩在每一个能忍受的最下限、、、非要跟男导演男编剧比谁更会耍流氓是吗？",
-   "author": "凛"
+   "text": "“我挺羡慕他们，韩国依然在用巨额的经费，用最顶流的明星，来拍最微不足道的人，来制作这样不讨喜但尊重历史，记载文化的电视剧，内容丰富到就像一幅油画一样，从哪个角度看颜色都是不同的，层林尽染，渲染出一个国家立体的过往…”（来自“乌鸦电影”）",
+   "author": "纪诺亚"
   },
   "tv.282894": {
-   "text": "演技不太行，文戏一般，为啥军旅片很容易演的装啊。。士兵突击依然是最好的军旅片，断层那种。",
-   "author": "佛着"
+   "text": "我真想求求现在的军旅剧能不能别打着戏剧冲突的名义给部队招黑了，把观众当日本人整吗？\n军事演习，红蓝军对抗，红军坦克的单兵拿手持火箭炮把飞机打落，蓝军飞机迫降之后第1件事情是找对面的人互殴，他的连长非但不拦着，反而和对方的连长开始互殴，这种事情你换到刚进部队的小年轻身上也就算了，放到连长这种级别的人身上，你把军人的纪律放在了什么位置？弹幕也不知道是什么年龄段的，在那儿刷军人就是硬气都有一股子狠劲儿、好帅、好硬汉，我真服了。\n后面他们被选到一个集训队，同宿舍因为舍友打呼噜申请换宿舍，能有这种问题的脑残在新兵连就应该被解决了吧。\n又因为兵种在食堂发生肢体冲突我更是666。\n求求编剧能真的了解一下真实",
+   "author": "🌙\r 🐋"
   },
   "tv.279405": {
-   "text": "感觉还是有点偶像剧了；其实完全没必要。。。就踏踏实实弄个律政剧不行么……孙千的戏想突出，就必然违反常理和逻辑，只要删掉这部分的刻意，其实剧情就正常了许多，真的可惜，不是说她演的不好，而是她这个资历在律政剧里不可能冒尖的出来。",
-   "author": "龙王良马"
+   "text": "案子密度反正看前两集是不低，阿如那跟艾丽娅演受欺负的母子也是让我没想到，他俩看上去不是很好欺负啊，hhhh，浅浅推荐",
+   "author": "乱云飞渡仍从容"
   },
   "tv.297430": {
-   "text": "价值观有问题，换谁是女主，都会觉得恐怖而不是暧昧吧，感觉就是一个精心围猎女主的局，为了拿下女主，可以是救生员，健身教练，高尔夫球童，餐厅服务员…精神正常的女主心里应该直呼快跑！更何况还有外卖咖啡那段随时的监控感聊天，不觉得恐怖吗",
-   "author": "eleaven"
+   "text": "对，我们就要看中女的故事。女人迟暮也是女人，就算有欲望、道德瑕疵，那也是女人的故事。",
+   "author": "白昼梦航线"
   },
   "tv.284200": {
-   "text": "如果非要捧男女主的话，安排到第一单元就可以了，后续单元独立成章就很有看点了，第一单元总体来说不错，第二单元男女主导致看章节显得格格不入，不如像胡歌版聊斋一样，每个单元不同主人公，另外张淼怡演的其实挺有灵性的……不吹不黑",
-   "author": "庄周有点甜"
+   "text": "和老版聊斋（80-90年代）不像，不是一个风格，玄幻的一面更突出，没那么恐怖，服化道很好，画面精美。还有点像老港影。我觉得比老版好看。",
+   "author": "花与叶"
+  },
+  "tv.294442": {
+   "text": "大女主之爱上买了自己的雇主后带着婆婆改嫁二婚二孩男的故事 。。。",
+   "author": "豆友"
   },
   "tv.310818": {
-   "text": "这个男主 好出戏呀…感觉是个公公呢",
-   "author": "圣jay"
+   "text": "太好看了呜呜，某果子我们先分手，我先回归长剧了",
+   "author": "不只是鹿过"
   },
   "tv.285625": {
    "text": "可能是近十年最喜欢的国产剧，真正的笑中带泪，不舍完结。",
@@ -6256,149 +6305,145 @@
    "text": "没有人会不爱骑着白马的女骑士😍",
    "author": "橙江如殓"
   },
-  "tv.294442": {
-   "text": "又是卖女结婚，现在拍剧无下限了",
-   "author": "𝐓𝐬𝐮𝐤𝐢"
-  },
-  "tv.203483": {
-   "text": "没有跳舞元素的印度神剧",
-   "author": "谢谢你们的鱼"
+  "tv.254364": {
+   "text": "陈晓真不错",
+   "author": "税控AT"
   },
   "tv.289080": {
-   "text": "韩东君太太太太帅了吧！！这样一个逼王角色居然没有一点油腻，太清爽了！！",
-   "author": "反内耗的乐佩"
+   "text": "高叶好像不太适合说东北话，儿化音太刻意了。不过还是很高兴她演了个大女主的剧，毕竟女演员的花期比男演员短。情节多少有点没情节硬凑，当个乐子听听还凑合。",
+   "author": "MG"
+  },
+  "tv.203483": {
+   "text": "马伯庸经常用的倒计时梗 并没有增加什么紧张感",
+   "author": "kulilin"
   },
   "tv.82596": {
    "text": "在HBO《哈利波特与魔法石》和Channel 5《万物生灵2026圣诞特集》中，我选择了先看NETFLIX《艾米丽在巴黎 第六季》",
    "author": "行走的影碟机"
   },
-  "tv.254364": {
-   "text": "不再需要以一个家庭的完整作为HE，而是以个体的完整即可作为HE。有些东西是不是在变。",
-   "author": "Mr胖伯爵"
-  },
   "tv.307853": {
-   "text": "还得是原创剧本好啊，完全猜不到剧情，男女主两个人面试都被拒了真的让人想不到啊😂",
-   "author": "逸楠"
+   "text": "你俩有空好好练练台词吧",
+   "author": "赏味狙"
   },
   "tv.300451": {
-   "text": "跟对手比差太远了，看得出主创很努力的想把间谍对决隐藏在现实生活当中，但大部分人对间谍片的理解来源于上世纪的好莱坞电影。除了男主其他人像是在演综艺，这是一场针对郭京飞的楚门的世界吗？",
-   "author": "高兴乃依"
+   "text": "曹骏之所以成年以后多年不火，除了身高短板，更重要的是演戏的时候特别紧绷，尤其是和郭京飞这种松弛怪同框的时候，对比格外惨烈",
+   "author": "Elfie"
   },
   "tv.304083": {
-   "text": "天啊女主这演技认真的？出道多少年了，这台词？？？",
-   "author": "叮咚叮咚"
-  },
-  "tv.297253": {
-   "text": "不用吝啬，光是17、18集遵义会议就可以满分。",
-   "author": "吴松张"
+   "text": "几个女演员都很美，岁月不败美人的视感很强烈，不管什么年纪都有自己的美。人物关系上我更喜欢“分割”感，太太局因利聚就没有真心只有互换，私下里褪去光环的真心帮助才是朋友。女性关系不存在讨好式的友好，这种反而更真实一些",
+   "author": "乱云飞渡仍从容"
   },
   "tv.300146": {
-   "text": "完全不合逻辑啊，一个忙着求生脚不沾地，天天不得闲，夜夜倒夜香的姑娘，家里父亲嗜赌，母亲久病，是没有时间精力去学习和思考的，这从容的气度，处变不惊的能力，管理的经验，哪来的？她过去所有的人生经验都不是围绕高门大户积累的，雕梁画栋钟鸣鼎食见都没见过，阅历见识哪来的？她能洞察人心，能审时度势，能进退有度，她是推演高手，能精准预判多方博弈走向，她无师自通，复杂世事朝堂争斗略一思忖便了然于胸，堪比孔明在世，不，她比孔明强多了，孔明得博览群书，她不用，她天生的，对了，她还有一手好字，无人启蒙小小年纪就想尽了办法自己去习字，她没有底层人的唯唯诺诺，她自信，她有和这世界任何人讨价还价的勇气，至于这勇气谁给的，",
-   "author": "Chamomile"
+   "text": "这部剧就应该在君黛死，庭上对峙那场戏结束后戛然而止。",
+   "author": "Eleanor"
+  },
+  "tv.297253": {
+   "text": "可以详细了解红军长征的一部剧，但节奏实在是太慢",
+   "author": "southwood"
   },
   "tv.233970": {
-   "text": "一部以描写爱国商人的名义，为洋买办，为东印度公司贩卖鸦片，毒害国人的汉奸家族洗白的剧。一个鸦片战争的汉奸，林则徐的主要打击对象，也是陷害林则徐的人，竟然被描写，洗白成了爱国商人，英雄人物！",
-   "author": "沉沦的菩提"
+   "text": "其实我觉得编剧理智的做法就是不要去拍那个阶段的历史剧。说到底百年屈辱的大框架在那摆着，无论怎么洗，都是憋屈的结果，过程又怎么可能精彩得起来？广州洋行发展成那样说难听点它有半点可能不是买办逻辑吗？国内官场，国外军事地位，夹缝中还有人性的内斗，在这场大势下，会有正常人就奇怪了，还把林致远塑造得跟个白莲花一般，嘴里都是道理，私下被人各种阴的无法反抗，简直是离大谱！",
+   "author": "龙王良马"
   },
   "tv.301494": {
-   "text": "一会好看一会不好看",
-   "author": "Zugzwang"
+   "text": "能不能把刘家父子谈恋爱的剧情精简啊，太拖沓也不推进剧情（扣两分）俩女主的戏真好看。带劲呐（加一分），马伊俐太有魅力了",
+   "author": "少喝酒多睡觉"
   },
   "tv.46046": {
-   "text": "2027年开年第一天看的第一部好剧☝️虽然很多情况都能猜到但是看的很过瘾，詹米演技爆棚，这剧里各种害怕伪装不自然演的太好了，结局是我想看到的结局真不错！",
-   "author": "溯鱼而上"
-  },
-  "tv.213375": {
-   "text": "梦一个Cunk on Vision：①幻视和双胞胎儿子都是由女巫创造出来的 这是不是意味着他们三个其实是同辈？②幻视的充电口在哪 幻视有屁眼吗 他的充电口是他的屁眼吗？③幻视在浏览网页的时候如何通过“我不是机器人”的验证？④天剑局造出了白色幻视是因为彩色打印机坏了吗？⑤幻视脑子里有五个ai这是不是说明他患有多重ai格障碍？⑥你认为专业对口的Ann Droid Linda应该加入全是老年人的复联吗？苏苏苏！",
-   "author": "托普希特"
+   "text": "双胞胎互换人生，压成 120 分钟电影靠设定还能一看，拉成剧集纯属自讨苦吃。詹米·多南演技本就有限，还挑战性格迥异的双胞胎，结果两人毫无区别，只能靠胡子长短认人。追车、暴雨、拌嘴、婚姻危机、打架、开船、集尾反转，样样都有，样样没看头。故事没开始先煽兄弟情，反转又好猜得要命，主线活像小岛一日游 VLOG。五人编剧团队的代表作只是三星的《Hijack》，能写出好本子才怪。多南，老实拍商业动作片和爱情片吧，别挑战演技了，容易把名声搭进去。",
+   "author": "彭手里"
   },
   "tv.303630": {
-   "text": "最新两集好水啊，法庭跟小儿科过家家似的，编剧说什么就是什么，子虚乌有的法令法规都来了",
-   "author": "Wieackedness"
+   "text": "这也太好看了叭，第二季速抬好吗？如果我们的时代非要拿AI聊点什么，请按本剧标准来探讨可以吗？妈妈我不需要看《真相捕捉》了，我可以看《库比蒂诺》！",
+   "author": "伊夏"
   },
-  "tv.291507": {
-   "text": "我已经不关心到底要讲什么了我只想看Anya和Elise法一场….",
-   "author": "FrozenBxxch"
+  "tv.213375": {
+   "text": "神了，漫威别拍电影了拍电视剧吧",
+   "author": "万船横渡"
   },
   "tv.259909": {
    "text": "again.. i repeat.. 在2026还能看到新鲜的Dexter Morgan真的很幸福^ ^",
    "author": "戰鬥小貓"
   },
+  "tv.291507": {
+   "text": "我已经不关心到底要讲什么了我只想看Anya和Elise法一场….",
+   "author": "FrozenBxxch"
+  },
   "tv.81723": {
-   "text": "我真的诡异的磕到了表哥表嫂，他俩一起搞事情真的是绝配\n大姑妈对enid说感觉你with a child的时候我笑麻了",
-   "author": "浪♂味♂仙"
+   "text": "我追不到就引爆阿美利卡\n感觉这季有点稀碎…\n嗯嗯还好我爸妈结婚了我是土人i am pleased",
+   "author": "NJ-理会人"
   },
   "tv.288673": {
    "text": "#2185：优点和缺点都很明显。重启成功首先说明史蒂芬金的1974原著高概念很经典很核心——极有张力的亲子关系；受害者成为施害者的绝望过程；满身血+大屠杀+主角死亡的悲剧奇观。保持原著经典结构的情况下，只要将母亲的保守主义动机从1974更新至2026版本，就能让这个老故事变得当下。这方面改编很成功。选角和表演也很好。这是优点\n缺点是画蛇添足、要得太多。原著的无差别屠杀、封闭式结尾是这个故事悲剧、恐怖、绝望、惊人的重要原因。改成剧集，一季结束就很完美。但是主创很贪心，要续写成好几季，还搞出几波超能人，简直幻视X战警了。而且为了嘉莉能继续出现，必须保持她的纯洁性，所以学校大屠杀改成被人控制，母亲的",
    "author": "霜"
   },
   "tv.288672": {
-   "text": "哎 一个短脖子被衣领卡到憋气的猕猴桃一般的达西和一个走路像二流子的 t 般的伊丽莎白，虽然让人失望但不影响书的魅力 一切归功于奥斯汀吧",
-   "author": "酸奶人~"
+   "text": "？我觉得拍得很不错唉…尽管女主体态和表情有欠缺，男主有点老，但我喜欢前三集里女主对环境社会和交际人物的观察思考，尤其是夏洛蒂和柯林斯婚礼那几个镜头，这让角色所处的背景立体了很多。对贝内特夫妇和三个小妹形象的刻画我也喜欢，尤其是四妹凯蒂这个在历代改编甚至原著中都着墨很少的背景板角色，本版也给她设计了形象特点，这让贝内特的家庭联系增强了很多，而不是唯伊丽莎白和简二姊妹“出淤泥不染”的感觉。以及对夏洛蒂与伊丽莎白友谊的深化，也是我很喜欢的一点。\n总的来说这是我觉得这是一个很适合出现在2026的改编，有很多与时俱进的细节考量，我不认为烂。",
+   "author": "虎虎生刺"
   },
   "tv.244447": {
-   "text": "我要再次为 Callie 发声！！又是虐狗的一季！我们小狗莉有什么错！小小的 Callie 大大的能量， 干男干女都精彩！我爱 Callie🥺行了，知道整个德克萨斯都是Margo 和 Sophie 的大床房了，ok 下一步是什么，make America king size bed？",
-   "author": "青咖喱炒饭"
-  },
-  "tv.208929": {
-   "text": "E05\n这座海山其实是一座活火山\n在下方冰冷的海底\n这些卵通常需要十年才能孵化 ——\n是动物界已知最长的孵化期\n但在这里，地热加快了\n卵中幼鳐的发育速度\n\nE06\n为了给海洋创造健康的未来\n我们每个人都必须尽一份力\n只要我们节制过度索取\n……减少污染\n……保护海洋生物\n……海洋就会恢复生机\n……呈现出前所未有的繁盛",
-   "author": "Panda的影音"
+   "text": "可是Jiayi穿的是alo不是Lululemon",
+   "author": "stay hydrated"
   },
   "tv.153312": {
-   "text": "不知不觉都追到第四季了，黑人小哥这角色是越来越招人烦了",
-   "author": "JetWoo"
+   "text": "这还不好看？我老了 我就是要看点爽的\n\n第五集看完了，这个煞笔泰森前几季我都忍了，现在真的我真的服了",
+   "author": "E"
   },
-  "tv.258165": {
-   "text": "看到很多苛责Cathy抛夫弃子也要做鸡的短评，要笑死了…ta们大概一辈子也不能理解Cathy为什么多次用尽手段逃离家庭，宁愿be a whore也要摆脱子女/妻子/母亲的身份，很讽刺也极端，但确是她所处时代唯一女solo可以实现从0到1的通往自由的路径(哪怕是向下的)  \n当然有很多是带着强烈自我意愿迈入框架中  ta们在这种结构里会更安心舒适，但也请允许她抗拒踏入他者预设好的框架 她不愿意 她很恐惧 有人用心听过或者问过她吗？剧中他者所谓的“爱”不过是对自我幻想的绑架\n至于我们的好男孩 Adam ，一个天生好命的家里蹲，没上过一天班没吃过一天苦，先后继承了老爹和弟弟的遗产，成人后唯一的创伤是",
-   "author": "娣姥儿"
-  },
-  "tv.219760": {
-   "text": "星爵日常砍人生活，终结者第6代功败垂成的对狙，木乃伊大祭司转世武装动保农场主，各加一星。。。CIA安全屋和黑狱混合两用，可谓勤俭节约的新教家风。。。",
-   "author": "nothing传叔"
-  },
-  "tv.287296": {
-   "text": "全剧最值得就是最后三分钟！！！土拨鼠尖叫！！！太好看太好看太好看了！！！BBC还是太懂了，制服女王训狗，呜咽chubby的可爱真狗，烫嘴德式英语的火辣制服狗，还有CIA的小狼狗...soundtrack也好听，剧情轻松，太多笑点了。我现在已无法直视schnaps哈哈哈哈，球球了续订第二季吧！我继续付TV license!!!",
-   "author": "AshtrayGem"
+  "tv.208929": {
+   "text": "是谁在对着这蓬勃的生命力爆哭？是我。",
+   "author": "lee"
   },
   "tv.261317": {
-   "text": "我们全家都在等待最后一集（女主这个主线剧情真的烦，圣诞节了轻松破破案谈个恋爱给我们看多好",
-   "author": "USun"
+   "text": "除了令人感到无聊和火大的闪回，已经习惯了这部剧的模式：简单的人物关系，略显cringy的探案剧情，充当时尚单品的圣诞元素。最后不知道拍什么了，于是又往原本稀薄的剧情里面兑点水搅和一下，让角色们说哦对的对的，哦不对不对。我看不如别拍奇美拉了，就按照柯南模式拍到女主百八十岁老奶探案吧。",
+   "author": "一只蛋狗"
   },
-  "tv.300527": {
-   "text": "4.5 年度日剧水平。感觉宫九完全写爽了，处处伏线，致敬“普通”，与莎翁互文，最终集回归剧场更是神来之笔，对“世界是舞台”的一次曼妙回扣。\n剧本既有对演艺行业的批判与戏谑，又饱含着绝对赤诚的热爱。借由褪去光环的国民俳优视角，将掌声献给过劳的副导演、平凡的群演、坚守时代剧的幕后staff，以及小剧团里心怀梦想的人们。\n李尔王失去王权，才看见此前被自己忽视的贫苦者。高濑川失去名声，才看见那些始终隐身于聚光灯之外的人。\n这个角色恐怕也只有役所广司一人能够驾驭，万花筒般的角色变换信手拈来。演员本身的魅力，甚至压制住了角色设定本身的登味。",
-   "author": "凹凸"
+  "tv.84773": {
+   "text": "坦白讲索伦打造魔戒可真励志啊……完全是自己排除了千难万险……",
+   "author": "小蠍"
+  },
+  "tv.258165": {
+   "text": "美国味儿纯正的美国陈酿——佐伊卡赞笔力恢弘画新瓶；皮尤演技彪炳，旧的恶女重生，拥有了真实的呼吸。华人李的身世与哲思，是好莱坞叙事中对19世纪末20世纪初黄种人塑造从未有过的重量。正可谓，另一岸有另一岸的百年孤独。",
+   "author": "stillcxs"
+  },
+  "tv.254630": {
+   "text": "看这剧恰好就在圣诞，真是冥冥中自有天意啊。导演把一个电影级别的创意铺在电视剧上，真的太累赘了，还把三段节奏各种拆分，真的是看得细碎，老实说还不如按顺序来得了。。。",
+   "author": "龙王良马"
   },
   "tv.339439": {
    "text": "心情是一切都变了，看到停留在原地的故事只是在哭坟。新冠，ai，你们毁了一切！",
    "author": "车了个干"
   },
-  "tv.283220": {
-   "text": "山田是不是欠了丑岛君的高利贷才拍的这片",
-   "author": "树上的女爵"
+  "tv.300527": {
+   "text": "好看，很喜欢役所广司，但是编剧老登味儿太重了，2026年了还在用女儿相当爸爸的老婆，有点恶心了",
+   "author": "二两那不勒斯"
   },
-  "tv.333359": {
-   "text": "这才是日剧最擅长的风格，浮夸喜剧里搞创新加人生思考，两位女主演技都很好，马场富美加太美了，多拍点好剧吧。",
-   "author": "Mika橘"
+  "tv.283220": {
+   "text": "山田孝之的侧脸还怪耐看的哈哈。台本的难度刚好，感谢双语字幕。有趣的设定和故弄玄虚的剧情，很久没有这样全程原速看剧并专注于台词了。当年看全领域异常如果有现在的日语水平，应该也会如此“融学于趣”吧……食いしん坊、撃つ、襲う、ざまあみろ、ペテン師、男前、企む、縛る、打ち噛ます、虚しい、報い、委ねる、いまいち、教わる、恨み 四星是给自己的日语学习的",
+   "author": "花岛仙藏"
   },
   "tv.332261": {
-   "text": "大结局属于强行制造一个现实中几乎不存在的紧急状态然后机械降神翻盘，太迫真了。但是本片对日本政治的科普介绍很详细，献金制度、选举制度、合宪性审查之类的都有所科普。野木就差指着鼻子大骂麻生太郎和高市早苗了，最后玉矢内阁总理大臣的演讲一看就是模仿希特勒，警惕一切为了效率反对战后民主主义的行为。不过野木把民粹政治能力想得太强，又低估自民党内派系政治形成的稳定性，总的来说还是对现实敲响的警钟。",
-   "author": "常盤貴子"
+   "text": "开场不抓我，但是信息量尚可，3倍速我跟不上，得2倍速。/原来是在升职记的基础上加了窃国者侯+女性互助。/半集后可以3倍速了。/立意佳，吐槽自己的制度。算是变相的反腐剧吧。/1集半，还没开始演讲的时候想弃，休息了一下继续看，拉票演讲的台词写的真好。",
+   "author": "屁颠儿"
   },
-  "tv.329490": {
-   "text": "第一集尚可，第二集急转直下，变成普通悬疑剧的水平",
-   "author": "曲奇没加黄油"
+  "tv.333359": {
+   "text": "差点没认出是真木阳子，曾经的骨感美女，果然家庭主妇的人设太强大。另外，这两位女主的身材都是顶级的！\n终于忍着看完了！前面几集还好，后面剧情太敷衍了，浪费两位美女的颜值和时间",
+   "author": "半点甜心"
   },
   "tv.311955": {
    "text": "不如就把10集分成10个区间来拍吧（",
    "author": "同志仍需奴隸"
+  },
+  "tv.329490": {
+   "text": "被第一集4分钟左右的背景音乐戳到。惊艳。景色也拍的很美。",
+   "author": "黑色无花果"
   },
   "tv.332713": {
    "text": "真的是各方面完败啊，但芦田爱菜也太可爱了",
    "author": "郁章"
   },
   "tv.332683": {
-   "text": "一直都特别佩服擅长设计游戏的人。本以为推理外的剧情线会很弱，实际上情感浓度比同为森七菜、莳田彩珠主演的《舞伎家的料理人》还要强。",
-   "author": "hellst"
+   "text": "哪怕是改编，每个人极尽浮夸的表演也让故事的可看性下降了一个档次，那既然这样，是不是直接拍成动漫会更好一点",
+   "author": "沈精病"
   },
   "tv.334323": {
    "text": "女男主很萌，但剧情太空很干巴，依旧二人转大学生小组作业水准。第三集结束弃剧",
@@ -6408,69 +6453,69 @@
    "text": "这么美好的剧情为什么要配一个这么崩坏的开局……",
    "author": "健康優良人"
   },
-  "tv.332635": {
-   "text": "完全推荐的土纯恋爱 片尾还有大阪小吃巡回  演员很加分啊",
-   "author": "桃色吐息"
-  },
   "tv.320513": {
-   "text": "这什么穷的可怜的东西……都甩出七国联拍噱头了，结果画面还是穷的让人想笑😂而且剧本也完全是老掉牙的套路，经典犯罪要留证据，经典连环案件现场必有明显到不行的共同点，最后再来点超级中二的设定说是要玩游戏，这套都拍几十年了日本人真的不腻啊😂",
-   "author": "雨林"
+   "text": "看了两集 这种片一次放完好吗 第二点 多大屁股穿多大裤衩子 你这小屁股穿这么大裤衩子 不往里进风吗 合身吗这玩意拍的 比鱿鱼游戏中间差一百个爱丽丝",
+   "author": "愁容骑士7"
+  },
+  "tv.332635": {
+   "text": "挺喜欢这种市井气息浓的日本生活小短剧，还带点小幽默，小忧伤，男主很衰，没有男子力，不明白女主怎么喜欢他，但是故事就是这样，我看着挺乐呵，夜景拍的很好看",
+   "author": "秉烛游"
   },
   "tv.336787": {
-   "text": "前面还行，后面就是有点莫名其妙。",
-   "author": "糖糖熊"
+   "text": "画面的质感和氛围其实蛮不错的，最喜欢每一集结尾的长镜头，对准了逝者生前的一个鲜活的片段。虽然可能如那月所说，每个人都活在地狱中，但是他们都活得很努力。所以我反而不太喜欢主线内容，人为去破坏别人的努力，尤其最后一集又莫名其妙了起来。神尾和玛米亚是三搭了吗，角色关系还是如此有意思，但还是太神神叨叨了一些。",
+   "author": "阿点日剧日影迷"
   },
   "tv.334678": {
-   "text": "2.5。女性向爱情剧光凭这几个颜值抱歉的男角就先萎一半，江户少女穿越现代当老师所面临的水土不服和教育困境写得也很顺拐且潦草。最尴尬的是双女共用一身的设定，视角越偏向穿越者对原主的隐形剥削就更重——旁观自己的身体像容器被别的灵魂占据，所以只能BE收尾避免陷入道德争议。东宝迷你公主白山乃爱出落地好水灵，身高已经比肩萌音。",
-   "author": "张苑希"
-  },
-  "tv.232412": {
-   "text": "这一季我也继续做字幕了。弟弟的成长之旅还在继续，也慢慢的了解成人的世界。春季篇跟之前明媚的夏季不同，就像春天的菜大多苦味一样，人需要感受一些苦涩再继续向前。",
-   "author": "生在815"
-  },
-  "tv.334689": {
-   "text": "从作品本身来说是不够成熟的，基本没有任何发展或深入，从头到尾就是平铺直叙近乎流水账，但是，我懂五郎想表达什么。（爆笑）",
-   "author": "羊男"
+   "text": "第一集真的要笑死我了 #因为是snowman所以cos了雪人#离开了糖果色柔太朗发现外面根本没下雨#绿苹果怎么会来 还有就是iroha和阿久津是一款御姐萌妹如果能让我拉娘我将再多打一颗星。\n第二集沙耶和iroha的互动可以让我多打0.5星。感觉这俩更萌可以说吗…。\n最新一集看得我龇牙咧嘴。求求东京湾男爱豆们回深夜档再磨磨演技吧。情感爆发的场面看到如此脚演技我也是圆寂了。🌚喜剧部分确实很有意思，一到情感部分就全部暴露了小哥哥们🌚🌚",
+   "author": "远渋海"
   },
   "tv.334856": {
-   "text": "四星全打给亮介和奈绪的探监对白。\n达成和奈奈的演绎把春木兄妹的情感层次抬升到了远厚于剧本的程度：奈绪永远永远不会原谅哥哥，因为她在家中经历了数十年的忽视和忍耐。即使知道这是最后一面，即使“你也要好好照顾自己”这样轻的一句话已经滚到嘴边，她还是无法说出来。而亮介微微地笑了，因为是我害了你，所以恨我也没关系。\nps：看完本剧对赤楚卫二好感转路人。",
-   "author": "死神只爱吃苹果"
+   "text": "奈奈和木村达成是真的挺有禁忌相的，在一起的时候画面莫名有张力。",
+   "author": "永恒的天瓶水"
+  },
+  "tv.232412": {
+   "text": "剧情有点弱，但是画面还是很治愈。",
+   "author": "叶生迟"
+  },
+  "tv.334689": {
+   "text": "还是得吃点好吃的人才有精神啊，我超能理解的。做为电影来说，还是有点未完成感，不是指开放结局，3分加油。",
+   "author": "faye"
   },
   "tv.335154": {
    "text": "已经开始期待下一部WDR的作品了。一直压抑郁闷到结局就对了，这个题材的日剧怎么都不可能拍成爽剧。南沙良和田中直树在每段双人对手戏里都被羊姐狠狠碾压着，笑。小久保寿人的反派演得挺好，即使发挥空间有限也没有只演成单纯的恶脸纸片人。第六集的45分钟一镜到底封神。",
    "author": "林木暮"
   },
   "tv.327266": {
-   "text": "又是配音剧，演技感觉也没多好，基本就几个表情来回切换。看了造型持续好奇人物设定到底是什么…又穷又学生又霸总，还在阴暗的房间里裸穿白大褂，真诡异啊。以及有个人的脸幻视隔壁环大陆某演员了……\n划拉导演过往拍的电影看见被和谐掉的情色片不禁想笑出声",
-   "author": "雨落"
-  },
-  "tv.293607": {
-   "text": "第一个周末出的前两集还不错，越往后，间谍戏和枪战戏等，都超级儿戏。",
-   "author": "水牛城66"
+   "text": "很还原啊，你不能不把周瑜打黄盖当个事儿办。",
+   "author": "ouo"
   },
   "tv.293610": {
-   "text": "7分吧，相比日版，删除女主rsq是一大进步。但是人物还是和日版一样，脸谱化，没与时俱进。那些男医生，每一个都咋呼呼，遇到事情就全部大呼小叫，这家医院早就会倒闭了。沉默的大多数才是现实，得有人先出头，才有看脸色的秒跟或起哄。",
-   "author": "Justina"
+   "text": "女主为了演好这个角色 改变了声音 并且全程都用新的声线演戏 11集 麻醉师演技大爆发 濒临崩溃的实习医生哭着求女生失败一次 情绪 声音 表情 演技又上一层楼 最后一集大部分时间都在哭 编剧真的太厉害了 韩国人没有尽头 麻醉师大口吃饭这段封神 这是神的旨意 清醒着疼痛",
+   "author": "momo"
   },
-  "tv.303552": {
-   "text": "男主是哪里来的关系户，这演技。。。",
-   "author": "h"
+  "tv.293607": {
+   "text": "好弱智的谍战，每个人都像个只会阿巴阿巴的傻子，当爱情片看太过沉重，当抗日片看又太小儿科，不上不下的。。。只想打一分，但是男女主比较美，假扮夫妇的剧情线不错，多一分吧。对了这剧连特效都假的不行了，进办公楼以为是我大学时候渲染出的作业来着。。。",
+   "author": "echo"
   },
   "tv.289517": {
-   "text": "男主是怎么做到从头到尾都一个表情的：╭(°A°`)╮",
-   "author": "镜涵"
+   "text": "和鱿鱼游戏、铁拳教育差了n²个level吧。吹得挺大的，说是网飞下一个爆款，感觉并没有很好看啊很一般，把规则怪谈拍得也很无聊，通关游戏也没什么智商含量，只有恶心和惊吓(还是对于胆子很小的人来说)，还有隔靴搔痒的主题表达和并不扎实的叙事架构，可以说是白瞎了这个题材。",
+   "author": "嵇珞疏"
+  },
+  "tv.303552": {
+   "text": "不像《天才枪手》，倒像是在看《顶楼》。角色一样的疯癫，一样的强行反转，一样的一堆熟人关系复杂得像蜘蛛网。但是挺好看的，剧情节奏快，打开就停不下来。",
+   "author": "龙叔"
   },
   "tv.302987": {
-   "text": "奈菲接管了韩国影视行业后就开始在韩国批量生产烂片，可见烂片还是赚钱。。",
-   "author": "whYwHy歪喂¿？"
+   "text": "12集有点太多了，10集以内比较好，每集都一小时，整体还挺长的。有的剧情可以不要的。",
+   "author": "摩羯座的猫"
   },
   "tv.317062": {
-   "text": "比第一季好。我个人觉得。而且公主真的很适合这个角色！离婚后的车恩京实在太有魅力了。喜欢这部剧里的每一个case的结局都是女性获得了新生。",
-   "author": "喜宝"
+   "text": "钱权法律缠在一起，女主女二依然势单力薄，我要看最后几集要怎么解！",
+   "author": "晴天"
   },
   "tv.307106": {
-   "text": "全集看完，叠加导演生病和离世的背景，就很能理解最后这部剧的结尾。前半段的俏皮可爱幼稚，和后半段死亡阴影的笼罩，足够特别。虽然9、10集看得还是让人生气，但12集看完只有泪水，再也没有安畔锡了。",
-   "author": "Donuts🕳️"
+   "text": "不好意思，安导再一次（哎，也是最后一次）用他的镜头里昏黄的光线下躲闪又靠近的主角拍出了99%的电视剧里没有的真实生活感。好喜欢男女主这个设定啊，他们的创伤和不足你能看到是为了靠近真实（他们是真有缺点啊！）来写的而不是为了加一些无足轻重的闲笔来更好地给主角附魅。男女主我真心觉得不是完美的漂亮继续加分。而且现在这个阶段看里面各种现实怪人，各种日常细节，都感觉体会和代入感也太深了。这种程度的真实真得我身心好满足，不完美的灵魂也可以相互靠近这个过程我真是好期待了。这才是电视剧啊啊啊啊啊。\nep12，看完最后一集，忽然意识到民载反反复复复发的肺癌就是安导的故事啊，那一瞬间眼泪掉下来。真不愿意接受这是我最",
+   "author": "远方有诗吗"
   },
   "tv.279246": {
    "text": "确实大制作，无论是服装、道具、布景……\n就是我不知道在拍什么\n这个剧情陛下是不是被下咒了。。\n制作好到整体想给5星，剧情又想给2星",
@@ -6481,168 +6526,172 @@
    "author": "Annie"
   },
   "tv.302986": {
-   "text": "孔明就是很苏的啊，还有点小脆弱，美味",
-   "author": "月球风格"
-  },
-  "tv.300523": {
-   "text": "瑛太真是操碎了心 孙锡久比松田龙平还难带",
-   "author": "芳芳"
+   "text": "没办法我是韩孝周粉丝五星全肯定给她",
+   "author": "Galaxy"
   },
   "tv.311648": {
    "text": "台词很好。虽然处女和烂黄瓜的搭配很不符合主流喜好，但现实中确实比较常见，在这样相对现实且不讨好的选题上，编剧将个人能力发挥到了极致。ps为什么这两年的韩剧又回归到二十年前的韩剧了，全是职场爱情，还有隔壁那个中彩票也要上班，我真不行了，难道是经济下行大家都没有奋斗动力，政府想通过职场爱情鼓励百姓尤其是女性继续努力上班吗？",
    "author": "凉月"
   },
+  "tv.300523": {
+   "text": "瑛太真是操碎了心 孙锡久比松田龙平还难带",
+   "author": "芳芳"
+  },
   "tv.307478": {
-   "text": "特别恐完美加害者和不完美受害者的配置",
-   "author": "越前可乐"
+   "text": "救命，我太性缘脑了看来，对柳演锡七封和机智的医生生活滤镜太深，完全不觉得和他睡了是吃亏啊……应该找一个稍微穷凶极恶的男主啊！柳演锡的荧幕形象根本不适合qj犯啊啊啊啊啊",
+   "author": "霓虹甜甜心"
   },
   "tv.226102": {
-   "text": "上季频繁客串的大姐终于给了个boss角。\n该说不说两个新增的角色戏很多又一整季无所作为肯定是明狼了。。。",
-   "author": "janes"
+   "text": "一贯的有点夸张，但是我真的好喜欢车主任啊！而且编剧也很与时俱进，不会觉得很重复。是谁这么有眼光制作了第二季！",
+   "author": "一碗云吞"
   },
   "tv.289423": {
-   "text": "太扯了……再看十分钟；太扯了……女主好可爱，再看十分钟；太扯了……男主看顺眼了再看十分钟；看完了。",
-   "author": "M熊"
+   "text": "好消息：财阀三代与顶流明星都是我的狂热粉丝\n坏消息：长得像大脚趾和二脚趾",
+   "author": "自在渍"
   },
   "tv.297921": {
-   "text": "作为反复看过原著的老读者，我最认可的还是吴素，她不是一个只供人仰望的王妃形象，而是在被逼到绝境时，依然想护住腹中的孩子、拼出一条生路。强行破境的代价也融进了情绪里。这才是我印象中那个既有剑冠锋芒、又有母亲牵挂的吴素。",
-   "author": "濯衣沽酒"
+   "text": "节奏乱，然后还这渣建模。不要说AI，AI比你美多了。弃了。",
+   "author": "鹦鹉大王"
   },
   "tv.283938": {
-   "text": "大大方方，坦坦荡荡",
-   "author": "弹涂鱼"
+   "text": "没有黄段子的无聊世界后继有人，卖最多的竟是正太伪娘",
+   "author": "一颗小鱼圆"
   },
   "tv.341099": {
-   "text": "设定和叙事都很好看啊。就此还把漫画看了。对于人的灵魂和科学的边界也会有所思考。漫画很多分镜真的太棒了👏🌟",
-   "author": "Kyricoh"
+   "text": "虽然男女主这个七生七世纠缠不清的孽缘确实如我想看的一样，但实际上“男味”还挺重的😂一方面在于作者对男主也是大嬷特嬷，汤姆苏本苏，所有人都爱男主。另一方面在于大部分时候男主都能得到善终，度过了精彩而幸福的一生，而女主每一世都不得好死，在刻画上两方并非等同的。不过排除掉这个点以外，作者对男主每一世的描写还挺用心的，都各有不同，还探讨了一些关于因果循环、生命的意义、封建礼教等更深入的话题，很显然作者对这些有自己的一些看法，所以内容上并不空洞、肤浅。还是蛮值得一追的一部番吧，毕竟现在这个年代能找到一部不是【少年漫.zip】的番是多么难得的一件事啊",
+   "author": "庐山登龙霸"
+  },
+  "tv.346619": {
+   "text": "好粗糙的建模，好僵硬的动作，好差劲的故事",
+   "author": "佛着"
   },
   "tv.283428": {
    "text": "在我的心里面还是略逊于《正相反》，经过了一整季的铺垫，这一季本该迎来它的高潮，却还是有那么一点点事与愿违，动画对一些剧情做了删减，就说约会这一块，隔壁正相反起码都做全了，冰墙硬是没把小雪和凑的约会做出来，节奏稍快了一点，观感也比较奇怪。但依旧是保留了细腻与真实，好像又是在夸红茶的对生活的观察力，不过这也确实是实至名归的",
    "author": "月迷風影"
   },
-  "tv.346619": {
-   "text": "《火鸡科学家》超爱这部，其中两大智者罗鸡和阿鸡米德，前者早参悟火鸡一生的真相，悲观隐居，信奉“得知真相只会清醒地走向断头台”，后者在探索火鸡定律的路上虽然犯错，但最终有带领大家改变命运的行动力，这个超有趣的寓言提醒了我，我就是（自以为）懂很多，但大多时候没有改变力量的罗鸡，从此要练习成为阿鸡米德，哪怕只改变一丁点呢！《最后的瓦良格人》阔别已久的三幕式故事，传统叙事与新技术的融合，创作团队有心了。《猎手》越看越震撼的默片，笔触画风很棒！《一天》PC端枪械游戏运镜，bgm不错，但叙事一般，尤其《欢迎来到龍餐馆》之后，同一表达它太弱了——如果，引爆车子之前，女孩没有主动离开取钥匙呢？（那个小女孩为啥",
-   "author": "晚安"
-  },
   "tv.326247": {
-   "text": "有多少人也在用糖纸包着雪球，一无所知地感到喜悦呢",
-   "author": "tingz"
+   "text": "剧情是被压缩的非常严重吧，情绪行为动机等等都非常生硬。经费很足的样子，为什么不做24集或剧场，大概怕赚太少？做成这样很可惜",
+   "author": "冲浪就是为开心"
+  },
+  "tv.311842": {
+   "text": "感觉做成戒赌动画并非作者本意，久留美真正的问题是行动层面的，比如持仓四亿多还能在关键交易日大半天不盯盘，哪怕开个脚本都有很大几率获救。硬要解释的话只能说明她是赤木茂那样的赌徒，潜意识中渴望毫无意义的死亡。",
+   "author": "我还很小"
   },
   "tv.344876": {
-   "text": "怎么能只有12集😭",
-   "author": "一花"
+   "text": "我是为了最后一集才打开本季的（）",
+   "author": "颜落寒"
   },
   "tv.126437": {
    "text": "这不比隔壁超能力足球好看一万倍",
    "author": "李献计"
-  },
-  "tv.311842": {
-   "text": "“事到如今，最对不起的就是家人.”",
-   "author": "HolyC"
   },
   "tv.73223": {
    "text": "第二季是完全另一部动漫。",
    "author": "斗子"
   },
   "tv.261305": {
-   "text": "就是冲着尺度重口猎奇去的 人物建模动作真的是僵的不行很烂 音乐还是那几首同人歌对味儿 至于剧情 看不懂分不清云里雾里就对了",
-   "author": "Monster"
+   "text": "什么炸裂玩意hhhhh，我倒要看看能拍成什么样子。\n\nwow，震惊，虽然李火旺人体有一点崩，但是做的动画竟然是好看的。没有大改，好nice",
+   "author": "GraysonABCD"
   },
   "tv.105248": {
    "text": "弥补了没有首发入2077的遗憾",
    "author": "咖啡酱"
   },
   "tv.313068": {
-   "text": "冬天还是需要看点小甜剧",
-   "author": "lins"
+   "text": "女主cv小松未可子配得很好，声音质感轻盈又淡然",
+   "author": "森汐理"
   },
   "tv.284580": {
-   "text": "2.5，虽然早就发现端倪，但在这一部里长井龙雪似乎再也藏不住他应对动画的疲惫了。明明有那么多可以发挥的余裕，明明有那么多可以调整的地方，但最后他还是选择在以角色属性为中心的前提下保持小范围的安全框架，甚至这种保持就似乎已耗尽他所有的精力。当然，我也更希望他只是为了应对后面的超炮四，可还是不免得为此捏一把汗",
-   "author": "宫唯明"
+   "text": "芙兰达还是可爱",
+   "author": "DRYJIAYOU"
   },
   "tv.313346": {
-   "text": "一次极为私密的追番体验，让人想起初看费里尼时的感受。在一个异质的超现实世界里，夸张与严肃、脱线与理智、悲痛与欢乐、古典与现代在角色与环境互相的牵引下竟然交织的如此自由奔放，仿佛真的身处一个喧闹的马戏团，进行着一场与世隔绝却又如梦似幻的惊奇演出。很冒险的作品。一开始我疑惑这种感受是否真实，但到后来还是心甘情愿的沉浸其中",
-   "author": "宫唯明"
+   "text": "PA再有钱，没用对地方，也拯救不了这糟糕的演出。所有角色的塑造如工具人一般死气沉沉，打卡式的念完台词，燃不起来也笑不出来。剧本本身问题也很大，设定交代不清，反派动机也很逆天。",
+   "author": "樹海Ryuu"
   },
   "tv.207347": {
-   "text": "有的一般说实话，不如第一季初见时惊艳",
-   "author": "庸人不自扰"
+   "text": "这逐渐崩坏的画风……",
+   "author": "ChrisKirk"
   },
   "tv.250295": {
    "text": "看到鸟群铺天盖地的震撼场面，我想起小时候看《鸟的迁徙》看哭了。看到九寨沟的水獭，又是看得热泪盈眶。我跟小学生儿子说：妈妈小时候看到的纪录片都是人类污染空气和水源、人类砍伐森林、人类屠杀海豚、每秒有多少种生物灭绝……现在你们这一代人看到的纪录片，是人类在保护大自然修复大自然，野生动物大大方方地出现在人类面前，因为它知道人类不会伤害它，这真是太好了……",
    "author": "米曹"
   },
+  "tv.347371": {
+   "text": "看完《赴昆仑》，我忽然觉得，真正的勇敢是安静的。\n没有激烈的冲突，也没有慷慨激昂的表达，只有风雪、脚步和日复一日的工作。他们把辛苦放在心里，把责任落在行动上。这种不声不响的坚持，反而更有力量。\n我们常常被轰轰烈烈的故事吸引，但这部纪录片让我看见，平凡的人也可以在艰苦的环境里，做出不平凡的选择。",
+   "author": "DrTren"
+  },
   "tv.81139": {
-   "text": "这季不知什么原因 满满男凝视角 传递的价值观很有问题 不花彩礼快手上娶媳妇 还有两集都出现壮阳的食物 枪弹炮 林蛙 说到林蛙 大家真的不要吃 不要跟风 都是野生的 养殖的就无所谓了 大量抓捕野生林蛙破坏生态坏境 夏天蚊虫明显增加 地球不是只有人类",
-   "author": "Tacy妍"
+   "text": "2018年，人生一串开播，IG夺LPL首冠；2019年，人生一串2播出，phx夺冠；2021年，人生一串3播出，edg夺冠；2026年，人生一串4播出，blg夺冠；人生一串5明年能不能抓紧安排上。",
+   "author": "大哉乾元"
   },
   "tv.335326": {
-   "text": "分了好几次 终于看完了\n上班劳累的原因 一直看睡着\n\nneil觉得社会应该包容抑郁症群体 他真的在很努力的不逃避的生活了 很能理解\n\n一直在回顾之前 剪辑也很乱 对他们70岁的采访好少啊\nnick去世了 导演去世了\n我以为我会很感慨 但还好\n他们都觉得人其实不咋变 小时候咋样的 长大还是如此\n每七年 贯穿七十年的拍摄 当然影响他们一生\n最后一次 以后不会再有拍摄了 不用去想下一次了 好多人哭了\n也会想到死亡",
-   "author": "Bubble"
+   "text": "全世界最伟大的纪录片😭",
+   "author": "形而上学女士"
   },
   "tv.346678": {
-   "text": "第一集开胃菜还行，比较平淡，摆拍官腔的部分好尬",
-   "author": "stanzzz"
+   "text": "这部昨日开播纪录片名为《守护大三巴》，\n这个条目的原名却写错成《守护大三八》……\n26.12.29：发现之前写错的原名已经改正……",
+   "author": "Panda的影音"
   },
   "tv.288824": {
-   "text": "色彩之美原来背后有这么多动人的故事",
-   "author": "Ivan"
+   "text": "酒（茅台）色（稻来）财（腾讯）气（？），\n一切皆空。",
+   "author": "[未注销]"
   },
   "tv.236910": {
-   "text": "杨医生真的好酷 好干练 做事干净利落 好厉害",
-   "author": "阿楚"
+   "text": "贵在真实，现在还能坚持做这样纪录片的团队已经不多了，五星支持\n喜欢人机医生杨子悦，很圈粉，很专业",
+   "author": "老学校大爷"
   },
-  "tv.347371": {
-   "text": "2026.12.6 北京下雪天搜到这部纪录片",
-   "author": "无极仙子"
+  "tv.242201": {
+   "text": "这一季有种轻巧但又厚重的感觉。看完北海，终于解答了对《我的美食向导2》的整体感受，轻巧的地方是纪录片向真人秀靠拢了，短，一层一层一直冲击感官的快切，更多本地真的向导，不抱着预设去看；北海侨胞一家三代的部分太厚重了，通过一场家宴，看到一段历史，虽然像轻巧部分的片段化，但背后的叙事是波涛汹涌的。",
+   "author": "姜大噪"
+  },
+  "tv.340215": {
+   "text": "土生土长广州人，看完第一集感触很深，熟悉的城市原来藏着这么多故事。",
+   "author": "今日只吃菜"
   },
   "tv.277640": {
    "text": "分明就是拍Loki时觉得关于庞贝的片段没拍过瘾，于是拍了这部纪录片，也是给了抖森一个机会来flex他的拉丁语功底。查了一下这部片的制片：其中一个是Loki的制片，一个是抖森自己，那太make sense了。",
    "author": "Sophie  Z"
   },
-  "tv.340215": {
-   "text": "古之楚庭，今之广州，千年商都，生生不息。",
-   "author": "汉堡黄"
-  },
-  "tv.242201": {
-   "text": "始终相信陈老师的美食功力，但是节目剪辑的又短又浅，可惜了，有种走马观花的感觉。陈老师总是提被短视频裹挟下不得不妥协，这类节目的受众是长视频用户吧，也是为了看纪录片愿意花时间花精力看的人群，没必要凑合。",
-   "author": "Channeoo"
-  },
   "tv.342631": {
-   "text": "哭的停不下来,\n死亡和离别这最后一堂课,\n要怎么才能学的完….",
-   "author": "산의 나무."
+   "text": "吴克群发言情商太低了 而且如果是纪实类 希望能以主角呈献更多 综艺感还是稍强 并且以采访来呈现的时候 感觉不到他们的感同身受 以bgm 强行哄气氛 抬情绪 难绷",
+   "author": "许温良"
   },
   "tv.344100": {
-   "text": "烹饪二级保护动物堂而皇之的出现在纪录片里🙄",
-   "author": "魚魚魚魚魚魚魚"
-  },
-  "tv.333533": {
-   "text": "世间再无六人行。",
-   "author": "一捧寒心"
+   "text": "早些年在外边去闯荡真的很辛苦，不过中国美食就是最好吃的",
+   "author": "五月沐清风"
   },
   "tv.257765": {
    "text": "第一集：我们天堂上见。再见，我们天堂上见，你先去，为我铺好通往天堂的路...真好，这部纪录片让我喜欢上海，喜欢文明的人，喜欢有良知的知识分子，我喜欢他说给镜头的独白，他说我以为会有激烈的情绪，但他（没继承财产的）女儿却表达豁达，虽然她不原谅！我喜欢上海这座城市的人文气质，喜欢这里面的每一个善良的人，就像公众员李成阳的每一个在乎的陌生的老人里，最后他为了实现去世老人的遗愿，但也不相信人性，稍稍建议少20万的做法！真的很有智慧，他结尾说拿破仑钱币的故事真美，和他一样。",
    "author": "llzimagine"
   },
+  "tv.333533": {
+   "text": "尽管看完还是觉得，如果做马修的纪录片却没搞定老友记的另外五位就算失败，但还算是从家人、朋友的视角侧写了解了一些生活中的马修吧，整体记录的轨迹和他的自传比较接近。",
+   "author": "Dr.Ray"
+  },
   "tv.239261": {
-   "text": "没用的内容很多，就像又臭又长的电视剧。一小时的内容，分要弄出八小时。",
-   "author": "摩羯座的猫"
+   "text": "从第一集就可以看出编导是下了功夫的",
+   "author": "栗子"
   },
   "tv.338938": {
-   "text": "谈感情还是得看queer 让爱从异性恋性缘关系中走出来吧",
-   "author": "麦田里的守饭者"
+   "text": "好想跟仇人在节目里大吵一架，然后美美赚通告费，让全世界都知道我们势不两立。",
+   "author": "酱桑"
   },
   "tv.231620": {
-   "text": "王家不养闲人，一门双至尊，王大将军找到了自己的王副将-王楚然，来招人喜欢了",
-   "author": "风过无痕"
+   "text": "王楚然真是可爱。",
+   "author": "长岛冰茶不是茶"
   },
   "tv.257161": {
-   "text": "有点审美疲劳了，感觉看到的四个作品还可以，但又没有很特别的吸引到我。没有吕严的土豆不如没有土豆的吕严。",
-   "author": "Roc™"
+   "text": "开篇挺好，喜欢《鼓舞士气》这种纯笑的，但根据现场观众投票来说，他们更喜欢带点意义的。一上整体好过一下；二上质量下滑，前三个太油，有点生理性不适。三，前两个好，《贼想教》好炸了;四上都很普通",
+   "author": "7amb"
   },
   "tv.346623": {
-   "text": "能凑齐这四人也是很厉害了。我还担心能出千八百种矛盾冲突，抬头一看，哦，不是芒果。",
-   "author": "北京秀才"
+   "text": "怎么这么多高星评，被营销号骗了，点进去太无聊了，又尬又无聊，简直无聊透顶，还不如直接看几位姐的个人采访，比在这个综艺里有魅力多了，或者直接看风景宣传片。",
+   "author": "肥肉夹馍"
+  },
+  "tv.88580": {
+   "text": "难看完了，很多年没有看王牌了，怎么还是那几个游戏，多一颗星给贾玲",
+   "author": "momo"
   },
   "tv.295423": {
    "text": "虽然希望是原班人马 但是陈昊宇我也爱 她也很适合女推 以及再次感叹 小田田曦薇简直就是为女推而生的",
@@ -6653,272 +6702,268 @@
    "author": "飞天小女警"
   },
   "tv.346451": {
-   "text": "好无聊。秦岚人美性格好！大厨也挺好的。",
-   "author": "蹦蹦哒哒鬼"
+   "text": "看的我好无聊，刚开始预告还挺好看的 也不知道是我要求太高还是什么原因，总感觉正片还没有预告好看，正片看得我无聊死了",
+   "author": "豆友UFqGSiRHig"
   },
   "tv.347124": {
-   "text": "四组嘉宾各有特色，都很喜欢",
-   "author": "YYQ"
+   "text": "我为什么要上网看一个登说话？误入了，彻底误入了。",
+   "author": "momo"
   },
   "tv.344323": {
-   "text": "搜遍全网竟然没有人说难看？？不要喷我，本着超高期待，之前看花少，我也很喜欢利奥利组合，并且在得知这当综艺的时候就觉得这档综艺的定位非常符合当下年轻人出行的心态和节奏。主要因为张晚意个人魅力太大了，幽默完全是来自于家庭的成长环境，并且会让人觉得是很贴近生活的艺人。马思纯和李沁两个女生也很好，一个文艺破碎，一个稳当踏实，但是没有人觉得上一季花少整体好笑，是在张晚意和那英吗？单纯从真人秀综艺来看，花少五的每个人仍然吊打，属于是单拎出来都会很好玩的。所以花少5的成功真的很难复刻了。我这么说是因为真的没有感受到他们磁场迸发出来的有趣，玩那些游戏也很无聊。从之前看现在就出发再到今年的中餐厅再到这个综艺，我",
-   "author": "阿比盖尔要自律"
-  },
-  "tv.261471": {
-   "text": "段子无聊就算了，鲁豫一上价值更不好笑了",
-   "author": "Byron"
+   "text": "目前来看完胜本季花少，三人磁场契合，更像是正常人的旅行，舒舒服服的下饭综艺。",
+   "author": "ò-ó"
   },
   "tv.344809": {
    "text": "有时候要相信玄学，当时播不了可能是老天爷在救你们，让你们不要拿这种鬼东西出来。。。",
    "author": "janes"
   },
+  "tv.261471": {
+   "text": "脱口秀演员越来越像TED演讲一样创作，领笑员像上了三十节语文阅读理解课辅导班和五十节高情商大师课，观众在两档节目的明争暗斗中也越来越疲惫…… 每次看鲁豫的点评觉得这么把幽默当回事挺好笑的。这一季好喜欢TZ和陈晓靖，坦诚永远是最强大的武器。",
+   "author": "礼拜六的两脚兽"
+  },
+  "tv.296217": {
+   "text": "这一季关系户太多了，跟第一季完全不是一个水准。",
+   "author": "一颗署名星"
+  },
+  "tv.296202": {
+   "text": "龚俊不在的时候最好看。刘宇宁好装啊。",
+   "author": "oɯoɯ"
+  },
   "tv.261391": {
    "text": "是谁发明的林简七，太有意思了。",
    "author": "水蜜桃汽水"
   },
-  "tv.296202": {
-   "text": "第二季的游戏一样好笑，刘宇宁兜底，加上郭京飞，效果满分。节目组还是有听人劝，当地风景变多了，完美。",
-   "author": "我是熊"
-  },
-  "tv.296217": {
-   "text": "为什么淘汰的人莫名其妙就复活了？剧本明显成这样？？装都不装了",
-   "author": "sweetie11"
-  },
   "tv.331649": {
-   "text": "很无聊……硬凹人老了干什么都心酸的人设，演的成分居多，你们老“艺术家”以前不都强调自己不带助理、什么事都自己上、什么苦都能吃吗……这点破事两人磨磨叽叽鼓捣半天做不好，看的人火大。",
-   "author": "冰淇淋桶"
+   "text": "很有意思，近期觉得最不错的综艺，这俩大老爷们太搞笑了😄，反差萌。",
+   "author": "水蜜桃汽水"
   },
   "tv.121876": {
    "text": "几个人感觉都很寡淡无味，让人没有想探索的欲望",
    "author": "E.O"
   },
   "tv.309015": {
-   "text": "谁能想到中老年恋综比年轻人恋综好看多了 现在年轻人恋综实在太油了。。",
-   "author": "松尾芭蕉"
+   "text": "孙亚洲孙哥，本季MVP，遇事不决老钱笑，太好笑了。宋宁宁哥也不错，简单直接，不绕弯子，你细品一下。",
+   "author": "小烨"
   },
   "tv.131040": {
    "text": "曹骏的初舞台太帅了，动作干净利落，英姿飒爽，一身正气，最后那个pose眼神杀。跟那些油腻霸总一对比，看着真解腻啊",
    "author": "Emomo"
   },
-  "tv.91914": {
-   "text": "wlk就这么正常的长成了正常的大人",
-   "author": "芋头"
+  "tv.341627": {
+   "text": "第一集夫胜宽人偶那里笑麻了",
+   "author": "wowo"
   },
   "tv.335981": {
    "text": "看《2001太空漫游》需要把前面2000部先看完吗。啊哈哈哈哈哈哈。",
    "author": "ibelieve"
-  },
-  "tv.341627": {
-   "text": "第一集夫胜宽人偶那里笑麻了",
-   "author": "wowo"
   },
   "tv.280058": {
    "text": "节目组感谢由拉大人吧 ep6救活了整季 希望后几期别再拉坨大的让我改评分了",
    "author": "不器用"
   },
   "tv.345795": {
-   "text": "老罗不响应do想吃的蛤蜊饭时 可怜的娃表情太好笑了",
-   "author": "elaineOoo"
+   "text": "老罗开头看似一脸嫌弃，然而谁不知道这类节目没有李光洙看点会少一大半……",
+   "author": "柯里昂"
   },
   "tv.339920": {
    "text": "三集了还在初级海选…\n不过喜欢玄学的乐子人可看\n里面有些给遗者家属解答的 退一万步即便是编的故事也很好哭",
    "author": "头脑机灵"
   },
   "tv.344318": {
-   "text": "看得我窥探欲都被治好了，还好一和金钱扯上关系就变成普通的杀猪盘和诈骗，需要用钱解决的问题都不是真的问题，切实体会到不该承受的幸福和痛苦才是",
-   "author": "饲养员Bemarvin"
-  },
-  "tv.325828": {
-   "text": "夯爆了售后完美，无人塌房无人结婚",
-   "author": "嘚嘚嘚"
+   "text": "一口气看完了，确实很刺激全程高能。但我一边看又一边忍不住思考，拍节目的隐私界限到底在哪里。\n\n日本搞笑艺人的地位真的很低吧？我希望他们可以有事先知情权，不然太可怜了。那些爱恨、那些欲望，都是真实，人无完人，面对包装极为精美的糖果摆在面前，又有多少人能忍住欲望不去拆开品尝一下。我不认为他们有问题，但让我觉得可怜…\n\n野野村确实很厉害，很隐忍，我也认可她最后的结局。",
+   "author": "-Lemon GREEN-"
   },
   "tv.325056": {
    "text": "韩综就是当你觉得一个品类已经玩儿到头了，审美疲劳了，它总能再level up出新花样，让你欲罢不能",
    "author": "宓"
   },
+  "tv.325828": {
+   "text": "夯爆了售后完美，无人塌房无人结婚",
+   "author": "嘚嘚嘚"
+  },
+  "tv.327830": {
+   "text": "不喜欢看打工人场景…她们真不适合干这种…还是去玩吧…矮个里拔高只有mi姐平衡好了综艺感跟现实做事",
+   "author": "Bbbbbbbiscuit"
+  },
   "tv.340978": {
    "text": "太完美了！所有都太完美了！\n选角完美",
    "author": "momo"
   },
-  "tv.327830": {
-   "text": "如果你也在一个周六一口气看完三集宇宙年糕店，那你就会知道我有多么幸福。",
-   "author": "马孔多在下雨"
+  "tv.323962": {
+   "text": "在扭扭成员东昊的节目里就觉得马场叔叔很有趣，在豆豆里更多地感受到这一点，而且好温暖，牧场也是～btw马儿一起从山上跑下来的场景真的太震撼了！",
+   "author": "Sami"
   },
   "tv.342869": {
    "text": "所有的恋爱综艺都是在浅尝辄止的试探阶段最好看。刚好保留了这段精华。",
    "author": "作甚"
   },
-  "tv.323962": {
-   "text": "没有以前好玩，为什么要加一个他们不熟的人进来",
-   "author": "不想睡觉"
+  "tv.332967": {
+   "text": "今年最精彩的公路旅行综艺（P人快乐生活",
+   "author": "细雨如银"
   },
   "tv.256355": {
-   "text": "圈粉kazuha，太可爱了~",
-   "author": "Tsubasa"
+   "text": "这季好无聊 员工没有综艺感 也没有挖掘到客人身上的闪光点 集体活动也像是在完成任务一样非常无趣",
+   "author": "nnnnnnnnnun"
   },
   "tv.327298": {
-   "text": "👎劣币驱逐良币",
-   "author": "布里jo塔"
-  },
-  "tv.305379": {
-   "text": "小马根本配不上彩珠 不管是颜值还是内涵",
-   "author": ""
+   "text": "每季从西出口淘汰好像节目就结束了的感觉。。。",
+   "author": "whYwHy歪喂¿？"
   },
   "movie.1623160": {
-   "text": "人在做两件事的时候是最有耐心的，一个是坏事，一个是复仇。",
-   "author": "clytiezx"
+   "text": "导演在豆瓣，西班牙王转反的又一力作。\n\n“我来自首，我杀了两个人，有可能是三个”\n\n依旧很爽！",
+   "author": "瞧那僧"
   },
   "movie.1170608": {
-   "text": "保罗一直以为自己会亲手杀死契妮，因此才试图远离她。可最终变脸人伪装成保罗的模样，杀死了契妮，曾经预见的画面还是发生了，只是动手的人并不是他本人。这个改编真的很巧妙（原著里契妮死于生产，预言没有错，错的是人对预言的理解。看见结局，却始终不知道真相，宿命感拉满了",
-   "author": "塞缪尔"
+   "text": "欢迎收听皮尤的播客节目《我的形婚老公是宇宙霸主》",
+   "author": "凹凸"
   },
   "movie.1483525": {
-   "text": "穷人偷富人一个哨子，你怎么能拿别人东西？\n富人偷走穷人的一切，你还得第一个祝贺他。",
-   "author": "荒芜到岸"
+   "text": "有钱却要做发表去争取独立电影的资金，爱讲故事的人在袒露自己时第一时间关掉了摄像机，聚焦于劳动者但可以完全忽视穿梭在工作场景里的外籍面孔，感知到对方的痛苦但视线依旧飘向监视器里的画面，所谓自由的海岸也难逃镜头的监视，哨子吹得再响也不会有人再回头，我们看到的究竟是同一个月亮吗？",
+   "author": "殷离"
   },
   "movie.1401459": {
    "text": "只能说你永远可以信任蒙吉。罗马尼亚移民家庭来到挪威小村庄定居，在这场博弈中，基督教家庭传统、移民与本土的不兼容、北欧福利体系下的文化傲慢，在辩论中一一释出，直指一个割裂而各自固守的社会现实，每个环节都有一体两面，在它们交织的过程中，矛盾便不可调和。这里的人们对雪崩习以为常，壮丽的峡湾与雪山，永远冷峻地伫立在那儿。人们遵循着内心最高标准的道德行事，却产出了满满恶意和无情审判。而蒙吉最牛逼的是，永远能在最后一刻放大招——为这样激烈矛盾最终买单的，是两个小女孩单纯热切的情感，她们的个体感受，成为整件事里最微不足道的一笔。真是令人无法不心痛。",
    "author": "秦婉"
   },
   "movie.1765072": {
-   "text": "当事人提供了几乎为0的信息量，导演搞了无数的花活，最后还是提供了为0的信息量，只是留出了很多空隙，而这些空隙根本不成为故事，也没有任何影像魅力，吸引力甚至不如一篇非虚构报道——不是see everything，而是imagine everything",
-   "author": "孟山"
+   "text": "很有趣也确实是一路WTF到底的作品，幽默感非常加拿大。尽管是纪录片但是镜头语言也让人想起马特约翰逊那群人。但至于为什么会拍成这样：我猜测是导演接受A24委托采访全球知名女骗子, 希望深挖内幕拿到大结果, 却不料献身自己加入三口之家全天侯拍摄一个月，骗子依然扮演伪人，让自己凑不齐更多有用的新鲜素材。情急之下决定铤而走险，请来自己圈内闺蜜疯狂加戏和更改叙事结构，终于把一部可能掉入平庸的纪录片彻底改成了戏中戏连环嵌套多重反转的悬疑爱情剧情片。",
+   "author": "竹和"
   },
   "movie.656908": {
-   "text": "BGM一秒都没停过，这是把汉斯季默当驴用了",
-   "author": "二三Ruku"
+   "text": "这才是神话故事，究极华美，配角一众帅哥，guru拉出来都是一身肌肉，肩部线条在光线下拉丝。电影把男主塑造得有如天神，搜了下戏外的样子…果然凡人还是有差。最出彩的还属魔王，拍了拯救阿修罗族的backstory，给足arc，一段独舞爆发力十足（多正的正剧都不能少了歌舞…），把狮子吼回去也太帅了。Sita台词很稳，有角色赋魅，会武术的设计也很好。打败前几个敌人都不是轻易成功，现代人不容易接受的几个情节做了合理化改编。果然是强影视工业出来的作品，不会在这些细节绊倒观众。公映第一天，imax大厅都是印度观众，罗摩出场全场吹口哨，说情话的时候后排矮油矮油，战斗耍帅会有人鼓掌，四个小时像是在朋友客厅，rea",
+   "author": "滕子京"
   },
   "movie.1437696": {
    "text": "不在场的酷儿自绝于戛纳，静听神性的巴赫抚慰凝重的历史伤痕，此时此地此刻观看，有种言犹未尽的互文之感。帕维乌在零碎的传记中精准找到了所有应该被呈现的电影时刻，展现大师级别的决断力：Mann家史的隐秘魅力，就像是一本被徐徐翻开的摄影集，正是在那不轻易得见的、偶尔穿插的运动镜头里，无处可寻的“故土”飘落下来，化成一束闪光、一曲合唱、一缕烟丝。",
    "author": "德小科"
   },
   "movie.1381273": {
-   "text": "A / 真真是最好一档的格雷啊。不论故事本身框架有多么简易，真正让我们“看”到的是“光”的书写。河流上的油污与少年额头上的彩光，树下和母亲失神的眼眸中的光，以及车外与墙壁上身体与枪怪怖的影。光就这样包裹着陪伴着它的人物，以一种绝对的神圣与危险。而格雷真正抓住的是光芒无限碎片化的时刻，以及渐渐逝去的时刻，前者是浩瀚的嘈杂，后者是圣洁的沉默。",
-   "author": "寒枝雀静"
+   "text": "看得厌蠢症要犯了，典型美国直男干啥啥不行，还试图教育儿子。在老美地界上，被俄国人威胁，一股浓浓的对俄恐慌隐喻。老司机说俄国人是纸老虎，然而看下来他自己才是纸老虎。\n\n兄弟俩的困境完全不牵动人心，却要拍出哥哥孤胆英雄出师未捷身先死的宿命感，和弟弟梦想未竞深陷恐惧的荒谬感，表现冷战氛围和美国梦的破碎。然而这些惊悚剧情，带来的更多是滑稽和愚蠢的效果，很难心生感触。包括结尾玉米地枪战，都是似曾相识的桥段。\n\n唯一惹人怜爱的是寡姐演的妻子，她才真的是命如纸薄，听医生判死刑那场戏美哭了，是一个影后时刻。在常规的愚蠢男性故事浓墨重彩之下，在这个不被重视的女性角色身上，才看到一丝有力量的表达",
+   "author": "秦婉"
   },
   "movie.1422041": {
    "text": "我也想看蕾丝文豪大电影",
    "author": "herrnsommer"
   },
   "movie.1591961": {
-   "text": "个人觉得挺好的，四两拨千斤的一个电影，谁规定女性主义的题材电影就一定要深刻，那跟规定女性该是什么样有什么区别？",
-   "author": "Miyuki."
+   "text": "虽然纯喊口号，但喊了总比不喊强，总有人会第一次知道这些",
+   "author": "金克丝"
   },
   "movie.1585239": {
-   "text": "A-. 处处洋溢着经济上行时期的美。Hot gay dad, cute smart kid, and Diego Calva as boyfriend，一起生活在曼哈顿的大平层，what a dream. 像是那些千禧年初的经典都市喜剧，把最通俗的叙事打磨得闪闪发光，没有真正的危险，只有滤掉杂质的纯粹温情和人物迷人的化学反应，又因为酷儿群体的生动而流光溢彩。笑点和泪点的执行都很扎实，也再次证明了，关于爱与接纳的童话永远不会过时——只要它有本事让你相信。2026.5.16 Debussy",
-   "author": "双晚"
+   "text": "#BIFF，夜店的戏非常精彩，很NY。但是天降小孩这件事就不要和好东西拿来一起说了，男同性恋者的育儿与社群的连结、育儿之艰、giving birth这些事情都被淡化到没边了，只是我嗑药可我是个好爸爸，顺便还能收获一个性张力极强性感辣弟。小孩妈妈也被设定成自杀身亡而对新家庭没有半点影响。实在是让人不爽。“《Club Kid》可以有权选择轻盈、性感、非传统的酷儿叙事；问题在于，如果它把父亲的欲望、自由和新恋情拍得具体而迷人，却把孩子的需求、母亲的缺席以及照护关系的重组处理得极为轻巧，那么它呈现的就不是一个充分展开的酷儿育儿故事，而是一个借助育儿获得道德合法性的男性自我实现故事。”",
+   "author": "olivia"
   },
   "movie.1476614": {
-   "text": "日法两位女性总发生在夜晚、凌晨、黎明时分的交谈，在魔幻时刻里温情美丽，尽管两人相处时间不长，但这份对对方的好奇、想和对方说话的绵密柔软，就足够动人，深度的精神交流就能让彼此托付终身。不过这样的动人在对话中可以无限延伸，进入行为后，却似乎难掩精英主义的想象。如果靠按摩与精神按摩（演讲），就能弥合改善利益相关的现实问题，多少是太理想化了。\n\n拍这样的国际制作，滨口想表达的是：资本主义在罔顾人们的尊严，制度性冷漠需要被正视，因而我们不要放弃任何一个人，我们可以互相托举，让大家都有尊严地活着。养老院是滨口建立的乌托邦，对现实有效的抵抗，是日复一日地坚持去做那些被系统判定为“无价值”的事：注视、倾听、触",
-   "author": "秦婉"
+   "text": "我要评此为优衣库电影，还是和Lemaire合作的U系列",
+   "author": "upstream"
   },
   "movie.1728590": {
-   "text": "非常神秘的电影 像洪常秀和金敏喜喝醉酒后打了一架 谁打赢了就拿起笔写一段剧本",
-   "author": "jöön"
+   "text": "这部片子到底加了什么东西，感觉什么都没拍，但能非常吸引你看下去。\n金敏喜感觉什么都没演，但演的却非常好！\n\n天气也是一个非常重要的角色，不断变化，清晰可感。\n草坟、纪录片的虚假、如何看待永恒、不想好拍什么去拍、长久地去注视路边的一朵小花……",
+   "author": "橙七七"
   },
   "movie.1616908": {
    "text": "冷藏：介于正常温度和彻底冷冻之间，隐喻半死不活的人。压抑而又无望，死感很重。染谷将太经历了冷藏，由女店员带动的正常，最后又冷藏起来，也可能是彻底冷冻了吧。有些黑泽清的影子。",
    "author": "易远"
   },
   "movie.1272405": {
-   "text": "（據說「高規格製作」預算約三億NTD，春節檔TW本土票房五千多萬，不只是因為同檔期賣座超過七個億的《陽光女子合唱團》太強大，更因為創作者把自己放得太高、把觀眾當傻子，「中二少年」不是沒有邏輯的免死金牌，敘事凌亂，笑點無厘頭，周邊寥寥無幾的觀眾還有人中途離場，真的「很難看」…",
-   "author": "木柵永樂町"
+   "text": "#FEFFn28 怎么王净还在演高中生？怎么柯震东还在演高中生？？",
+   "author": "青年突击队员"
   },
   "movie.1457866": {
    "text": "恕我平庸，我喜欢这部胜过前作，可能我真的就是喜欢这种hangout movie吧。少了些时代挽歌式的宏大叙事，多了些人物之间漫不经心的碰撞与游刃有余的幽默，故事娓娓道来，气氛拿捏得恰到好处，反而更显得自在、有趣，也更耐人寻味。",
    "author": "饮歌"
   },
   "movie.1248832": {
-   "text": "IMAX品鉴了。感觉是会让一些影迷/戏剧迷（比如我）狂喜的作品，谜底揭晓后回味全片舞台化的布景、转场和道具设计会觉得还挺有意思（也正是这些设计营造出了荒谬和怪诞），但对于其他观众来说就完全是“预告片诈骗”了。以及除此之外看不出来这个复杂的“戏中戏”设计有什么更多的作用——一种导演和演员层面的炫技？心疼阿汤哥一秒。这要真是个戏剧项目，评价应该能指数级飙升｜Ps. 一个零人能懂的点：我觉得故事可以总结为the making of Royal Family of Broadway",
-   "author": "黑特-007"
+   "text": "主要说三件事。首先媒体都说这是汤姆克鲁斯自木兰花之后最好的表演，但他们没说的是伊纳里图的汤姆克鲁斯比伊纳里图的李奥纳多更好。而且本片的卡司演技全员震撼，表演是最大看点。其次认为这仅仅是环保电影就太表象了，而港澳撤片就更是离大谱…这是明晃晃的讽刺电影，只是连讽刺对象都要错误认领，是把讽刺艺术加码成行为艺术了。最后这部电影甚至比奥德赛更值得看IMAX，伊纳里图的艺指布景音效和拉美魔幻现实主义情怀的电影化表达非常值得大荧幕观赏（议会最后一幕令人飙泪）。总体上Digger不是一部满分电影，更不是给所有人的作品——结构的搭建跟表演方式的选择其实有点不顾观众的感受，嵌套一开始不知所云最后发现可能是对夸张的",
+   "author": "竹和"
   },
   "movie.1509632": {
-   "text": "我们不是什么？我们不是人。在这个社会的语境里，我们从未被当作完整的人承认过。于是我们选择了最不像人的方式，证明自己存在过。两人在唯一的情人节那天，走上一条以他们名字命名的熙晖路，炸了一车的人。一个从小被父亲性侵，一个被逐出家门，一个被提前退休，一个得了艾滋，一个给富婆当鸭再花钱找鹅。他们在各自的地狱里爬了很久，最后发现出口只有爆炸。邱礼涛像法医一样剖开边缘人的胸腔，让你看心脏是怎么一点点黑掉的。对着真人画叫写生，对着照片画叫写死。这两个男人活着的时候，没有人愿意给他们写生，他们只是档案、病例、案件编号。死后我们研究他们，这叫写死。地下隧道两人互殴看到我流泪，最后白头到老的祝福和要去产检的姐姐没",
-   "author": "怪櫯櫯"
+   "text": "受不了觀眾在親密戲時候的awww歡呼聲，作為一個酷兒感覺有很強烈的被觀看感，非常 非常不舒服",
+   "author": "thehaunted29"
   },
   "movie.1458300": {
-   "text": "拼好饭版美国二战，选取了几次残酷且重要的对日作战，没有特别出彩的地方，基本上是一些毫无铺垫的战争场面，拼凑起来的一部电影。看似汲取了精华，实则如鸡肋一般。快进都算是浪费时间。",
-   "author": "申由己"
+   "text": "比起《血战钢锯岭》，这部的视角更好得还原了冲绳战役的残酷。原本觉得几位欧洲红人装美国人会很出戏，结果一上战场一时间根本分不清谁是谁…橄榄球mvp竟然是我们大普渡的！",
+   "author": "toishiki"
   },
   "movie.940009": {
-   "text": "四星半。当私家侦探詹姆斯·迪恩爱上流行巨星Lady寡寡，我们是回到了黄金时代，还是未来最值得期待的模样。布拉德·伯德用一个表面上略显Old School的爱情故事，来探究胶片、电影、音乐无法消弭的艺术价值，以及AI时代背后资本主义的真面目。科技在进步，但人类对外星人的抵触仍同种族隔离时代一模一样，种族主义从未消除。科技本身并不是反派，它同样是爱情的守护神，让浪漫可以延续。雷·古恩的形象设计完全好莱坞动画第一性感男神，听山姆·洛克威尔和斯嘉丽·约翰逊的声音谈恋爱太美妙了！",
-   "author": "HarperDie"
+   "text": "暗影蜘蛛侠以为自己拍出来的样子",
+   "author": "Konano"
   },
   "movie.1357301": {
-   "text": "还好不是去春节档上映，不然年夜饭要吐出来了。",
-   "author": "昭和惊弓鸟"
+   "text": "真的是断了好多手指啊。这个片子最大的问题是，视点很奇怪，被包装之后的资本家和黑帮也都太美好，让人无法真正共情。",
+   "author": "桃桃林林"
   },
   "movie.1424330": {
-   "text": "追光可以用《林冲》和《长安三万里》凑齐自己的“能文能武”了。也弥补了当前演艺圈找不出105个直男翻拍水浒传的遗憾。",
-   "author": "UglyBerry"
+   "text": "中规中矩，风格武侠，多用倾斜构图，动作戏可看。只是编剧急于把林冲塑造成个受气英雄，反而把人物最可贵的悲剧性给丢了。他的悲剧是越想保全家庭和饭碗，越被逼得走投无路。反复强调他的忍让，还要借旁人之口不断劝他不要再忍，把人物塑造变成了主题宣讲。好多角色说话的方式也挺趋同，很多时候都在重复已知信息，明明已经演出来了，还要再解释一通。第三幕该突出他的悲剧性了，让他一步步意识到已经走投无路，结果就改成了简单的善恶对立的情绪消费了。",
+   "author": "大奇特(Grinch)"
   },
   "movie.1003596": {
-   "text": "改名叫史塔克宇宙算了",
-   "author": "MadBigg"
+   "text": "我告诉你做蛋糕的配方，那就是没有配方，要加四个蛋，蛋多了蛋糕就松软",
+   "author": "千寻亿选"
   },
   "movie.1710414": {
-   "text": "女主看起来比加了一个年底的班的我看起来身体都好这合理吗",
-   "author": "Mon"
+   "text": "真感动，哭成狗。看热评觉得现在的人都好冷漠啊。要知道现在能看到一部不狗血不矫情不瞎编烂造的国产电影有多难得。感觉迷茫的大多数都被一些“大片”洗脑了。放不下身段感受电影里角色所感受所传达的真挚感情，损失的是观众自己的。",
+   "author": "逐梦1994"
   },
   "movie.1241803": {
    "text": "这才是让我童年大受震撼的悲惨世界，几乎清楚知道每个情节会发生什么，还是哭成泪人，从刚识字在奶奶家读到黑白版小人书的绘本，到少年时的暑假在夜晚的台灯下不睡觉细读原著，再到长大成人进入这悲惨世界，雨果和凡尔纳可以说是我来法国留学的最主要理由，一种从童年开始的向往和好奇，想窥探人性，遍读文学，疯狂想象，现在过的不赖，但也仅此而已，被许多琐事信息分心，都忘了我学法语的初衷，其实是想用法语读一遍《悲惨世界》罢了...人会不停的回想童年，大概是因为童年时什么也不会多想多看，想读的书，立刻就读了，想画的画，手里的笔就不停.... 活到今天，经过一些清醒和混沌，还是希望自己， 更努力一点",
    "author": "野宾"
   },
   "movie.1866931": {
-   "text": "一时间分不清评论区的好评和电影的表达哪个更虚假。",
-   "author": "豆瓣路人己"
+   "text": "陈飞宇这次真的把魏清越演活了。\n\n这个角色最戳人的地方，在于他身上那种“冷脸和热眼同时在场”的反差，魏清越的底色是孤独的，父母离异，跟随父亲生活，长年忍受家暴，面对父亲时他发现叫“爸”也没有用，那种虚弱感几乎要从屏幕里溢出来了。\n从“捉刀客”的匿名信，到被混混殴打，再到被父亲送出国、十二年后通过旧杂志寻找江渡的下落，魏清越的执念贯穿了整个青春。当十二年重逢被揭开只是困在思念里的幻象，那种从期待跌入空落的痛感，让人心口像被掏空。\n在陈飞宇的表演里，我能感受到时间并不总能治愈一切，伤口不会随着岁月自动愈合，但那些曾被照亮过的瞬间真实存在过。\n魏清越没有见到属于他的春天，但陈飞宇用这张脸、这双眼睛，",
+   "author": "柚子"
   },
   "movie.1858633": {
-   "text": "好土好油好尬的舞美、运镜和动作……唯一适合听五月天的时间就是高中，所以也只对《后青春期的诗》和《第二人生》相对熟悉一些。为screenX效果加一星，依然是最适合演唱会大电影的特效厅。@ gsc aurum trx screenx",
-   "author": "砂糖橘。"
+   "text": "现场远距离看陈信宏做动作是无尽的搞笑，影院近距离看是无尽的油腻和不适。混音延续《自传》的拙劣，没有声音的真实，没有任何现场感，我说现场全程听他水牛音才是一种舒服。剪辑堪比复联5。唉，如坐针毡。",
+   "author": "秋曳子"
   },
   "movie.1165369": {
-   "text": "上下部一起看完了，算是对法国二战史的一次科普，才知道戴高乐没多少兵，而罗斯福起初想要扶持的是维希法国的法奸，戴高乐的抗争更像是从一群法奸手里重新夺回这个国家。",
-   "author": "大海里的针"
+   "text": "从此走过boulevard Leclerc会有点不一样",
+   "author": "renard dit"
   },
   "movie.1300926": {
-   "text": "3.5⭐挺温馨搞笑的，居然还用了酷玩演唱会拍到CEO偷情的梗，还有那个son of chicken，笑死我了",
-   "author": "flauria"
+   "text": "寒冷冬日适合看的一部电影，有情怀，有笑点，跨年夜值得二刷，很温暖～",
+   "author": "今村理惠"
   },
   "movie.1400940": {
-   "text": "女主未婚夫碰上男小三简直无妄之灾",
-   "author": "包包儿"
+   "text": "看过最浪漫的body horror，爱恨到极致时骨血拆塑肉身相融的渴望竟可以被如此精准地具像化。以及Tom Harries单看脸一般，但电影动态帅得吓人，在歌舞厅人潮中心挥手时简直呼风唤雨，恍若鬼神……",
+   "author": "霖霖霖霖霖子"
   },
   "movie.1299329": {
-   "text": "电影揪心，我们还是坚持把sex翻译成亲密关系……",
-   "author": "Drizzle"
+   "text": "女孩儿们其实从很小就受到性别对立甚至性别暴力的影响了 学校与男生比拼力气和速度的运动 情绪偶尔不太稳定的父亲 抢走所有关注的二胎弟弟 回家路上身后跟着的陌生人 甚至公园里的强奸犯 站台里推人的恐怖分子 这些痛苦和创伤 她们被教着去自己承担消化 在学校里教训对女孩动手的男生 在游乐场推开对女孩不怀好意的男人 在庭审现场帮助罪犯定罪 让那些待在监狱里的时间远远不如待在她们家里的时间长的鬼魂消失 fix不公平的错误 这些本来应该是成年人和整个社会系统该做好的事 goodgirl Josephine 整个世界都该为你们感到骄傲",
+   "author": "托普希特"
   },
   "movie.1165366": {
    "text": "法国人大概是找不到两米的人演戴高乐了，于是他们找了个企鹅人演丘吉尔",
    "author": "The 星星"
   },
   "movie.1300968": {
-   "text": "再用动物咬人的死法你给我试试看。。。导演疑似山穷水尽",
-   "author": "6438"
+   "text": "热评得多恶心才能说出一个失去母亲 失去弟弟 失去女友的男主是一个躺平的赢家 折磨一个人最痛苦的方式不就是杀掉他的至亲一个人孤零零的活着吗",
+   "author": "冰镇西瓜橘子水"
   },
   "movie.1839745": {
    "text": "烂片，我看过的最窝囊的齐天大圣。最后决斗场景我以为这总要打了吧，没打……金箍棒一捅结束了╮(﹀_﹀”)╭",
    "author": "Momo"
   },
   "movie.1368337": {
-   "text": "诺兰应该是嫉妒维伦纽瓦带着橘皮茶狂揽全球票房动摇他地位，所以也学维伦纽瓦，打算带着汤荷兰报复全世界",
-   "author": "想找邓超上热搜"
+   "text": "那么多部诺兰里最爱的一部。雅典娜是特洛伊城一个普通的女孩，I'm lost其实是从那天晚上攻破特洛伊城后就开始了。不想回家是因为那些传颂的胜利者的歌谣都是对自己的讽刺，连打猎都要提醒猎物的人，竟然悄无声息偷偷潜入了一座城，造成了一场惨无人道的屠杀，自己所信仰的东西毁在自己手上，亲手葬送了那个青铜时代。\n所以只有强迫自己听海女的歌声，那些渴望的，失去的，本来得到又失去的。那些痛苦一定要承受，因为是对那个idea的惩罚。所以回家的路要足够痛苦足够漫长，才能赎回那些罪恶。\n甚至在想那些神的指引是否是奥德修斯的必须经过的detour。\n越想保护所有人越会让大家失去性命，越想获得和平越容易让这个世界燃起",
+   "author": "离坚白"
   },
   "movie.1436168": {
-   "text": "一无是处…",
-   "author": "水心"
+   "text": "是爱，是爱让我陪女儿看完了这部电影",
+   "author": "Toyota"
   },
   "movie.1195803": {
    "text": "MIFF26. 很棒的universal eclectic fable，内核更是舒爽，大女人就要小娇夫，比各种兜兜转转还是在父权的文艺片给劲儿多了。P.S. 筹拍时间就有18个月，特效部门下了《阿凡达》，为了本片从零起步。从软件开发就在下苦功，甚至聘了许多传统柳条编织师傅，这能难看吗！趣闻是AS说，为了能让3d打印的面具上出现表情，自己得在面具下面呲牙咧嘴。P.P.S. 急诊室和肛肠科的大伙都做好准备了，但导演说if you treat wicker right, it won’t splinter. 盘滑了是吧，说说是正经盘吗：",
    "author": "应昌先生"
   },
   "movie.748681": {
-   "text": "这部电影让我真正看到制作战争片的意义所在。许多伤痛或许我们倾一生之力也无法抚平。音乐太棒了，真的哭到心碎。@2026昂西国际动画电影节最佳动画水晶奖、最佳原创音乐奖",
-   "author": "晚安小点点"
+   "text": "9月11日filmhouse点映➕路演。故事很简单也比较中规中矩，结尾五分钟让人心碎，导演说这就是人生，有苦有甜。原声音乐点赞，希望可以出OST。导演做了很多关于二战时期尤其是新加坡日殖时代（旧称昭南岛）功课，还原历史，照导演话说“我们新马人历史，我不拍谁来拍？”不过片中日本军官角色是不是过于美化了？二战真有这样无私帮女主最后还为爱献身的日本军官？最后快结束见缝插针和导演聊了几句，他说喜欢研究人性，喜欢东方元素和亚洲文化，下一部电影题材是聊斋。接下来，会去参加釜山国际电影节，台湾金马电影节，还会去东京，洛杉矶，国内会去厦门，中国也会上映（应该是下半年）国内的小伙伴可以留意看看。",
+   "author": "小丸子"
   },
   "movie.1538497": {
-   "text": "如果不与其探讨任何深入的亲缘，结局只是通过战斗打败反派后，又简单粗暴地把人关起来，那何必设定成亲姥姥呢，既然是纯黑到底的恶人的话，换个其他什么亲戚，甚至是毫无血缘关系的人也照样能偷取魔法天赋，这个角色关系对故事发展没有唯一必要性啊\n人物建模不好看，剧情太普通，还不唱歌😐此类魔法世界观除了witch女本位之外也并不新颖，小动物们就马马虎虎没有特别令人眼前一亮，虽然我是很支持，塑造单亲妈妈确实没啥提爹的必要，但仅限故事范围在孩子出生以后，既然解咒时探索了过往，却还避开提及任何男女之情的部分，这实在过于生硬刻意了",
-   "author": "栀紫"
+   "text": "结局设定成chosen witch其实是chosen witches不是更好吗？前面看到母女飞过那个双人雕像还以为是暗示呢。",
+   "author": "Zee"
   }
  }
 }

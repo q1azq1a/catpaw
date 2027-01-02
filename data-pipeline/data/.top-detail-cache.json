@@ -7244,5 +7244,589 @@
    "US"
   ],
   "checked_at": "2027-01-02T20:46:51+08:00"
+ },
+ "tv:89901": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2021-12-23",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:154825": {
+  "origin": [
+   "KR"
+  ],
+  "ended": true,
+  "lastAirDate": "2022-04-05",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:75095": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2019-11-03",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:96323": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2022-02-06",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:76546": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2013-02-25",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:64313": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2015-12-13",
+  "checked_at": "2027-01-02T22:03:08+08:00"
+ },
+ "tv:328412": {
+  "origin": [
+   "KR"
+  ],
+  "ended": true,
+  "lastAirDate": "2020-06-07",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:226796": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2026-07-31",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:68056": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2020-06-25",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:85554": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2016-04-28",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:96068": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2012-01-16",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:237313": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2024-03-11",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:239250": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "1995-08-14",
+  "checked_at": "2027-01-02T22:03:09+08:00"
+ },
+ "tv:89667": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2019-06-25",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:112017": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2009-03-16",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:99324": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2016-04-14",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:115194": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2021-01-31",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:329159": {
+  "origin": [
+   "US"
+  ],
+  "ended": false,
+  "lastAirDate": "2021-04-16",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:19338": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2009-06-14",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:61894": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2014-11-27",
+  "checked_at": "2027-01-02T22:03:10+08:00"
+ },
+ "tv:270425": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2010-03-29",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:90412": {
+  "origin": [
+   "JP"
+  ],
+  "ended": false,
+  "lastAirDate": "2026-10-04",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:156492": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2021-12-02",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:101760": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2004-05-29",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:76304": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2018-01-25",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:86965": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2023-01-23",
+  "checked_at": "2027-01-02T22:03:11+08:00"
+ },
+ "tv:81212": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2010-10-26",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:106899": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2021-04-22",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:133688": {
+  "origin": [
+   "HK"
+  ],
+  "ended": false,
+  "lastAirDate": "2026-02-08",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:37783": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2011-03-27",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:58775": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2012-06-09",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:64664": {
+  "origin": [
+   "GB",
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2014-01-30",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:125742": {
+  "origin": [
+   "HK"
+  ],
+  "ended": false,
+  "lastAirDate": "2005-08-17",
+  "checked_at": "2027-01-02T22:03:12+08:00"
+ },
+ "tv:157202": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2022-09-21",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:72438": {
+  "origin": [
+   "GB"
+  ],
+  "ended": false,
+  "lastAirDate": "2025-02-27",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:68672": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2011-11-23",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:98574": {
+  "origin": [
+   "DE"
+  ],
+  "ended": false,
+  "lastAirDate": "2023-03-05",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:257567": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2010-11-29",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:32374": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2010-04-04",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:102355": {
+  "origin": [
+   "JP"
+  ],
+  "ended": true,
+  "lastAirDate": "2021-01-02",
+  "checked_at": "2027-01-02T22:03:13+08:00"
+ },
+ "tv:227546": {
+  "origin": [
+   "HK"
+  ],
+  "ended": true,
+  "lastAirDate": "1997-08-15",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:113112": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2020-09-24",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:97608": {
+  "origin": [
+   "KR"
+  ],
+  "ended": true,
+  "lastAirDate": "2020-01-30",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:60781": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2025-02-09",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:101205": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2025-07-28",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:66652": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2016-01-09",
+  "checked_at": "2027-01-02T22:03:14+08:00"
+ },
+ "tv:80949": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2015-03-30",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:85436": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2018-03-15",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:66738": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2016-06-18",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:97420": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2024-08-13",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:130459": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2021-06-27",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:73910": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2020-02-19",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:100547": {
+  "origin": [
+   "JP"
+  ],
+  "ended": true,
+  "lastAirDate": "2017-09-02",
+  "checked_at": "2027-01-02T22:03:15+08:00"
+ },
+ "tv:57066": {
+  "origin": [
+   "RU"
+  ],
+  "ended": true,
+  "lastAirDate": "2014-05-07",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:75093": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2015-06-29",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:100688": {
+  "origin": [],
+  "ended": false,
+  "lastAirDate": "2013-04-12",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:88307": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2019-05-08",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:294331": {
+  "origin": [
+   "TW",
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2017-08-31",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:9549": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "1995-02-09",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:8650": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2005-12-21",
+  "checked_at": "2027-01-02T22:03:16+08:00"
+ },
+ "tv:135546": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2021-10-31",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:19744": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2009-03-18",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:71895": {
+  "origin": [
+   "US"
+  ],
+  "ended": true,
+  "lastAirDate": "2015-11-18",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:226889": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2015-12-01",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:316708": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2018-09-08",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:250973": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2018-12-27",
+  "checked_at": "2027-01-02T22:03:17+08:00"
+ },
+ "tv:59615": {
+  "origin": [
+   "US"
+  ],
+  "ended": false,
+  "lastAirDate": "2016-12-31",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:196997": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2016-07-26",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:195427": {
+  "origin": [
+   "GB"
+  ],
+  "ended": false,
+  "lastAirDate": "2016-05-25",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:219992": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2023-02-09",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:84345": {
+  "origin": [
+   "CN"
+  ],
+  "ended": true,
+  "lastAirDate": "2018-11-11",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:20574": {
+  "origin": [
+   "GB"
+  ],
+  "ended": true,
+  "lastAirDate": "2008-06-15",
+  "checked_at": "2027-01-02T22:03:18+08:00"
+ },
+ "tv:76476": {
+  "origin": [
+   "CN"
+  ],
+  "ended": false,
+  "lastAirDate": "2017-12-30",
+  "checked_at": "2027-01-02T22:03:18+08:00"
  }
 }
