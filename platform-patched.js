@@ -6,10 +6,10 @@
 WidgetMetadata = {
   id: "rex.platform.patched",
   title: "影剧榜单",
-  description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
+  description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、高分少儿、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.51",
+  version: "2.2.53",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -857,7 +857,7 @@ WidgetMetadata = {
       type: "video",
       cacheDuration: 3600,
       params: [
-        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（国内+国外）", value: "all" }, { title: "国内综艺", value: "domestic" }, { title: "国外综艺", value: "foreign" }] },
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（豆瓣+IMDb+TMDB）", value: "all" }, { title: "国内综艺", value: "domestic" }, { title: "国外综艺", value: "foreign" }, { title: "IMDb", value: "imdb" }, { title: "TMDB", value: "tmdb" }] },
         { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "国内", value: "cn" }, { title: "美国", value: "us" }, { title: "韩国", value: "kr" }, { title: "日本", value: "jp" }, { title: "其他", value: "other" }] },
         { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
         { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
@@ -974,6 +974,22 @@ WidgetMetadata = {
         { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
         { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
         { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "历史", value: "历史" }, { title: "传记", value: "传记" }, { title: "自然", value: "自然" }, { title: "社会", value: "社会" }, { title: "音乐", value: "音乐" }, { title: "体育", value: "体育" }, { title: "犯罪", value: "犯罪" }, { title: "剧情", value: "剧情" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedTopKids",
+      title: "高分少儿（合并）",
+      functionName: "loadMergedTopKids",
+      type: "video",
+      cacheDuration: 604800,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（豆瓣+CSM+IMDb+TMDB）", value: "all" }, { title: "豆瓣", value: "douban" }, { title: "CSM适龄", value: "csm" }, { title: "IMDb", value: "imdb" }, { title: "TMDB", value: "tmdb" }] },
+        { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "中国", value: "cn" }, { title: "美国", value: "us" }, { title: "英国", value: "gb" }, { title: "其他", value: "other" }] },
+        { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
+        { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
+        { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "儿童", value: "儿童" }, { title: "动画", value: "动画" }, { title: "家庭", value: "家庭" }, { title: "喜剧", value: "喜剧" }, { title: "冒险", value: "冒险" }, { title: "剧情", value: "剧情" }] },
         { name: "page", title: "页码", type: "page", startPage: 1 },
         { name: "language", title: "语言", type: "language", value: "zh-CN" }
       ]
@@ -3177,7 +3193,8 @@ const GENRE_RANK_GENRES = {
   drama: { movie: "18", tv: "18" },
   fantasy: { movie: "14", tv: "10765" },
   animation: { movie: "16", tv: "16" },
-  documentary: { movie: "99", tv: "99" }
+  documentary: { movie: "99", tv: "99" },
+  kids: { movie: "10751", tv: "10762" }
 };
 const GENRE_RANK_REGIONS = {
   all: "", cn: "CN", hk: "HK", tw: "TW", hktw: "HK|TW", jp: "JP", kr: "KR",
@@ -3659,18 +3676,83 @@ async function loadMergedLatestJpKr(params = {}) {
     ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page }); }]
   ], { mergeByDate: true });
 }
+// 热门综艺三源 RRF（2027-01-03 用户定）：豆瓣45/IMDb35/TMDB20、k=10
+// （豆瓣国内27+国外18，沿原国内60/国外40比例拆分）。IMDb/TMDB 源由
+// 管道预构建 data/hot-variety.json（IMDb advancedTitleSearch
+// Reality-TV/Talk-Show/Game-Show 热度候选 + TMDB discover
+// genre10764|10767 近1年播出候选，两源均已按 TMDB detail 最新季
+// 首播近365天过滤，匹配/detail 增量缓存）；模块再做近365天守卫。
+// 豆瓣源用 _noSupplement 纯热榜，避免 TMDB 补尾与 TMDB 源重复计分。
+// 文件拉不到/两源全空时回退现行豆瓣国内60/国外40；单源筛选原序。
+async function __pfHotShowItems(rawList, page) {
+  var today = TmdbInfo.todayStr();
+  var cutoffDate = new Date(today + "T00:00:00Z");
+  cutoffDate.setUTCDate(cutoffDate.getUTCDate() - 365);
+  var cutoff = cutoffDate.toISOString().slice(0, 10);
+  var ordered = (Array.isArray(rawList) ? rawList : []).map(function (raw, i) { return [raw, i]; }).sort(function (a, b) {
+    var ra = Number(a[0] && a[0].rank), rb = Number(b[0] && b[0].rank);
+    if (!(ra > 0)) ra = Infinity;
+    if (!(rb > 0)) rb = Infinity;
+    return (ra - rb) || (a[1] - b[1]);
+  });
+  var seen = {}, items = [];
+  ordered.forEach(function (pair) {
+    var raw = pair[0];
+    if (!raw || !raw.title || (raw.mediaType && raw.mediaType !== "tv")) return;
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    if (!id || seen[id]) return;
+    var gids = (Array.isArray(raw.genreIds) ? raw.genreIds : []).map(function (g) { return Math.floor(Number(g)) || 0; });
+    if (!gids.includes(10764) && !gids.includes(10767)) return;
+    var latest = String(raw.latestSeasonDate || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(latest) || latest < cutoff || latest > today) return;
+    seen[id] = 1;
+    var date = String(raw.releaseDate || "");
+    var vote = Number(raw.rating) || 0;
+    var premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    items.push({
+      id: "tmdb:tv:" + id, link: "tmdb:tv:" + id,
+      type: "url", mediaType: "tv", title: raw.title,
+      genreTitle: raw.genreTitle || (gids.includes(10767) ? "脱口秀" : "真人秀"),
+      releaseDate: date,
+      description: [premiere, raw.description || raw.overview || ""].filter(Boolean).join("\n"),
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: vote > 0 ? Math.round(vote * 10) / 10 : 0,
+      _origin: (Array.isArray(raw.origin) ? raw.origin : []).map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean),
+      _voteCount: Number(raw.voteCount) || 0,
+      _popularity: Number(raw.popularity) || 0
+    });
+  });
+  var p0 = Math.max(1, parseInt(page, 10) || 1);
+  items = items.slice((p0 - 1) * 40, p0 * 40);
+  if (!items.length) return [];
+  return TmdbInfo.apply(items, { exposeAiring: true, exposeOrigin: true, exposeHeat: true });
+}
 async function loadMergedHotShows(params = {}) {
   var page = params.page || 1;
+  var src = ["all", "domestic", "foreign", "imdb", "tmdb"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
   var region = __pfRegionOf(params, ["all", "cn", "us", "kr", "jp", "other"]);
   var reshape = __pfReshapeOf(params, ["真人秀","脱口秀","综艺","喜剧","音乐"]);
-  // 豆瓣热榜管道无 voteCount，heat 排序为空转重排（Danf V2 改 default
-  // 保豆瓣原序）；地区/排序筛选时候选加深两页回填，origin 靠富集判定。
   var cand = (region !== "all" || reshape.reshaping) ? 2 : 1;
-  var doubanOpts = { _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand };
-  return __pfMerged(params, [
+  var doubanOpts = { _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true };
+  var data = await Utils.fetch("hot-variety.json").catch(function () { return null; });
+  var sources = (data && typeof data === "object" && !Array.isArray(data) && data.sources) || {};
+  var hasImdb = Array.isArray(sources.imdb) && sources.imdb.length > 0;
+  var hasTmdb = Array.isArray(sources.tmdb) && sources.tmdb.length > 0;
+  if ((src === "imdb" && !hasImdb) || (src === "tmdb" && !hasTmdb)) return [];
+  var weights = function (lists, chosen) {
+    var table = (hasImdb || hasTmdb)
+      ? { domestic: 27, foreign: 18, imdb: 35, tmdb: 20 }
+      : { domestic: 60, foreign: 40, imdb: 0, tmdb: 0 };
+    return chosen.map(function (d, i) {
+      return (Array.isArray(lists[i]) && lists[i].length) ? (table[d[0]] || 0) : 0;
+    });
+  };
+  return __pfMerged(Object.assign({}, params, { source: src }), [
     ["domestic", function () { return loadDouban(Object.assign({ channel: "show_domestic", sort_type: "default", page: page }, doubanOpts)); }],
-    ["foreign", function () { return loadDouban(Object.assign({ channel: "show_foreign", sort_type: "default", page: page }, doubanOpts)); }]
-  ], Object.assign({ region: region, otherExclude: ["CN", "US", "KR", "JP"], weights: [60, 40] }, reshape));
+    ["foreign", function () { return loadDouban(Object.assign({ channel: "show_foreign", sort_type: "default", page: page }, doubanOpts)); }],
+    ["imdb", function () { return __pfHotShowItems(sources.imdb, page); }],
+    ["tmdb", function () { return __pfHotShowItems(sources.tmdb, page); }]
+  ], Object.assign({ region: region, otherExclude: ["CN", "US", "KR", "JP"], weights: weights }, reshape));
 }
 async function loadMergedHotAnime(params = {}) {
   var page = params.page || 1;
@@ -4123,6 +4205,81 @@ async function loadMergedTopDocumentary(params = {}) {
   }
   var rawPool = valid.filter(function (raw) {
     return __pfTypeMatch({ genreTitle: raw.genreTitle || "纪录片" }, reshape.type);
+  });
+  var sortedRaw = __pfSortMerged(rawPool.map(function (raw) {
+    return { raw: raw, rating: Number(raw.rating) || 0, releaseDate: String(raw.releaseDate || "") };
+  }), reshape.sort).map(function (x) { return x.raw; });
+  var pageItems = sortedRaw.slice((page - 1) * 40, page * 40).map(mapItem);
+  var enriched = await TmdbInfo.apply(pageItems, { exposeAiring: true, exposeHeat: true });
+  return __pfStripInternal(enriched);
+}
+
+// 高分·少儿合并入口（2027-01-03 用户定）：管道预构建 data/top-kids.json，
+// CSM 年龄门 6+ 过滤，豆瓣25/CSM35/IMDb25/TMDB15 RRF k=10，
+// 科普+10%/英文+5% 公式加成均在管道合并序 items 内完成；
+// all 用 items，单源用 sources 原序；地区/类型/排序全量过滤再分页，
+// 只富集当页。文件拉不到/全空回退 TMDB discover 儿童 genre10762
+// 高分（单源回退，source=douban/csm/imdb 时返空不冒充）。
+async function loadMergedTopKids(params = {}) {
+  var page = Math.max(1, parseInt(params.page, 10) || 1);
+  var src = ["all", "douban", "csm", "imdb", "tmdb"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
+  var region = __pfRegionOf(params, ["all", "cn", "us", "gb", "other"]);
+  var reshape = __pfReshapeOf(params, ["儿童", "动画", "家庭", "喜剧", "冒险", "剧情"]);
+  var data = await Utils.fetch("top-kids.json").catch(function () { return null; });
+  var sources = (data && typeof data === "object" && !Array.isArray(data) && data.sources) || {};
+  var mergedList = (data && Array.isArray(data.items)) ? data.items : [];
+  var srcList = src !== "all" && Array.isArray(sources[src]) ? sources[src] : [];
+  if (!mergedList.length && !srcList.length) {
+    if (src === "douban" || src === "csm" || src === "imdb") return [];
+    var needPool = region !== "all" || reshape.reshaping;
+    var fallback = await loadGenreRank({ sort_by: "tv", genre: "kids", region: "all", order_rule: "rating", page: page, _exposeAiring: needPool, _exposeOrigin: needPool, _exposeHeat: needPool, _returnCandidates: needPool }).catch(function () { return []; });
+    if (!needPool) return fallback;
+    if (fallback.length === 1 && fallback[0] && fallback[0].type === "text") return fallback;
+    var pool = fallback.filter(function (it) {
+      return __pfRegionMatch(it && it._origin, region, ["CN", "US", "GB"])
+        && __pfStatusMatch(it, reshape.status) && __pfTypeMatch(it, reshape.type);
+    });
+    return __pfStripInternal(__pfSortMerged(pool, reshape.sort).slice(0, 40));
+  }
+  var rawList = src !== "all" ? srcList : mergedList;
+  var seen = new Set(), valid = [];
+  for (var i = 0; i < rawList.length; i++) {
+    var raw = rawList[i];
+    if (!raw || !raw.title) continue;
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    if (!id || seen.has(id)) continue;
+    seen.add(id);
+    if (!__pfRegionMatch(raw.origin || raw.origin_country, region, ["CN", "US", "GB"])) continue;
+    valid.push(raw);
+  }
+  var mapItem = function (raw) {
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    var date = String(raw.releaseDate || "");
+    var premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    var desc = String(raw.description || "");
+    if (premiere && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(desc)) desc = [premiere, desc].filter(Boolean).join("\n");
+    var ended = typeof raw.ended === "boolean" ? raw.ended : null;
+    return {
+      id: "tmdb:tv:" + id, link: "tmdb:tv:" + id,
+      type: "url", mediaType: "tv", title: raw.title,
+      genreTitle: raw.genreTitle || "儿童", releaseDate: date,
+      description: desc,
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Math.round(Number(raw.rating) * 10) / 10 : 0,
+      _ended: ended, _lastAir: "", _seasonPremiere: "",
+      _voteCount: Number(raw.voteCount || raw.vote_count) || 0,
+      _popularity: Number(raw.popularity) || 0
+    };
+  };
+  if (reshape.status !== "all" || reshape.sort === "heat") {
+    var allItems = await TmdbInfo.apply(valid.map(mapItem), { exposeAiring: true, exposeHeat: true });
+    var filtered = allItems.filter(function (it) {
+      return __pfStatusMatch(it, reshape.status) && __pfTypeMatch(it, reshape.type);
+    });
+    return __pfStripInternal(__pfSortMerged(filtered, reshape.sort).slice((page - 1) * 40, page * 40));
+  }
+  var rawPool = valid.filter(function (raw) {
+    return __pfTypeMatch({ genreTitle: raw.genreTitle || "儿童" }, reshape.type);
   });
   var sortedRaw = __pfSortMerged(rawPool.map(function (raw) {
     return { raw: raw, rating: Number(raw.rating) || 0, releaseDate: String(raw.releaseDate || "") };

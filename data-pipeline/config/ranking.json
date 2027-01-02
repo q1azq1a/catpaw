@@ -46,5 +46,19 @@
   "k": 10,
   "window_days": 365,
   "cap": 40
+ },
+ "top_kids": {
+  "weights": {
+   "douban": 25,
+   "csm": 35,
+   "imdb": 25,
+   "tmdb": 15
+  },
+  "k": 10,
+  "age_gate": 6,
+  "science_bonus": 0.1,
+  "english_bonus": 0.05,
+  "cap": 100,
+  "update_days": 7
  }
 }

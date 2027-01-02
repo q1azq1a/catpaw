@@ -1215,15 +1215,15 @@ def build_hot_variety(matcher: TmdbMatcher,
 
 
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "hotdoc", "hotshow", "top", "anime")
+SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "hotdoc", "hotshow", "top", "anime", "kids")
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="骨朵/动画疯/Bangumi/IMDb 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer,imdb,hotdoc,hotshow,top,anime"
-                         "（imdb=IMDb Most Popular，hotdoc=热门纪录片，hotshow=热门综艺，top=高分三榜，anime=最新·动漫）")
+                    help="逗号分隔：guduo,bangumi,anigamer,imdb,hotdoc,hotshow,top,anime,kids"
+                         "（imdb=IMDb Most Popular，hotdoc=热门纪录片，hotshow=热门综艺，top=高分三榜，anime=最新·动漫，kids=高分少儿）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -1360,6 +1360,30 @@ def main(argv: list[str] | None = None) -> int:
             failures += 1
             status["sources"]["anime"] = {"ok": False, "reason": str(e)}
             print(f"[anime] 失败：{e}（保留上一版 anime-latest.json）",
+                  file=sys.stderr)
+
+    if "kids" in only:
+        # 高分少儿预构建（top-kids.json）：CSM 年龄门6+前100周更 + 豆瓣/IMDb/TMDB
+        # 四源 RRF 豆瓣25/CSM35/IMDb25/TMDB15，科普+10%/英文+5% 公式加成。
+        # 失败保留上一版、不拖垮其他源。
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import build_top_kids
+            kids_report = build_top_kids.build_all(out)
+            status["sources"]["kids"] = {
+                "ok": kids_report["ok"], "file": kids_report["file"],
+                "count": kids_report["count"],
+                "tmdb_calls": kids_report["tmdb_calls"]}
+            if kids_report.get("error"):
+                status["sources"]["kids"]["error"] = kids_report["error"]
+                status["sources"]["kids"]["retained_previous"] = \
+                    kids_report.get("retained_previous", False)
+            if not kids_report["ok"]:
+                failures += 1
+        except Exception as e:
+            failures += 1
+            status["sources"]["kids"] = {"ok": False, "reason": str(e)}
+            print(f"[kids] 失败：{e}（保留上一版 top-kids.json）",
                   file=sys.stderr)
 
     matcher.save_cache()
