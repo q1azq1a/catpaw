@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "豆瓣、TMDB、IMDb、Bangumi 高分剧集与电影榜单，分类页做满 250–400 条分页，来源、地区、类型筛选与评分、时间、热度排序，集数与评分角标。（Danf 维护，fork 自阿米诺斯，致谢原作者）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.50",
+  version: "1.3.51",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6284,7 +6284,40 @@ function __ysMergeKeys(it){
   if(t) keys.push("t:"+t);
   return keys;
 }
-function __ysMergeLists(lists,cap){
+function __ysMergeDupDate(kept,it){
+  var kd=String(kept.releaseDate||""), dd=String(it.releaseDate||"");
+  var keptTv = kept.mediaType==="tv" || /^(?:更新至\d+集|全\d+集)$/.test(String(kept.durationText||""));
+  if(/^\d{4}-\d{2}-\d{2}$/.test(dd)&&(!/^\d{4}-\d{2}-\d{2}$/.test(kd)||(keptTv&&dd>kd))){
+    kept.releaseDate=dd; __ysInsertPremiere(kept,dd);
+    if(typeof kept.subtitle==="string"&&kept.subtitle){
+      kept.subtitle = /^\d{4}-\d{2}/.test(kept.subtitle)
+        ? kept.subtitle.replace(/^\d{4}-\d{2}/, dd.slice(0,7))
+        : dd.slice(0,7) + (/^\d/.test(kept.subtitle) ? "·" : "  ") + kept.subtitle;
+    }
+  } else if(/^\d{4}-\d{2}-\d{2}$/.test(kd)){ __ysInsertPremiere(kept,kd); }
+}
+// 热门合并 RRF（2027-01-03 用户定）：score=Σ 权重/(10+名次)，豆瓣60/TMDB40
+// （多源按源权重拆分）；重复条目各源名次都计分，日期补齐同交错版。
+function __ysMergeRRF(lists,weights,cap){
+  var byKey={},entries=[];
+  lists.forEach(function(arr,li){
+    var w=Number((weights||[])[li])||0;
+    (arr||[]).forEach(function(it,idx){
+      if(!it||!it.title) return;
+      var ks=__ysMergeKeys(it), e=null;
+      ks.forEach(function(k){ if(!e&&byKey[k]) e=byKey[k]; });
+      if(!e){ e={it:it,score:0,best:idx+1,ord:entries.length}; entries.push(e); }
+      else if(e.it!==it){ __ysMergeDupDate(e.it,it); }
+      ks.forEach(function(k){ byKey[k]=e; });
+      e.score+=w/(10+idx+1);
+      if(idx+1<e.best) e.best=idx+1;
+    });
+  });
+  entries.sort(function(a,b){ return (b.score-a.score)||(a.best-b.best)||(a.ord-b.ord); });
+  return entries.slice(0,cap).map(function(e){ return e.it; });
+}
+function __ysMergeLists(lists,cap,weights){
+  if(weights) return __ysMergeRRF(lists,weights,cap);
   var seen={},out=[],idx=0,more=true;
   while(more&&out.length<cap){ more=false;
     for(var li=0;li<lists.length;li++){ var arr=lists[li]||[];
@@ -6344,13 +6377,13 @@ async function __ysTmdbRawList(endpoint,params,kind,mapFn,opts){
   items.forEach(function(it){delete it.voteCount;delete it.popularity;delete it.adult;delete it.originCountry;delete it.originalLanguage;});
   return __ysWrapEntry(async function(){return items;},{},kind);
 }
-async function __ysMerged(params,defs){
+async function __ysMerged(params,defs,weights){
   params=params||{}; var src=params.source||"all"; var page=Math.max(1,parseInt(params.page)||1);
   var chosen=defs.filter(function(d){return src==="all"||src===d[0];});
   var lists=await Promise.all(chosen.map(function(d){return Promise.resolve().then(d[1]).catch(function(){return[];});}));
   lists=lists.map(function(a){return Array.isArray(a)?a:[];});
   if(src!=="all") return lists[0]||[];
-  return __ysMergeLists(lists,40);
+  return __ysMergeLists(lists,40,weights);
 }
 async function loadMergedHotTV(params){
   var page=(params&&params.page)||1;
@@ -6595,7 +6628,7 @@ async function loadMergedHotMovies(params){
       return chosen[i][0]==="douban"?__ysFillMovieHeat(list).catch(function(){}):null;
     }));
   }
-  var pool=chosen.length>1?__ysMergeLists(lists,9999):(lists[0]||[]);
+  var pool=chosen.length>1?__ysMergeLists(lists,9999,[25,60,15]):(lists[0]||[]);
   var out=sort==="default"?pool.slice(0,40):__ysSortItems(pool,sort).slice((page-1)*40,page*40);
   out.forEach(function(it){
     delete it.voteCount;delete it.popularity;delete it.adult;

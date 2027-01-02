@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.46",
+  version: "2.2.47",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -3400,6 +3400,28 @@ function __pfMergeLists(lists, cap) {
   }
   return out;
 }
+// 热门合并 RRF（2027-01-03 用户定）：score=Σ 权重/(10+名次)，豆瓣侧60/TMDB侧40
+// （多源按源权重配置，见各入口 opts.weights）；去重多键同交错版，重复条目
+// 的各源名次都计分（多源共识奖励），保留首个出现的条目本体；同分按最佳
+// 名次、再按首现顺序。单源筛选不走此函数，保持原序。
+function __pfMergeRRF(lists, weights, cap) {
+  var byKey = {}, entries = [];
+  lists.forEach(function (arr, li) {
+    var w = Number((weights || [])[li]) || 0;
+    (arr || []).forEach(function (it, idx) {
+      if (!it || !it.title) return;
+      var ks = __pfMergeKeys(it);
+      var e = null;
+      ks.forEach(function (k) { if (!e && byKey[k]) e = byKey[k]; });
+      if (!e) { e = { it: it, score: 0, best: idx + 1, ord: entries.length }; entries.push(e); }
+      ks.forEach(function (k) { byKey[k] = e; });
+      e.score += w / (10 + idx + 1);
+      if (idx + 1 < e.best) e.best = idx + 1;
+    });
+  });
+  entries.sort(function (a, b) { return (b.score - a.score) || (a.best - b.best) || (a.ord - b.ord); });
+  return entries.slice(0, cap).map(function (e) { return e.it; });
+}
 // 热门国产/海外软排除真老剧（Danf V2）：TMDB 已完结（Ended/Canceled）
 // 且最后一集播出超 180 天、且最新季首播为空或亦超 180 天才排除；
 // 连载中、近期完结、新季刚开播、日期不可得（旧缓存无 lastAir）一律
@@ -3521,7 +3543,7 @@ async function __pfMerged(params, defs, opts) {
     // 排序/状态/类型作用于合并候选全量（各源候选合并去重后）再切 40，
     // 不只排当页；候选加深由各入口在 reshaping 时开启。
     var total = lists.reduce(function (n, l) { return n + l.length; }, 0);
-    var pool = src !== "all" ? (lists[0] || []) : __pfMergeLists(lists, total);
+    var pool = src !== "all" ? (lists[0] || []) : (opts.weights ? __pfMergeRRF(lists, opts.weights, total) : __pfMergeLists(lists, total));
     pool = pool.filter(function (it) {
       return __pfStatusMatch(it, opts.status) && __pfTypeMatch(it, opts.type);
     });
@@ -3533,7 +3555,7 @@ async function __pfMerged(params, defs, opts) {
     var single = lists[0] || [];
     return filtering ? single.slice(0, 40) : single;
   }
-  return __pfMergeLists(lists, 40);
+  return opts.weights ? __pfMergeRRF(lists, opts.weights, 40) : __pfMergeLists(lists, 40);
 }
 async function loadMergedLatestJpKr(params = {}) {
   var page = params.page || 1;
@@ -3553,7 +3575,7 @@ async function loadMergedHotShows(params = {}) {
   return __pfMerged(params, [
     ["domestic", function () { return loadDouban(Object.assign({ channel: "show_domestic", sort_type: "default", page: page }, doubanOpts)); }],
     ["foreign", function () { return loadDouban(Object.assign({ channel: "show_foreign", sort_type: "default", page: page }, doubanOpts)); }]
-  ], Object.assign({ region: region, otherExclude: ["CN", "US", "KR", "JP"] }, reshape));
+  ], Object.assign({ region: region, otherExclude: ["CN", "US", "KR", "JP"], weights: [60, 40] }, reshape));
 }
 async function loadMergedHotAnime(params = {}) {
   var page = params.page || 1;
@@ -3572,7 +3594,7 @@ async function loadMergedHotAnime(params = {}) {
   return __pfMerged(effective, [
     ["guoman", function () { return loadGuduo(Object.assign({ category: "动漫", page: page }, animeOpts)); }],
     ["bangumi", function () { return loadBangumi(Object.assign({ page: page }, animeOpts)); }]
-  ], reshape);
+  ], Object.assign({ weights: [60, 40] }, reshape));
 }
 
 // 热门国产/海外剧排除纪录片/动漫/综艺（下方已有专行，2027-01-02 用户定）：
@@ -3687,7 +3709,7 @@ async function loadMergedHotDomesticTV(params = {}) {
   var out = await __pfMerged(params, [
     ["douban", function () { return loadDouban({ channel: "tv_domestic", sort_type: "default", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoDocAnimeShow); }],
     ["tmdb", function () { return loadTmdbTrendingTV(true, page, { exposeAiring: true, exposeOrigin: true, exposeHeat: true, regionGroup: region === "hktw" ? "hktw" : "cn" }); }]
-  ], Object.assign({ filterStaleEnded: true, region: region }, reshape));
+  ], Object.assign({ filterStaleEnded: true, region: region, weights: [60, 40] }, reshape));
   return __pfNoDocAnimeShow(out);
 }
 async function loadMergedHotOverseasTV(params = {}) {
@@ -3703,7 +3725,7 @@ async function loadMergedHotOverseasTV(params = {}) {
     ["japanese", doubanSrc("tv_japanese")],
     ["korean", doubanSrc("tv_korean")],
     ["tmdb", function () { return loadTmdbTrendingTV(false, page, { exposeAiring: true, exposeOrigin: true, exposeHeat: true }); }]
-  ], Object.assign({ filterStaleEnded: true, region: region, otherExclude: ["US", "GB", "JP", "KR"] }, reshape));
+  ], Object.assign({ filterStaleEnded: true, region: region, otherExclude: ["US", "GB", "JP", "KR"], weights: [25, 15, 20, 40] }, reshape));
   return __pfNoDocAnimeShow(out);
 }
 async function loadMergedLatestOverseas(params = {}) {
