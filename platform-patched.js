@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.35",
+  version: "2.2.37",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -848,6 +848,42 @@ WidgetMetadata = {
       cacheDuration: 3600,
       params: [
         { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（国漫+Bangumi）", value: "all" }, { title: "国漫", value: "guoman" }, { title: "Bangumi", value: "bangumi" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedHotDomesticTV",
+      title: "热门国产剧（合并）",
+      functionName: "loadMergedHotDomesticTV",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（豆瓣+TMDB）", value: "all" }, { title: "豆瓣国产热榜", value: "douban" }, { title: "TMDB国产热门", value: "tmdb" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedHotOverseasTV",
+      title: "热门海外剧（合并）",
+      functionName: "loadMergedHotOverseasTV",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（欧美+日剧+韩剧+TMDB）", value: "all" }, { title: "欧美剧", value: "western" }, { title: "日剧", value: "japanese" }, { title: "韩剧", value: "korean" }, { title: "TMDB欧美热门", value: "tmdb" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedLatestOverseas",
+      title: "最新海外剧（合并）",
+      functionName: "loadMergedLatestOverseas",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（欧美+日剧+韩剧）", value: "all" }, { title: "欧美剧", value: "western" }, { title: "日剧", value: "japanese" }, { title: "韩剧", value: "korean" }] },
         { name: "page", title: "页码", type: "page", startPage: 1 },
         { name: "language", title: "语言", type: "language", value: "zh-CN" }
       ]
@@ -2945,7 +2981,7 @@ function genreRankGenreText(ids) {
   const names = (Array.isArray(ids) ? ids : []).map(id => GENRE_RANK_NAMES[Math.floor(Number(id)) || 0]).filter(Boolean);
   return names.join(", ");
 }
-async function fetchGenreRank(mediaType, genre, region, sortRule, page, filterYear) {
+async function fetchGenreRank(mediaType, genre, region, sortRule, page, filterYear, excludeGenres) {
   const map = GENRE_RANK_GENRES[genre] || GENRE_RANK_GENRES.all;
   const genreId = map[mediaType] || "";
   const origin = GENRE_RANK_REGIONS[region] || "";
@@ -2954,6 +2990,7 @@ async function fetchGenreRank(mediaType, genre, region, sortRule, page, filterYe
     : "popularity.desc";
   const params = { language: "zh-CN", page, sort_by: sortBy, include_adult: false, include_video: false };
   if (genreId) params.with_genres = genreId;
+  if (excludeGenres) params.without_genres = excludeGenres;
   if (origin) params.with_origin_country = origin;
   params["vote_count.gte"] = sortRule === "rating" ? 200 : 10;
   if (sortRule === "time") {
@@ -3001,8 +3038,8 @@ async function loadGenreRank(params = {}) {
   try {
     if (mediaType === "all") {
       const [movies, tvs] = await Promise.all([
-        fetchGenreRank("movie", genre, region, sortRule, page, params.filter_year),
-        fetchGenreRank("tv", genre, region, sortRule, page, params.filter_year)
+        fetchGenreRank("movie", genre, region, sortRule, page, params.filter_year, params.exclude_genres),
+        fetchGenreRank("tv", genre, region, sortRule, page, params.filter_year, params.exclude_genres)
       ]);
       items = movies.concat(tvs);
       items.sort((a, b) => sortRule === "time" ? (new Date(b._date) - new Date(a._date))
@@ -3010,7 +3047,7 @@ async function loadGenreRank(params = {}) {
         : (b._popularity - a._popularity));
       items = items.slice(0, 40);
     } else if (mediaType === "movie" || mediaType === "tv") {
-      items = await fetchGenreRank(mediaType, genre, region, sortRule, page, params.filter_year);
+      items = await fetchGenreRank(mediaType, genre, region, sortRule, page, params.filter_year, params.exclude_genres);
     } else {
       items = [];
     }
@@ -3136,7 +3173,7 @@ async function __pfMerged(params, defs) {
   var chosen = defs.filter(function (d) { return src === "all" || src === d[0]; });
   if (!chosen.length) chosen = defs;
   var lists = await Promise.all(chosen.map(function (d) {
-    return Promise.resolve().then(d[1]).then(function (a) { return Array.isArray(a) ? a : []; }).catch(function () { return []; });
+    return Promise.resolve().then(d[1]).then(function (a) { return Array.isArray(a) ? a.filter(function (it) { return it && it.title && it.id !== "empty" && it.type !== "text"; }) : []; }).catch(function () { return []; });
   }));
   if (src !== "all") return lists[0] || [];
   return __pfMergeLists(lists, 40);
@@ -3160,6 +3197,31 @@ async function loadMergedHotAnime(params = {}) {
   return __pfMerged(params, [
     ["guoman", function () { return loadGuduo({ category: "动漫", page: page }); }],
     ["bangumi", function () { return loadBangumi({ page: page }); }]
+  ]);
+}
+
+async function loadMergedHotDomesticTV(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["douban", function () { return loadDouban({ channel: "tv_domestic", sort_type: "heat", page: page }); }],
+    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "cn", order_rule: "popularity", exclude_genres: "16", page: page }); }]
+  ]);
+}
+async function loadMergedHotOverseasTV(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["western", function () { return loadDouban({ channel: "tv_american", sort_type: "heat", page: page }); }],
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "heat", page: page }); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "heat", page: page }); }],
+    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "popularity", page: page }); }]
+  ]);
+}
+async function loadMergedLatestOverseas(params = {}) {
+  var page = params.page || 1;
+  return __pfMerged(params, [
+    ["western", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "time", page: page }); }],
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "updated", page: page }); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page }); }]
   ]);
 }
 
