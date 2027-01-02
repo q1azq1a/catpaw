@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.31",
+    version: "2.2.32",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -899,6 +899,95 @@ function interleaveDedupe(lists, cap) {
     }
     return out;
 }
+// ===== 动漫更新统一「检测到更新时间」排序 (v2.2.32, 用户同理扩展) =====
+// 上游不暴露可比更新时间戳, 但 continu(集数/排期文本, mapItem 落 subtitle)
+// 变化即新集信号: 持久记录每条 id 的 continu 状态与状态变化检测时刻,
+// 三频道合并按检测时刻降序, 即以国漫为基准、日漫/剧场出现或更新一次
+// 就记录一次, 逐步形成真实更新序。剧场版旧片无变化自然沉后, 不再需要
+// 单独的已见降权。
+// 记录存 Widget.storage(本模块隔离) updateSeen:v1 = {上游id: [continu, 检测时刻]},
+// 上限600条(超限删检测时刻最旧), 90天过期清理。
+// 首次安装/无记录基线: 整页三频道条目记为基线(同一时刻), 展示保持原交错序
+// 不洗牌; 之后 continu 变化或新条目进原生前列, 检测时刻刷新顶到前面。
+// 深位(名次>=15)首次出现的未见条目多为旧片回榜, 只记基线时刻不顶前,
+// 防旧片轮流冒头。同批同检测时刻按名次+频道序(国漫/日漫/剧场)兜底,
+// 等价原交错序。入口 cacheDuration=3600, 检测粒度即刷新粒度(约1小时),
+// 同一小时内多次更新只记一次、顺序按名次。
+// 只在合并视图(channel=all、最新更新序、第1页、无状态/年份筛选)记录与重排;
+// 分类页单频道走 loadList 原生更新序, 翻页/热门/综合排序不记录不重排。
+var UPDATE_SEEN_KEY = "updateSeen:v1";
+var UPDATE_SEEN_MAX = 600;
+var UPDATE_SEEN_TTL = 90 * 86400000;
+var UPDATE_FRESH_RANK = 15;
+function updateSeenLoad(now) {
+    var map = {};
+    try {
+        var v = Widget.storage.get(UPDATE_SEEN_KEY);
+        if (v && typeof v === "object") map = v;
+    } catch (e) {}
+    var changed = false;
+    Object.keys(map).forEach(function (k) {
+        var rec = map[k];
+        if (!Array.isArray(rec) || rec.length < 2 || now - Number(rec[1]) > UPDATE_SEEN_TTL) {
+            delete map[k]; changed = true;
+        }
+    });
+    return {map: map, changed: changed};
+}
+function updateSeenSave(map) {
+    var keys = Object.keys(map).sort(function (a, b) { return Number(map[a][1]) - Number(map[b][1]); });
+    while (keys.length > UPDATE_SEEN_MAX) { delete map[keys.shift()]; }
+    try { Widget.storage.set(UPDATE_SEEN_KEY, map); } catch (e) {}
+}
+// 纯排序+记录: lists=[国漫,日漫,剧场版], store 为 updateSeen 记录表(原地更新),
+// now 为本次检测时刻。返回展示序(去重封顶40)与记录表是否有变化。
+function orderLatestAnime(lists, store, now) {
+    var baseline = Object.keys(store).length === 0;
+    var minT = now;
+    Object.keys(store).forEach(function (k) { if (Number(store[k][1]) < minT) minT = Number(store[k][1]); });
+    var dirty = false;
+    var cand = [];
+    lists.forEach(function (arr, li) {
+        (arr || []).forEach(function (it, idx) {
+            if (!it || !it.title) return;
+            var id = String(it.link || it.id || "");
+            var state = String(it.subtitle || "");
+            var t;
+            if (!id) {
+                t = minT;
+            } else if (baseline) {
+                if (!store[id]) { store[id] = [state, now]; dirty = true; }
+                t = now;
+            } else if (!store[id]) {
+                // 新条目进原生前列 = 新上架/刚更新, 记本次时刻顶前;
+                // 深位未见 = 旧片回榜, 记最旧时刻沉后, 之后变化再顶前
+                t = idx < UPDATE_FRESH_RANK ? now : minT;
+                store[id] = [state, t];
+                dirty = true;
+            } else if (String(store[id][0]) !== state) {
+                store[id] = [state, now];
+                t = now;
+                dirty = true;
+            } else {
+                t = Number(store[id][1]);
+            }
+            cand.push({it: it, t: t, rank: idx, ch: li});
+        });
+    });
+    cand.sort(function (a, b) {
+        if (b.t !== a.t) return b.t - a.t;
+        if (a.rank !== b.rank) return a.rank - b.rank;
+        return a.ch - b.ch;
+    });
+    var seen = {}, out = [];
+    for (var i = 0; i < cand.length && out.length < PAGE_SIZE; i++) {
+        var ks = mergeKeysOf(cand[i].it);
+        if (ks.some(function (k) { return seen[k]; })) continue;
+        ks.forEach(function (k) { seen[k] = 1; });
+        out.push(cand[i].it);
+    }
+    return {items: out, dirty: dirty, baseline: baseline};
+}
 async function loadLatestAnime(params) {
     params = params || {};
     var channel = String(params.channel || "all");
@@ -909,9 +998,30 @@ async function loadLatestAnime(params) {
     var lists = await Promise.all(channels.map(function (ch) {
         return loadListRaw(Object.assign({}, params, {channel: ch})).catch(function () { return []; });
     }));
-    var merged = interleaveDedupe(lists, PAGE_SIZE);
+    var page = Number(params.page || 1);
+    var sortBy = String(params.sortBy || "addtime");
+    var track = page <= 1 && sortBy === "addtime"
+        && String(params.filter_status || "all") === "all" && !params.filter_year;
+    var merged;
+    if (track) {
+        var loaded = updateSeenLoad(Date.now());
+        var ordered = orderLatestAnime(lists, loaded.map, Date.now());
+        merged = ordered.items;
+        if (loaded.changed || ordered.dirty) updateSeenSave(loaded.map);
+    } else {
+        merged = interleaveDedupe(lists, PAGE_SIZE);
+    }
     var resolved = await resolveTmdb(merged, undefined, airingOn(params), nativeOn(params));
-    return interleaveDedupe([resolved], PAGE_SIZE);
+    // 富集后只去重不重排, 保持检测更新时间序
+    var seenK = {}, out = [];
+    resolved.forEach(function (it) {
+        var ks = mergeKeysOf(it);
+        if (it && it.title && !ks.some(function (k) { return seenK[k]; })) {
+            ks.forEach(function (k) { seenK[k] = 1; });
+            out.push(it);
+        }
+    });
+    return out.slice(0, PAGE_SIZE);
 }
 // ===== 搜索 =====
 // 上游搜索实测 (2026-12-05): 标题包含匹配 (另有别名匹配, 如搜海贼王返回航海王剧场版),

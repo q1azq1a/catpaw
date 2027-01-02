@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.47",
+  version: "1.3.48",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1127,7 +1127,7 @@ WidgetMetadata = {
         { name: "page", title: "页码", type: "page", startPage: 1 }
         ]
     },
-    {title:"热门剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotTV",functionName:"loadMergedHotTV",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"全球",value:"global"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"热门电影（合并）",description:"近90天首映多源合并去重，分类可筛来源/地区/排序",requiresWebView:false,id:"loadMergedHotMovies",functionName:"loadMergedHotMovies",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB周趋势",value:"trending"},{title:"豆瓣",value:"douban"},{title:"TMDB热度补充",value:"discover"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他",value:"OTHER"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分剧集（合并）",description:"多源合并去重，分类可筛来源/地区/类型/状态/排序",requiresWebView:false,id:"loadMergedTopTV",functionName:"loadMergedTopTV",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他欧洲",value:"EU"},{title:"其他",value:"OTHER"}]},{name:"type",title:"类型",type:"enumeration",value:"",enumOptions:[{title:"全部类型",value:""},{title:"剧情",value:"剧情"},{title:"喜剧",value:"喜剧"},{title:"动作",value:"动作"},{title:"犯罪",value:"犯罪"},{title:"悬疑",value:"悬疑"},{title:"科幻",value:"科幻"},{title:"爱情",value:"爱情"},{title:"家庭",value:"家庭"},{title:"历史",value:"历史"},{title:"战争",value:"战争"},{title:"奇幻",value:"奇幻"},{title:"惊悚",value:"惊悚"}]},{name:"status",title:"状态",type:"enumeration",value:"",enumOptions:[{title:"全部状态",value:""},{title:"连载",value:"ongoing"},{title:"完结",value:"ended"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分电影（合并）",description:"多源合并去重，分类可筛来源/地区/类型/排序",requiresWebView:false,id:"loadMergedTopMovies",functionName:"loadMergedTopMovies",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他欧洲",value:"EU"},{title:"其他",value:"OTHER"}]},{name:"type",title:"类型",type:"enumeration",value:"",enumOptions:[{title:"全部类型",value:""},{title:"剧情",value:"剧情"},{title:"喜剧",value:"喜剧"},{title:"动作",value:"动作"},{title:"犯罪",value:"犯罪"},{title:"悬疑",value:"悬疑"},{title:"科幻",value:"科幻"},{title:"爱情",value:"爱情"},{title:"家庭",value:"家庭"},{title:"历史",value:"历史"},{title:"战争",value:"战争"},{title:"奇幻",value:"奇幻"},{title:"惊悚",value:"惊悚"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},
+    {title:"热门剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotTV",functionName:"loadMergedHotTV",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"全球",value:"global"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"热门电影（合并）",description:"近180天首映多源合并去重，分类可筛来源/地区/排序",requiresWebView:false,id:"loadMergedHotMovies",functionName:"loadMergedHotMovies",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB周趋势",value:"trending"},{title:"豆瓣",value:"douban"},{title:"TMDB热度补充",value:"discover"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他",value:"OTHER"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分剧集（合并）",description:"多源合并去重，分类可筛来源/地区/类型/状态/排序",requiresWebView:false,id:"loadMergedTopTV",functionName:"loadMergedTopTV",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他欧洲",value:"EU"},{title:"其他",value:"OTHER"}]},{name:"type",title:"类型",type:"enumeration",value:"",enumOptions:[{title:"全部类型",value:""},{title:"剧情",value:"剧情"},{title:"喜剧",value:"喜剧"},{title:"动作",value:"动作"},{title:"犯罪",value:"犯罪"},{title:"悬疑",value:"悬疑"},{title:"科幻",value:"科幻"},{title:"爱情",value:"爱情"},{title:"家庭",value:"家庭"},{title:"历史",value:"历史"},{title:"战争",value:"战争"},{title:"奇幻",value:"奇幻"},{title:"惊悚",value:"惊悚"}]},{name:"status",title:"状态",type:"enumeration",value:"",enumOptions:[{title:"全部状态",value:""},{title:"连载",value:"ongoing"},{title:"完结",value:"ended"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分电影（合并）",description:"多源合并去重，分类可筛来源/地区/类型/排序",requiresWebView:false,id:"loadMergedTopMovies",functionName:"loadMergedTopMovies",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"region",title:"地区",type:"enumeration",value:"",enumOptions:[{title:"全部地区",value:""},{title:"中国",value:"CN"},{title:"美国",value:"US"},{title:"英国",value:"GB"},{title:"日本",value:"JP"},{title:"韩国",value:"KR"},{title:"其他欧洲",value:"EU"},{title:"其他",value:"OTHER"}]},{name:"type",title:"类型",type:"enumeration",value:"",enumOptions:[{title:"全部类型",value:""},{title:"剧情",value:"剧情"},{title:"喜剧",value:"喜剧"},{title:"动作",value:"动作"},{title:"犯罪",value:"犯罪"},{title:"悬疑",value:"悬疑"},{title:"科幻",value:"科幻"},{title:"爱情",value:"爱情"},{title:"家庭",value:"家庭"},{title:"历史",value:"历史"},{title:"战争",value:"战争"},{title:"奇幻",value:"奇幻"},{title:"惊悚",value:"惊悚"}]},{name:"sort",title:"排序",type:"enumeration",value:"default",enumOptions:[{title:"默认",value:"default"},{title:"评分降序",value:"rating"},{title:"时间倒序",value:"time_desc"},{title:"时间正序",value:"time_asc"},{title:"评分人数",value:"heat"}]},{name:"page",title:"页码",type:"page",startPage:1}]},
     {
       id: "loadResource",
       title: "播放资源",
@@ -6359,7 +6359,7 @@ async function loadMergedHotTV(params){
   ]);
 }
 // 热门电影三源（Danf V2）：TMDB 周趋势 + 豆瓣热映 + TMDB 热度补充，
-// 三源统一只留首映在最近90天内且不晚于今天的电影（旧片/未来片不进热门行；
+// 三源统一只留首映在最近180天内且不晚于今天的电影（旧片/未来片不进热门行；
 // trending day 源已移除，loadTodayHotMovies 入口本身保留不动）。
 function __ysDateStr(d){
   var p=function(n){return String(n).padStart(2,"0");};
@@ -6368,11 +6368,11 @@ function __ysDateStr(d){
 function __ysRecent90Window(){
   var now=new Date();
   var end=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  var start=new Date(end.getFullYear(),end.getMonth(),end.getDate()-90);
+  var start=new Date(end.getFullYear(),end.getMonth(),end.getDate()-180);
   return {start:__ysDateStr(start),end:__ysDateStr(end)};
 }
 function __ysInRecent90(dateStr,win){
-  // 只认完整 YYYY-MM-DD 且为真实日期；缺失/只有年份无法证明在90天内，一律排除
+  // 只认完整 YYYY-MM-DD 且为真实日期；缺失/只有年份无法证明在180天内，一律排除
   var s=String(dateStr||"");
   var m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if(!m) return false;
@@ -6505,7 +6505,7 @@ async function __ysResolveMovieInfo(item){
 // ja/ko/en 候选直接排除，zh/未知语言才 detail 核 origin 排除港台）。
 // 代价：极少数原语言与出品国不一致的合拍片在 trending/豆瓣源可能漏掉，
 // discover 源服务端 with_origin_country 精确过滤可补回。豆瓣条目无语言
-// 字段，候选逐条 detail（90天过滤后通常≤30，缓存后近零成本）。
+// 字段，候选逐条 detail（180天过滤后通常≤30，缓存后近零成本）。
 var __YS_REGION_LANGS={CN:["zh","cn","yue"],US:["en","es"],GB:["en","cy","gd","ga"],JP:["ja"],KR:["ko"]};
 function __ysRegionLangPossible(lang,region){
   var l=String(lang||"").toLowerCase();
@@ -6552,10 +6552,10 @@ async function loadMergedHotMovies(params){
   // discover 地区服务端精确过滤（OTHER 无服务端排除参数，走客户端 detail）
   if(__YS_REGION_LISTED[region]) discoverParams.with_origin_country=region;
   var defs=[
-    // 第一源：周趋势多拉4页=80候选，90天窗口过滤后参与交错（单源切40）
+    // 第一源：周趋势多拉4页=80候选，180天窗口过滤后参与交错（单源切40）
     ["trending",function(){return __ysTmdbRawList("/trending/movie/week",{page:fetchPage},"movie",null,{pages:4,raw:true,filter:recent});}],
     // 第二源：豆瓣热映管道缓存（movie_showing），releaseDate 为 TMDB 首映日，
-    // 同样90天过滤；无完整日期（缺失/只有年份）排除，过滤在富集前、不靠
+    // 同样180天过滤；无完整日期（缺失/只有年份）排除，过滤在富集前、不靠
     // 日期富集救回。只留带 originalDouban* 标记的缓存条目：orig 在缓存不足
     // 40时用 discover 补尾，那批不算豆瓣源且与第三源重复，剔除。page>1 返[]
     ["douban",async function(){

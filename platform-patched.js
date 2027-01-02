@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.41",
+  version: "2.2.42",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -3081,7 +3081,7 @@ function genreRankGenreText(ids) {
 }
 // 最新·电影窗口（Danf V2）：仅 movie+time+genre all+region all 启用
 // （Danf「最新·电影」行绑定口径；用户在全球影剧类别手动选同组合亦进
-// 窗口，同口径可接受）。过去 30 天 primary_release_date 窗口替代
+// 窗口，同口径可接受）。过去 90 天 primary_release_date 窗口替代
 // 「未来一个月上限」；vote_count.gte 放宽 10→1（新片票数天然低），
 // 客户端再以 popularity 下限 + 必须有海报滤噪声。popularity 下限取 2：
 // TMDB 热门新片多在两位数以上、独立/区域新片常见 2-10，<2 多为
@@ -3090,7 +3090,7 @@ var LATEST_MOVIE_MIN_POPULARITY = 2;
 function __pfLatestMovieWindow(now) {
   const d = now ? new Date(now) : new Date();
   const fmt = x => x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0");
-  const from = new Date(d); from.setDate(from.getDate() - 30);
+  const from = new Date(d); from.setDate(from.getDate() - 90);
   return { gte: fmt(from), lte: fmt(d) };
 }
 function __pfLatestMovieKeep(item, gte, lte) {
