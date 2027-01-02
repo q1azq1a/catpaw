@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T02:29:50+08:00",
+ "generated_at": "2027-01-03T02:51:32+08:00",
  "source": "IMDb advancedTitleSearch Documentary TV popularity + TMDB discover/tv genre99 air_date近1年；两源均以 TMDB detail 最新季首播近365天过滤",
  "window_days": 365,
  "weights": {

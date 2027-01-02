@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T02:31:50+08:00",
+ "generated_at": "2027-01-03T02:52:38+08:00",
  "total": 400,
  "counts": {
   "tmdb_raw": 250,
@@ -19,7 +19,7 @@
   },
   "rrf_k": 10.0,
   "tmdb_bayes_m": 300.0,
-  "tmdb_pool_mean": 8.249,
+  "tmdb_pool_mean": 8.25,
   "rrf_union": 515,
   "rrf_candidate_tail": 0,
   "rrf_candidate_total": 30,
@@ -3601,7 +3601,7 @@
     "posterPath": "/y3aIdTIHa1bLXmmWpdH1i4WGHil.jpg",
     "backdropPath": "/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg",
     "description": "查韦斯（哈利·戴恩·斯坦通 饰）迷失在德州荒无人烟的沙漠中，因为身体虚弱而昏迷。医院联系了他的弟弟沃特（迪恩·斯托克维尔 饰）来接他。出院的查韦斯一直沉默，直到看见“巴黎，德州”的牌子，才终于开口。 回 到洛杉矶弟弟家，查韦斯见到了儿子——亨特（亨特·卡森 饰演），弟弟弟妹其实是养父养母。但是亨特对突如其来的父亲并不接受。后来，查韦斯用很特别的方式收复了孩子的心。通过交流，查韦斯了解到孩子的生母——简（娜塔莎·金斯基 饰）的下落。于是，父子踏上了一条寻母之路……",
-    "voteCount": 2438,
+    "voteCount": 2439,
     "origin": [
      "DE"
     ]
@@ -3617,7 +3617,7 @@
     "posterPath": "/8zlGq6uR7z16f1O22e40CaEs9o8.jpg",
     "backdropPath": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
     "description": "　　艾迪（尼克·莫伦）思维敏捷，是个玩牌高手。在三个好友的支持下，艾迪携巨资参加了黑社会的高额赌局，不想落入圈套，欠下50万的赌债。为了还清赌债，艾迪和朋友们绞尽脑汁，最终算计到一群毒贩身上，并为打劫购买了两杆老式烟枪。不想这群不安分的毒贩，正惦念着他们毒品供应商的钱，并在同一天实施了打劫。在毒贩们费劲周折，把毒品供应商熨的整整齐齐的钱款拿到手后，艾迪他们幸运的坐享其成。可是他们不知道，这看似简单的抢劫案背后，更有厉害的角色参与其中。他们手里的两杆破烟枪也隐藏着不少故事。在无知与莽撞中置身漩涡的他们能侥幸脱身么？笑料迭出的偶发事件里，穿插着小人物与大人物的辛酸幽默。",
-    "voteCount": 7675,
+    "voteCount": 7678,
     "origin": [
      "GB"
     ]
@@ -3655,22 +3655,6 @@
     ]
    },
    {
-    "tmdbId": 1327819,
-    "id": 1327819,
-    "title": "河狸变身计划",
-    "mediaType": "movie",
-    "releaseDate": "2026-03-04",
-    "genreTitle": "动画,冒险,喜剧,家庭,科幻",
-    "rating": 8.079,
-    "posterPath": "/ozcJfJiwPsIw3kNQZ9exCfUgcFp.jpg",
-    "backdropPath": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-    "description": "梅宝是一位对动物世界充满好奇的年轻女孩，她利用先进的意识上传技术，将自己的思维注入一只机械河狸体内。以这种独特的形态，梅宝结识了河狸王国的乔治国王等动物伙伴。然而，一个由房地产开发计划带来的威胁，正试图破坏动物们的栖息地。梅宝与她的新朋友们联手，利用机械河狸的能力和人类的智慧，共同对抗这个危机，守护动物们的家园。",
-    "voteCount": 2671,
-    "origin": [
-     "US"
-    ]
-   },
-   {
     "tmdbId": 664767,
     "id": 664767,
     "title": "真人快打传奇：蝎子的复仇",
@@ -3697,7 +3681,7 @@
     "posterPath": "/yhyY94umEO1XkaxJAZJSMJk9hgt.jpg",
     "backdropPath": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
     "description": "乔·加德纳一名中学乐队教师，终于获得在顶级爵士俱乐部演出的机会。但一次意外让他来到“生之彼岸”，在那里他遇见了对人类生活毫无兴趣的灵魂22。为了回到自己的生活，乔试图让22发现活着的美好，也重新思考人生最重要的问题。",
-    "voteCount": 12087,
+    "voteCount": 12088,
     "origin": [
      "US"
     ]
@@ -3719,19 +3703,19 @@
     ]
    },
    {
-    "tmdbId": 19,
-    "id": 19,
-    "title": "大都会",
+    "tmdbId": 1327819,
+    "id": 1327819,
+    "title": "河狸变身计划",
     "mediaType": "movie",
-    "releaseDate": "1927-01-10",
-    "genreTitle": "剧情,科幻",
-    "rating": 8.08,
-    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
-    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
-    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
-    "voteCount": 3320,
+    "releaseDate": "2026-03-04",
+    "genreTitle": "动画,冒险,喜剧,家庭,科幻",
+    "rating": 8.079,
+    "posterPath": "/ozcJfJiwPsIw3kNQZ9exCfUgcFp.jpg",
+    "backdropPath": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+    "description": "梅宝是一位对动物世界充满好奇的年轻女孩，她利用先进的意识上传技术，将自己的思维注入一只机械河狸体内。以这种独特的形态，梅宝结识了河狸王国的乔治国王等动物伙伴。然而，一个由房地产开发计划带来的威胁，正试图破坏动物们的栖息地。梅宝与她的新朋友们联手，利用机械河狸的能力和人类的智慧，共同对抗这个危机，守护动物们的家园。",
+    "voteCount": 2672,
     "origin": [
-     "DE"
+     "US"
     ]
    },
    {
@@ -3745,9 +3729,25 @@
     "posterPath": "/ugnWt4exo81PP4bZ87DQO5jDlDl.jpg",
     "backdropPath": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
     "description": "　　1982年冬天，挪威科考队的一架直升机突然打破了南极大陆的平静，直升机疯狂的追逐一只雪橇犬，最后坠毁在美国科考营地的附近。美国科考队员对挪威考察队近期人员骤减的情况有所耳闻，于是飞行员麦克（Kurt Russell 饰）与众人赶赴挪威营地，结果看到的是一地破败中四处散落着奇怪的尸体，并有证据表明挪威人得到了某种冰封状态中的生物。医生布莱尔（Wilford Brimley 饰）研究了尸体的变异却无法破解成因。当晚，犬笼中的狗遭到袭击并发生了变异，一种不可知的生物正在这孤寂的南极大陆威胁着科考队员们的生命……\r 　　本片翻拍自1951年由霍华德•霍克斯指导的《The Thing From An",
-    "voteCount": 8615,
+    "voteCount": 8616,
     "origin": [
      "US"
+    ]
+   },
+   {
+    "tmdbId": 19,
+    "id": 19,
+    "title": "大都会",
+    "mediaType": "movie",
+    "releaseDate": "1927-01-10",
+    "genreTitle": "剧情,科幻",
+    "rating": 8.079,
+    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
+    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
+    "voteCount": 3321,
+    "origin": [
+     "DE"
     ]
    },
    {
@@ -3761,7 +3761,7 @@
     "posterPath": "/BWP852NTzheLTLsbN67gJoEnmV.jpg",
     "backdropPath": "/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
     "description": "哈利、罗恩与赫敏继续寻找并摧毁剩余的魂器，最终返回霍格沃茨。伏地魔率领黑暗势力向魔法学校发动全面进攻，巫师世界迎来决定命运的最终决战。改编自英国作家J.K.罗琳的同名小说。",
-    "voteCount": 23030,
+    "voteCount": 23035,
     "origin": [
      "GB"
     ]
@@ -3777,7 +3777,7 @@
     "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
     "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
     "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
-    "voteCount": 1839,
+    "voteCount": 1840,
     "origin": [
      "JP"
     ]
@@ -3809,25 +3809,9 @@
     "posterPath": "/qIp51f6npMfEbNNYhzQ6C2yiGmf.jpg",
     "backdropPath": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
     "description": "1930年代，动荡的芝加哥时常被强盗集团骚扰。乔（托尼·柯蒂斯 饰）和杰利（杰克·莱蒙 饰）本是乐团成员，两人因偶然目睹盗匪史巴克的手下在车库内射杀告密者而被穷追不舍。走投无路之下，他们男扮女装加入一女性乐团，并随该团来到迈阿密。该团中有位名叫秀珈（玛丽莲·梦露 饰）的异常美丽性感女郎，乔晓得她一心想钓有钱人时，便化身石油王的公子企图得到她的芳心；另一面，杰利也对秀珈情有独钟，可是他却得到一位不知他是男儿身的富翁的不断纠缠，笑话迭生。不久，乔和杰利又遇史巴克一伙，只得再次逃亡，场面更加逗笑。",
-    "voteCount": 4151,
+    "voteCount": 4154,
     "origin": [
      "US"
-    ]
-   },
-   {
-    "tmdbId": 1398,
-    "id": 1398,
-    "title": "潜行者",
-    "mediaType": "movie",
-    "releaseDate": "1979-05-25",
-    "genreTitle": "科幻,剧情",
-    "rating": 8.072,
-    "posterPath": "/fcGWnTnMtVIFitU12Sie7n9ADV5.jpg",
-    "backdropPath": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
-    "description": "安德烈·塔可夫斯基在苏联时期的最后一部作品，是一次穿越神秘后末日景观的形而上学旅程，亦是一场独一无二的精妙观影体验。受雇的向导——“潜行者”——带领一位作家和一位教授深入“区”的核心地带，这个长期封闭的灾难禁区中，三人最终逼近了传说中的“房间”：一个据称能实现人内心深处最隐秘愿望的地方。改编自阿尔卡季与鲍里斯·斯特鲁加茨基兄弟的科幻小说，塔可夫斯基以丰富的物质细节和有机的氛围感，构建出一个沉浸式的世界。作为一则宗教寓言、对当时政治焦虑的反思，亦或是对电影本身的冥想——本片通过展开多重可能的意涵，将观众全然包围。[标准收藏]",
-    "voteCount": 2745,
-    "origin": [
-     "SU"
     ]
    },
    {
@@ -3853,13 +3837,29 @@
     "mediaType": "movie",
     "releaseDate": "1988-04-16",
     "genreTitle": "奇幻,动画,家庭",
-    "rating": 8.071,
+    "rating": 8.1,
     "posterPath": "/pwDrh5XM59ULSFEsaUlJgt0WsOA.jpg",
     "backdropPath": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
     "description": "小月和四岁的妹妹小梅随父亲搬到乡间生活，以便离因病住院的母亲更近。姐妹俩对新家和周围的一切充满好奇，也逐渐发现这里栖息着只有孩子才能看见的奇妙精灵。小梅在森林深处偶遇巨大而温和的龙猫，随后小月也与它成为朋友，并在龙猫和伙伴们的陪伴下经历了一连串不可思议的奇遇。可当母亲原定回家的计划因病情变化而取消，姐妹俩平静的生活也迎来了一场意外考验……",
-    "voteCount": 9422,
+    "voteCount": 9424,
     "origin": [
      "JP"
+    ]
+   },
+   {
+    "tmdbId": 1398,
+    "id": 1398,
+    "title": "潜行者",
+    "mediaType": "movie",
+    "releaseDate": "1979-05-25",
+    "genreTitle": "科幻,剧情",
+    "rating": 8.072,
+    "posterPath": "/fcGWnTnMtVIFitU12Sie7n9ADV5.jpg",
+    "backdropPath": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
+    "description": "安德烈·塔可夫斯基在苏联时期的最后一部作品，是一次穿越神秘后末日景观的形而上学旅程，亦是一场独一无二的精妙观影体验。受雇的向导——“潜行者”——带领一位作家和一位教授深入“区”的核心地带，这个长期封闭的灾难禁区中，三人最终逼近了传说中的“房间”：一个据称能实现人内心深处最隐秘愿望的地方。改编自阿尔卡季与鲍里斯·斯特鲁加茨基兄弟的科幻小说，塔可夫斯基以丰富的物质细节和有机的氛围感，构建出一个沉浸式的世界。作为一则宗教寓言、对当时政治焦虑的反思，亦或是对电影本身的冥想——本片通过展开多重可能的意涵，将观众全然包围。[标准收藏]",
+    "voteCount": 2746,
+    "origin": [
+     "SU"
     ]
    },
    {
@@ -13694,11 +13694,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.5,
-   "rrfScore": 1.5851,
+   "rrfScore": 1.5832,
    "sourceRanks": {
     "douban": 58,
     "imdb": 38,
-    "tmdb": 93
+    "tmdb": 94
    }
   },
   {
@@ -13826,17 +13826,17 @@
    "posterPath": "/pwDrh5XM59ULSFEsaUlJgt0WsOA.jpg",
    "backdropPath": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
    "description": "小月和四岁的妹妹小梅随父亲搬到乡间生活，以便离因病住院的母亲更近。姐妹俩对新家和周围的一切充满好奇，也逐渐发现这里栖息着只有孩子才能看见的奇妙精灵。小梅在森林深处偶遇巨大而温和的龙猫，随后小月也与它成为朋友，并在龙猫和伙伴们的陪伴下经历了一连串不可思议的奇遇。可当母亲原定回家的计划因病情变化而取消，姐妹俩平静的生活也迎来了一场意外考验……",
-   "voteCount": 9422,
+   "voteCount": 9424,
    "origin": [
     "JP"
    ],
    "doubanRating": 9.2,
    "imdbRating": 8.1,
-   "rrfScore": 1.4232,
+   "rrfScore": 1.4299,
    "sourceRanks": {
     "douban": 28,
     "imdb": 208,
-    "tmdb": 245
+    "tmdb": 225
    }
   },
   {
@@ -14734,11 +14734,11 @@
    ],
    "doubanRating": 8.9,
    "imdbRating": 8.2,
-   "rrfScore": 0.8981,
+   "rrfScore": 0.8974,
    "sourceRanks": {
     "douban": 83,
     "imdb": 111,
-    "tmdb": 150
+    "tmdb": 151
    }
   },
   {
@@ -14842,18 +14842,18 @@
    "posterPath": "/BWP852NTzheLTLsbN67gJoEnmV.jpg",
    "backdropPath": "/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
    "description": "哈利、罗恩与赫敏继续寻找并摧毁剩余的魂器，最终返回霍格沃茨。伏地魔率领黑暗势力向魔法学校发动全面进攻，巫师世界迎来决定命运的最终决战。改编自英国作家J.K.罗琳的同名小说。",
-   "voteCount": 23030,
+   "voteCount": 23035,
    "origin": [
     "US",
     "GB"
    ],
    "doubanRating": 9.0,
    "imdbRating": 8.1,
-   "rrfScore": 0.8555,
+   "rrfScore": 0.8552,
    "sourceRanks": {
     "douban": 67,
     "imdb": 172,
-    "tmdb": 244
+    "tmdb": 245
    }
   },
   {
@@ -14888,17 +14888,17 @@
    "posterPath": "/8zlGq6uR7z16f1O22e40CaEs9o8.jpg",
    "backdropPath": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
    "description": "　　艾迪（尼克·莫伦）思维敏捷，是个玩牌高手。在三个好友的支持下，艾迪携巨资参加了黑社会的高额赌局，不想落入圈套，欠下50万的赌债。为了还清赌债，艾迪和朋友们绞尽脑汁，最终算计到一群毒贩身上，并为打劫购买了两杆老式烟枪。不想这群不安分的毒贩，正惦念着他们毒品供应商的钱，并在同一天实施了打劫。在毒贩们费劲周折，把毒品供应商熨的整整齐齐的钱款拿到手后，艾迪他们幸运的坐享其成。可是他们不知道，这看似简单的抢劫案背后，更有厉害的角色参与其中。他们手里的两杆破烟枪也隐藏着不少故事。在无知与莽撞中置身漩涡的他们能侥幸脱身么？笑料迭出的偶发事件里，穿插着小人物与大人物的辛酸幽默。",
-   "voteCount": 7675,
+   "voteCount": 7678,
    "origin": [
     "GB"
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.1,
-   "rrfScore": 0.8306,
+   "rrfScore": 0.8303,
    "sourceRanks": {
     "douban": 68,
     "imdb": 193,
-    "tmdb": 236
+    "tmdb": 237
    }
   },
   {
@@ -15081,10 +15081,10 @@
     "US"
    ],
    "imdbRating": 8.5,
-   "rrfScore": 0.727,
+   "rrfScore": 0.7265,
    "sourceRanks": {
     "imdb": 46,
-    "tmdb": 186
+    "tmdb": 187
    }
   },
   {
@@ -16387,10 +16387,10 @@
     "US"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.4466,
+   "rrfScore": 0.4462,
    "sourceRanks": {
     "imdb": 86,
-    "tmdb": 234
+    "tmdb": 235
    }
   },
   {
@@ -17224,28 +17224,6 @@
    }
   },
   {
-   "tmdbId": 508442,
-   "id": 508442,
-   "title": "心灵奇旅",
-   "mediaType": "movie",
-   "releaseDate": "2020-12-25",
-   "genreTitle": "动画,剧情,家庭,音乐,奇幻",
-   "rating": 8.081,
-   "posterPath": "/yhyY94umEO1XkaxJAZJSMJk9hgt.jpg",
-   "backdropPath": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
-   "description": "乔·加德纳一名中学乐队教师，终于获得在顶级爵士俱乐部演出的机会。但一次意外让他来到“生之彼岸”，在那里他遇见了对人类生活毫无兴趣的灵魂22。为了回到自己的生活，乔试图让22发现活着的美好，也重新思考人生最重要的问题。",
-   "voteCount": 12087,
-   "origin": [
-    "US"
-   ],
-   "doubanRating": 8.7,
-   "rrfScore": 0.3541,
-   "sourceRanks": {
-    "douban": 154,
-    "tmdb": 241
-   }
-  },
-  {
    "tmdbId": 15804,
    "id": 15804,
    "title": "牯岭街少年杀人事件",
@@ -17265,6 +17243,28 @@
    "sourceRanks": {
     "douban": 190,
     "tmdb": 145
+   }
+  },
+  {
+   "tmdbId": 508442,
+   "id": 508442,
+   "title": "心灵奇旅",
+   "mediaType": "movie",
+   "releaseDate": "2020-12-25",
+   "genreTitle": "动画,剧情,家庭,音乐,奇幻",
+   "rating": 8.081,
+   "posterPath": "/yhyY94umEO1XkaxJAZJSMJk9hgt.jpg",
+   "backdropPath": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+   "description": "乔·加德纳一名中学乐队教师，终于获得在顶级爵士俱乐部演出的机会。但一次意外让他来到“生之彼岸”，在那里他遇见了对人类生活毫无兴趣的灵魂22。为了回到自己的生活，乔试图让22发现活着的美好，也重新思考人生最重要的问题。",
+   "voteCount": 12088,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 8.7,
+   "rrfScore": 0.3538,
+   "sourceRanks": {
+    "douban": 154,
+    "tmdb": 242
    }
   },
   {
@@ -17372,10 +17372,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3479,
+   "rrfScore": 0.3475,
    "sourceRanks": {
     "imdb": 123,
-    "tmdb": 226
+    "tmdb": 227
    }
   },
   {
@@ -17500,10 +17500,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3387,
+   "rrfScore": 0.3384,
    "sourceRanks": {
     "imdb": 128,
-    "tmdb": 225
+    "tmdb": 226
    }
   },
   {
@@ -17835,15 +17835,15 @@
    "posterPath": "/ugnWt4exo81PP4bZ87DQO5jDlDl.jpg",
    "backdropPath": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
    "description": "　　1982年冬天，挪威科考队的一架直升机突然打破了南极大陆的平静，直升机疯狂的追逐一只雪橇犬，最后坠毁在美国科考营地的附近。美国科考队员对挪威考察队近期人员骤减的情况有所耳闻，于是飞行员麦克（Kurt Russell 饰）与众人赶赴挪威营地，结果看到的是一地破败中四处散落着奇怪的尸体，并有证据表明挪威人得到了某种冰封状态中的生物。医生布莱尔（Wilford Brimley 饰）研究了尸体的变异却无法破解成因。当晚，犬笼中的狗遭到袭击并发生了变异，一种不可知的生物正在这孤寂的南极大陆威胁着科考队员们的生命……\r 　　本片翻拍自1951年由霍华德•霍克斯指导的《The Thing From An",
-   "voteCount": 8615,
+   "voteCount": 8616,
    "origin": [
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3096,
+   "rrfScore": 0.3093,
    "sourceRanks": {
     "imdb": 142,
-    "tmdb": 242
+    "tmdb": 243
    }
   },
   {
@@ -17925,10 +17925,10 @@
     "DE"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.3049,
+   "rrfScore": 0.3045,
    "sourceRanks": {
     "imdb": 145,
-    "tmdb": 243
+    "tmdb": 244
    }
   },
   {
@@ -18175,15 +18175,15 @@
    "posterPath": "/qIp51f6npMfEbNNYhzQ6C2yiGmf.jpg",
    "backdropPath": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
    "description": "1930年代，动荡的芝加哥时常被强盗集团骚扰。乔（托尼·柯蒂斯 饰）和杰利（杰克·莱蒙 饰）本是乐团成员，两人因偶然目睹盗匪史巴克的手下在车库内射杀告密者而被穷追不舍。走投无路之下，他们男扮女装加入一女性乐团，并随该团来到迈阿密。该团中有位名叫秀珈（玛丽莲·梦露 饰）的异常美丽性感女郎，乔晓得她一心想钓有钱人时，便化身石油王的公子企图得到她的芳心；另一面，杰利也对秀珈情有独钟，可是他却得到一位不知他是男儿身的富翁的不断纠缠，笑话迭生。不久，乔和杰利又遇史巴克一伙，只得再次逃亡，场面更加逗笑。",
-   "voteCount": 4151,
+   "voteCount": 4154,
    "origin": [
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.2934,
+   "rrfScore": 0.2931,
    "sourceRanks": {
     "imdb": 154,
-    "tmdb": 240
+    "tmdb": 241
    }
   },
   {
@@ -18289,10 +18289,10 @@
     "GB"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.288,
+   "rrfScore": 0.2877,
    "sourceRanks": {
     "imdb": 161,
-    "tmdb": 230
+    "tmdb": 231
    }
   },
   {
@@ -18645,15 +18645,15 @@
    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
-   "voteCount": 3320,
+   "voteCount": 3321,
    "origin": [
     "DE"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.2646,
+   "rrfScore": 0.2643,
    "sourceRanks": {
     "imdb": 182,
-    "tmdb": 233
+    "tmdb": 234
    }
   },
   {
@@ -18673,10 +18673,10 @@
     "HK"
    ],
    "doubanRating": 8.6,
-   "rrfScore": 0.2644,
+   "rrfScore": 0.2641,
    "sourceRanks": {
     "douban": 238,
-    "tmdb": 231
+    "tmdb": 232
    }
   },
   {
@@ -19145,10 +19145,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.2372,
+   "rrfScore": 0.2368,
    "sourceRanks": {
     "imdb": 218,
-    "tmdb": 229
+    "tmdb": 230
    }
   },
   {
@@ -19170,28 +19170,6 @@
    "rrfScore": 0.2368,
    "sourceRanks": {
     "douban": 180
-   }
-  },
-  {
-   "tmdbId": 11878,
-   "id": 11878,
-   "title": "用心棒",
-   "mediaType": "movie",
-   "releaseDate": "1961-04-25",
-   "genreTitle": "剧情,惊悚,动作",
-   "rating": 8.078,
-   "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
-   "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
-   "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
-   "voteCount": 1839,
-   "origin": [
-    "JP"
-   ],
-   "imdbRating": 8.2,
-   "rrfScore": 0.2355,
-   "sourceRanks": {
-    "imdb": 221,
-    "tmdb": 228
    }
   },
   {
@@ -19234,6 +19212,28 @@
    "rrfScore": 0.2353,
    "sourceRanks": {
     "tmdb": 75
+   }
+  },
+  {
+   "tmdbId": 11878,
+   "id": 11878,
+   "title": "用心棒",
+   "mediaType": "movie",
+   "releaseDate": "1961-04-25",
+   "genreTitle": "剧情,惊悚,动作",
+   "rating": 8.078,
+   "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
+   "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
+   "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
+   "voteCount": 1840,
+   "origin": [
+    "JP"
+   ],
+   "imdbRating": 8.2,
+   "rrfScore": 0.2352,
+   "sourceRanks": {
+    "imdb": 221,
+    "tmdb": 229
    }
   },
   {
@@ -19610,10 +19610,10 @@
     "US"
    ],
    "imdbRating": 8.0,
-   "rrfScore": 0.22,
+   "rrfScore": 0.2196,
    "sourceRanks": {
     "imdb": 243,
-    "tmdb": 235
+    "tmdb": 236
    }
   },
   {
@@ -20421,6 +20421,26 @@
    }
   },
   {
+   "tmdbId": 1139087,
+   "id": 1139087,
+   "title": "从前有个工作室",
+   "mediaType": "movie",
+   "releaseDate": "2023-09-24",
+   "genreTitle": "动画,家庭,奇幻,剧情,喜剧",
+   "rating": 8.247,
+   "posterPath": "/bp9LCzr9BEJ30j30NDrcgYDYHXs.jpg",
+   "backdropPath": "/8KJMOKyl9rpgb9ELEwhfBMIaTHw.jpg",
+   "description": "短片为迪士尼成立满100周年的纪念作品，导演崔伦特·柯瑞和丹·亚伯拉罕花了大约八个月时间构思，他们称该短片是写给华特迪士尼动画工作室的“情书”，也是“对过去一百年来与电影产生联系的观众表达感谢”。该短片登场的角色多达400多个，其中包括《石中剑》的梅林、《公主与青蛙》的蒂安娜、《冰雪奇缘系列》的艾莎、《星际宝贝系列》的史迪奇以及《四眼天鸡》的鸡丁，并由40多名配音员声演。",
+   "voteCount": 466,
+   "origin": [
+    "US"
+   ],
+   "rrfScore": 0.1942,
+   "sourceRanks": {
+    "tmdb": 93
+   }
+  },
+  {
    "tmdbId": 12429,
    "id": 12429,
    "title": "崖上的波妞",
@@ -20482,26 +20502,6 @@
    "rrfScore": 0.1931,
    "sourceRanks": {
     "douban": 223
-   }
-  },
-  {
-   "tmdbId": 1139087,
-   "id": 1139087,
-   "title": "从前有个工作室",
-   "mediaType": "movie",
-   "releaseDate": "2023-09-24",
-   "genreTitle": "动画,家庭,奇幻,剧情,喜剧",
-   "rating": 8.247,
-   "posterPath": "/bp9LCzr9BEJ30j30NDrcgYDYHXs.jpg",
-   "backdropPath": "/8KJMOKyl9rpgb9ELEwhfBMIaTHw.jpg",
-   "description": "短片为迪士尼成立满100周年的纪念作品，导演崔伦特·柯瑞和丹·亚伯拉罕花了大约八个月时间构思，他们称该短片是写给华特迪士尼动画工作室的“情书”，也是“对过去一百年来与电影产生联系的观众表达感谢”。该短片登场的角色多达400多个，其中包括《石中剑》的梅林、《公主与青蛙》的蒂安娜、《冰雪奇缘系列》的艾莎、《星际宝贝系列》的史迪奇以及《四眼天鸡》的鸡丁，并由40多名配音员声演。",
-   "voteCount": 466,
-   "origin": [
-    "US"
-   ],
-   "rrfScore": 0.1923,
-   "sourceRanks": {
-    "tmdb": 94
    }
   },
   {

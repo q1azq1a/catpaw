@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T02:34:08+08:00",
+ "generated_at": "2027-01-03T02:53:02+08:00",
  "source": "mgtv pianku pcweb v3",
  "tv": [
   {
@@ -459,19 +459,19 @@
    "rating": 0
   },
   {
-   "id": 344323,
-   "tmdbId": 344323,
+   "id": 342259,
+   "tmdbId": 342259,
    "mediaType": "tv",
-   "title": "先出发再说",
-   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+   "title": "旷野地图加载中",
+   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-12-04",
+   "releaseDate": "2026-12-19",
    "lastUpdateDate": "2027-01-02",
-   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
-   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
+   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
+   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
    "rating": 0.0,
    "voteCount": 0,
-   "popularity": 4.0726
+   "popularity": 2.6364
   },
   {
    "id": 343957,
@@ -489,27 +489,19 @@
    "popularity": 1.683
   },
   {
-   "id": 342259,
-   "tmdbId": 342259,
+   "id": 344323,
+   "tmdbId": 344323,
    "mediaType": "tv",
-   "title": "旷野地图加载中",
-   "description": "《旷野地图加载中》是由芒果TV节目中心晏吉超级工作室打造的户外旅行游戏真人秀。节目设定5位常驻嘉宾是因打碎天庭神灯而被罚下凡渡劫的“小仙”，他们组成“寻灯小队”，须按照“灯灵”的指引完成修复神灯的任务，才能结束“黑灯”的劫难。节目将奔赴江西、福建，开启两站为期3天2夜的沉浸式合宿旅行。白天，嘉宾在旅行中体验在地文化，并完成结合地域特色设计的游戏任务——每完成一次任务，神灯便修复一分；夜晚，全员回到合宿地同吃同住，围坐畅谈，复盘旅行的收获与成长。旅行、游戏与合宿生活相互交织，展开一场融合运气、默契与勇气的趣味发现之旅。",
+   "title": "先出发再说",
+   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-12-19",
+   "releaseDate": "2026-12-04",
    "lastUpdateDate": "2027-01-02",
-   "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
-   "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
+   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
+   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
    "rating": 0.0,
    "voteCount": 0,
-   "popularity": 2.6364
-  },
-  {
-   "mediaType": "tv",
-   "title": "声生不息·天涯共此时 舞台",
-   "description": "《声生不息·天涯共此时》的官方衍生节目，汇聚最完整精彩的舞台表演，为观众呈现独一无二的视听盛宴。",
-   "genreTitle": "音乐",
-   "lastUpdateDate": "2027-01-02",
-   "rating": 0
+   "popularity": 4.0726
   },
   {
    "mediaType": "tv",
@@ -517,6 +509,14 @@
    "description": "《背后2》是一档实验性深度访谈节目，以“自成光”为精神内核，聚焦“光环之下、镜头之外”，开启一场不设防的对话。挖掘嘉宾面对人生时展现的内在力量，用一场心灵访谈，成为当代年轻人的专属能量场。",
    "genreTitle": "访谈",
    "lastUpdateDate": "2027-01-02",
+   "rating": 0
+  },
+  {
+   "mediaType": "tv",
+   "title": "2026-2027湖南卫视芒果TV跨年演唱会",
+   "description": "2026—2027湖南卫视芒果TV跨年演唱会以“归港大狂欢”为核心情绪，搭建实景“跨年港”，舞美以港口为原型，承载“一年奔波后归港停靠、休整后再出发”的节点情绪；晚会以“热浪同行”为主题，设“归港有岸”“上岸欢聚”“破浪起航”三个篇章，从人与人的温暖联结、与最重要的人欢聚跨年，到文化与科技融合舞台上向更强大的中国、更幸福的生活出发，以空间传递情感，以场景唤醒热爱。",
+   "genreTitle": "芒果出品, 演唱会",
+   "lastUpdateDate": "2027-01-03",
    "rating": 0
   },
   {
@@ -529,10 +529,10 @@
   },
   {
    "mediaType": "tv",
-   "title": "2026-2027湖南卫视芒果TV跨年演唱会",
-   "description": "2026—2027湖南卫视芒果TV跨年演唱会以“归港大狂欢”为核心情绪，搭建实景“跨年港”，舞美以港口为原型，承载“一年奔波后归港停靠、休整后再出发”的节点情绪；晚会以“热浪同行”为主题，设“归港有岸”“上岸欢聚”“破浪起航”三个篇章，从人与人的温暖联结、与最重要的人欢聚跨年，到文化与科技融合舞台上向更强大的中国、更幸福的生活出发，以空间传递情感，以场景唤醒热爱。",
-   "genreTitle": "芒果出品, 演唱会",
-   "lastUpdateDate": "2027-01-03",
+   "title": "声生不息·天涯共此时 舞台",
+   "description": "《声生不息·天涯共此时》的官方衍生节目，汇聚最完整精彩的舞台表演，为观众呈现独一无二的视听盛宴。",
+   "genreTitle": "音乐",
+   "lastUpdateDate": "2027-01-02",
    "rating": 0
   },
   {
@@ -566,6 +566,14 @@
    "popularity": 1.8579
   },
   {
+   "mediaType": "tv",
+   "title": "等你下班",
+   "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
+   "genreTitle": "纪实, 真人秀",
+   "lastUpdateDate": "2027-01-01",
+   "rating": 0
+  },
+  {
    "id": 338938,
    "tmdbId": 338938,
    "mediaType": "tv",
@@ -582,34 +590,11 @@
   },
   {
    "mediaType": "tv",
-   "title": "等你下班",
-   "description": "《等你下班》是一档陪你下班、陪你回家的城市人文纪实综艺，主持人走进嘉宾工作现场，接TA下班；沿真实归途走进生活空间。从轻松聊天到内心独白，以一份专属惊喜完成情感表达。",
-   "genreTitle": "纪实, 真人秀",
-   "lastUpdateDate": "2027-01-01",
-   "rating": 0
-  },
-  {
-   "mediaType": "tv",
    "title": "甜蜜的任务 2027",
    "description": "《甜蜜的任务2027》是一档轻体量艺人见面陪伴综艺，也是一段贯穿全年的心愿陪伴旅程。节目以观众心愿为起点，连接艺人、节目与芒果TV新媒体社区，在近距离的见面、探班与互动中，把分散在各剧综、各艺人身上的粉丝汇聚到同一个入口。",
    "genreTitle": "访谈, 芒果出品",
    "lastUpdateDate": "2026-12-31",
    "rating": 0
-  },
-  {
-   "id": 224755,
-   "tmdbId": 224755,
-   "mediaType": "tv",
-   "title": "女子推理社",
-   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2023-04-18",
-   "lastUpdateDate": "2027-01-02",
-   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
-   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
-   "rating": 9.5,
-   "voteCount": 4,
-   "popularity": 33.9866
   },
   {
    "id": 339488,
@@ -625,6 +610,21 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 0.3023
+  },
+  {
+   "id": 224755,
+   "tmdbId": 224755,
+   "mediaType": "tv",
+   "title": "女子推理社",
+   "description": "《女子推理社 第三季》以实景沉浸式探案为核心，把线索自然融入邻里往来、职场日常，在和故事中社区内相关人物的交流互动里抽丝剥茧，串联单元故事与主线悬疑。节目延续剧集式连载叙事，以细腻的女性视角解读事件背后的人情与社会议题，展现推理团彼此扶持、共同探寻真相的过程。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2023-04-18",
+   "lastUpdateDate": "2027-01-02",
+   "posterPath": "/h08qJvkYscz05svAVULleqpgPvN.jpg",
+   "backdropPath": "/md11HCRtfFG4s2cuOfg7IUFo0KK.jpg",
+   "rating": 9.5,
+   "voteCount": 4,
+   "popularity": 33.9866
   },
   {
    "id": 346135,
@@ -672,21 +672,6 @@
    "rating": 0
   },
   {
-   "id": 304080,
-   "tmdbId": 304080,
-   "mediaType": "tv",
-   "title": "当家爸爸的聚会",
-   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
-   "genreTitle": "真人秀, 家庭",
-   "releaseDate": "2025-10-15",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
-   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.7514
-  },
-  {
    "id": 326406,
    "tmdbId": 326406,
    "mediaType": "tv",
@@ -700,6 +685,21 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 2.5596
+  },
+  {
+   "id": 304080,
+   "tmdbId": 304080,
+   "mediaType": "tv",
+   "title": "当家爸爸的聚会",
+   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
+   "genreTitle": "真人秀, 家庭",
+   "releaseDate": "2025-10-15",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
+   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.7514
   },
   {
    "id": 154538,
@@ -807,6 +807,14 @@
    "rating": 0
   },
   {
+   "mediaType": "tv",
+   "title": "乐book之·中场未竟",
+   "description": "《乐book之·中场未竟》是湖南出版集团旗下湖南省新华书店出品，由金话筒奖获得者、湖南卫视主持人王燕主理的人生对谈播客。本节目聚焦人生中场转折期，邀请经历过停顿、转弯与重新选择的创作者、实践者，在舒缓的1V1对谈中，回到真实经验与感受，聊撤退、重启，以及在不确定里继续生活的方式。我们不贩卖成功、不制造焦虑，只提供三样陪伴：命名——你不是卡住，是在中场；许可——停顿不等于出局；陪伴——有人和你一样，正在路上。",
+   "genreTitle": "播客",
+   "lastUpdateDate": "2026-12-30",
+   "rating": 0
+  },
+  {
    "id": 323399,
    "tmdbId": 323399,
    "mediaType": "tv",
@@ -819,14 +827,6 @@
    "rating": 0.0,
    "voteCount": 0,
    "popularity": 0.1635
-  },
-  {
-   "mediaType": "tv",
-   "title": "乐book之·中场未竟",
-   "description": "《乐book之·中场未竟》是湖南出版集团旗下湖南省新华书店出品，由金话筒奖获得者、湖南卫视主持人王燕主理的人生对谈播客。本节目聚焦人生中场转折期，邀请经历过停顿、转弯与重新选择的创作者、实践者，在舒缓的1V1对谈中，回到真实经验与感受，聊撤退、重启，以及在不确定里继续生活的方式。我们不贩卖成功、不制造焦虑，只提供三样陪伴：命名——你不是卡住，是在中场；许可——停顿不等于出局；陪伴——有人和你一样，正在路上。",
-   "genreTitle": "播客",
-   "lastUpdateDate": "2026-12-30",
-   "rating": 0
   },
   {
    "mediaType": "tv",

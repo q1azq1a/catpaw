@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T02:31:50+08:00",
+ "generated_at": "2027-01-03T02:52:38+08:00",
  "total": 400,
  "counts": {
   "tmdb_raw": 215,
@@ -180,7 +180,7 @@
     "mediaType": "tv",
     "releaseDate": "2006-03-05",
     "genreTitle": "纪录",
-    "rating": 8.659,
+    "rating": 8.658,
     "posterPath": "/dpmMKs2nvvtB7QA92mtuMC9MEzm.jpg",
     "backdropPath": "/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
     "description": "从南极到北极，从赤道到寒带，从非洲草原到热带雨林，再从荒凉峰顶到深邃大海，难以数计的生物以极其绝美的身姿呈现在世人面前。我们看到了Okavango洪水的涨落及其周边赖以生存的动物们的生存状态，看到了罕见的雪豹在漫天大雪中猎食的珍贵画面；看到了冰原上企鹅、北极熊、海豹等生物相互依存的严苛情景，也见识了生活在大洋深处火山口高温环境下的惊奇生物。当然还有地球各地的壮观美景与奇特地貌，无私地将其最为光艳的一面展现出来。",
@@ -453,7 +453,7 @@
     "mediaType": "tv",
     "releaseDate": "2022-05-23",
     "genreTitle": "纪录",
-    "rating": 8.306,
+    "rating": 8.3,
     "posterPath": "/kaP2okqRlLJscmw7rMvoykh82dJ.jpg",
     "backdropPath": "/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
     "description": "在这部由乔恩·费儒和《地球脉动》制片团队联合制作的史诗级纪录片中，观众将以前所未有的方式体验这世界的奇观，回到那雄伟的恐龙和非凡的生物在陆地、海洋和天空中漫游的时期。",
@@ -624,11 +624,11 @@
     "mediaType": "tv",
     "releaseDate": "2003-09-03",
     "genreTitle": "纪录,剧情,犯罪",
-    "rating": 8.2,
+    "rating": 8.202,
     "posterPath": "/92yeBFXbhhsExHz7OhY60gxbshd.jpg",
     "backdropPath": "/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
     "description": "本节目以模拟演出的方式，分别以乘客、机师等不同人的视角，从事故发生前一段时间到事故发生、后续善后及调查为止，重现事件的整个过程。在片中会穿插对于乘客及机师的访谈（若有生还者愿意受访时）或播放航空交通管制录音（若有事故发生时录音，且相关单位允许公开时），另外也会访问空难调查人员、目击者、相关人员的家属等。取材以事故调查报告及相关新闻报导为主；若因调查单位不公开报告以致无法取得事故调查报告时，则会征询相关专家的说法以拼凑出全貌。同时，为了让观众了解相关事故的发生原因，片中会加入相关航空知识的简介。",
-    "voteCount": 301,
+    "voteCount": 302,
     "origin": [
      "CA"
     ],
@@ -727,11 +727,11 @@
     "mediaType": "tv",
     "releaseDate": "2019-03-08",
     "genreTitle": "纪录",
-    "rating": 8.155,
+    "rating": 8.152,
     "posterPath": "/i5cAgh3r4WZJnyBWfUcEtiaEBHC.jpg",
     "backdropPath": "/xefmNmSGCApfRPaqhIRTaAjFlpo.jpg",
     "description": "每一个竞争激烈的赛季，不论赛道内外，一级方程式赛车选手、领队主管还有车队老板都过着赛车般分秒必争的快节奏生活。 剧集不光展现瞬息万变的赛道竞速，记录可能发生的车祸和意外——「比赛就像是一次次心脏病发作」——也将跟随车手了解他们在大赛前后的艰苦训练，讲述他们与家人和车队之间的故事。",
-    "voteCount": 696,
+    "voteCount": 697,
     "origin": [
      "GB"
     ],
@@ -12104,7 +12104,7 @@
    "posterPath": "/i5cAgh3r4WZJnyBWfUcEtiaEBHC.jpg",
    "backdropPath": "/xefmNmSGCApfRPaqhIRTaAjFlpo.jpg",
    "description": "每一个竞争激烈的赛季，不论赛道内外，一级方程式赛车选手、领队主管还有车队老板都过着赛车般分秒必争的快节奏生活。 剧集不光展现瞬息万变的赛道竞速，记录可能发生的车祸和意外——「比赛就像是一次次心脏病发作」——也将跟随车手了解他们在大赛前后的艰苦训练，讲述他们与家人和车队之间的故事。",
-   "voteCount": 696,
+   "voteCount": 697,
    "origin": [
     "GB"
    ],
@@ -12257,6 +12257,32 @@
    }
   },
   {
+   "tmdbId": 90,
+   "id": 90,
+   "title": "空中浩劫",
+   "mediaType": "tv",
+   "releaseDate": "2003-09-03",
+   "genreTitle": "纪录,剧情,犯罪",
+   "rating": 8.2,
+   "posterPath": "/92yeBFXbhhsExHz7OhY60gxbshd.jpg",
+   "backdropPath": "/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
+   "description": "本节目以模拟演出的方式，分别以乘客、机师等不同人的视角，从事故发生前一段时间到事故发生、后续善后及调查为止，重现事件的整个过程。在片中会穿插对于乘客及机师的访谈（若有生还者愿意受访时）或播放航空交通管制录音（若有事故发生时录音，且相关单位允许公开时），另外也会访问空难调查人员、目击者、相关人员的家属等。取材以事故调查报告及相关新闻报导为主；若因调查单位不公开报告以致无法取得事故调查报告时，则会征询相关专家的说法以拼凑出全貌。同时，为了让观众了解相关事故的发生原因，片中会加入相关航空知识的简介。",
+   "voteCount": 302,
+   "origin": [
+    "CA"
+   ],
+   "doubanRating": 9.6,
+   "imdbRating": 8.8,
+   "ended": false,
+   "lastAirDate": "2026-04-06",
+   "rrfScore": 1.45,
+   "sourceRanks": {
+    "douban": 59,
+    "imdb": 84,
+    "tmdb": 37
+   }
+  },
+  {
    "tmdbId": 33189,
    "id": 33189,
    "title": "二次大战启示录",
@@ -12279,32 +12305,6 @@
    "sourceRanks": {
     "douban": 133,
     "imdb": 21
-   }
-  },
-  {
-   "tmdbId": 90,
-   "id": 90,
-   "title": "空中浩劫",
-   "mediaType": "tv",
-   "releaseDate": "2003-09-03",
-   "genreTitle": "纪录,剧情,犯罪",
-   "rating": 8.2,
-   "posterPath": "/92yeBFXbhhsExHz7OhY60gxbshd.jpg",
-   "backdropPath": "/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
-   "description": "本节目以模拟演出的方式，分别以乘客、机师等不同人的视角，从事故发生前一段时间到事故发生、后续善后及调查为止，重现事件的整个过程。在片中会穿插对于乘客及机师的访谈（若有生还者愿意受访时）或播放航空交通管制录音（若有事故发生时录音，且相关单位允许公开时），另外也会访问空难调查人员、目击者、相关人员的家属等。取材以事故调查报告及相关新闻报导为主；若因调查单位不公开报告以致无法取得事故调查报告时，则会征询相关专家的说法以拼凑出全貌。同时，为了让观众了解相关事故的发生原因，片中会加入相关航空知识的简介。",
-   "voteCount": 301,
-   "origin": [
-    "CA"
-   ],
-   "doubanRating": 9.6,
-   "imdbRating": 8.8,
-   "ended": false,
-   "lastAirDate": "2026-04-06",
-   "rrfScore": 1.4412,
-   "sourceRanks": {
-    "douban": 59,
-    "imdb": 84,
-    "tmdb": 38
    }
   },
   {
@@ -12762,30 +12762,6 @@
    }
   },
   {
-   "tmdbId": 95171,
-   "id": 95171,
-   "title": "Prehistoric Planet",
-   "mediaType": "tv",
-   "releaseDate": "2022-05-23",
-   "genreTitle": "纪录",
-   "rating": 8.306,
-   "posterPath": "/kaP2okqRlLJscmw7rMvoykh82dJ.jpg",
-   "backdropPath": "/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
-   "description": "在这部由乔恩·费儒和《地球脉动》制片团队联合制作的史诗级纪录片中，观众将以前所未有的方式体验这世界的奇观，回到那雄伟的恐龙和非凡的生物在陆地、海洋和天空中漫游的时期。",
-   "voteCount": 541,
-   "origin": [
-    "GB"
-   ],
-   "imdbRating": 8.4,
-   "ended": false,
-   "lastAirDate": "2025-11-26",
-   "rrfScore": 1.1338,
-   "sourceRanks": {
-    "imdb": 86,
-    "tmdb": 16
-   }
-  },
-  {
    "tmdbId": 405299,
    "id": 405299,
    "title": "俄国人生七年2",
@@ -12824,6 +12800,30 @@
    "rrfScore": 1.1111,
    "sourceRanks": {
     "tmdb": 8
+   }
+  },
+  {
+   "tmdbId": 95171,
+   "id": 95171,
+   "title": "Prehistoric Planet",
+   "mediaType": "tv",
+   "releaseDate": "2022-05-23",
+   "genreTitle": "纪录",
+   "rating": 8.306,
+   "posterPath": "/kaP2okqRlLJscmw7rMvoykh82dJ.jpg",
+   "backdropPath": "/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
+   "description": "在这部由乔恩·费儒和《地球脉动》制片团队联合制作的史诗级纪录片中，观众将以前所未有的方式体验这世界的奇观，回到那雄伟的恐龙和非凡的生物在陆地、海洋和天空中漫游的时期。",
+   "voteCount": 541,
+   "origin": [
+    "GB"
+   ],
+   "imdbRating": 8.4,
+   "ended": false,
+   "lastAirDate": "2025-11-26",
+   "rrfScore": 1.1053,
+   "sourceRanks": {
+    "imdb": 86,
+    "tmdb": 17
    }
   },
   {
@@ -13615,6 +13615,27 @@
    }
   },
   {
+   "tmdbId": 164558,
+   "id": 164558,
+   "title": "单向乐队：这就是我们",
+   "mediaType": "movie",
+   "releaseDate": "2013-08-20",
+   "genreTitle": "纪录,音乐",
+   "rating": 8.201,
+   "posterPath": "/d4OdJwP9lSoWKvpHbv8wqNhkrlZ.jpg",
+   "backdropPath": "/7e9uENnSM93CQXyzLSuzBUgxm4P.jpg",
+   "description": "继贾斯汀-比伯、凯蒂-佩瑞之后，英国当红偶像团体“单向乐队”(One Direction)也将拥有自己的3D音乐会纪录片，索尼公司今天宣布这部名为《单向乐队》(One Direction)的3D纪录电影将于2013年8月30日上映，索尼旗下三星影业(TriStar Pictures)将负责发行。",
+   "voteCount": 1087,
+   "origin": [
+    "US",
+    "GB"
+   ],
+   "rrfScore": 0.7692,
+   "sourceRanks": {
+    "tmdb": 16
+   }
+  },
+  {
    "tmdbId": 682587,
    "id": 682587,
    "title": "登山家",
@@ -13794,27 +13815,6 @@
    "sourceRanks": {
     "imdb": 50,
     "tmdb": 117
-   }
-  },
-  {
-   "tmdbId": 164558,
-   "id": 164558,
-   "title": "单向乐队：这就是我们",
-   "mediaType": "movie",
-   "releaseDate": "2013-08-20",
-   "genreTitle": "纪录,音乐",
-   "rating": 8.201,
-   "posterPath": "/d4OdJwP9lSoWKvpHbv8wqNhkrlZ.jpg",
-   "backdropPath": "/7e9uENnSM93CQXyzLSuzBUgxm4P.jpg",
-   "description": "继贾斯汀-比伯、凯蒂-佩瑞之后，英国当红偶像团体“单向乐队”(One Direction)也将拥有自己的3D音乐会纪录片，索尼公司今天宣布这部名为《单向乐队》(One Direction)的3D纪录电影将于2013年8月30日上映，索尼旗下三星影业(TriStar Pictures)将负责发行。",
-   "voteCount": 1087,
-   "origin": [
-    "US",
-    "GB"
-   ],
-   "rrfScore": 0.7407,
-   "sourceRanks": {
-    "tmdb": 17
    }
   },
   {
@@ -15916,26 +15916,6 @@
    }
   },
   {
-   "tmdbId": 42733,
-   "id": 42733,
-   "title": "幽会百科",
-   "mediaType": "movie",
-   "releaseDate": "1965-07-05",
-   "genreTitle": "纪录",
-   "rating": 8.2,
-   "posterPath": "/mIvizt1mlNipyfUI6dxvjU3NWpT.jpg",
-   "backdropPath": "/sn5dvn1g977bejLHGyMUlXeEXn7.jpg",
-   "description": "　　这是一部探讨意大利人爱情与性观念的带有社会学性质的纪录片。影片向意大利各地、各种阶层，各种行业、各种年龄的男女们询问关于爱情和婚姻生活、性生活方面的各种问题，甚至采访孩子们“孩子是怎样生出来的”。他随意地把镜头和麦克风向着沐浴在阳光下悠闲散步的人们；在镜头后面，他向人们抛出了一个有关\"爱情\"――这是一个交叉着包容了性、夫妻、快乐、家庭、婚约以及风俗习惯、卖淫及其价格等多种范畴的模糊不定的领域――的问题。有的人把他的那些\"不足为外人道\"的回忆伪装改扮，说起来支支唔唔、顾左右而言它，而他们又时常收拾起他们自己的隐痛，喋喋不休地好象是别人的代言人；他们越聊越近乎，说出他们赞赏的事物和不满意之处；",
-   "voteCount": 304,
-   "origin": [
-    "IT"
-   ],
-   "rrfScore": 0.4255,
-   "sourceRanks": {
-    "tmdb": 37
-   }
-  },
-  {
    "tmdbId": 536273,
    "id": 536273,
    "title": "堂本光一 一切为了舞台，极致的演出 SHOCK",
@@ -15977,6 +15957,26 @@
    "rrfScore": 0.4206,
    "sourceRanks": {
     "douban": 97
+   }
+  },
+  {
+   "tmdbId": 42733,
+   "id": 42733,
+   "title": "幽会百科",
+   "mediaType": "movie",
+   "releaseDate": "1965-07-05",
+   "genreTitle": "纪录",
+   "rating": 8.2,
+   "posterPath": "/mIvizt1mlNipyfUI6dxvjU3NWpT.jpg",
+   "backdropPath": "/sn5dvn1g977bejLHGyMUlXeEXn7.jpg",
+   "description": "　　这是一部探讨意大利人爱情与性观念的带有社会学性质的纪录片。影片向意大利各地、各种阶层，各种行业、各种年龄的男女们询问关于爱情和婚姻生活、性生活方面的各种问题，甚至采访孩子们“孩子是怎样生出来的”。他随意地把镜头和麦克风向着沐浴在阳光下悠闲散步的人们；在镜头后面，他向人们抛出了一个有关\"爱情\"――这是一个交叉着包容了性、夫妻、快乐、家庭、婚约以及风俗习惯、卖淫及其价格等多种范畴的模糊不定的领域――的问题。有的人把他的那些\"不足为外人道\"的回忆伪装改扮，说起来支支唔唔、顾左右而言它，而他们又时常收拾起他们自己的隐痛，喋喋不休地好象是别人的代言人；他们越聊越近乎，说出他们赞赏的事物和不满意之处；",
+   "voteCount": 304,
+   "origin": [
+    "IT"
+   ],
+   "rrfScore": 0.4167,
+   "sourceRanks": {
+    "tmdb": 38
    }
   },
   {
@@ -18561,10 +18561,10 @@
    "imdbRating": 8.0,
    "ended": true,
    "lastAirDate": "2020-03-11",
-   "rrfScore": 0.2555,
+   "rrfScore": 0.255,
    "sourceRanks": {
     "imdb": 211,
-    "tmdb": 196
+    "tmdb": 197
    }
   },
   {

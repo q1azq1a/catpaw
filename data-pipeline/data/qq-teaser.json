@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T02:34:25+08:00",
+ "generated_at": "2027-01-03T02:53:20+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -4032,30 +4032,31 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg927203",
-    "title": "先出发再说",
-    "displayTitle": "先出发再说",
-    "teaser": "花少姐弟三人组开启随机旅行",
+    "cid": "mg918510",
+    "title": "旷野地图加载中",
+    "displayTitle": "旷野地图加载中",
+    "teaser": "户外旅行游戏真人秀",
     "tags": [
-     "真人秀",
-     "旅游"
+     "旅游",
+     "明星",
+     "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 344323,
+    "tmdbId": 342259,
     "mediaType": "tv",
-    "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
-    "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
+    "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
+    "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-04",
+    "releaseDate": "2026-12-19",
     "lastUpdateDate": "2027-01-02",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 4.0726
+    "popularity": 2.6364
    },
    {
     "source": "mgtv",
@@ -4085,45 +4086,30 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg918510",
-    "title": "旷野地图加载中",
-    "displayTitle": "旷野地图加载中",
-    "teaser": "户外旅行游戏真人秀",
+    "cid": "mg927203",
+    "title": "先出发再说",
+    "displayTitle": "先出发再说",
+    "teaser": "花少姐弟三人组开启随机旅行",
     "tags": [
-     "旅游",
-     "明星",
-     "真人秀"
+     "真人秀",
+     "旅游"
     ],
     "year": "2026",
-    "tmdbId": 342259,
+    "tmdbId": 344323,
     "mediaType": "tv",
-    "posterPath": "/rFv0oNraDP8D86AKKCKa9DoHMi8.jpg",
-    "backdropPath": "/e8Q9jaswarNlWA2XK0V2VL21eDj.jpg",
+    "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
+    "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-19",
+    "releaseDate": "2026-12-04",
     "lastUpdateDate": "2027-01-02",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 2.6364
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg924926",
-    "title": "声生不息·天涯共此时 舞台",
-    "displayTitle": "声生不息·天涯共此时 舞台",
-    "teaser": "为观众呈现独一无二的视听盛宴",
-    "tags": [
-     "音乐"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-02",
-    "rating": 0
+    "popularity": 4.0726
    },
    {
     "source": "mgtv",
@@ -4137,6 +4123,21 @@
     "year": "2026",
     "mediaType": "tv",
     "lastUpdateDate": "2027-01-02",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg930640",
+    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
+    "teaser": "2026-2027跨年演唱会",
+    "tags": [
+     "芒果出品",
+     "演唱会"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-03",
     "rating": 0
    },
    {
@@ -4155,17 +4156,16 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg930640",
-    "title": "2026-2027湖南卫视芒果TV跨年演唱会",
-    "displayTitle": "2026-2027湖南卫视芒果TV跨年演唱会",
-    "teaser": "2026-2027跨年演唱会",
+    "cid": "mg924926",
+    "title": "声生不息·天涯共此时 舞台",
+    "displayTitle": "声生不息·天涯共此时 舞台",
+    "teaser": "为观众呈现独一无二的视听盛宴",
     "tags": [
-     "芒果出品",
-     "演唱会"
+     "音乐"
     ],
     "year": "2026",
     "mediaType": "tv",
-    "lastUpdateDate": "2027-01-03",
+    "lastUpdateDate": "2027-01-02",
     "rating": 0
    },
    {
@@ -4227,6 +4227,21 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg931060",
+    "title": "等你下班",
+    "displayTitle": "等你下班",
+    "teaser": "城市人文纪实综艺",
+    "tags": [
+     "纪实",
+     "真人秀"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg914227",
     "title": "后会友期",
     "displayTitle": "后会友期",
@@ -4253,17 +4268,17 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg931060",
-    "title": "等你下班",
-    "displayTitle": "等你下班",
-    "teaser": "城市人文纪实综艺",
+    "cid": "mg936003",
+    "title": "甜蜜的任务 2027",
+    "displayTitle": "甜蜜的任务 2027",
+    "teaser": "轻体量艺人见面陪伴综艺",
     "tags": [
-     "纪实",
-     "真人秀"
+     "访谈",
+     "芒果出品"
     ],
-    "year": "2026",
+    "year": "2027",
     "mediaType": "tv",
-    "lastUpdateDate": "2027-01-01",
+    "lastUpdateDate": "2026-12-31",
     "rating": 0
    },
    {
@@ -4288,21 +4303,6 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.3023
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg936003",
-    "title": "甜蜜的任务 2027",
-    "displayTitle": "甜蜜的任务 2027",
-    "teaser": "轻体量艺人见面陪伴综艺",
-    "tags": [
-     "访谈",
-     "芒果出品"
-    ],
-    "year": "2027",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0
    },
    {
     "source": "mgtv",
@@ -4414,34 +4414,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg913972",
-    "title": "当家爸爸的聚会",
-    "displayTitle": "当家爸爸的聚会",
-    "teaser": "记录家庭温暖群像",
-    "tags": [
-     "亲子",
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 304080,
-    "mediaType": "tv",
-    "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
-    "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
-    "genreIds": [
-     10764,
-     10751
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2025-10-15",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.7514
-   },
-   {
-    "source": "mgtv",
     "cid": "mg913872",
     "title": "快乐老家",
     "displayTitle": "快乐老家",
@@ -4470,28 +4442,31 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg928981",
-    "title": "单程博弈法",
-    "displayTitle": "单程博弈法",
-    "teaser": "真实青年社交实验场",
+    "cid": "mg913972",
+    "title": "当家爸爸的聚会",
+    "displayTitle": "当家爸爸的聚会",
+    "teaser": "记录家庭温暖群像",
     "tags": [
+     "亲子",
      "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 345379,
+    "tmdbId": 304080,
     "mediaType": "tv",
-    "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+    "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
+    "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
     "genreIds": [
-     10764
+     10764,
+     10751
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-09",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 10.0,
-    "voteCount": 1,
-    "popularity": 0.5702
+    "releaseDate": "2025-10-15",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.7514
    },
    {
     "source": "mgtv",
@@ -4520,6 +4495,31 @@
     "rating": 4.0,
     "voteCount": 1,
     "popularity": 1.6373
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg928981",
+    "title": "单程博弈法",
+    "displayTitle": "单程博弈法",
+    "teaser": "真实青年社交实验场",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 345379,
+    "mediaType": "tv",
+    "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-12-09",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 10.0,
+    "voteCount": 1,
+    "popularity": 0.5702
    },
    {
     "source": "mgtv",
@@ -4577,6 +4577,20 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg927615",
+    "title": "佩你健康",
+    "displayTitle": "佩你健康",
+    "teaser": "中青年女性专属健康类视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg929769",
     "title": "地球之极·侣行",
     "displayTitle": "地球之极·侣行",
@@ -4621,20 +4635,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg927615",
-    "title": "佩你健康",
-    "displayTitle": "佩你健康",
-    "teaser": "中青年女性专属健康类视频播客",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 0
-   },
-   {
-    "source": "mgtv",
     "cid": "mg935251",
     "title": "热力新舞台",
     "displayTitle": "热力新舞台",
@@ -4663,6 +4663,20 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg905413",
+    "title": "乐book之·中场未竟",
+    "displayTitle": "乐book之·中场未竟",
+    "teaser": "以及在不确定里继续生活的方式。",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "mediaType": "tv",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 0
+   },
+   {
+    "source": "mgtv",
     "cid": "mg934239",
     "title": "创投新势力",
     "displayTitle": "创投新势力",
@@ -4683,20 +4697,6 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.1635
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg905413",
-    "title": "乐book之·中场未竟",
-    "displayTitle": "乐book之·中场未竟",
-    "teaser": "以及在不确定里继续生活的方式。",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "mediaType": "tv",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 0
    },
    {
     "source": "mgtv",

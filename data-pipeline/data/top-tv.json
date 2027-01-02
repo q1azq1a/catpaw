@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-03T02:31:50+08:00",
- "total": 288,
+ "generated_at": "2027-01-03T02:52:38+08:00",
+ "total": 289,
  "counts": {
   "tmdb_raw": 250,
-  "tmdb_genre_excluded": 145,
-  "tmdb": 105,
+  "tmdb_genre_excluded": 144,
+  "tmdb": 106,
   "douban_raw": 240,
   "douban_merged": 133,
   "douban_genre_excluded": 5,
@@ -22,13 +22,13 @@
   },
   "rrf_k": 10.0,
   "tmdb_bayes_m": 300.0,
-  "tmdb_pool_mean": 8.565,
-  "rrf_union": 288,
+  "tmdb_pool_mean": 8.564,
+  "rrf_union": 289,
   "rrf_candidate_tail": 4,
   "rrf_candidate_total": 4,
-  "merged": 288,
+  "merged": 289,
   "region": {
-   "US": 125,
+   "US": 126,
    "GB": 43,
    "KR": 29,
    "CN": 27,
@@ -63,8 +63,8 @@
    "genreTitle": 0.99,
    "ended": 1.0,
    "lastAirDate": 0.993,
-   "_n": 288,
-   "_tv_n": 288
+   "_n": 289,
+   "_tv_n": 289
   }
  },
  "sources": {
@@ -819,30 +819,12 @@
     "posterPath": "/qGocsOVcL4qEW15sjsouvADcBxS.jpg",
     "backdropPath": "/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
     "description": "普林斯顿大学附属医院有一位大名鼎鼎的内科医师——格雷戈·豪斯，他穿着邋遢随便，手拄拐杖，刚愎自用，锋芒毕露，全然没有人们印象中那类谦和严谨的专业医师的影子。可是令人咋舌的外表下却藏着高超医术和丰富学识，令同行和病患佩服得五体投地。豪斯医生治病的手法也独树一帜：他不当面问诊，也绝对不相信病患的道白感受，而完全凭借自己卓越的学识和高超的推理能力解决了诸多疑难杂症。他和团队绽放出耀眼夺目的光芒，创造了一个又一个医学奇迹……",
-    "voteCount": 8185,
+    "voteCount": 8188,
     "origin": [
      "US"
     ],
     "ended": true,
     "lastAirDate": "2012-05-21"
-   },
-   {
-    "tmdbId": 124834,
-    "id": 124834,
-    "title": "Heartstopper",
-    "mediaType": "tv",
-    "releaseDate": "2022-04-22",
-    "genreTitle": "剧情",
-    "rating": 8.541,
-    "posterPath": "/7eoUOODzupvoGHaB10HprIByGY1.jpg",
-    "backdropPath": "/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
-    "description": "男孩与男孩相遇、成为朋友并坠入爱河。性情温和的查理和热爱橄榄球的尼克在中学相遇，两人意外成为朋友，很快这场友谊发展成了一段意想不到的爱情。查理、尼克和朋友们踏上紧密相连的自我发现和接纳之旅，众人相互支持着寻找真正的自我。",
-    "voteCount": 1824,
-    "origin": [
-     "GB"
-    ],
-    "ended": true,
-    "lastAirDate": "2024-10-03"
    },
    {
     "tmdbId": 97186,
@@ -851,11 +833,11 @@
     "mediaType": "tv",
     "releaseDate": "2020-06-17",
     "genreTitle": "喜剧,剧情",
-    "rating": 8.5,
+    "rating": 8.543,
     "posterPath": "/v0NJZb0X3ZTgSMdX6W9icpOBf0Q.jpg",
     "backdropPath": "/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
     "description": "这部剧集以2018年开创性电影《爱你，西蒙》的世界为背景，讲述了溪木高中的新生维克托的自我发现之旅，面对家庭的挑战，适应新的城市和探索他的性取向。当这一切都显得太过沉重时，他向西蒙求援来帮助他渡过高中生活的起伏。",
-    "voteCount": 1685,
+    "voteCount": 1686,
     "origin": [
      "US"
     ],
@@ -899,40 +881,58 @@
     "lastAirDate": "2023-12-21"
    },
    {
+    "tmdbId": 124834,
+    "id": 124834,
+    "title": "Heartstopper",
+    "mediaType": "tv",
+    "releaseDate": "2022-04-22",
+    "genreTitle": "剧情",
+    "rating": 8.541,
+    "posterPath": "/7eoUOODzupvoGHaB10HprIByGY1.jpg",
+    "backdropPath": "/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+    "description": "男孩与男孩相遇、成为朋友并坠入爱河。性情温和的查理和热爱橄榄球的尼克在中学相遇，两人意外成为朋友，很快这场友谊发展成了一段意想不到的爱情。查理、尼克和朋友们踏上紧密相连的自我发现和接纳之旅，众人相互支持着寻找真正的自我。",
+    "voteCount": 1824,
+    "origin": [
+     "GB"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-10-03"
+   },
+   {
+    "tmdbId": 76662,
+    "id": 76662,
+    "title": "我的大叔",
+    "mediaType": "tv",
+    "releaseDate": "2018-03-21",
+    "genreTitle": "剧情",
+    "rating": 8.5,
+    "posterPath": "/n1SZlu1yWqQYYkSXbV2Smzp4rrs.jpg",
+    "backdropPath": "/i7prwa7UwOAUcpTmWnUd75J2PWe.jpg",
+    "description": "李至安是一个在社会底层中成长的20初女性，父母双亡后留下了高额负债，为了还债和支付奶奶的疗养院费用，身兼多职拼命赚取微薄的生活费；朴东勋则是在家庭与事业碰壁的40代男性，虽然在社区中被众人视为明日之星，但现实中其他两兄弟没出息而常常需要伸出援手，又被担任公司代表的大学学弟打压，学弟甚至和自己的老婆有染却蒙在鼓里…",
+    "voteCount": 219,
+    "origin": [
+     "KR"
+    ],
+    "ended": true,
+    "lastAirDate": "2018-05-17"
+   },
+   {
     "tmdbId": 66732,
     "id": 66732,
     "title": "怪奇物语",
     "mediaType": "tv",
     "releaseDate": "2016-07-15",
     "genreTitle": "动作冒险,悬疑,科幻奇幻",
-    "rating": 8.532,
+    "rating": 8.531,
     "posterPath": "/iTvTODru3s8A4eGqVZzALcipIft.jpg",
     "backdropPath": "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "description": "1983年，霍金斯小镇男孩威尔神秘失踪，朋友们在寻找他的过程中遇到拥有超能力的女孩“十一”，并发现小镇实验室打开了通往“颠倒世界”的入口。随着怪物、威科纳和隐藏多年的真相接连出现，一群孩子与家人最终踏上拯救霍金斯的道路。",
-    "voteCount": 22421,
+    "voteCount": 22427,
     "origin": [
      "US"
     ],
     "ended": true,
     "lastAirDate": "2025-12-31"
-   },
-   {
-    "tmdbId": 79744,
-    "id": 79744,
-    "title": "菜鸟老警",
-    "mediaType": "tv",
-    "releaseDate": "2018-10-16",
-    "genreTitle": "犯罪,剧情,喜剧",
-    "rating": 8.53,
-    "posterPath": "/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
-    "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-    "description": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lu",
-    "voteCount": 3717,
-    "origin": [
-     "US"
-    ],
-    "ended": false,
-    "lastAirDate": "2026-05-04"
    },
    {
     "tmdbId": 210733,
@@ -959,16 +959,34 @@
     "mediaType": "tv",
     "releaseDate": "2019-12-14",
     "genreTitle": "剧情,喜剧",
-    "rating": 8.53,
+    "rating": 8.531,
     "posterPath": "/976e81HXfGk5aJhYyHsD1oSmQXe.jpg",
     "backdropPath": "/3yEHM2HT2vrUtO93YzTJNgEfiZG.jpg",
     "description": "韩国财阀继承女因滑翔伞事故被迫在朝鲜着陆，并进入一名军官的生活，这名军官决定帮她躲起来。",
-    "voteCount": 1008,
+    "voteCount": 1009,
     "origin": [
      "KR"
     ],
     "ended": true,
     "lastAirDate": "2020-02-16"
+   },
+   {
+    "tmdbId": 79744,
+    "id": 79744,
+    "title": "菜鸟老警",
+    "mediaType": "tv",
+    "releaseDate": "2018-10-16",
+    "genreTitle": "犯罪,剧情,喜剧",
+    "rating": 8.53,
+    "posterPath": "/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
+    "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+    "description": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lu",
+    "voteCount": 3723,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-05-04"
    },
    {
     "tmdbId": 127529,
@@ -977,34 +995,16 @@
     "mediaType": "tv",
     "releaseDate": "2023-06-09",
     "genreTitle": "剧情,动作冒险,犯罪",
-    "rating": 8.529,
+    "rating": 8.528,
     "posterPath": "/fyFATi73kmFEl54S7cRuAtjETIm.jpg",
     "backdropPath": "/zhsEnDNCQX5dlI2wbKzV90pV0B9.jpg",
     "description": "两名年轻的拳击手与心地善良的放贷人联手对抗趁人之危的冷酷高利贷者。",
-    "voteCount": 855,
+    "voteCount": 856,
     "origin": [
      "KR"
     ],
     "ended": true,
     "lastAirDate": "2026-04-03"
-   },
-   {
-    "tmdbId": 76662,
-    "id": 76662,
-    "title": "我的大叔",
-    "mediaType": "tv",
-    "releaseDate": "2018-03-21",
-    "genreTitle": "剧情",
-    "rating": 8.5,
-    "posterPath": "/n1SZlu1yWqQYYkSXbV2Smzp4rrs.jpg",
-    "backdropPath": "/i7prwa7UwOAUcpTmWnUd75J2PWe.jpg",
-    "description": "李至安是一个在社会底层中成长的20初女性，父母双亡后留下了高额负债，为了还债和支付奶奶的疗养院费用，身兼多职拼命赚取微薄的生活费；朴东勋则是在家庭与事业碰壁的40代男性，虽然在社区中被众人视为明日之星，但现实中其他两兄弟没出息而常常需要伸出援手，又被担任公司代表的大学学弟打压，学弟甚至和自己的老婆有染却蒙在鼓里…",
-    "voteCount": 219,
-    "origin": [
-     "KR"
-    ],
-    "ended": true,
-    "lastAirDate": "2018-05-17"
    },
    {
     "tmdbId": 60574,
@@ -1017,7 +1017,7 @@
     "posterPath": "/mhyx0L2FCoUY7j64kAKMBvOvXLK.jpg",
     "backdropPath": "/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
     "description": "《浴血黑帮》讲述了战后伯明翰地区传奇黑帮家族Peaky Blinders的故事。时间要追溯到1919年，家族成员有一大嗜好，就是将剃刀刀片缝进他们帽子的帽檐之间，这也是“剃刀党”的名称由来。斯里安·墨菲将饰演一名残酷的黑帮份子Tommy Shelby ，是家族兄弟的领袖，嗜血无情。在那个时代，退伍军人、革命者和罪犯，都在社会底层挣扎生存。而当贝尔法斯特的警方负责人开始介入时，Tommy和他的黑帮势力制造出的恐怖统治开始了倾斜。",
-    "voteCount": 11679,
+    "voteCount": 11681,
     "origin": [
      "GB"
     ],
@@ -1031,11 +1031,11 @@
     "mediaType": "tv",
     "releaseDate": "2016-08-29",
     "genreTitle": "剧情,科幻奇幻,战争政治",
-    "rating": 8.52,
+    "rating": 8.521,
     "posterPath": "/mfCi1IcXXdVRsgbP81qUkMzcJyF.jpg",
     "backdropPath": "/yBmqsAFjJJtdHkptwlCy0WMsfKA.jpg",
     "description": "高丽太祖王建的四王子王昭（李准基饰）被人称作“狼狗”，他一直把自己封闭在冷酷的面具之下。解树（李知恩饰）是一个性格倔强坚韧的女汉子，原本生活在21世纪，却突然穿越到了高丽时代，陷入历史事件的中心。王昭遇到解树后，渐渐敞开心扉，并在解树的鼓励下摘下面具，开始新的人生。解树也开拓着自己全新的命运，与王昭以及一众王子发展出友情和爱情，并从中逐渐成长。",
-    "voteCount": 614,
+    "voteCount": 615,
     "origin": [
      "KR"
     ],
@@ -1049,11 +1049,11 @@
     "mediaType": "tv",
     "releaseDate": "1959-10-02",
     "genreTitle": "科幻奇幻,悬疑,剧情",
-    "rating": 8.518,
+    "rating": 8.517,
     "posterPath": "/vgWeFyAi093C5g3CZ3oLZQyJwqB.jpg",
     "backdropPath": "/zAgcM7zwWAVOIT9dMMzQx7e4vdX.jpg",
     "description": "一系列独立的奇异故事，将科幻、奇幻、恐怖与超自然元素融入现实生活，描绘人类在未知力量、超自然现象及不可思议的遭遇面前所经历的考验，并借此探讨人性、社会、道德与命运。",
-    "voteCount": 1123,
+    "voteCount": 1124,
     "origin": [
      "US"
     ],
@@ -1067,11 +1067,11 @@
     "mediaType": "tv",
     "releaseDate": "2020-12-12",
     "genreTitle": "剧情,喜剧,科幻奇幻",
-    "rating": 8.5,
+    "rating": 8.513,
     "posterPath": "/yGWLKJCD9bWrB8MVEeWPLyEnaCq.jpg",
     "backdropPath": "/zs803kZR1rT5niAakQokxtp3Uqv.jpg",
     "description": "《哲仁王后》是一部以严肃的朝鲜时代为背景，描述生活在现代，生性自由的青瓦台主厨 张奉焕，他的灵魂无意间穿越到了朝鲜时代，宫殿裡的中殿 王后金素容的身体裡，而后发生的一系列爆笑故事。整部剧集合了古装穿越、性别转换各类原素！",
-    "voteCount": 525,
+    "voteCount": 526,
     "origin": [
      "KR"
     ],
@@ -1589,11 +1589,11 @@
     "mediaType": "tv",
     "releaseDate": "2026-10-15",
     "genreTitle": "剧情,悬疑",
-    "rating": 8.437,
+    "rating": 8.4,
     "posterPath": "/zHxl1KifN0NcbqInngsTApHeWjc.jpg",
     "backdropPath": "/wxiBsKFEOOFK8eQStWOykNORlXY.jpg",
     "description": "《十三号星期五》系列电影的前传剧集。一年前，单亲母亲帕姆·沃赫斯的年幼儿子杰森在湖中溺亡，她始终无法走出丧子之痛。两名陌生人登门调查她的过去，一连串诡异事件随之发生，令水晶湖镇的居民开始怀疑：帕姆·沃赫斯究竟是什么人？",
-    "voteCount": 443,
+    "voteCount": 444,
     "origin": [
      "US"
     ],
@@ -1629,7 +1629,7 @@
     "posterPath": "/AdTOkb3C5ywsGSS54eG0oD0kZHN.jpg",
     "backdropPath": "/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg",
     "description": "这群疏远已久的超能力兄弟姐妹因父亲过世而团聚，并发现了惊人的家族秘密和迫近人类的潜在威胁。",
-    "voteCount": 10281,
+    "voteCount": 10284,
     "origin": [
      "US"
     ],
@@ -1683,7 +1683,7 @@
     "posterPath": "/qQTf4L3HLnz4L6wMCGPhqdRPGUB.jpg",
     "backdropPath": "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
     "description": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-    "voteCount": 8135,
+    "voteCount": 8136,
     "origin": [
      "DE"
     ],
@@ -1737,7 +1737,7 @@
     "posterPath": "/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
     "backdropPath": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
     "description": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内",
-    "voteCount": 5149,
+    "voteCount": 5151,
     "origin": [
      "US"
     ],
@@ -1751,11 +1751,11 @@
     "mediaType": "tv",
     "releaseDate": "2016-01-25",
     "genreTitle": "犯罪,科幻奇幻",
-    "rating": 8.423,
+    "rating": 8.4,
     "posterPath": "/5aD77yy7DRw5DOvL5CivU4XPuv6.jpg",
     "backdropPath": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
     "description": "在《哥谭》作为蝙蝠侠的衍生剧播出后，DC继续决定将旗下的Lucifer也改编成电视剧。这位无聊的地狱之王在王座上过得可是一点也不开心。他下定决心抛弃他的地狱王国，来到洛杉矶成了位酒吧老板，追寻娱乐之都的刺激生活并协助洛杉矶的警察一起惩治罪犯。",
-    "voteCount": 15871,
+    "voteCount": 15874,
     "origin": [
      "US"
     ],
@@ -1769,11 +1769,11 @@
     "mediaType": "tv",
     "releaseDate": "2024-03-09",
     "genreTitle": "剧情,喜剧",
-    "rating": 8.422,
+    "rating": 8.421,
     "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
     "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
     "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
-    "voteCount": 543,
+    "voteCount": 542,
     "origin": [
      "KR"
     ],
@@ -1791,7 +1791,7 @@
     "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
     "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
     "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
-    "voteCount": 2063,
+    "voteCount": 2061,
     "origin": [
      "US"
     ],
@@ -1805,34 +1805,16 @@
     "mediaType": "tv",
     "releaseDate": "2020-10-23",
     "genreTitle": "剧情",
-    "rating": 8.419,
+    "rating": 8.42,
     "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
     "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
     "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
-    "voteCount": 6076,
+    "voteCount": 6072,
     "origin": [
      "US"
     ],
     "ended": true,
     "lastAirDate": "2020-10-23"
-   },
-   {
-    "tmdbId": 76479,
-    "id": 76479,
-    "title": "黑袍纠察队",
-    "mediaType": "tv",
-    "releaseDate": "2019-07-25",
-    "genreTitle": "科幻奇幻,动作冒险",
-    "rating": 8.416,
-    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
-    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-    "voteCount": 13867,
-    "origin": [
-     "US"
-    ],
-    "ended": true,
-    "lastAirDate": "2026-05-20"
    },
    {
     "tmdbId": 58841,
@@ -1851,6 +1833,24 @@
     ],
     "ended": false,
     "lastAirDate": "2026-12-09"
+   },
+   {
+    "tmdbId": 76479,
+    "id": 76479,
+    "title": "黑袍纠察队",
+    "mediaType": "tv",
+    "releaseDate": "2019-07-25",
+    "genreTitle": "科幻奇幻,动作冒险",
+    "rating": 8.416,
+    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
+    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
+    "voteCount": 13864,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2026-05-20"
    },
    {
     "tmdbId": 100834,
@@ -1899,7 +1899,7 @@
     "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
     "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
     "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-    "voteCount": 1391,
+    "voteCount": 1389,
     "origin": [
      "US"
     ],
@@ -1913,16 +1913,34 @@
     "mediaType": "tv",
     "releaseDate": "2020-08-10",
     "genreTitle": "剧情,家庭,喜剧",
-    "rating": 8.404,
+    "rating": 8.406,
     "posterPath": "/adlxt3FEucnTfHLzobT3xSu1gx8.jpg",
     "backdropPath": "/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
     "description": "因为家庭变故，三个没有血缘关系的小孩成为了彼此新的家人。青梅竹马一起长大的三兄妹，一同经历，相互扶持，不因来时坎坷而沮丧，也不因前路漫漫而退缩。然而，原生家庭造成的心理问题如影随形，他们谒望被爱，却更加害怕失去。而曾经伤害过他们的人也再次闯入，打着家人的旗号想把他们分开。一边是彼此认定相互珍惜的新家人，一边是无法选择关系谈漠的亲生父母，他们艰难抉择却还是顾此失彼。他们不想新家人受到伤害，也不想人生被拖向深渊。面对两难的境遇，他们勇敢面对， 也努力让父母直面了自己的问题。在不同关系的爱中， 他们教会了自己成长，明晰了自己的内心一唯有直面原生家庭的影响，以家人之名相互治愈，才能清醒无畏的走下去， ",
-    "voteCount": 218,
+    "voteCount": 217,
     "origin": [
      "CN"
     ],
     "ended": true,
     "lastAirDate": "2020-09-02"
+   },
+   {
+    "tmdbId": 79460,
+    "id": 79460,
+    "title": "吸血鬼后裔",
+    "mediaType": "tv",
+    "releaseDate": "2018-10-25",
+    "genreTitle": "科幻奇幻,剧情",
+    "rating": 8.405,
+    "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
+    "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
+    "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
+    "voteCount": 3081,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-06-16"
    },
    {
     "tmdbId": 44006,
@@ -7422,11 +7440,11 @@
    "imdbRating": 9.2,
    "ended": true,
    "lastAirDate": "2019-05-19",
-   "rrfScore": 4.1488,
+   "rrfScore": 4.151,
    "sourceRanks": {
     "douban": 18,
     "imdb": 5,
-    "tmdb": 86
+    "tmdb": 85
    }
   },
   {
@@ -7906,10 +7924,10 @@
    "imdbRating": 9.0,
    "ended": false,
    "lastAirDate": "2026-12-27",
-   "rrfScore": 1.8931,
+   "rrfScore": 1.9028,
    "sourceRanks": {
     "imdb": 14,
-    "tmdb": 36
+    "tmdb": 35
    }
   },
   {
@@ -8017,17 +8035,17 @@
    "posterPath": "/vgWeFyAi093C5g3CZ3oLZQyJwqB.jpg",
    "backdropPath": "/zAgcM7zwWAVOIT9dMMzQx7e4vdX.jpg",
    "description": "一系列独立的奇异故事，将科幻、奇幻、恐怖与超自然元素融入现实生活，描绘人类在未知力量、超自然现象及不可思议的遭遇面前所经历的考验，并借此探讨人性、社会、道德与命运。",
-   "voteCount": 1123,
+   "voteCount": 1124,
    "origin": [
     "US"
    ],
    "imdbRating": 9.0,
    "ended": true,
    "lastAirDate": "1964-06-19",
-   "rrfScore": 1.6538,
+   "rrfScore": 1.6447,
    "sourceRanks": {
     "imdb": 16,
-    "tmdb": 55
+    "tmdb": 57
    }
   },
   {
@@ -8041,7 +8059,7 @@
    "posterPath": "/qGocsOVcL4qEW15sjsouvADcBxS.jpg",
    "backdropPath": "/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
    "description": "普林斯顿大学附属医院有一位大名鼎鼎的内科医师——格雷戈·豪斯，他穿着邋遢随便，手拄拐杖，刚愎自用，锋芒毕露，全然没有人们印象中那类谦和严谨的专业医师的影子。可是令人咋舌的外表下却藏着高超医术和丰富学识，令同行和病患佩服得五体投地。豪斯医生治病的手法也独树一帜：他不当面问诊，也绝对不相信病患的道白感受，而完全凭借自己卓越的学识和高超的推理能力解决了诸多疑难杂症。他和团队绽放出耀眼夺目的光芒，创造了一个又一个医学奇迹……",
-   "voteCount": 8185,
+   "voteCount": 8188,
    "origin": [
     "US"
    ],
@@ -8551,32 +8569,6 @@
    }
   },
   {
-   "tmdbId": 76662,
-   "id": 76662,
-   "title": "我的大叔",
-   "mediaType": "tv",
-   "releaseDate": "2018-03-21",
-   "genreTitle": "剧情",
-   "rating": 8.5,
-   "posterPath": "/n1SZlu1yWqQYYkSXbV2Smzp4rrs.jpg",
-   "backdropPath": "/i7prwa7UwOAUcpTmWnUd75J2PWe.jpg",
-   "description": "李至安是一个在社会底层中成长的20初女性，父母双亡后留下了高额负债，为了还债和支付奶奶的疗养院费用，身兼多职拼命赚取微薄的生活费；朴东勋则是在家庭与事业碰壁的40代男性，虽然在社区中被众人视为明日之星，但现实中其他两兄弟没出息而常常需要伸出援手，又被担任公司代表的大学学弟打压，学弟甚至和自己的老婆有染却蒙在鼓里…",
-   "voteCount": 219,
-   "origin": [
-    "KR"
-   ],
-   "doubanRating": 9.4,
-   "imdbRating": 8.9,
-   "ended": true,
-   "lastAirDate": "2018-05-17",
-   "rrfScore": 1.0985,
-   "sourceRanks": {
-    "douban": 80,
-    "imdb": 128,
-    "tmdb": 48
-   }
-  },
-  {
    "tmdbId": 72,
    "id": 72,
    "title": "只有傻瓜和马",
@@ -8597,6 +8589,32 @@
    "rrfScore": 1.0938,
    "sourceRanks": {
     "imdb": 22
+   }
+  },
+  {
+   "tmdbId": 76662,
+   "id": 76662,
+   "title": "我的大叔",
+   "mediaType": "tv",
+   "releaseDate": "2018-03-21",
+   "genreTitle": "剧情",
+   "rating": 8.5,
+   "posterPath": "/n1SZlu1yWqQYYkSXbV2Smzp4rrs.jpg",
+   "backdropPath": "/i7prwa7UwOAUcpTmWnUd75J2PWe.jpg",
+   "description": "李至安是一个在社会底层中成长的20初女性，父母双亡后留下了高额负债，为了还债和支付奶奶的疗养院费用，身兼多职拼命赚取微薄的生活费；朴东勋则是在家庭与事业碰壁的40代男性，虽然在社区中被众人视为明日之星，但现实中其他两兄弟没出息而常常需要伸出援手，又被担任公司代表的大学学弟打压，学弟甚至和自己的老婆有染却蒙在鼓里…",
+   "voteCount": 219,
+   "origin": [
+    "KR"
+   ],
+   "doubanRating": 9.4,
+   "imdbRating": 8.9,
+   "ended": true,
+   "lastAirDate": "2018-05-17",
+   "rrfScore": 1.0926,
+   "sourceRanks": {
+    "douban": 80,
+    "imdb": 128,
+    "tmdb": 49
    }
   },
   {
@@ -8968,17 +8986,17 @@
    "posterPath": "/mhyx0L2FCoUY7j64kAKMBvOvXLK.jpg",
    "backdropPath": "/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
    "description": "《浴血黑帮》讲述了战后伯明翰地区传奇黑帮家族Peaky Blinders的故事。时间要追溯到1919年，家族成员有一大嗜好，就是将剃刀刀片缝进他们帽子的帽檐之间，这也是“剃刀党”的名称由来。斯里安·墨菲将饰演一名残酷的黑帮份子Tommy Shelby ，是家族兄弟的领袖，嗜血无情。在那个时代，退伍军人、革命者和罪犯，都在社会底层挣扎生存。而当贝尔法斯特的警方负责人开始介入时，Tommy和他的黑帮势力制造出的恐怖统治开始了倾斜。",
-   "voteCount": 11680,
+   "voteCount": 11681,
    "origin": [
     "GB"
    ],
    "imdbRating": 8.7,
    "ended": true,
    "lastAirDate": "2022-04-03",
-   "rrfScore": 0.9262,
+   "rrfScore": 0.9221,
    "sourceRanks": {
     "imdb": 45,
-    "tmdb": 59
+    "tmdb": 60
    }
   },
   {
@@ -9367,7 +9385,7 @@
    "posterPath": "/qQTf4L3HLnz4L6wMCGPhqdRPGUB.jpg",
    "backdropPath": "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
    "description": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-   "voteCount": 8135,
+   "voteCount": 8136,
    "origin": [
     "DE"
    ],
@@ -9557,17 +9575,17 @@
    "posterPath": "/iTvTODru3s8A4eGqVZzALcipIft.jpg",
    "backdropPath": "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
    "description": "1983年，霍金斯小镇男孩威尔神秘失踪，朋友们在寻找他的过程中遇到拥有超能力的女孩“十一”，并发现小镇实验室打开了通往“颠倒世界”的入口。随着怪物、威科纳和隐藏多年的真相接连出现，一群孩子与家人最终踏上拯救霍金斯的道路。",
-   "voteCount": 22422,
+   "voteCount": 22427,
    "origin": [
     "US"
    ],
    "imdbRating": 8.6,
    "ended": true,
    "lastAirDate": "2025-12-31",
-   "rrfScore": 0.7341,
+   "rrfScore": 0.7292,
    "sourceRanks": {
     "imdb": 74,
-    "tmdb": 53
+    "tmdb": 54
    }
   },
   {
@@ -9642,6 +9660,28 @@
    }
   },
   {
+   "tmdbId": 200709,
+   "id": 200709,
+   "title": "弱小英雄",
+   "mediaType": "tv",
+   "releaseDate": "2022-11-18",
+   "genreTitle": "动作冒险,剧情",
+   "rating": 8.693,
+   "posterPath": "/bz5XuVcMYlc0btR96UCOnBCrCKN.jpg",
+   "backdropPath": "/cLTAda6fMRirkCY1xfO4pmcHVkk.jpg",
+   "description": "在意想不到的朋友的帮助下，一名富有天赋却内向的学生对抗霸凌者和暴力的敌人，却不知他的世界将会变得多么危险。",
+   "voteCount": 585,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2025-04-25",
+   "rrfScore": 0.7143,
+   "sourceRanks": {
+    "tmdb": 18
+   }
+  },
+  {
    "tmdbId": 2207,
    "id": 2207,
    "title": "弗尔蒂旅馆",
@@ -9698,7 +9738,7 @@
    "posterPath": "/976e81HXfGk5aJhYyHsD1oSmQXe.jpg",
    "backdropPath": "/3yEHM2HT2vrUtO93YzTJNgEfiZG.jpg",
    "description": "韩国财阀继承女因滑翔伞事故被迫在朝鲜着陆，并进入一名军官的生活，这名军官决定帮她躲起来。",
-   "voteCount": 1008,
+   "voteCount": 1009,
    "origin": [
     "KR"
    ],
@@ -9802,28 +9842,6 @@
    "sourceRanks": {
     "imdb": 122,
     "tmdb": 37
-   }
-  },
-  {
-   "tmdbId": 200709,
-   "id": 200709,
-   "title": "弱小英雄",
-   "mediaType": "tv",
-   "releaseDate": "2022-11-18",
-   "genreTitle": "动作冒险,剧情",
-   "rating": 8.693,
-   "posterPath": "/bz5XuVcMYlc0btR96UCOnBCrCKN.jpg",
-   "backdropPath": "/cLTAda6fMRirkCY1xfO4pmcHVkk.jpg",
-   "description": "在意想不到的朋友的帮助下，一名富有天赋却内向的学生对抗霸凌者和暴力的敌人，却不知他的世界将会变得多么危险。",
-   "voteCount": 585,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2025-04-25",
-   "rrfScore": 0.6897,
-   "sourceRanks": {
-    "tmdb": 19
    }
   },
   {
@@ -10225,30 +10243,6 @@
    }
   },
   {
-   "tmdbId": 124834,
-   "id": 124834,
-   "title": "Heartstopper",
-   "mediaType": "tv",
-   "releaseDate": "2022-04-22",
-   "genreTitle": "剧情",
-   "rating": 8.541,
-   "posterPath": "/7eoUOODzupvoGHaB10HprIByGY1.jpg",
-   "backdropPath": "/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
-   "description": "男孩与男孩相遇、成为朋友并坠入爱河。性情温和的查理和热爱橄榄球的尼克在中学相遇，两人意外成为朋友，很快这场友谊发展成了一段意想不到的爱情。查理、尼克和朋友们踏上紧密相连的自我发现和接纳之旅，众人相互支持着寻找真正的自我。",
-   "voteCount": 1824,
-   "origin": [
-    "GB"
-   ],
-   "imdbRating": 8.5,
-   "ended": true,
-   "lastAirDate": "2024-10-03",
-   "rrfScore": 0.5866,
-   "sourceRanks": {
-    "imdb": 147,
-    "tmdb": 45
-   }
-  },
-  {
    "tmdbId": 97546,
    "id": 97546,
    "title": "Ted Lasso",
@@ -10269,6 +10263,30 @@
    "rrfScore": 0.5833,
    "sourceRanks": {
     "imdb": 50
+   }
+  },
+  {
+   "tmdbId": 124834,
+   "id": 124834,
+   "title": "Heartstopper",
+   "mediaType": "tv",
+   "releaseDate": "2022-04-22",
+   "genreTitle": "剧情",
+   "rating": 8.541,
+   "posterPath": "/7eoUOODzupvoGHaB10HprIByGY1.jpg",
+   "backdropPath": "/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+   "description": "男孩与男孩相遇、成为朋友并坠入爱河。性情温和的查理和热爱橄榄球的尼克在中学相遇，两人意外成为朋友，很快这场友谊发展成了一段意想不到的爱情。查理、尼克和朋友们踏上紧密相连的自我发现和接纳之旅，众人相互支持着寻找真正的自我。",
+   "voteCount": 1824,
+   "origin": [
+    "GB"
+   ],
+   "imdbRating": 8.5,
+   "ended": true,
+   "lastAirDate": "2024-10-03",
+   "rrfScore": 0.5801,
+   "sourceRanks": {
+    "imdb": 147,
+    "tmdb": 46
    }
   },
   {
@@ -10442,7 +10460,7 @@
    "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
    "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
    "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-   "voteCount": 1391,
+   "voteCount": 1390,
    "origin": [
     "US"
    ],
@@ -10534,7 +10552,7 @@
    "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
    "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
    "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
-   "voteCount": 2063,
+   "voteCount": 2062,
    "origin": [
     "US"
    ],
@@ -10881,7 +10899,7 @@
    "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
    "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
    "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
-   "voteCount": 6076,
+   "voteCount": 6072,
    "origin": [
     "US"
    ],
@@ -10951,17 +10969,17 @@
    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-   "voteCount": 13867,
+   "voteCount": 13864,
    "origin": [
     "US"
    ],
    "imdbRating": 8.5,
    "ended": true,
    "lastAirDate": "2026-05-20",
-   "rrfScore": 0.4705,
+   "rrfScore": 0.472,
    "sourceRanks": {
     "imdb": 108,
-    "tmdb": 105
+    "tmdb": 104
    }
   },
   {
@@ -11791,25 +11809,25 @@
    }
   },
   {
-   "tmdbId": 127529,
-   "id": 127529,
-   "title": "猎犬",
+   "tmdbId": 97186,
+   "id": 97186,
+   "title": "爱你，维克托",
    "mediaType": "tv",
-   "releaseDate": "2023-06-09",
-   "genreTitle": "剧情,动作冒险,犯罪",
-   "rating": 8.529,
-   "posterPath": "/fyFATi73kmFEl54S7cRuAtjETIm.jpg",
-   "backdropPath": "/zhsEnDNCQX5dlI2wbKzV90pV0B9.jpg",
-   "description": "两名年轻的拳击手与心地善良的放贷人联手对抗趁人之危的冷酷高利贷者。",
-   "voteCount": 855,
+   "releaseDate": "2020-06-17",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.543,
+   "posterPath": "/v0NJZb0X3ZTgSMdX6W9icpOBf0Q.jpg",
+   "backdropPath": "/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
+   "description": "这部剧集以2018年开创性电影《爱你，西蒙》的世界为背景，讲述了溪木高中的新生维克托的自我发现之旅，面对家庭的挑战，适应新的城市和探索他的性取向。当这一切都显得太过沉重时，他向西蒙求援来帮助他渡过高中生活的起伏。",
+   "voteCount": 1686,
    "origin": [
-    "KR"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2026-04-03",
-   "rrfScore": 0.3571,
+   "lastAirDate": "2022-06-15",
+   "rrfScore": 0.3636,
    "sourceRanks": {
-    "tmdb": 46
+    "tmdb": 45
    }
   },
   {
@@ -11859,6 +11877,28 @@
    }
   },
   {
+   "tmdbId": 127529,
+   "id": 127529,
+   "title": "猎犬",
+   "mediaType": "tv",
+   "releaseDate": "2023-06-09",
+   "genreTitle": "剧情,动作冒险,犯罪",
+   "rating": 8.528,
+   "posterPath": "/fyFATi73kmFEl54S7cRuAtjETIm.jpg",
+   "backdropPath": "/zhsEnDNCQX5dlI2wbKzV90pV0B9.jpg",
+   "description": "两名年轻的拳击手与心地善良的放贷人联手对抗趁人之危的冷酷高利贷者。",
+   "voteCount": 856,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2026-04-03",
+   "rrfScore": 0.3448,
+   "sourceRanks": {
+    "tmdb": 48
+   }
+  },
+  {
    "tmdbId": 4087,
    "id": 4087,
    "title": "X档案",
@@ -11902,28 +11942,6 @@
    "rrfScore": 0.3365,
    "sourceRanks": {
     "imdb": 94
-   }
-  },
-  {
-   "tmdbId": 66433,
-   "id": 66433,
-   "title": "步步惊心：丽",
-   "mediaType": "tv",
-   "releaseDate": "2016-08-29",
-   "genreTitle": "剧情,科幻奇幻,战争政治",
-   "rating": 8.52,
-   "posterPath": "/mfCi1IcXXdVRsgbP81qUkMzcJyF.jpg",
-   "backdropPath": "/yBmqsAFjJJtdHkptwlCy0WMsfKA.jpg",
-   "description": "高丽太祖王建的四王子王昭（李准基饰）被人称作“狼狗”，他一直把自己封闭在冷酷的面具之下。解树（李知恩饰）是一个性格倔强坚韧的女汉子，原本生活在21世纪，却突然穿越到了高丽时代，陷入历史事件的中心。王昭遇到解树后，渐渐敞开心扉，并在解树的鼓励下摘下面具，开始新的人生。解树也开拓着自己全新的命运，与王昭以及一众王子发展出友情和爱情，并从中逐渐成长。",
-   "voteCount": 614,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2016-11-01",
-   "rrfScore": 0.3333,
-   "sourceRanks": {
-    "tmdb": 50
    }
   },
   {
@@ -11973,25 +11991,25 @@
    }
   },
   {
-   "tmdbId": 79744,
-   "id": 79744,
-   "title": "菜鸟老警",
+   "tmdbId": 66433,
+   "id": 66433,
+   "title": "步步惊心：丽",
    "mediaType": "tv",
-   "releaseDate": "2018-10-16",
-   "genreTitle": "犯罪,剧情,喜剧",
-   "rating": 8.53,
-   "posterPath": "/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
-   "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-   "description": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lu",
-   "voteCount": 3717,
+   "releaseDate": "2016-08-29",
+   "genreTitle": "剧情,科幻奇幻,战争政治",
+   "rating": 8.521,
+   "posterPath": "/mfCi1IcXXdVRsgbP81qUkMzcJyF.jpg",
+   "backdropPath": "/yBmqsAFjJJtdHkptwlCy0WMsfKA.jpg",
+   "description": "高丽太祖王建的四王子王昭（李准基饰）被人称作“狼狗”，他一直把自己封闭在冷酷的面具之下。解树（李知恩饰）是一个性格倔强坚韧的女汉子，原本生活在21世纪，却突然穿越到了高丽时代，陷入历史事件的中心。王昭遇到解树后，渐渐敞开心扉，并在解树的鼓励下摘下面具，开始新的人生。解树也开拓着自己全新的命运，与王昭以及一众王子发展出友情和爱情，并从中逐渐成长。",
+   "voteCount": 615,
    "origin": [
-    "US"
+    "KR"
    ],
-   "ended": false,
-   "lastAirDate": "2026-05-04",
-   "rrfScore": 0.3226,
+   "ended": true,
+   "lastAirDate": "2016-11-01",
+   "rrfScore": 0.3279,
    "sourceRanks": {
-    "tmdb": 52
+    "tmdb": 51
    }
   },
   {
@@ -12015,6 +12033,28 @@
    "rrfScore": 0.3182,
    "sourceRanks": {
     "imdb": 100
+   }
+  },
+  {
+   "tmdbId": 79744,
+   "id": 79744,
+   "title": "菜鸟老警",
+   "mediaType": "tv",
+   "releaseDate": "2018-10-16",
+   "genreTitle": "犯罪,剧情,喜剧",
+   "rating": 8.53,
+   "posterPath": "/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
+   "backdropPath": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+   "description": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lu",
+   "voteCount": 3723,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-05-04",
+   "rrfScore": 0.3175,
+   "sourceRanks": {
+    "tmdb": 53
    }
   },
   {
@@ -12061,6 +12101,28 @@
    "rrfScore": 0.3125,
    "sourceRanks": {
     "imdb": 102
+   }
+  },
+  {
+   "tmdbId": 108261,
+   "id": 108261,
+   "title": "哲仁王后",
+   "mediaType": "tv",
+   "releaseDate": "2020-12-12",
+   "genreTitle": "剧情,喜剧,科幻奇幻",
+   "rating": 8.513,
+   "posterPath": "/yGWLKJCD9bWrB8MVEeWPLyEnaCq.jpg",
+   "backdropPath": "/zs803kZR1rT5niAakQokxtp3Uqv.jpg",
+   "description": "《哲仁王后》是一部以严肃的朝鲜时代为背景，描述生活在现代，生性自由的青瓦台主厨 张奉焕，他的灵魂无意间穿越到了朝鲜时代，宫殿裡的中殿 王后金素容的身体裡，而后发生的一系列爆笑故事。整部剧集合了古装穿越、性别转换各类原素！",
+   "voteCount": 526,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2021-02-14",
+   "rrfScore": 0.3077,
+   "sourceRanks": {
+    "tmdb": 55
    }
   },
   {
@@ -12149,28 +12211,6 @@
    ],
    "ended": false,
    "lastAirDate": "2018-01-28",
-   "rrfScore": 0.2985,
-   "sourceRanks": {
-    "tmdb": 57
-   }
-  },
-  {
-   "tmdbId": 108261,
-   "id": 108261,
-   "title": "哲仁王后",
-   "mediaType": "tv",
-   "releaseDate": "2020-12-12",
-   "genreTitle": "剧情,喜剧,科幻奇幻",
-   "rating": 8.5,
-   "posterPath": "/yGWLKJCD9bWrB8MVEeWPLyEnaCq.jpg",
-   "backdropPath": "/zs803kZR1rT5niAakQokxtp3Uqv.jpg",
-   "description": "《哲仁王后》是一部以严肃的朝鲜时代为背景，描述生活在现代，生性自由的青瓦台主厨 张奉焕，他的灵魂无意间穿越到了朝鲜时代，宫殿裡的中殿 王后金素容的身体裡，而后发生的一系列爆笑故事。整部剧集合了古装穿越、性别转换各类原素！",
-   "voteCount": 525,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2021-02-14",
    "rrfScore": 0.2941,
    "sourceRanks": {
     "tmdb": 58
@@ -12223,28 +12263,6 @@
    }
   },
   {
-   "tmdbId": 79818,
-   "id": 79818,
-   "title": "流星花园",
-   "mediaType": "tv",
-   "releaseDate": "2018-07-09",
-   "genreTitle": "剧情,家庭",
-   "rating": 8.5,
-   "posterPath": "/2w62ZrV3iQdVvlOAdrSJ3hUblRT.jpg",
-   "backdropPath": "/omNNoERrtr7AzjxyUIk3NREa54b.jpg",
-   "description": "18岁的平凡女生杉菜转入了精英学校英德大学却与同学们格格不入。学校里有四个外形阳光帅气，家境富裕的学生：道明寺，花泽类，西门和美作。因为杉菜看不惯道明寺飞扬跋扈的模样，仗义的杉菜与他产生了争执，从此之后，道明寺常常恶作剧作弄杉菜。之后一系列的事情发生，使杉菜与道明寺之间的误会逐渐的加深。但每到危急时刻，花泽类都会出现帮助杉菜并帮其解围。杉菜凭借其杂草般顽强的生命力逐渐改变了这四个男生对其不好的印象，与他们的关系也逐渐缓和，变成了朋友，从平凡女生变成了全校同学的榜样。道明寺也因为在恶作剧杉菜的过程中，被她不屈不挠的乐观天性所吸引，不知不觉的爱上了杉菜。两个人经历了重重阻碍，最终走在了一起，收获了",
-   "voteCount": 625,
-   "origin": [
-    "CN"
-   ],
-   "ended": true,
-   "lastAirDate": "2018-08-29",
-   "rrfScore": 0.2857,
-   "sourceRanks": {
-    "tmdb": 60
-   }
-  },
-  {
    "tmdbId": 1409,
    "id": 1409,
    "title": "混乱之子",
@@ -12291,22 +12309,22 @@
    }
   },
   {
-   "tmdbId": 218539,
-   "id": 218539,
-   "title": "与恶魔有约",
+   "tmdbId": 79818,
+   "id": 79818,
+   "title": "流星花园",
    "mediaType": "tv",
-   "releaseDate": "2023-11-24",
-   "genreTitle": "剧情,喜剧",
+   "releaseDate": "2018-07-09",
+   "genreTitle": "剧情,家庭",
    "rating": 8.5,
-   "posterPath": "/96VpU1zI4Oy8fbiU4ZmsRMTrvbQ.jpg",
-   "backdropPath": "/eSB0fD6CbNW3LT8Z55V07fmYFpo.jpg",
-   "description": "在与一名高冷的女继承人发生纠葛后，这个无情的恶魔失去了力量。女继承人可能是他恢复能力的关键 — 还可能是他心之所属。",
-   "voteCount": 703,
+   "posterPath": "/2w62ZrV3iQdVvlOAdrSJ3hUblRT.jpg",
+   "backdropPath": "/omNNoERrtr7AzjxyUIk3NREa54b.jpg",
+   "description": "18岁的平凡女生杉菜转入了精英学校英德大学却与同学们格格不入。学校里有四个外形阳光帅气，家境富裕的学生：道明寺，花泽类，西门和美作。因为杉菜看不惯道明寺飞扬跋扈的模样，仗义的杉菜与他产生了争执，从此之后，道明寺常常恶作剧作弄杉菜。之后一系列的事情发生，使杉菜与道明寺之间的误会逐渐的加深。但每到危急时刻，花泽类都会出现帮助杉菜并帮其解围。杉菜凭借其杂草般顽强的生命力逐渐改变了这四个男生对其不好的印象，与他们的关系也逐渐缓和，变成了朋友，从平凡女生变成了全校同学的榜样。道明寺也因为在恶作剧杉菜的过程中，被她不屈不挠的乐观天性所吸引，不知不觉的爱上了杉菜。两个人经历了重重阻碍，最终走在了一起，收获了",
+   "voteCount": 625,
    "origin": [
-    "KR"
+    "CN"
    ],
    "ended": true,
-   "lastAirDate": "2024-01-20",
+   "lastAirDate": "2018-08-29",
    "rrfScore": 0.2817,
    "sourceRanks": {
     "tmdb": 61
@@ -12336,22 +12354,22 @@
    }
   },
   {
-   "tmdbId": 221851,
-   "id": 221851,
-   "title": "和我老公结婚吧",
+   "tmdbId": 218539,
+   "id": 218539,
+   "title": "与恶魔有约",
    "mediaType": "tv",
-   "releaseDate": "2024-01-01",
-   "genreTitle": "剧情,科幻奇幻,喜剧",
+   "releaseDate": "2023-11-24",
+   "genreTitle": "剧情,喜剧",
    "rating": 8.5,
-   "posterPath": "/fnldkLBRTfLgGdAyyNk2anZmR47.jpg",
-   "backdropPath": "/bd1uYBQnd9HRex77LTiMughdKKK.jpg",
-   "description": "癌症末期患者姜智媛撞见自己的闺蜜郑秀敏与丈夫朴敏焕偷情，在被他们害死后，回到十年前，在同公司部长刘志赫的帮助下，铲除人生垃圾，开拓崭新命运。",
-   "voteCount": 734,
+   "posterPath": "/96VpU1zI4Oy8fbiU4ZmsRMTrvbQ.jpg",
+   "backdropPath": "/eSB0fD6CbNW3LT8Z55V07fmYFpo.jpg",
+   "description": "在与一名高冷的女继承人发生纠葛后，这个无情的恶魔失去了力量。女继承人可能是他恢复能力的关键 — 还可能是他心之所属。",
+   "voteCount": 703,
    "origin": [
     "KR"
    ],
    "ended": true,
-   "lastAirDate": "2024-02-20",
+   "lastAirDate": "2024-01-20",
    "rrfScore": 0.2778,
    "sourceRanks": {
     "tmdb": 62
@@ -12381,22 +12399,22 @@
    }
   },
   {
-   "tmdbId": 96160,
-   "id": 96160,
-   "title": "我的全息恋人",
+   "tmdbId": 221851,
+   "id": 221851,
+   "title": "和我老公结婚吧",
    "mediaType": "tv",
-   "releaseDate": "2020-02-07",
-   "genreTitle": "剧情,科幻奇幻",
+   "releaseDate": "2024-01-01",
+   "genreTitle": "剧情,科幻奇幻,喜剧",
    "rating": 8.5,
-   "posterPath": "/AldimT3KWRlCDIxRuqdzzQvPKso.jpg",
-   "backdropPath": "/x2qrI0gQ1tK1NXuSALhZk6Eq4mG.jpg",
-   "description": "　　该剧讲述一个寂寞的女人遇到了一个一直只望着她、拥护着她的完美人工智能（Holo）“一个人”后展开的故事。将讲述通过人工智能Holo“一个人”，从一个人孤单寂寞冷，到经历撕心裂肺的爱情哭到眼睛肿，逐步成长的过程。高澜都，他是IT企业的老板，是一个天才开发者，公司推出的所有项目几乎都是他开发的。但只有公司的官方代表知道他的存在，因为10年前的大型黑客事件，他被追击，无奈伪装成“死亡”状态。韩素妍，她是眼镜公司的代理，负责品牌推广和新店开业庆贺派对等业务，是一个站在业界潮流先锋的职业女性。工作时非常为客户着想，细心谨慎，但私下却避开他人眼神，也不参加聚会，看上去很高傲。这是因为她有着“人脸识别障",
-   "voteCount": 893,
+   "posterPath": "/fnldkLBRTfLgGdAyyNk2anZmR47.jpg",
+   "backdropPath": "/bd1uYBQnd9HRex77LTiMughdKKK.jpg",
+   "description": "癌症末期患者姜智媛撞见自己的闺蜜郑秀敏与丈夫朴敏焕偷情，在被他们害死后，回到十年前，在同公司部长刘志赫的帮助下，铲除人生垃圾，开拓崭新命运。",
+   "voteCount": 734,
    "origin": [
     "KR"
    ],
    "ended": true,
-   "lastAirDate": "2020-02-07",
+   "lastAirDate": "2024-02-20",
    "rrfScore": 0.274,
    "sourceRanks": {
     "tmdb": 63
@@ -12449,22 +12467,22 @@
    }
   },
   {
-   "tmdbId": 12313,
-   "id": 12313,
-   "title": "暗影猎手",
+   "tmdbId": 96160,
+   "id": 96160,
+   "title": "我的全息恋人",
    "mediaType": "tv",
-   "releaseDate": "2005-12-08",
-   "genreTitle": "科幻奇幻,剧情",
+   "releaseDate": "2020-02-07",
+   "genreTitle": "剧情,科幻奇幻",
    "rating": 8.5,
-   "posterPath": "/hOTaiR2qRDZtHgR2Kwz7RcAVqA6.jpg",
-   "backdropPath": "/wxoj4musib568fnNtmJVovu1Ef.jpg",
-   "description": "这是一部由捉鬼人、畅销书作家兼超心理学博士达里尔·沃尔什主持的超自然题材纪录片系列。",
-   "voteCount": 923,
+   "posterPath": "/AldimT3KWRlCDIxRuqdzzQvPKso.jpg",
+   "backdropPath": "/x2qrI0gQ1tK1NXuSALhZk6Eq4mG.jpg",
+   "description": "　　该剧讲述一个寂寞的女人遇到了一个一直只望着她、拥护着她的完美人工智能（Holo）“一个人”后展开的故事。将讲述通过人工智能Holo“一个人”，从一个人孤单寂寞冷，到经历撕心裂肺的爱情哭到眼睛肿，逐步成长的过程。高澜都，他是IT企业的老板，是一个天才开发者，公司推出的所有项目几乎都是他开发的。但只有公司的官方代表知道他的存在，因为10年前的大型黑客事件，他被追击，无奈伪装成“死亡”状态。韩素妍，她是眼镜公司的代理，负责品牌推广和新店开业庆贺派对等业务，是一个站在业界潮流先锋的职业女性。工作时非常为客户着想，细心谨慎，但私下却避开他人眼神，也不参加聚会，看上去很高傲。这是因为她有着“人脸识别障",
+   "voteCount": 893,
    "origin": [
-    "CA"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2006-03-02",
+   "lastAirDate": "2020-02-07",
    "rrfScore": 0.2703,
    "sourceRanks": {
     "tmdb": 64
@@ -12494,6 +12512,28 @@
    }
   },
   {
+   "tmdbId": 12313,
+   "id": 12313,
+   "title": "暗影猎手",
+   "mediaType": "tv",
+   "releaseDate": "2005-12-08",
+   "genreTitle": "科幻奇幻,剧情",
+   "rating": 8.5,
+   "posterPath": "/hOTaiR2qRDZtHgR2Kwz7RcAVqA6.jpg",
+   "backdropPath": "/wxoj4musib568fnNtmJVovu1Ef.jpg",
+   "description": "这是一部由捉鬼人、畅销书作家兼超心理学博士达里尔·沃尔什主持的超自然题材纪录片系列。",
+   "voteCount": 923,
+   "origin": [
+    "CA"
+   ],
+   "ended": true,
+   "lastAirDate": "2006-03-02",
+   "rrfScore": 0.2667,
+   "sourceRanks": {
+    "tmdb": 65
+   }
+  },
+  {
    "tmdbId": 96462,
    "id": 96462,
    "title": "虽然是精神病但没关系",
@@ -12510,28 +12550,6 @@
    ],
    "ended": true,
    "lastAirDate": "2020-08-09",
-   "rrfScore": 0.2667,
-   "sourceRanks": {
-    "tmdb": 65
-   }
-  },
-  {
-   "tmdbId": 90447,
-   "id": 90447,
-   "title": "德鲁纳酒店",
-   "mediaType": "tv",
-   "releaseDate": "2019-07-12",
-   "genreTitle": "科幻奇幻,剧情,喜剧",
-   "rating": 8.493,
-   "posterPath": "/499uEqa5avWvXnaM1qxKCdlNwaZ.jpg",
-   "backdropPath": "/epq6I0AwVaHldCrQ6xJ5ZsAyHCF.jpg",
-   "description": "因为前世杀戮过多，罪孽深重的张满月（李知恩 饰）被惩罚束缚在亡者安息处的酒店，整日在酒店里打发着无聊琐碎的时光。外表高傲美丽、性格却异常孤僻、贪心善变又会耍心机。她的生命如同花园里的那棵树，不生不死，只是这样存在着。时光流转，年岁更迭，因果轮回，从满月客栈到德鲁纳酒店，从掌柜到社长，张满月终于迎来了她的救赎。精英酒店经理人具灿星（吕珍九 饰）是个性格中有着强迫症、洁癖以及偏执的完美主义者。虽然表面看似理智又冷静，但其实内心也有着脆弱的一面。他对自己要求严苛，打造了自己完美的工作履历，坐上了跨国酒店集团最年轻的二掌门的位置，却因意想不到的原因来到了德鲁纳酒店，接待鬼客。",
-   "voteCount": 660,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2019-08-31",
    "rrfScore": 0.2632,
    "sourceRanks": {
     "tmdb": 66
@@ -12561,22 +12579,22 @@
    }
   },
   {
-   "tmdbId": 83639,
-   "id": 83639,
-   "title": "禁忌女孩",
+   "tmdbId": 90447,
+   "id": 90447,
+   "title": "德鲁纳酒店",
    "mediaType": "tv",
-   "releaseDate": "2018-10-27",
-   "genreTitle": "剧情,悬疑,犯罪",
-   "rating": 8.5,
-   "posterPath": "/kj1zHaX12OKywj62CeTKybulJ3H.jpg",
-   "backdropPath": "/zcYqSMR4PcD4zFnVuXIGgt2Qi5.jpg",
-   "description": "来自未名地方的新生 Nanno 如伊甸园的毒蛇，放大人们的欲望，揭露心灵深处的黑暗。他是令人尊敬的老师，一场视频风波揭露了老师背后的肮脏行为，性侵、威胁，道貌岸然的样子由 Nanno 来放大！",
-   "voteCount": 976,
+   "releaseDate": "2019-07-12",
+   "genreTitle": "科幻奇幻,剧情,喜剧",
+   "rating": 8.493,
+   "posterPath": "/499uEqa5avWvXnaM1qxKCdlNwaZ.jpg",
+   "backdropPath": "/epq6I0AwVaHldCrQ6xJ5ZsAyHCF.jpg",
+   "description": "因为前世杀戮过多，罪孽深重的张满月（李知恩 饰）被惩罚束缚在亡者安息处的酒店，整日在酒店里打发着无聊琐碎的时光。外表高傲美丽、性格却异常孤僻、贪心善变又会耍心机。她的生命如同花园里的那棵树，不生不死，只是这样存在着。时光流转，年岁更迭，因果轮回，从满月客栈到德鲁纳酒店，从掌柜到社长，张满月终于迎来了她的救赎。精英酒店经理人具灿星（吕珍九 饰）是个性格中有着强迫症、洁癖以及偏执的完美主义者。虽然表面看似理智又冷静，但其实内心也有着脆弱的一面。他对自己要求严苛，打造了自己完美的工作履历，坐上了跨国酒店集团最年轻的二掌门的位置，却因意想不到的原因来到了德鲁纳酒店，接待鬼客。",
+   "voteCount": 660,
    "origin": [
-    "TH"
+    "KR"
    ],
    "ended": true,
-   "lastAirDate": "2021-05-07",
+   "lastAirDate": "2019-08-31",
    "rrfScore": 0.2597,
    "sourceRanks": {
     "tmdb": 67
@@ -12629,6 +12647,28 @@
    }
   },
   {
+   "tmdbId": 83639,
+   "id": 83639,
+   "title": "禁忌女孩",
+   "mediaType": "tv",
+   "releaseDate": "2018-10-27",
+   "genreTitle": "剧情,悬疑,犯罪",
+   "rating": 8.5,
+   "posterPath": "/kj1zHaX12OKywj62CeTKybulJ3H.jpg",
+   "backdropPath": "/zcYqSMR4PcD4zFnVuXIGgt2Qi5.jpg",
+   "description": "来自未名地方的新生 Nanno 如伊甸园的毒蛇，放大人们的欲望，揭露心灵深处的黑暗。他是令人尊敬的老师，一场视频风波揭露了老师背后的肮脏行为，性侵、威胁，道貌岸然的样子由 Nanno 来放大！",
+   "voteCount": 976,
+   "origin": [
+    "TH"
+   ],
+   "ended": true,
+   "lastAirDate": "2021-05-07",
+   "rrfScore": 0.2564,
+   "sourceRanks": {
+    "tmdb": 68
+   }
+  },
+  {
    "tmdbId": 114068,
    "id": 114068,
    "title": "参与其中",
@@ -12674,28 +12714,6 @@
    }
   },
   {
-   "tmdbId": 125910,
-   "id": 125910,
-   "title": "青春王室",
-   "mediaType": "tv",
-   "releaseDate": "2021-07-01",
-   "genreTitle": "剧情",
-   "rating": 8.5,
-   "posterPath": "/lZ46PJkMLNDP9JQ3nRfIIRyiK77.jpg",
-   "backdropPath": "/lWkS3ygISl4tRHpcvWHWySG1Uxz.jpg",
-   "description": "威廉王子在著名的希勒卡寄宿学校适应他的新生活，但事实证明，追随自己的内心比想象中更具挑战性。",
-   "voteCount": 1256,
-   "origin": [
-    "SE"
-   ],
-   "ended": true,
-   "lastAirDate": "2024-03-18",
-   "rrfScore": 0.25,
-   "sourceRanks": {
-    "tmdb": 70
-   }
-  },
-  {
    "tmdbId": 61662,
    "id": 61662,
    "title": "富家穷路",
@@ -12716,6 +12734,28 @@
    "rrfScore": 0.25,
    "sourceRanks": {
     "imdb": 130
+   }
+  },
+  {
+   "tmdbId": 125910,
+   "id": 125910,
+   "title": "青春王室",
+   "mediaType": "tv",
+   "releaseDate": "2021-07-01",
+   "genreTitle": "剧情",
+   "rating": 8.5,
+   "posterPath": "/lZ46PJkMLNDP9JQ3nRfIIRyiK77.jpg",
+   "backdropPath": "/lWkS3ygISl4tRHpcvWHWySG1Uxz.jpg",
+   "description": "威廉王子在著名的希勒卡寄宿学校适应他的新生活，但事实证明，追随自己的内心比想象中更具挑战性。",
+   "voteCount": 1256,
+   "origin": [
+    "SE"
+   ],
+   "ended": true,
+   "lastAirDate": "2024-03-18",
+   "rrfScore": 0.2469,
+   "sourceRanks": {
+    "tmdb": 71
    }
   },
   {
@@ -12762,28 +12802,6 @@
    "rrfScore": 0.2448,
    "sourceRanks": {
     "imdb": 133
-   }
-  },
-  {
-   "tmdbId": 97186,
-   "id": 97186,
-   "title": "爱你，维克托",
-   "mediaType": "tv",
-   "releaseDate": "2020-06-17",
-   "genreTitle": "喜剧,剧情",
-   "rating": 8.5,
-   "posterPath": "/v0NJZb0X3ZTgSMdX6W9icpOBf0Q.jpg",
-   "backdropPath": "/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
-   "description": "这部剧集以2018年开创性电影《爱你，西蒙》的世界为背景，讲述了溪木高中的新生维克托的自我发现之旅，面对家庭的挑战，适应新的城市和探索他的性取向。当这一切都显得太过沉重时，他向西蒙求援来帮助他渡过高中生活的起伏。",
-   "voteCount": 1685,
-   "origin": [
-    "US"
-   ],
-   "ended": true,
-   "lastAirDate": "2022-06-15",
-   "rrfScore": 0.2439,
-   "sourceRanks": {
-    "tmdb": 72
    }
   },
   {
@@ -13191,9 +13209,9 @@
    ],
    "ended": true,
    "lastAirDate": "2007-06-08",
-   "rrfScore": 0.2174,
+   "rrfScore": 0.2198,
    "sourceRanks": {
-    "tmdb": 82
+    "tmdb": 81
    }
   },
   {
@@ -13217,6 +13235,28 @@
    "rrfScore": 0.216,
    "sourceRanks": {
     "imdb": 152
+   }
+  },
+  {
+   "tmdbId": 124364,
+   "id": 124364,
+   "title": "梦魇绝镇",
+   "mediaType": "tv",
+   "releaseDate": "2022-02-20",
+   "genreTitle": "悬疑,剧情,科幻奇幻",
+   "rating": 8.478,
+   "posterPath": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+   "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+   "voteCount": 4604,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-06-28",
+   "rrfScore": 0.2151,
+   "sourceRanks": {
+    "tmdb": 83
    }
   },
   {
@@ -13266,22 +13306,22 @@
    }
   },
   {
-   "tmdbId": 124364,
-   "id": 124364,
-   "title": "梦魇绝镇",
+   "tmdbId": 136283,
+   "id": 136283,
+   "title": "黑暗荣耀",
    "mediaType": "tv",
-   "releaseDate": "2022-02-20",
-   "genreTitle": "悬疑,剧情,科幻奇幻",
-   "rating": 8.478,
-   "posterPath": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-   "backdropPath": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "description": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-   "voteCount": 4604,
+   "releaseDate": "2022-12-30",
+   "genreTitle": "剧情,犯罪",
+   "rating": 8.457,
+   "posterPath": "/4ANJBZETwHOmtofE5D0QjpCWB9w.jpg",
+   "backdropPath": "/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
+   "description": "一名女子上高中时遭受过可怕的虐待。时隔多年，她将精心制定的复仇计划付诸实施，要让施害者为自己的罪行付出代价。",
+   "voteCount": 992,
    "origin": [
-    "US"
+    "KR"
    ],
-   "ended": false,
-   "lastAirDate": "2026-06-28",
+   "ended": true,
+   "lastAirDate": "2023-03-10",
    "rrfScore": 0.2128,
    "sourceRanks": {
     "tmdb": 84
@@ -13331,28 +13371,6 @@
    "rrfScore": 0.2108,
    "sourceRanks": {
     "imdb": 156
-   }
-  },
-  {
-   "tmdbId": 136283,
-   "id": 136283,
-   "title": "黑暗荣耀",
-   "mediaType": "tv",
-   "releaseDate": "2022-12-30",
-   "genreTitle": "剧情,犯罪",
-   "rating": 8.457,
-   "posterPath": "/4ANJBZETwHOmtofE5D0QjpCWB9w.jpg",
-   "backdropPath": "/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
-   "description": "一名女子上高中时遭受过可怕的虐待。时隔多年，她将精心制定的复仇计划付诸实施，要让施害者为自己的罪行付出代价。",
-   "voteCount": 992,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2023-03-10",
-   "rrfScore": 0.2105,
-   "sourceRanks": {
-    "tmdb": 85
    }
   },
   {
@@ -13425,6 +13443,28 @@
    }
   },
   {
+   "tmdbId": 215720,
+   "id": 215720,
+   "title": "泪之女王",
+   "mediaType": "tv",
+   "releaseDate": "2024-03-09",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.421,
+   "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
+   "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
+   "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
+   "voteCount": 542,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2024-04-28",
+   "rrfScore": 0.2062,
+   "sourceRanks": {
+    "tmdb": 87
+   }
+  },
+  {
    "tmdbId": 100088,
    "id": 100088,
    "title": "最后生还者",
@@ -13468,28 +13508,6 @@
    "rrfScore": 0.2047,
    "sourceRanks": {
     "imdb": 161
-   }
-  },
-  {
-   "tmdbId": 215720,
-   "id": 215720,
-   "title": "泪之女王",
-   "mediaType": "tv",
-   "releaseDate": "2024-03-09",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.422,
-   "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
-   "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
-   "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
-   "voteCount": 543,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2024-04-28",
-   "rrfScore": 0.2041,
-   "sourceRanks": {
-    "tmdb": 88
    }
   },
   {
@@ -13706,7 +13724,7 @@
    "posterPath": "/AdTOkb3C5ywsGSS54eG0oD0kZHN.jpg",
    "backdropPath": "/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg",
    "description": "这群疏远已久的超能力兄弟姐妹因父亲过世而团聚，并发现了惊人的家族秘密和迫近人类的潜在威胁。",
-   "voteCount": 10281,
+   "voteCount": 10284,
    "origin": [
     "US"
    ],
@@ -13750,7 +13768,7 @@
    "posterPath": "/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
    "backdropPath": "/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
    "description": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内",
-   "voteCount": 5149,
+   "voteCount": 5151,
    "origin": [
     "US"
    ],
@@ -13806,22 +13824,22 @@
    }
   },
   {
-   "tmdbId": 63174,
-   "id": 63174,
-   "title": "路西法",
+   "tmdbId": 12637,
+   "id": 12637,
+   "title": "反叛",
    "mediaType": "tv",
-   "releaseDate": "2016-01-25",
-   "genreTitle": "犯罪,科幻奇幻",
-   "rating": 8.423,
-   "posterPath": "/5aD77yy7DRw5DOvL5CivU4XPuv6.jpg",
-   "backdropPath": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
-   "description": "在《哥谭》作为蝙蝠侠的衍生剧播出后，DC继续决定将旗下的Lucifer也改编成电视剧。这位无聊的地狱之王在王座上过得可是一点也不开心。他下定决心抛弃他的地狱王国，来到洛杉矶成了位酒吧老板，追寻娱乐之都的刺激生活并协助洛杉矶的警察一起惩治罪犯。",
-   "voteCount": 15871,
+   "releaseDate": "2004-10-04",
+   "genreTitle": "剧情,喜剧",
+   "rating": 8.413,
+   "posterPath": "/kQHXg2BOiODkF4yVI75NcodMmAJ.jpg",
+   "backdropPath": "/coHgKyLRwhbMktEWr6dwSYUg2BH.jpg",
+   "description": "该系列的背景是 精英之路学校 ，这是墨西哥城一所着名的私立寄宿高中，主要情节围绕一群学生组成流行乐队展开。 其他子情节涉及学校的教职员工和学生的家长。 该节目的一个标志是随意使用fresa字符经常使用的英语单词和短语。",
+   "voteCount": 5231,
    "origin": [
-    "US"
+    "MX"
    ],
    "ended": true,
-   "lastAirDate": "2021-09-10",
+   "lastAirDate": "2006-06-09",
    "rrfScore": 0.1786,
    "sourceRanks": {
     "tmdb": 102
@@ -13850,25 +13868,47 @@
    }
   },
   {
-   "tmdbId": 12637,
-   "id": 12637,
-   "title": "反叛",
+   "tmdbId": 79460,
+   "id": 79460,
+   "title": "吸血鬼后裔",
    "mediaType": "tv",
-   "releaseDate": "2004-10-04",
-   "genreTitle": "剧情,喜剧",
-   "rating": 8.413,
-   "posterPath": "/kQHXg2BOiODkF4yVI75NcodMmAJ.jpg",
-   "backdropPath": "/coHgKyLRwhbMktEWr6dwSYUg2BH.jpg",
-   "description": "该系列的背景是 精英之路学校 ，这是墨西哥城一所着名的私立寄宿高中，主要情节围绕一群学生组成流行乐队展开。 其他子情节涉及学校的教职员工和学生的家长。 该节目的一个标志是随意使用fresa字符经常使用的英语单词和短语。",
-   "voteCount": 5231,
+   "releaseDate": "2018-10-25",
+   "genreTitle": "科幻奇幻,剧情",
+   "rating": 8.405,
+   "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
+   "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
+   "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
+   "voteCount": 3081,
    "origin": [
-    "MX"
+    "US"
    ],
    "ended": true,
-   "lastAirDate": "2006-06-09",
-   "rrfScore": 0.1754,
+   "lastAirDate": "2022-06-16",
+   "rrfScore": 0.1739,
    "sourceRanks": {
-    "tmdb": 104
+    "tmdb": 105
+   }
+  },
+  {
+   "tmdbId": 63174,
+   "id": 63174,
+   "title": "路西法",
+   "mediaType": "tv",
+   "releaseDate": "2016-01-25",
+   "genreTitle": "犯罪,科幻奇幻",
+   "rating": 8.4,
+   "posterPath": "/5aD77yy7DRw5DOvL5CivU4XPuv6.jpg",
+   "backdropPath": "/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
+   "description": "在《哥谭》作为蝙蝠侠的衍生剧播出后，DC继续决定将旗下的Lucifer也改编成电视剧。这位无聊的地狱之王在王座上过得可是一点也不开心。他下定决心抛弃他的地狱王国，来到洛杉矶成了位酒吧老板，追寻娱乐之都的刺激生活并协助洛杉矶的警察一起惩治罪犯。",
+   "voteCount": 15874,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2021-09-10",
+   "rrfScore": 0.1724,
+   "sourceRanks": {
+    "tmdb": 106
    }
   },
   {
