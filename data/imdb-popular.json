@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-03T01:41:25+08:00",
- "source": "IMDb Most Popular TV/Movies（api.graphql.imdb.com chartTitles，first=100）",
+ "generated_at": "2027-01-03T02:28:39+08:00",
+ "source": "IMDb Most Popular TV/Movies（api.graphql.imdb.com chartTitles，first=50）",
  "tv": [
   {
    "rank": 1,
@@ -21,7 +21,7 @@
    "imdbId": "tt13918446",
    "year": 2026,
    "imdbRating": 8.1,
-   "imdbVotes": 69898,
+   "imdbVotes": 70333,
    "genreIds": [
     10765,
     10759
@@ -144,7 +144,7 @@
    "imdbId": "tt8962124",
    "year": 2020,
    "imdbRating": 6.8,
-   "imdbVotes": 148617,
+   "imdbVotes": 148668,
    "genreIds": [
     18,
     35
@@ -205,7 +205,7 @@
    "imdbId": "tt37196475",
    "year": 2026,
    "imdbRating": 7.1,
-   "imdbVotes": 2874,
+   "imdbVotes": 2907,
    "genreIds": [
     80,
     18,
@@ -297,7 +297,7 @@
    "imdbId": "tt4406178",
    "year": 2022,
    "imdbRating": 8.1,
-   "imdbVotes": 59451,
+   "imdbVotes": 59474,
    "genreIds": [
     18
    ],
@@ -326,7 +326,7 @@
    "imdbId": "tt31510819",
    "year": 2025,
    "imdbRating": 8.4,
-   "imdbVotes": 159780,
+   "imdbVotes": 159834,
    "genreIds": [
     80,
     18
@@ -387,7 +387,7 @@
    "imdbId": "tt8014982",
    "year": 2026,
    "imdbRating": 7.3,
-   "imdbVotes": 39329,
+   "imdbVotes": 39409,
    "genreIds": [
     9648,
     18
@@ -448,7 +448,7 @@
    "imdbId": "tt16358384",
    "year": 2022,
    "imdbRating": 7.9,
-   "imdbVotes": 128847,
+   "imdbVotes": 128874,
    "genreIds": [
     80,
     18,
@@ -479,7 +479,7 @@
    "imdbId": "tt15203646",
    "year": 2024,
    "imdbRating": 7.4,
-   "imdbVotes": 33842,
+   "imdbVotes": 33856,
    "genreIds": [
     35,
     80
@@ -509,7 +509,7 @@
    "imdbId": "tt11041332",
    "year": 2021,
    "imdbRating": 7.6,
-   "imdbVotes": 121610,
+   "imdbVotes": 121628,
    "genreIds": [
     18,
     9648
@@ -568,7 +568,7 @@
    "imdbId": "tt7631058",
    "year": 2022,
    "imdbRating": 6.8,
-   "imdbVotes": 461134,
+   "imdbVotes": 461184,
    "genreIds": [
     10759,
     10765
@@ -598,7 +598,7 @@
    "imdbId": "tt31938062",
    "year": 2025,
    "imdbRating": 8.9,
-   "imdbVotes": 185322,
+   "imdbVotes": 185391,
    "genreIds": [
     18
    ],
@@ -657,7 +657,7 @@
    "imdbId": "tt13016388",
    "year": 2024,
    "imdbRating": 7.5,
-   "imdbVotes": 190420,
+   "imdbVotes": 190469,
    "genreIds": [
     10765,
     9648,
@@ -719,7 +719,7 @@
    "imdbId": "tt32375763",
    "year": 2026,
    "imdbRating": 6,
-   "imdbVotes": 5971,
+   "imdbVotes": 5999,
    "genreIds": [
     10759,
     80,
@@ -781,7 +781,7 @@
    "imdbId": "tt0903747",
    "year": 2008,
    "imdbRating": 9.5,
-   "imdbVotes": 2723940,
+   "imdbVotes": 2724210,
    "genreIds": [
     18,
     80
@@ -811,7 +811,7 @@
    "imdbId": "tt7587890",
    "year": 2018,
    "imdbRating": 8,
-   "imdbVotes": 142177,
+   "imdbVotes": 142209,
    "genreIds": [
     80,
     18,
@@ -871,7 +871,7 @@
    "imdbId": "tt37316163",
    "year": 2026,
    "imdbRating": 8.5,
-   "imdbVotes": 387,
+   "imdbVotes": 389,
    "genreIds": [
     18,
     10768
@@ -901,7 +901,7 @@
    "imdbId": "tt27497448",
    "year": 2026,
    "imdbRating": 8.6,
-   "imdbVotes": 304294,
+   "imdbVotes": 304379,
    "genreIds": [
     18,
     10765,
@@ -963,7 +963,7 @@
    "imdbId": "tt27846061",
    "year": 2024,
    "imdbRating": 8.1,
-   "imdbVotes": 28997,
+   "imdbVotes": 29011,
    "genreIds": [
     9648,
     80,
@@ -1025,7 +1025,7 @@
    "imdbId": "tt37433759",
    "year": 2026,
    "imdbRating": 5.1,
-   "imdbVotes": 11111,
+   "imdbVotes": 11131,
    "genreIds": [
     10768,
     18,
@@ -1057,7 +1057,7 @@
    "imdbId": "tt0773262",
    "year": 2006,
    "imdbRating": 8.6,
-   "imdbVotes": 972437,
+   "imdbVotes": 972557,
    "genreIds": [
     80,
     18,
@@ -1118,7 +1118,7 @@
    "imdbId": "tt14688458",
    "year": 2023,
    "imdbRating": 8.1,
-   "imdbVotes": 261193,
+   "imdbVotes": 261247,
    "genreIds": [
     10765,
     18
@@ -1148,7 +1148,7 @@
    "imdbId": "tt12324366",
    "year": 2023,
    "imdbRating": 7,
-   "imdbVotes": 60718,
+   "imdbVotes": 60741,
    "genreIds": [
     10759,
     10765,
@@ -1180,7 +1180,7 @@
    "imdbId": "tt0141842",
    "year": 1999,
    "imdbRating": 9.2,
-   "imdbVotes": 611965,
+   "imdbVotes": 612020,
    "genreIds": [
     80,
     18
@@ -1271,7 +1271,7 @@
    "imdbId": "tt10986410",
    "year": 2020,
    "imdbRating": 8.7,
-   "imdbVotes": 485217,
+   "imdbVotes": 485273,
    "genreIds": [
     18,
     35
@@ -1332,7 +1332,7 @@
    "imdbId": "tt9288030",
    "year": 2022,
    "imdbRating": 8,
-   "imdbVotes": 335451,
+   "imdbVotes": 335492,
    "genreIds": [
     10759,
     80
@@ -1391,7 +1391,7 @@
    "imdbId": "tt31289994",
    "year": 2025,
    "imdbRating": 7.3,
-   "imdbVotes": 13076,
+   "imdbVotes": 13085,
    "genreIds": [
     35,
     80,
@@ -1422,7 +1422,7 @@
    "imdbId": "tt13111078",
    "year": 2023,
    "imdbRating": 7.9,
-   "imdbVotes": 112325,
+   "imdbVotes": 112345,
    "genreIds": [
     18,
     10768
@@ -1483,7 +1483,7 @@
    "imdbId": "tt27995113",
    "year": 2024,
    "imdbRating": 7.2,
-   "imdbVotes": 87456,
+   "imdbVotes": 87466,
    "genreIds": [
     10759,
     18,
@@ -1515,7 +1515,7 @@
    "imdbId": "tt13406094",
    "year": 2021,
    "imdbRating": 8,
-   "imdbVotes": 341517,
+   "imdbVotes": 341553,
    "genreIds": [
     35,
     18,
@@ -1526,1512 +1526,6 @@
    ],
    "source": "imdb",
    "tmdbTitle": "白莲花度假村"
-  },
-  {
-   "rank": 51,
-   "id": 213375,
-   "tmdbId": 213375,
-   "title": "幻视任务",
-   "sourceTitle": "VisionQuest",
-   "mediaType": "tv",
-   "releaseDate": "2026-10-13",
-   "genreTitle": "科幻奇幻,剧情",
-   "description": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-   "overview": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-   "posterPath": "/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-   "backdropPath": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-   "rating": 8.097,
-   "voteCount": 720,
-   "popularity": null,
-   "imdbId": "tt23112594",
-   "year": 2026,
-   "imdbRating": 7.6,
-   "imdbVotes": 55256,
-   "genreIds": [
-    10765,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "幻视任务"
-  },
-  {
-   "rank": 52,
-   "id": 93870,
-   "tmdbId": 93870,
-   "title": "SAS：叛逆勇士",
-   "sourceTitle": "Rogue Heroes",
-   "mediaType": "tv",
-   "releaseDate": "2022-10-30",
-   "genreTitle": "剧情,战争政治,动作冒险",
-   "description": "二战期间，一群不守军规的英国士兵组建特别空勤团SAS，深入敌后执行高风险任务，在战火中书写这支传奇部队的诞生与成长。",
-   "overview": "二战期间，一群不守军规的英国士兵组建特别空勤团SAS，深入敌后执行高风险任务，在战火中书写这支传奇部队的诞生与成长。",
-   "posterPath": "/28ZQIvxIFt4cEPabAijNfWyaB7i.jpg",
-   "backdropPath": "/hGdTq9BX3DB2gwGGFMLTdipCBPk.jpg",
-   "rating": 7.79,
-   "voteCount": 248,
-   "popularity": null,
-   "imdbId": "tt10405370",
-   "year": 2022,
-   "imdbRating": 8.2,
-   "imdbVotes": 40411,
-   "genreIds": [
-    18,
-    10768,
-    10759
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "SAS：叛逆勇士"
-  },
-  {
-   "rank": 53,
-   "id": 84958,
-   "tmdbId": 84958,
-   "title": "洛基",
-   "sourceTitle": "Loki",
-   "mediaType": "tv",
-   "releaseDate": "2021-06-09",
-   "genreTitle": "剧情,科幻奇幻",
-   "description": "故事聚焦在《复仇者联盟4：终局之战》中的另一时空拿走空间宝石的洛基，洛基在纽约市偷走装有空间宝石的宇宙魔方。此后，洛基被时间变异管理局抓捕。他面临两个选择，因造成“时间变异”而被该组织彻底消除他的存在，或是与组织内的时间守护者合作，共同修复时间线，阻止更大的威胁。",
-   "overview": "故事聚焦在《复仇者联盟4：终局之战》中的另一时空拿走空间宝石的洛基，洛基在纽约市偷走装有空间宝石的宇宙魔方。此后，洛基被时间变异管理局抓捕。他面临两个选择，因造成“时间变异”而被该组织彻底消除他的存在，或是与组织内的时间守护者合作，共同修复时间线，阻止更大的威胁。",
-   "posterPath": "/vnrQg4haBtBOFyicrmx3UiKS8pu.jpg",
-   "backdropPath": "/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
-   "rating": 8.183,
-   "voteCount": 13096,
-   "popularity": null,
-   "imdbId": "tt9140554",
-   "year": 2021,
-   "imdbRating": 8.2,
-   "imdbVotes": 510081,
-   "genreIds": [
-    18,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "洛基"
-  },
-  {
-   "rank": 54,
-   "id": 236235,
-   "tmdbId": 236235,
-   "title": "绅士们",
-   "sourceTitle": "The Gentlemen",
-   "mediaType": "tv",
-   "releaseDate": "2024-03-07",
-   "genreTitle": "喜剧,剧情,犯罪",
-   "description": "贵族青年埃迪·霍尼曼继承家族庄园，却发现名下产业与庞大的大麻帝国相连。为守住家业，他与黑帮家族合作，在上流社会与犯罪世界之间周旋。",
-   "overview": "贵族青年埃迪·霍尼曼继承家族庄园，却发现名下产业与庞大的大麻帝国相连。为守住家业，他与黑帮家族合作，在上流社会与犯罪世界之间周旋。",
-   "posterPath": "/3Cs3g8GBeMqR9p8rKeACqPLst9Q.jpg",
-   "backdropPath": "/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-   "rating": 7.9,
-   "voteCount": 1156,
-   "popularity": null,
-   "imdbId": "tt13210838",
-   "year": 2024,
-   "imdbRating": 8.1,
-   "imdbVotes": 224788,
-   "genreIds": [
-    35,
-    18,
-    80
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "绅士们"
-  },
-  {
-   "rank": 55,
-   "id": 94997,
-   "tmdbId": 94997,
-   "title": "权力的游戏前传：龙族",
-   "sourceTitle": "House of the Dragon",
-   "mediaType": "tv",
-   "releaseDate": "2022-08-21",
-   "genreTitle": "科幻奇幻,剧情,动作冒险",
-   "description": "在维斯特洛大陆，坦格利安家族的衰落被公之于众。一场被称为“血龙狂舞”的内战即将爆发。",
-   "overview": "在维斯特洛大陆，坦格利安家族的衰落被公之于众。一场被称为“血龙狂舞”的内战即将爆发。",
-   "posterPath": "/w5iFwPk6h9fv3zxLN2QkxVEVyBw.jpg",
-   "backdropPath": "/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
-   "rating": 8.366,
-   "voteCount": 7447,
-   "popularity": null,
-   "imdbId": "tt11198330",
-   "year": 2022,
-   "imdbRating": 8.2,
-   "imdbVotes": 583207,
-   "genreIds": [
-    10765,
-    18,
-    10759
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "权力的游戏前传：龙族"
-  },
-  {
-   "rank": 56,
-   "id": 287238,
-   "tmdbId": 287238,
-   "title": "狂怒追缉",
-   "sourceTitle": "Furious",
-   "mediaType": "tv",
-   "releaseDate": "2026-07-27",
-   "genreTitle": "剧情,犯罪",
-   "description": "一名是誓言缉凶的联邦调查局探员艾莉丝，一名是神秘狡猾的女性连环杀手凯萨琳。两人皆以自己的方式伸张正义，当她们的命运开始交织，是非对错的界线也随之模糊。",
-   "overview": "一名是誓言缉凶的联邦调查局探员艾莉丝，一名是神秘狡猾的女性连环杀手凯萨琳。两人皆以自己的方式伸张正义，当她们的命运开始交织，是非对错的界线也随之模糊。",
-   "posterPath": "/pS1NXKwQcj7JvOYMkSt38vNJZzz.jpg",
-   "backdropPath": "/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg",
-   "rating": 7.503,
-   "voteCount": 197,
-   "popularity": null,
-   "imdbId": "tt36303968",
-   "year": 2026,
-   "imdbRating": 7.8,
-   "imdbVotes": 39735,
-   "genreIds": [
-    18,
-    80
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "狂怒追缉"
-  },
-  {
-   "rank": 57,
-   "id": 157741,
-   "tmdbId": 157741,
-   "title": "石油天王",
-   "sourceTitle": "Landman",
-   "mediaType": "tv",
-   "releaseDate": "2024-11-17",
-   "genreTitle": "剧情",
-   "description": "故事背景设定在西德克萨斯的繁荣小镇，以现代石油钻井行业的淘金热为主题。这是一部关于基层工人和冒险致富的亿万富翁的上下阶层故事。他们推动了一场如此庞大的繁荣，不仅正在重塑我们的气候、经济，还改变了全球地缘政治格局。",
-   "overview": "故事背景设定在西德克萨斯的繁荣小镇，以现代石油钻井行业的淘金热为主题。这是一部关于基层工人和冒险致富的亿万富翁的上下阶层故事。他们推动了一场如此庞大的繁荣，不仅正在重塑我们的气候、经济，还改变了全球地缘政治格局。",
-   "posterPath": "/pEKgBPrLN7x8fAZKjzN8NayQHiW.jpg",
-   "backdropPath": "/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
-   "rating": 8.212,
-   "voteCount": 712,
-   "popularity": null,
-   "imdbId": "tt14186672",
-   "year": 2024,
-   "imdbRating": 8.2,
-   "imdbVotes": 122484,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "石油天王"
-  },
-  {
-   "rank": 58,
-   "id": 42009,
-   "tmdbId": 42009,
-   "title": "黑镜",
-   "sourceTitle": "Black Mirror",
-   "mediaType": "tv",
-   "releaseDate": "2011-12-04",
-   "genreTitle": "科幻奇幻,剧情,悬疑",
-   "description": "《黑镜》（英语：Black Mirror）是一部由查理·布鲁克创作的英国独立单元剧，该剧展现现代社会发展，特别是对新技术利用的副作用，其中的每一集是独立的，背景通常设置在架空的现实或不久的将来，并以黑暗和讽刺的语气和或轻或重的实验感来表现剧情。",
-   "overview": "《黑镜》（英语：Black Mirror）是一部由查理·布鲁克创作的英国独立单元剧，该剧展现现代社会发展，特别是对新技术利用的副作用，其中的每一集是独立的，背景通常设置在架空的现实或不久的将来，并以黑暗和讽刺的语气和或轻或重的实验感来表现剧情。",
-   "posterPath": "/cF9V4PXhgRztl7g7nOJqFHvgeHT.jpg",
-   "backdropPath": "/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
-   "rating": 8.3,
-   "voteCount": 6873,
-   "popularity": null,
-   "imdbId": "tt2085059",
-   "year": 2011,
-   "imdbRating": 8.7,
-   "imdbVotes": 758290,
-   "genreIds": [
-    10765,
-    18,
-    9648
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黑镜"
-  },
-  {
-   "rank": 59,
-   "id": 90228,
-   "tmdbId": 90228,
-   "title": "沙丘：预言",
-   "sourceTitle": "Dune: Prophecy",
-   "mediaType": "tv",
-   "releaseDate": "2024-11-17",
-   "genreTitle": "科幻奇幻,剧情,动作冒险",
-   "description": "秘密女性组织姐妹会的成员经过身体和心灵的严苛训练，有极强大的能量，是有力的政治和社会力量。",
-   "overview": "秘密女性组织姐妹会的成员经过身体和心灵的严苛训练，有极强大的能量，是有力的政治和社会力量。",
-   "posterPath": "/g9SYf77fWwVJxQgKDXSXyTtc07f.jpg",
-   "backdropPath": "/lBoHzOgft2QfpjkVVvZCqeM4ttT.jpg",
-   "rating": 7.227,
-   "voteCount": 734,
-   "popularity": null,
-   "imdbId": "tt10466872",
-   "year": 2024,
-   "imdbRating": 7.3,
-   "imdbVotes": 74074,
-   "genreIds": [
-    10765,
-    18,
-    10759
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "沙丘：预言"
-  },
-  {
-   "rank": 60,
-   "id": 1622,
-   "tmdbId": 1622,
-   "title": "邪恶力量",
-   "sourceTitle": "Supernatural",
-   "mediaType": "tv",
-   "releaseDate": "2005-09-13",
-   "genreTitle": "剧情,悬疑,科幻奇幻",
-   "description": "迪恩和萨姆是两兄弟，生在温切斯特家族的他们，血统里便带着与生俱来的责任——成为“猎人”，专门对付危害人类的恶魔与超自然力量。22年前，他们的母亲遭遇恶魔毒手，因此父亲约翰多年来一面试图追杀恶魔，一面训导两兄弟成为优秀猎人。不过，相比哥哥迪恩对“捕猎”的热衷，弟弟萨姆显然更爱普通生活，他进了斯坦福大学，有了美丽女友，一心要与古怪家庭脱离关系。怎料一次捕猎活动中父亲失踪，迪恩只能召来弟弟协助，萨姆先是勉为其难，但随着调查深入，他发现命中注定的事根本无法凭他个人力量改变。",
-   "overview": "迪恩和萨姆是两兄弟，生在温切斯特家族的他们，血统里便带着与生俱来的责任——成为“猎人”，专门对付危害人类的恶魔与超自然力量。22年前，他们的母亲遭遇恶魔毒手，因此父亲约翰多年来一面试图追杀恶魔，一面训导两兄弟成为优秀猎人。不过，相比哥哥迪恩对“捕猎”的热衷，弟弟萨姆显然更爱普通生活，他进了斯坦福大学，有了美丽女友，一心要与古怪家庭脱离关系。怎料一次捕猎活动中父亲失踪，迪恩只能召来弟弟协助，萨姆先是勉为其难，但随着调查深入，他发现命中注定的事根本无法凭他个人力量改变。",
-   "posterPath": "/k5kapEetuuYAYrTOBbjsCaxTTDt.jpg",
-   "backdropPath": "/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-   "rating": 8.315,
-   "voteCount": 8927,
-   "popularity": null,
-   "imdbId": "tt0460681",
-   "year": 2005,
-   "imdbRating": 8.4,
-   "imdbVotes": 555934,
-   "genreIds": [
-    18,
-    9648,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "邪恶力量"
-  },
-  {
-   "rank": 61,
-   "id": 95396,
-   "tmdbId": 95396,
-   "title": "Severance",
-   "sourceTitle": "Severance",
-   "mediaType": "tv",
-   "releaseDate": "2022-02-17",
-   "genreTitle": "剧情,悬疑,科幻奇幻",
-   "description": "马克·斯库特在卢蒙公司带领一支团队，员工们通过切割手术，将工作与私人生活的记忆彻底分离。当一位神秘同事出现在工作之外，一场探寻工作真相的调查就此展开。",
-   "overview": "马克·斯库特在卢蒙公司带领一支团队，员工们通过切割手术，将工作与私人生活的记忆彻底分离。当一位神秘同事出现在工作之外，一场探寻工作真相的调查就此展开。",
-   "posterPath": "/s69hd1WlHYuE4XmAlIm7iAIhuTo.jpg",
-   "backdropPath": "/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
-   "rating": 8.386,
-   "voteCount": 3267,
-   "popularity": null,
-   "imdbId": "tt11280740",
-   "year": 2022,
-   "imdbRating": 8.6,
-   "imdbVotes": 421275,
-   "genreIds": [
-    18,
-    9648,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "Severance"
-  },
-  {
-   "rank": 62,
-   "id": 208921,
-   "tmdbId": 208921,
-   "title": "对手",
-   "sourceTitle": "Rivals",
-   "mediaType": "tv",
-   "releaseDate": "2024-10-18",
-   "genreTitle": "剧情",
-   "description": "1980年代的英格兰，前奥运选手鲁珀特·坎贝尔-布莱克与电视业巨头托尼·巴丁厄姆为争夺电视特许经营权展开激烈较量。两人的宿怨将政商名流、家人和同事卷入权力斗争，秘密、婚外情与利益纠葛不断冲击着众人的生活。改编自吉莉·库珀同名小说。",
-   "overview": "1980年代的英格兰，前奥运选手鲁珀特·坎贝尔-布莱克与电视业巨头托尼·巴丁厄姆为争夺电视特许经营权展开激烈较量。两人的宿怨将政商名流、家人和同事卷入权力斗争，秘密、婚外情与利益纠葛不断冲击着众人的生活。改编自吉莉·库珀同名小说。",
-   "posterPath": "/tFTXhxFWGKxPNgdbQNpY55ztTP2.jpg",
-   "backdropPath": "/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
-   "rating": 7.445,
-   "voteCount": 109,
-   "popularity": null,
-   "imdbId": "tt21906238",
-   "year": 2024,
-   "imdbRating": 8,
-   "imdbVotes": 23834,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "对手"
-  },
-  {
-   "rank": 63,
-   "id": 1402,
-   "tmdbId": 1402,
-   "title": "行尸走肉",
-   "sourceTitle": "The Walking Dead",
-   "mediaType": "tv",
-   "releaseDate": "2010-10-31",
-   "genreTitle": "动作冒险,剧情,科幻奇幻",
-   "description": "镇治安官瑞克·格莱姆斯在一次行动中遭受枪击，当他从昏迷中醒来时，发现小镇上阴气沉沉，死尸遍地。更为恐怖的是，有的死尸游走于街头巷尾，嗜血如命，早已化作恐怖的丧尸。从一对幸存的父子口中得知，大批的幸存者早已疏散到亚特兰大市的避难所。为了 找到失踪的妻儿，瑞克只身上路。然而亚特兰大早已沦陷成为死城，丧尸在此占有绝对的统治地位。被丧尸围攻的瑞克得到数名幸存者的救助，经过一番奋力厮杀，他们最终返回到野外的营地。在接下来的日子里，他们不仅要面临丧尸的威胁，更要承受来自灵魂深处的巨大考验……",
-   "overview": "镇治安官瑞克·格莱姆斯在一次行动中遭受枪击，当他从昏迷中醒来时，发现小镇上阴气沉沉，死尸遍地。更为恐怖的是，有的死尸游走于街头巷尾，嗜血如命，早已化作恐怖的丧尸。从一对幸存的父子口中得知，大批的幸存者早已疏散到亚特兰大市的避难所。为了 找到失踪的妻儿，瑞克只身上路。然而亚特兰大早已沦陷成为死城，丧尸在此占有绝对的统治地位。被丧尸围攻的瑞克得到数名幸存者的救助，经过一番奋力厮杀，他们最终返回到野外的营地。在接下来的日子里，他们不仅要面临丧尸的威胁，更要承受来自灵魂深处的巨大考验……",
-   "posterPath": "/kwmHfcb7h8wMndRcAQixvvGSVth.jpg",
-   "backdropPath": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-   "rating": 8.074,
-   "voteCount": 18518,
-   "popularity": null,
-   "imdbId": "tt1520211",
-   "year": 2010,
-   "imdbRating": 8.1,
-   "imdbVotes": 1226787,
-   "genreIds": [
-    10759,
-    18,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "行尸走肉"
-  },
-  {
-   "rank": 64,
-   "id": 2316,
-   "tmdbId": 2316,
-   "title": "办公室",
-   "sourceTitle": "The Office",
-   "mediaType": "tv",
-   "releaseDate": "2005-03-24",
-   "genreTitle": "喜剧",
-   "description": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
-   "overview": "本剧发生在“Dunder Mifflin”纸业公司一家小小分公司的办公室里，在头脑非常脱线的区域经理迈克尔领导下，一群办公室职员的生活每天充满古怪趣味。吉姆是个诙谐、脑子灵活的恶作剧狂人，整天想出不同点子折腾坐对面的学究型同事杜维特，后者每每气恼不已，也在工作上暗自对吉姆使坏，还视他做升职最大竞争对手；吉姆的恶作剧搭档是前台女孩潘，两人制造出无止境的欢笑，但潘已经有了未婚夫，吉姆对她动心也只能发乎情止乎礼。办公司里还有脾气古怪的大龄剩女安吉拉、深受迈克尔歧视的同性恋会计奥斯卡、拼命想融入大家都实习生瑞恩，无论大家性格合拍与否，彼此的共识都是，经理迈克尔是整间屋最大的极品……",
-   "posterPath": "/mzJ5Mlg7aWN8cFzZrBJ0Z6RNBt9.jpg",
-   "backdropPath": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-   "rating": 8.583,
-   "voteCount": 5886,
-   "popularity": null,
-   "imdbId": "tt0386676",
-   "year": 2005,
-   "imdbRating": 9,
-   "imdbVotes": 864748,
-   "genreIds": [
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "办公室"
-  },
-  {
-   "rank": 65,
-   "id": 60059,
-   "tmdbId": 60059,
-   "title": "风骚律师",
-   "sourceTitle": "Better Call Saul",
-   "mediaType": "tv",
-   "releaseDate": "2015-02-08",
-   "genreTitle": "犯罪,剧情",
-   "description": "名不见经传的律师吉米·麦吉尔是如何转变成备受道德谴责的大律师索尔·古德曼的？",
-   "overview": "名不见经传的律师吉米·麦吉尔是如何转变成备受道德谴责的大律师索尔·古德曼的？",
-   "posterPath": "/rgc4XqmRIqvDPdTLfetnDBFED6A.jpg",
-   "backdropPath": "/og2jKploGHYnCz68vV1nRSEE0xV.jpg",
-   "rating": 8.716,
-   "voteCount": 7262,
-   "popularity": null,
-   "imdbId": "tt3032476",
-   "year": 2015,
-   "imdbRating": 9,
-   "imdbVotes": 886554,
-   "genreIds": [
-    80,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "风骚律师"
-  },
-  {
-   "rank": 66,
-   "id": 1438,
-   "tmdbId": 1438,
-   "title": "火线",
-   "sourceTitle": "The Wire",
-   "mediaType": "tv",
-   "releaseDate": "2002-06-02",
-   "genreTitle": "犯罪,剧情",
-   "description": "巴尔的摩的毒品集中地，巴克斯戴尔贩毒集团被卷入一宗谋杀案中，吉米·麦克纳提受命组织一个由杀人犯和贩毒者组成的团队，来对付毒品头子阿文。阿文有一群忠心耿耿的拥护者，而且眼线众多。得到密报后，他们一方面装作与政府合作，另一方面暗中与对手奥尔玛较劲，奥尔玛曾经抢夺过阿文的毒品，并转手倒卖。调查监督员德里克·丹尼尔斯此时正面临因受贿被调查的麻烦。",
-   "overview": "巴尔的摩的毒品集中地，巴克斯戴尔贩毒集团被卷入一宗谋杀案中，吉米·麦克纳提受命组织一个由杀人犯和贩毒者组成的团队，来对付毒品头子阿文。阿文有一群忠心耿耿的拥护者，而且眼线众多。得到密报后，他们一方面装作与政府合作，另一方面暗中与对手奥尔玛较劲，奥尔玛曾经抢夺过阿文的毒品，并转手倒卖。调查监督员德里克·丹尼尔斯此时正面临因受贿被调查的麻烦。",
-   "posterPath": "/l7IGMf2TJVsDSUgP5rYWy5wjSMR.jpg",
-   "backdropPath": "/aQTtua5pG490fMfeKgtYg5B853e.jpg",
-   "rating": 8.6,
-   "voteCount": 2986,
-   "popularity": null,
-   "imdbId": "tt0306414",
-   "year": 2002,
-   "imdbRating": 9.3,
-   "imdbVotes": 447139,
-   "genreIds": [
-    80,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "火线"
-  },
-  {
-   "rank": 67,
-   "id": 208569,
-   "tmdbId": 208569,
-   "title": "神探特伦特",
-   "sourceTitle": "Will Trent",
-   "mediaType": "tv",
-   "releaseDate": "2023-01-03",
-   "genreTitle": "犯罪,剧情,喜剧",
-   "description": "本剧改编自卡琳·斯劳特所著的《纽约时报》畅销小说“威尔·特伦特系列”。佐治亚调查局（GBI）的特别探员威尔·特伦特自出生起就被遗弃，随后被送往亚特兰大的寄养家庭，由于寄养系统已不堪重负，他历经磨难，最终长大成人。如今，威尔·特伦特决心凭借独特的破案手法来确保其他人不会像他一样惨遭抛弃。威尔是局里破案率最高的探员。",
-   "overview": "本剧改编自卡琳·斯劳特所著的《纽约时报》畅销小说“威尔·特伦特系列”。佐治亚调查局（GBI）的特别探员威尔·特伦特自出生起就被遗弃，随后被送往亚特兰大的寄养家庭，由于寄养系统已不堪重负，他历经磨难，最终长大成人。如今，威尔·特伦特决心凭借独特的破案手法来确保其他人不会像他一样惨遭抛弃。威尔是局里破案率最高的探员。",
-   "posterPath": "/91fIBcu7ioN4aMVJRy7S9W6O8Mq.jpg",
-   "backdropPath": "/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
-   "rating": 7.256,
-   "voteCount": 234,
-   "popularity": null,
-   "imdbId": "tt17543592",
-   "year": 2023,
-   "imdbRating": 7.7,
-   "imdbVotes": 33507,
-   "genreIds": [
-    80,
-    18,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "神探特伦特"
-  },
-  {
-   "rank": 68,
-   "id": 261317,
-   "tmdbId": 261317,
-   "title": "槲寄生谋杀案",
-   "sourceTitle": "Mistletoe Murders",
-   "mediaType": "tv",
-   "releaseDate": "2024-10-31",
-   "genreTitle": "剧情,悬疑",
-   "description": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
-   "overview": "《槲寄生谋杀案》是由Hallmark+制作的惊悚犯罪剧集，讲述当圣诞礼品店老板艾米丽·莱恩调查当地一起树木农场的谋杀案时，她的侦探技能受到了考验。尽管山姆·威尔纳警探对艾米丽的感情越来越深，但一块有毒的饼干却将她与犯罪联系起来，而艾米莉神秘的过去也让人怀疑她调查谋杀案的真正动机。",
-   "posterPath": "/8W9zyufl0IkIbOQchORIPqOPi69.jpg",
-   "backdropPath": "/9nOTLXRPFcjI8fpCebRTfy6TPJZ.jpg",
-   "rating": 6.7,
-   "voteCount": 35,
-   "popularity": null,
-   "imdbId": "tt32378211",
-   "year": 2024,
-   "imdbRating": 7.5,
-   "imdbVotes": 4452,
-   "genreIds": [
-    18,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "槲寄生谋杀案"
-  },
-  {
-   "rank": 69,
-   "id": 70523,
-   "tmdbId": 70523,
-   "title": "暗黑",
-   "sourceTitle": "Dark",
-   "mediaType": "tv",
-   "releaseDate": "2017-12-01",
-   "genreTitle": "犯罪,剧情,科幻奇幻,悬疑",
-   "description": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-   "overview": "一个消失的孩子让 4 个家庭发现了一个离奇古怪、跨越三代人的秘密，他们开始疯狂地寻找着答案。",
-   "posterPath": "/qQTf4L3HLnz4L6wMCGPhqdRPGUB.jpg",
-   "backdropPath": "/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
-   "rating": 8.429,
-   "voteCount": 8134,
-   "popularity": null,
-   "imdbId": "tt5753856",
-   "year": 2017,
-   "imdbRating": 8.7,
-   "imdbVotes": 574147,
-   "genreIds": [
-    80,
-    18,
-    10765,
-    9648
-   ],
-   "origin": [
-    "DE"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "暗黑"
-  },
-  {
-   "rank": 70,
-   "id": 76331,
-   "tmdbId": 76331,
-   "title": "继承之战",
-   "sourceTitle": "Succession",
-   "mediaType": "tv",
-   "releaseDate": "2018-06-03",
-   "genreTitle": "剧情,喜剧",
-   "description": "传媒巨头洛根·罗伊逐渐退出公司管理，四个子女围绕家族企业的控制权展开争夺，权力、财富与家庭关系不断交织。",
-   "overview": "传媒巨头洛根·罗伊逐渐退出公司管理，四个子女围绕家族企业的控制权展开争夺，权力、财富与家庭关系不断交织。",
-   "posterPath": "/tgImKD6CdMWAyCT8AVEx0eelfBD.jpg",
-   "backdropPath": "/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
-   "rating": 8.309,
-   "voteCount": 1938,
-   "popularity": null,
-   "imdbId": "tt7660850",
-   "year": 2018,
-   "imdbRating": 8.8,
-   "imdbVotes": 376877,
-   "genreIds": [
-    18,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "继承之战"
-  },
-  {
-   "rank": 71,
-   "id": 73586,
-   "tmdbId": 73586,
-   "title": "黄石",
-   "sourceTitle": "Yellowstone",
-   "mediaType": "tv",
-   "releaseDate": "2018-06-20",
-   "genreTitle": "西部,剧情",
-   "description": "约翰·达顿是达顿家族的一家之长，坐拥着美国最大的牧场，与牧场毗邻的有美国首个国家公园、印第安人保留地以及土地开发商买下的地皮。在一次因牲畜误入印第安人保留地引起的争端中，不幸的意外伤亡事件发生，一场涉及多方的争端在蒙大拿州这片美丽的土地上拉开了序幕。",
-   "overview": "约翰·达顿是达顿家族的一家之长，坐拥着美国最大的牧场，与牧场毗邻的有美国首个国家公园、印第安人保留地以及土地开发商买下的地皮。在一次因牲畜误入印第安人保留地引起的争端中，不幸的意外伤亡事件发生，一场涉及多方的争端在蒙大拿州这片美丽的土地上拉开了序幕。",
-   "posterPath": "/36yGHmm7ByKwXOvBo3UtlODBXwf.jpg",
-   "backdropPath": "/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-   "rating": 8.284,
-   "voteCount": 3481,
-   "popularity": null,
-   "imdbId": "tt4236770",
-   "year": 2018,
-   "imdbRating": 8.6,
-   "imdbVotes": 328743,
-   "genreIds": [
-    37,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黄石"
-  },
-  {
-   "rank": 72,
-   "id": 46648,
-   "tmdbId": 46648,
-   "title": "真探",
-   "sourceTitle": "True Detective",
-   "mediaType": "tv",
-   "releaseDate": "2014-01-12",
-   "genreTitle": "剧情,悬疑",
-   "description": "这是一部美国犯罪侦探系列剧，采用多时间线的方式，调查揭示出参与其中的人员的个人和职业秘密，无论是在法律内部还是外部。",
-   "overview": "这是一部美国犯罪侦探系列剧，采用多时间线的方式，调查揭示出参与其中的人员的个人和职业秘密，无论是在法律内部还是外部。",
-   "posterPath": "/o8bUcBIN7k7pIigs7UEGrOCKgv5.jpg",
-   "backdropPath": "/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
-   "rating": 8.298,
-   "voteCount": 4602,
-   "popularity": null,
-   "imdbId": "tt2356777",
-   "year": 2014,
-   "imdbRating": 8.8,
-   "imdbVotes": 783502,
-   "genreIds": [
-    18,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "真探"
-  },
-  {
-   "rank": 73,
-   "id": 85077,
-   "tmdbId": 85077,
-   "title": "拣选",
-   "sourceTitle": "The Chosen",
-   "mediaType": "tv",
-   "releaseDate": "2019-04-21",
-   "genreTitle": "剧情",
-   "description": "拣选是第一部关于基督生平的多季电视连续剧，通过他影响的人的眼睛见证。",
-   "overview": "拣选是第一部关于基督生平的多季电视连续剧，通过他影响的人的眼睛见证。",
-   "posterPath": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "backdropPath": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-   "rating": 8.876,
-   "voteCount": 1125,
-   "popularity": null,
-   "imdbId": "tt5622316",
-   "year": 2017,
-   "imdbRating": 9.1,
-   "imdbVotes": 74838,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "拣选"
-  },
-  {
-   "rank": 74,
-   "id": 1668,
-   "tmdbId": 1668,
-   "title": "老友记",
-   "sourceTitle": "Friends",
-   "mediaType": "tv",
-   "releaseDate": "1994-09-22",
-   "genreTitle": "喜剧",
-   "description": "六位好友生活在纽约，共同经历爱情、事业、家庭与友情中的种种变化，在相互陪伴中度过人生的重要阶段。",
-   "overview": "六位好友生活在纽约，共同经历爱情、事业、家庭与友情中的种种变化，在相互陪伴中度过人生的重要阶段。",
-   "posterPath": "/iDdFfZB5sexPhDOvacEhWWvgxel.jpg",
-   "backdropPath": "/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-   "rating": 8.399,
-   "voteCount": 9770,
-   "popularity": null,
-   "imdbId": "tt0108778",
-   "year": 1994,
-   "imdbRating": 8.8,
-   "imdbVotes": 1219796,
-   "genreIds": [
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "老友记"
-  },
-  {
-   "rank": 75,
-   "id": 203857,
-   "tmdbId": 203857,
-   "title": "头号外交官",
-   "sourceTitle": "The Diplomat",
-   "mediaType": "tv",
-   "releaseDate": "2023-04-20",
-   "genreTitle": "剧情,战争政治",
-   "description": "一名立场鲜明、行事果断的美国外交官出任驻英国大使，在应对国际危机的同时，还要处理与野心勃勃的政治战略家的婚姻关系。",
-   "overview": "一名立场鲜明、行事果断的美国外交官出任驻英国大使，在应对国际危机的同时，还要处理与野心勃勃的政治战略家的婚姻关系。",
-   "posterPath": "/rRIpfUcXlHl2fiI8pOOAqJUPGVv.jpg",
-   "backdropPath": "/zJRp5YP2K5NiEbaUPpccFpiCi5T.jpg",
-   "rating": 7.675,
-   "voteCount": 575,
-   "popularity": null,
-   "imdbId": "tt17491088",
-   "year": 2023,
-   "imdbRating": 8.1,
-   "imdbVotes": 112656,
-   "genreIds": [
-    18,
-    10768
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "头号外交官"
-  },
-  {
-   "rank": 76,
-   "id": 41956,
-   "tmdbId": 41956,
-   "title": "天堂岛疑云",
-   "sourceTitle": "Death in Paradise",
-   "mediaType": "tv",
-   "releaseDate": "2011-10-25",
-   "genreTitle": "喜剧,犯罪,剧情,悬疑",
-   "description": "该剧由Robert Thorogood编剧，Ben Miller和Sara Martins主演，讲述了一个鱼离开水的故事。一名警察被发现死在了圣玛丽的岛上，Richard Poole督察受命进行调查。对别人而言是天堂的小岛，对Richard而言却是地狱，因为他讨厌阳光和沙滩。但他对破案很有心得，他与当地警方合作，一同破解一桩桩错综复杂的谋杀案。",
-   "overview": "该剧由Robert Thorogood编剧，Ben Miller和Sara Martins主演，讲述了一个鱼离开水的故事。一名警察被发现死在了圣玛丽的岛上，Richard Poole督察受命进行调查。对别人而言是天堂的小岛，对Richard而言却是地狱，因为他讨厌阳光和沙滩。但他对破案很有心得，他与当地警方合作，一同破解一桩桩错综复杂的谋杀案。",
-   "posterPath": "/pdJuZ1s2rrHxfAhr2VUDUSbWmd7.jpg",
-   "backdropPath": "/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
-   "rating": 7.4,
-   "voteCount": 358,
-   "popularity": null,
-   "imdbId": "tt1888075",
-   "year": 2011,
-   "imdbRating": 7.8,
-   "imdbVotes": 34377,
-   "genreIds": [
-    35,
-    80,
-    18,
-    9648
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "天堂岛疑云"
-  },
-  {
-   "rank": 77,
-   "id": 4614,
-   "tmdbId": 4614,
-   "title": "海军罪案调查处",
-   "sourceTitle": "NCIS",
-   "mediaType": "tv",
-   "releaseDate": "2003-09-23",
-   "genreTitle": "犯罪,剧情,动作冒险",
-   "description": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
-   "overview": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
-   "posterPath": "/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
-   "backdropPath": "/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
-   "rating": 7.6,
-   "voteCount": 2654,
-   "popularity": null,
-   "imdbId": "tt0364845",
-   "year": 2003,
-   "imdbRating": 7.8,
-   "imdbVotes": 180115,
-   "genreIds": [
-    80,
-    18,
-    10759
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "海军罪案调查处"
-  },
-  {
-   "rank": 78,
-   "id": 2734,
-   "tmdbId": 2734,
-   "title": "法律与秩序：特殊受害者",
-   "sourceTitle": "Law & Order: Special Victims Unit",
-   "mediaType": "tv",
-   "releaseDate": "1999-09-20",
-   "genreTitle": "犯罪,剧情,悬疑",
-   "description": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
-   "overview": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
-   "posterPath": "/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
-   "backdropPath": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-   "rating": 8.0,
-   "voteCount": 4464,
-   "popularity": null,
-   "imdbId": "tt0203259",
-   "year": 1999,
-   "imdbRating": 8.1,
-   "imdbVotes": 149928,
-   "genreIds": [
-    80,
-    18,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "法律与秩序：特殊受害者"
-  },
-  {
-   "rank": 79,
-   "id": 288673,
-   "tmdbId": 288673,
-   "title": "魔女嘉莉",
-   "sourceTitle": "Carrie",
-   "mediaType": "tv",
-   "releaseDate": "2026-10-07",
-   "genreTitle": "悬疑,剧情,科幻奇幻",
-   "description": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
-   "overview": "父亲的突然离世迫使嘉莉进入到了残酷的公立高中，她不得不面对席卷社区的校园霸凌丑闻、社交媒体时代无情的压力和冷酷无情，以及伴随青春期而觉醒的神秘心灵感应能力。",
-   "posterPath": "/rhrBJJ3Lyexd07i0IQ07DmBGCI3.jpg",
-   "backdropPath": "/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-   "rating": 8.21,
-   "voteCount": 701,
-   "popularity": null,
-   "imdbId": "tt11540908",
-   "year": 2026,
-   "imdbRating": 7.8,
-   "imdbVotes": 80625,
-   "genreIds": [
-    9648,
-    18,
-    10765
-   ],
-   "origin": [
-    "CA",
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "魔女嘉莉"
-  },
-  {
-   "rank": 80,
-   "id": 1416,
-   "tmdbId": 1416,
-   "title": "实习医生格蕾",
-   "sourceTitle": "Grey's Anatomy",
-   "mediaType": "tv",
-   "releaseDate": "2005-03-27",
-   "genreTitle": "剧情",
-   "description": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
-   "overview": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
-   "posterPath": "/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
-   "backdropPath": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-   "rating": 8.196,
-   "voteCount": 11192,
-   "popularity": null,
-   "imdbId": "tt0413573",
-   "year": 2005,
-   "imdbRating": 7.6,
-   "imdbVotes": 381627,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "实习医生格蕾"
-  },
-  {
-   "rank": 81,
-   "id": 290826,
-   "tmdbId": 290826,
-   "title": "挖",
-   "sourceTitle": "Dig",
-   "mediaType": "tv",
-   "releaseDate": "2026-11-23",
-   "genreTitle": "喜剧",
-   "description": "一群考古学家和考古系学生，在希腊挖掘出一件珍贵文物，由此开启了一段毕生难忘的冒险之旅。",
-   "overview": "一群考古学家和考古系学生，在希腊挖掘出一件珍贵文物，由此开启了一段毕生难忘的冒险之旅。",
-   "posterPath": "/8vyZYnOAvMqVPKJWSVn3z5nAkOH.jpg",
-   "backdropPath": "/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-   "rating": 5.919,
-   "voteCount": 37,
-   "popularity": null,
-   "imdbId": "tt36843594",
-   "year": 2026,
-   "imdbRating": 6.8,
-   "imdbVotes": 4530,
-   "genreIds": [
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "挖"
-  },
-  {
-   "rank": 82,
-   "id": 248172,
-   "tmdbId": 248172,
-   "title": "新海滩救护队",
-   "sourceTitle": "Baywatch",
-   "mediaType": "tv",
-   "releaseDate": "2027-01-03",
-   "genreTitle": "剧情",
-   "description": "新版剧集将围绕已经成为海滩救护队队长的霍比·布坎南（前作中男主角米奇的儿子，斯蒂芬·阿梅尔饰演）、以及他的小队成员们展开，除了追随父亲米奇的脚步，霍比还将面对自己素未谋面的女儿查莉，而查莉的心愿也是成为一名海滩救生员，与父亲霍比并肩作战，继承布坎南家族的荣耀。",
-   "overview": "新版剧集将围绕已经成为海滩救护队队长的霍比·布坎南（前作中男主角米奇的儿子，斯蒂芬·阿梅尔饰演）、以及他的小队成员们展开，除了追随父亲米奇的脚步，霍比还将面对自己素未谋面的女儿查莉，而查莉的心愿也是成为一名海滩救生员，与父亲霍比并肩作战，继承布坎南家族的荣耀。",
-   "posterPath": "/hUI8AmPxJL7k4f2reMBfENWMyS7.jpg",
-   "backdropPath": "/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
-   "rating": null,
-   "voteCount": null,
-   "popularity": null,
-   "imdbId": "tt27515995",
-   "year": 2027,
-   "imdbRating": null,
-   "imdbVotes": 0,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "新海滩救护队"
-  },
-  {
-   "rank": 83,
-   "id": 273240,
-   "tmdbId": 273240,
-   "title": "校园之外",
-   "sourceTitle": "Off Campus",
-   "mediaType": "tv",
-   "releaseDate": "2026-05-13",
-   "genreTitle": "剧情",
-   "description": "一位毒舌、讨厌冰球的音乐系女孩与布莱尔大学风流的王牌中锋之间意外萌生的爱情故事。",
-   "overview": "一位毒舌、讨厌冰球的音乐系女孩与布莱尔大学风流的王牌中锋之间意外萌生的爱情故事。",
-   "posterPath": "/cDQjVQJPdYY8iToq2Ahq9LI9tad.jpg",
-   "backdropPath": "/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
-   "rating": 8.8,
-   "voteCount": 954,
-   "popularity": null,
-   "imdbId": "tt33546863",
-   "year": 2026,
-   "imdbRating": 7.8,
-   "imdbVotes": 63995,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "校园之外"
-  },
-  {
-   "rank": 84,
-   "id": 76479,
-   "tmdbId": 76479,
-   "title": "黑袍纠察队",
-   "sourceTitle": "The Boys",
-   "mediaType": "tv",
-   "releaseDate": "2019-07-25",
-   "genreTitle": "科幻奇幻,动作冒险",
-   "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-   "overview": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-   "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
-   "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-   "rating": 8.416,
-   "voteCount": 13867,
-   "popularity": null,
-   "imdbId": "tt1190634",
-   "year": 2019,
-   "imdbRating": 8.5,
-   "imdbVotes": 1043749,
-   "genreIds": [
-    10765,
-    10759
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黑袍纠察队"
-  },
-  {
-   "rank": 85,
-   "id": 126027,
-   "tmdbId": 126027,
-   "title": "鬼屋欢乐送",
-   "sourceTitle": "Ghosts",
-   "mediaType": "tv",
-   "releaseDate": "2021-10-07",
-   "genreTitle": "喜剧,科幻奇幻",
-   "description": "改编自英国BBC同名喜剧剧集《鬼屋欢乐送》。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为民宿，却发现这里住着一群来自不同时代的鬼魂。一次意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人鬼共处的生活就此展开。",
-   "overview": "改编自英国BBC同名喜剧剧集《鬼屋欢乐送》。萨曼莎和杰伊继承了一座破旧庄园，决定将其改建为民宿，却发现这里住着一群来自不同时代的鬼魂。一次意外后，萨曼莎获得了看见并听见鬼魂的能力，一段人鬼共处的生活就此展开。",
-   "posterPath": "/vRWbvnwxQDz4BPP36XSbJm40uJe.jpg",
-   "backdropPath": "/iF84KplrqtgTkx4fFYTA2JXiXIq.jpg",
-   "rating": 8.111,
-   "voteCount": 542,
-   "popularity": null,
-   "imdbId": "tt11379026",
-   "year": 2021,
-   "imdbRating": 7.9,
-   "imdbVotes": 56040,
-   "genreIds": [
-    35,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "鬼屋欢乐送"
-  },
-  {
-   "rank": 86,
-   "id": 256711,
-   "tmdbId": 256711,
-   "title": "造雨人",
-   "sourceTitle": "The Rainmaker",
-   "mediaType": "tv",
-   "releaseDate": "2025-08-15",
-   "genreTitle": "剧情,悬疑",
-   "description": "改编自约翰·格里森姆的同名小说。年轻律师鲁迪·贝勒与布鲁瑟·斯通、迪克·希夫莱特联手，在复杂的法律纠纷中挑战强大势力，揭露案件背后的阴谋，在法庭上为委托人争取正义。",
-   "overview": "改编自约翰·格里森姆的同名小说。年轻律师鲁迪·贝勒与布鲁瑟·斯通、迪克·希夫莱特联手，在复杂的法律纠纷中挑战强大势力，揭露案件背后的阴谋，在法庭上为委托人争取正义。",
-   "posterPath": "/vGS1c4kCI4NnWGsDiflgq8EGyQx.jpg",
-   "backdropPath": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
-   "rating": 7.8,
-   "voteCount": 74,
-   "popularity": null,
-   "imdbId": "tt6151526",
-   "year": 2025,
-   "imdbRating": 7.3,
-   "imdbVotes": 9962,
-   "genreIds": [
-    18,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "造雨人"
-  },
-  {
-   "rank": 87,
-   "id": 255355,
-   "tmdbId": 255355,
-   "title": "我的曼啊",
-   "sourceTitle": "Amandaland",
-   "mediaType": "tv",
-   "releaseDate": "2025-02-05",
-   "genreTitle": "喜剧",
-   "description": "阿曼达是一位离异的母亲，她带着十几岁的孩子们搬到了南哈尔斯登。她面临着青少年叛逆、环境问题等现代育儿难题，而母亲的孤独又让她的生活更加混乱。本剧为喜剧《我的妈啊》中配角阿曼达的衍生剧集。",
-   "overview": "阿曼达是一位离异的母亲，她带着十几岁的孩子们搬到了南哈尔斯登。她面临着青少年叛逆、环境问题等现代育儿难题，而母亲的孤独又让她的生活更加混乱。本剧为喜剧《我的妈啊》中配角阿曼达的衍生剧集。",
-   "posterPath": "/4QDYK4EpwuLb54TmRPZioKJwUtE.jpg",
-   "backdropPath": "/13lP4ZIoP9pq31nuMBdJ2T1MEJo.jpg",
-   "rating": 6.75,
-   "voteCount": 24,
-   "popularity": null,
-   "imdbId": "tt33305711",
-   "year": 2025,
-   "imdbRating": 7.5,
-   "imdbVotes": 4532,
-   "genreIds": [
-    35
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "我的曼啊"
-  },
-  {
-   "rank": 88,
-   "id": 136315,
-   "tmdbId": 136315,
-   "title": "熊家餐馆",
-   "sourceTitle": "The Bear",
-   "mediaType": "tv",
-   "releaseDate": "2022-06-23",
-   "genreTitle": "剧情,喜剧",
-   "description": "年轻厨师卡米原本在纽约高级餐厅工作，哥哥迈克尔自杀后，他回到芝加哥接手家族经营的意大利牛肉三明治店。面对经营困境、员工矛盾和哥哥留下的巨额债务，他试图改变餐厅的经营方式，却发现最难处理的并不是食物，而是家庭创伤与人与人之间的关系。",
-   "overview": "年轻厨师卡米原本在纽约高级餐厅工作，哥哥迈克尔自杀后，他回到芝加哥接手家族经营的意大利牛肉三明治店。面对经营困境、员工矛盾和哥哥留下的巨额债务，他试图改变餐厅的经营方式，却发现最难处理的并不是食物，而是家庭创伤与人与人之间的关系。",
-   "posterPath": "/7y1ibpkTwlKYrxFbq3lh2RgIB1k.jpg",
-   "backdropPath": "/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-   "rating": 8.1,
-   "voteCount": 2131,
-   "popularity": null,
-   "imdbId": "tt14452776",
-   "year": 2022,
-   "imdbRating": 8.5,
-   "imdbVotes": 332777,
-   "genreIds": [
-    18,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "熊家餐馆"
-  },
-  {
-   "rank": 89,
-   "id": 331137,
-   "tmdbId": 331137,
-   "title": "13¾岁的艾德里安·莫尔秘密日记",
-   "sourceTitle": "The Secret Diary of Adrian Mole Aged 13¾",
-   "mediaType": "tv",
-   "releaseDate": "2026-12-22",
-   "genreTitle": "喜剧,剧情",
-   "description": "1981 年新年第一天，少年艾德里安·莫尔开始写下他妙趣横生的日记，记录家庭生活与青春期心事——那还是手机和社交媒体出现之前的年代。",
-   "overview": "1981 年新年第一天，少年艾德里安·莫尔开始写下他妙趣横生的日记，记录家庭生活与青春期心事——那还是手机和社交媒体出现之前的年代。",
-   "posterPath": "/rbTCNqVgjANoFfsDjDawEwewfJO.jpg",
-   "backdropPath": "/gXsRkaKRNACNSUwzYRkA4aDSfYK.jpg",
-   "rating": 5.667,
-   "voteCount": 3,
-   "popularity": null,
-   "imdbId": "tt39000125",
-   "year": 2026,
-   "imdbRating": 7.3,
-   "imdbVotes": 531,
-   "genreIds": [
-    35,
-    18
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "13¾岁的艾德里安·莫尔秘密日记"
-  },
-  {
-   "rank": 90,
-   "id": 4057,
-   "tmdbId": 4057,
-   "title": "犯罪心理",
-   "sourceTitle": "Criminal Minds",
-   "mediaType": "tv",
-   "releaseDate": "2005-09-22",
-   "genreTitle": "犯罪,剧情,悬疑",
-   "description": "犯罪心理研究小组隶属FBI，他们跨州行动，主要针对连环杀人案，从嫌疑人的犯罪心理和行为模式入手建立人物侧写，圈定罪犯的性别、年龄、职业特征、居住环境乃至成长经历，从而预测罪犯下一步行为，直至缉拿罪犯。他们的成员包括：高智商、强记忆力的少年天才斯拜瑟尔·瑞德博士——负责数据和资料分析；外冷内热的硬汉阿伦·哈奇——沟通能力极强，波多黎各小伙德里克·摩根——强制性犯罪行为专家；打扮招摇的小胖妹佩妮洛普·格西娅——数据库专家，美女媒体联络员JJ等，在老探员戴维·罗西带领下，飞往全美各地，展开一场场缉凶行动。",
-   "overview": "犯罪心理研究小组隶属FBI，他们跨州行动，主要针对连环杀人案，从嫌疑人的犯罪心理和行为模式入手建立人物侧写，圈定罪犯的性别、年龄、职业特征、居住环境乃至成长经历，从而预测罪犯下一步行为，直至缉拿罪犯。他们的成员包括：高智商、强记忆力的少年天才斯拜瑟尔·瑞德博士——负责数据和资料分析；外冷内热的硬汉阿伦·哈奇——沟通能力极强，波多黎各小伙德里克·摩根——强制性犯罪行为专家；打扮招摇的小胖妹佩妮洛普·格西娅——数据库专家，美女媒体联络员JJ等，在老探员戴维·罗西带领下，飞往全美各地，展开一场场缉凶行动。",
-   "posterPath": "/drFXG1WmEXqgOcoI5SlxJtSitQA.jpg",
-   "backdropPath": "/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-   "rating": 8.3,
-   "voteCount": 4260,
-   "popularity": null,
-   "imdbId": "tt0452046",
-   "year": 2005,
-   "imdbRating": 8.1,
-   "imdbVotes": 245542,
-   "genreIds": [
-    80,
-    18,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "犯罪心理"
-  },
-  {
-   "rank": 91,
-   "id": 4613,
-   "tmdbId": 4613,
-   "title": "兄弟连",
-   "sourceTitle": "Band of Brothers",
-   "mediaType": "tv",
-   "releaseDate": "2001-09-09",
-   "genreTitle": "剧情,战争政治",
-   "description": "根据斯蒂芬·安布罗斯同名非虚构著作改编。讲述美国陆军第101空降师第506团E连士兵从二战训练、诺曼底登陆到欧洲战场终结的经历。",
-   "overview": "根据斯蒂芬·安布罗斯同名非虚构著作改编。讲述美国陆军第101空降师第506团E连士兵从二战训练、诺曼底登陆到欧洲战场终结的经历。",
-   "posterPath": "/sWcXXgyMs63QeIdm9KRyD5vGio4.jpg",
-   "backdropPath": "/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
-   "rating": 8.618,
-   "voteCount": 4583,
-   "popularity": null,
-   "imdbId": "tt0185906",
-   "year": 2001,
-   "imdbRating": 9.4,
-   "imdbVotes": 617769,
-   "genreIds": [
-    18,
-    10768
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "兄弟连"
-  },
-  {
-   "rank": 92,
-   "id": 764,
-   "tmdbId": 764,
-   "title": "骇人命案事件簿",
-   "sourceTitle": "Midsomer Murders",
-   "mediaType": "tv",
-   "releaseDate": "1997-03-23",
-   "genreTitle": "犯罪,剧情,悬疑",
-   "description": "《骇人命案事件簿》是英国独立电视台制作的一部长青推理电影集，取材于英国当代推理小说家Caroline Graham的作品，该剧以总督察Tom Barnaby以及他的年轻拍档Troy为主干，讲述二人凭借机智抽丝剥茧，悉破复杂凶案的故事 ，此外这两个人在查案过程中所不时表现出的幽默机智、亦庄亦谐也是此片受欢迎的原因之一。全剧在英国南部白金汉郡取景拍摄，漂亮的小村庄充满了浓浓的英伦风味，与命案本身的骇人听闻形成强烈反衬，为英式推理迷以及克里斯蒂小说爱好者们的必看之作。",
-   "overview": "《骇人命案事件簿》是英国独立电视台制作的一部长青推理电影集，取材于英国当代推理小说家Caroline Graham的作品，该剧以总督察Tom Barnaby以及他的年轻拍档Troy为主干，讲述二人凭借机智抽丝剥茧，悉破复杂凶案的故事 ，此外这两个人在查案过程中所不时表现出的幽默机智、亦庄亦谐也是此片受欢迎的原因之一。全剧在英国南部白金汉郡取景拍摄，漂亮的小村庄充满了浓浓的英伦风味，与命案本身的骇人听闻形成强烈反衬，为英式推理迷以及克里斯蒂小说爱好者们的必看之作。",
-   "posterPath": "/lAFBd4y5aTPj9GskvvO4osloSsR.jpg",
-   "backdropPath": "/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
-   "rating": 7.4,
-   "voteCount": 397,
-   "popularity": null,
-   "imdbId": "tt0118401",
-   "year": 1997,
-   "imdbRating": 7.9,
-   "imdbVotes": 45556,
-   "genreIds": [
-    80,
-    18,
-    9648
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "骇人命案事件簿"
-  },
-  {
-   "rank": 93,
-   "id": 225171,
-   "tmdbId": 225171,
-   "title": "Pluribus",
-   "sourceTitle": "Pluribus",
-   "mediaType": "tv",
-   "releaseDate": "2025-11-06",
-   "genreTitle": "剧情,科幻奇幻",
-   "description": "天文学家发现神秘信号后，一种外星病毒迅速感染人类，将绝大多数人连接成共享意识的“联合体”。小说家卡萝尔·斯图尔卡却对病毒免疫，成为少数保持独立意识的人，并试图阻止全人类被“幸福”彻底同化。",
-   "overview": "天文学家发现神秘信号后，一种外星病毒迅速感染人类，将绝大多数人连接成共享意识的“联合体”。小说家卡萝尔·斯图尔卡却对病毒免疫，成为少数保持独立意识的人，并试图阻止全人类被“幸福”彻底同化。",
-   "posterPath": "/4ieJBJeq97e6KGrndAL6ZAgtRmi.jpg",
-   "backdropPath": "/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
-   "rating": 7.919,
-   "voteCount": 1316,
-   "popularity": null,
-   "imdbId": "tt22202452",
-   "year": 2025,
-   "imdbRating": 7.9,
-   "imdbVotes": 190198,
-   "genreIds": [
-    18,
-    10765
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "Pluribus"
-  },
-  {
-   "rank": 94,
-   "id": 4607,
-   "tmdbId": 4607,
-   "title": "迷失",
-   "sourceTitle": "Lost",
-   "mediaType": "tv",
-   "releaseDate": "2004-09-22",
-   "genreTitle": "悬疑,动作冒险,剧情",
-   "description": "位于热带海域的一座无名小岛，蔚蓝大海与金色沙滩接壤之初，飞机破碎的残骸伴随着遇难乘客的恸哭哀号，揭开了一个神秘故事的序幕。2004年，815航班在前往目的地的途中突遭变故，坠毁在这座小岛，机上仅有杰克·谢帕德（马修·福克斯 Matthew Fox 饰）、凯特·奥斯汀（伊万杰琳·莉莉 Nicole Evangeline Lilly 饰）等48人侥幸逃生。最初的惊恐过后，不同年龄、职业、国别、民族、背景的一群人，在这个与世隔绝的逼仄且食物紧缺的空间内不可避免发生冲突与碰撞，与此同时，小岛上似乎还隐藏着某种未知且极具威胁的生物，而他们的一举一动又仿佛被一双双充满智慧但又神秘莫测的眼睛所监视。不可预测的未来，接二连三的谜团，以及仿佛永远无法到来的救援队，让幸存者们不知所措……",
-   "overview": "位于热带海域的一座无名小岛，蔚蓝大海与金色沙滩接壤之初，飞机破碎的残骸伴随着遇难乘客的恸哭哀号，揭开了一个神秘故事的序幕。2004年，815航班在前往目的地的途中突遭变故，坠毁在这座小岛，机上仅有杰克·谢帕德（马修·福克斯 Matthew Fox 饰）、凯特·奥斯汀（伊万杰琳·莉莉 Nicole Evangeline Lilly 饰）等48人侥幸逃生。最初的惊恐过后，不同年龄、职业、国别、民族、背景的一群人，在这个与世隔绝的逼仄且食物紧缺的空间内不可避免发生冲突与碰撞，与此同时，小岛上似乎还隐藏着某种未知且极具威胁的生物，而他们的一举一动又仿佛被一双双充满智慧但又神秘莫测的眼睛所监视。不可预测的未来，接二连三的谜团，以及仿佛永远无法到来的救援队，让幸存者们不知所措……",
-   "posterPath": "/l2nkIwjCG6lkVvPyhbKGcGOHuZU.jpg",
-   "backdropPath": "/yUOFocKDW7MCC5isx4FK8A68QFp.jpg",
-   "rating": 7.953,
-   "voteCount": 5603,
-   "popularity": null,
-   "imdbId": "tt0411008",
-   "year": 2004,
-   "imdbRating": 8.3,
-   "imdbVotes": 689049,
-   "genreIds": [
-    9648,
-    10759,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "迷失"
-  },
-  {
-   "rank": 95,
-   "id": 60622,
-   "tmdbId": 60622,
-   "title": "冰血暴",
-   "sourceTitle": "Fargo",
-   "mediaType": "tv",
-   "releaseDate": "2014-04-15",
-   "genreTitle": "犯罪,剧情",
-   "description": "《冰血暴》是一部于2014年4月15日在FX首播的黑色幽默犯罪诗选剧。本剧取材自科恩兄弟1996年执导的同名电影，并由诺亚·霍利开创。",
-   "overview": "《冰血暴》是一部于2014年4月15日在FX首播的黑色幽默犯罪诗选剧。本剧取材自科恩兄弟1996年执导的同名电影，并由诺亚·霍利开创。",
-   "posterPath": "/hRxSY0JZUTpjT4YvHTxQ0oshGOW.jpg",
-   "backdropPath": "/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
-   "rating": 8.292,
-   "voteCount": 3614,
-   "popularity": null,
-   "imdbId": "tt2802850",
-   "year": 2014,
-   "imdbRating": 8.8,
-   "imdbVotes": 481054,
-   "genreIds": [
-    80,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "冰血暴"
-  },
-  {
-   "rank": 96,
-   "id": 291074,
-   "tmdbId": 291074,
-   "title": "泰迪熊：动画版",
-   "sourceTitle": "Ted: The Animated Series",
-   "mediaType": "tv",
-   "releaseDate": "2026-12-17",
-   "genreTitle": "动画,喜剧",
-   "description": "如今各自有了家庭，讨人喜欢的瘾君子约翰和泰迪继续互相怂恿，在婚姻、育儿和成年生活上出各种馊主意。",
-   "overview": "如今各自有了家庭，讨人喜欢的瘾君子约翰和泰迪继续互相怂恿，在婚姻、育儿和成年生活上出各种馊主意。",
-   "posterPath": "/uezZrL4WvJx0cdMmPJESa5WHW97.jpg",
-   "backdropPath": "/gs9wen73Ct7IIEADgYmEa5viOVt.jpg",
-   "rating": 6.7,
-   "voteCount": 11,
-   "popularity": null,
-   "imdbId": "tt36881756",
-   "year": 2026,
-   "imdbRating": 6.4,
-   "imdbVotes": 1409,
-   "genreIds": [
-    16,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "泰迪熊：动画版"
-  },
-  {
-   "rank": 97,
-   "id": 100088,
-   "tmdbId": 100088,
-   "title": "最后生还者",
-   "sourceTitle": "The Last of Us",
-   "mediaType": "tv",
-   "releaseDate": "2023-01-15",
-   "genreTitle": "剧情",
-   "description": "在现代文明被摧毁的二十年后，人类因现代传染病而面临绝种危机，幸存的人类为了生存自相残杀。中年男性走私犯乔尔（佩德罗·帕斯卡 饰）为了完成“火萤”组织首领玛琳（梅尔·丹德里奇 饰）的托付，带着14岁少女艾莉（贝拉·拉姆齐 饰）一同踏出由军队保护的疫情隔离区，穿越化为废墟丛林的大都会。面对病毒感染变种人类与其他幸存者集团威胁，展开了一场改变两人一生的深刻旅程。",
-   "overview": "在现代文明被摧毁的二十年后，人类因现代传染病而面临绝种危机，幸存的人类为了生存自相残杀。中年男性走私犯乔尔（佩德罗·帕斯卡 饰）为了完成“火萤”组织首领玛琳（梅尔·丹德里奇 饰）的托付，带着14岁少女艾莉（贝拉·拉姆齐 饰）一同踏出由军队保护的疫情隔离区，穿越化为废墟丛林的大都会。面对病毒感染变种人类与其他幸存者集团威胁，展开了一场改变两人一生的深刻旅程。",
-   "posterPath": "/ydyTjqxZsPlcFSTBNY2INYrmEvk.jpg",
-   "backdropPath": "/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
-   "rating": 8.382,
-   "voteCount": 7649,
-   "popularity": null,
-   "imdbId": "tt3581920",
-   "year": 2023,
-   "imdbRating": 8.4,
-   "imdbVotes": 759973,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "最后生还者"
-  },
-  {
-   "rank": 98,
-   "id": 256726,
-   "tmdbId": 256726,
-   "title": "梦响年代",
-   "sourceTitle": "Tantara",
-   "mediaType": "tv",
-   "releaseDate": "2026-12-11",
-   "genreTitle": "剧情",
-   "description": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-   "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-   "posterPath": "/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-   "backdropPath": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-   "rating": 7.8,
-   "voteCount": 35,
-   "popularity": null,
-   "imdbId": "tt35685457",
-   "year": 2026,
-   "imdbRating": 8.3,
-   "imdbVotes": 1343,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "KR"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "梦响年代"
-  },
-  {
-   "rank": 99,
-   "id": 39793,
-   "tmdbId": 39793,
-   "title": "呼叫助产士",
-   "sourceTitle": "Call the Midwife",
-   "mediaType": "tv",
-   "releaseDate": "2012-01-15",
-   "genreTitle": "剧情",
-   "description": "　　该剧讲述了20世纪50年代在伦敦东区贫困地区工作的一群助产士的生活，根据Jennifer Worth的畅销回忆录改编。",
-   "overview": "　　该剧讲述了20世纪50年代在伦敦东区贫困地区工作的一群助产士的生活，根据Jennifer Worth的畅销回忆录改编。",
-   "posterPath": "/lOjD0tchHYggfivnVTnQ6sZ924F.jpg",
-   "backdropPath": "/a600KQ3DdQUQl5LewN5imbL0BaF.jpg",
-   "rating": 7.6,
-   "voteCount": 271,
-   "popularity": null,
-   "imdbId": "tt1983079",
-   "year": 2012,
-   "imdbRating": 8.6,
-   "imdbVotes": 36719,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "呼叫助产士"
-  },
-  {
-   "rank": 100,
-   "id": 4588,
-   "tmdbId": 4588,
-   "title": "急诊室的故事",
-   "sourceTitle": "ER",
-   "mediaType": "tv",
-   "releaseDate": "1994-09-19",
-   "genreTitle": "剧情",
-   "description": "这是发生在美国芝加哥一家急诊室的故事，这里每天收治的都是需要急救的病人，每位医护人员都用自己的高超的医术和仁慈的爱心对每一位患者进行救助，每天有很多人从这里健康地走出，也有很多生命在这里画上句号，但是弥漫在急诊室里的温暖感受人的空气，却一直没有变过……健康与病痛相连，生命与死亡并存，这部剧集讲述发生在急诊室里真实而又感人的故事。",
-   "overview": "这是发生在美国芝加哥一家急诊室的故事，这里每天收治的都是需要急救的病人，每位医护人员都用自己的高超的医术和仁慈的爱心对每一位患者进行救助，每天有很多人从这里健康地走出，也有很多生命在这里画上句号，但是弥漫在急诊室里的温暖感受人的空气，却一直没有变过……健康与病痛相连，生命与死亡并存，这部剧集讲述发生在急诊室里真实而又感人的故事。",
-   "posterPath": "/fuS63AoFTkprf8PFeL1f8z68zJr.jpg",
-   "backdropPath": "/en3zftWPQb5Ue6aA8W88RQbtqzd.jpg",
-   "rating": 7.8,
-   "voteCount": 1013,
-   "popularity": null,
-   "imdbId": "tt0108757",
-   "year": 1994,
-   "imdbRating": 7.9,
-   "imdbVotes": 81868,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "急诊室的故事"
   }
  ],
  "movies": [
@@ -3054,7 +1548,7 @@
    "imdbId": "tt21357150",
    "year": 2026,
    "imdbRating": 6.5,
-   "imdbVotes": 291436,
+   "imdbVotes": 292929,
    "genreIds": [
     878,
     28,
@@ -3085,7 +1579,7 @@
    "imdbId": "tt36408401",
    "year": 2026,
    "imdbRating": 7.3,
-   "imdbVotes": 72237,
+   "imdbVotes": 72726,
    "genreIds": [
     35,
     80
@@ -3115,7 +1609,7 @@
    "imdbId": "tt35514120",
    "year": 2026,
    "imdbRating": 7.5,
-   "imdbVotes": 15167,
+   "imdbVotes": 15442,
    "genreIds": [
     27
    ],
@@ -3175,7 +1669,7 @@
    "imdbId": "tt18270542",
    "year": 2026,
    "imdbRating": 7.4,
-   "imdbVotes": 43111,
+   "imdbVotes": 43391,
    "genreIds": [
     16,
     878,
@@ -3330,7 +1824,7 @@
    "imdbId": "tt33764258",
    "year": 2026,
    "imdbRating": 8.3,
-   "imdbVotes": 659478,
+   "imdbVotes": 660004,
    "genreIds": [
     12,
     28,
@@ -3454,7 +1948,7 @@
    "imdbId": "tt0241527",
    "year": 2001,
    "imdbRating": 7.7,
-   "imdbVotes": 987634,
+   "imdbVotes": 987824,
    "genreIds": [
     12,
     14
@@ -3484,7 +1978,7 @@
    "imdbId": "tt15239678",
    "year": 2024,
    "imdbRating": 8.4,
-   "imdbVotes": 845380,
+   "imdbVotes": 845695,
    "genreIds": [
     878,
     12
@@ -3545,7 +2039,7 @@
    "imdbId": "tt28228084",
    "year": 2026,
    "imdbRating": 4.6,
-   "imdbVotes": 54773,
+   "imdbVotes": 54874,
    "genreIds": [
     28,
     53
@@ -3604,7 +2098,7 @@
    "imdbId": "tt32261958",
    "year": 2026,
    "imdbRating": 6,
-   "imdbVotes": 58848,
+   "imdbVotes": 59001,
    "genreIds": [
     9648,
     53
@@ -3695,7 +2189,7 @@
    "imdbId": "tt11995650",
    "year": 2026,
    "imdbRating": 8.1,
-   "imdbVotes": 42617,
+   "imdbVotes": 42738,
    "genreIds": [
     18,
     36
@@ -3755,7 +2249,7 @@
    "imdbId": "tt0038650",
    "year": 1946,
    "imdbRating": 8.6,
-   "imdbVotes": 571482,
+   "imdbVotes": 571522,
    "genreIds": [
     18,
     10751,
@@ -3786,7 +2280,7 @@
    "imdbId": "tt0095016",
    "year": 1988,
    "imdbRating": 8.2,
-   "imdbVotes": 1055889,
+   "imdbVotes": 1055957,
    "genreIds": [
     28,
     53
@@ -3847,7 +2341,7 @@
    "imdbId": "tt22084616",
    "year": 2026,
    "imdbRating": 7.8,
-   "imdbVotes": 456901,
+   "imdbVotes": 457426,
    "genreIds": [
     878,
     28,
@@ -3878,7 +2372,7 @@
    "imdbId": "tt0104431",
    "year": 1992,
    "imdbRating": 7,
-   "imdbVotes": 476876,
+   "imdbVotes": 476983,
    "genreIds": [
     35,
     10751,
@@ -4153,7 +2647,7 @@
    "imdbId": "tt30093348",
    "year": 2026,
    "imdbRating": 7.8,
-   "imdbVotes": 2237,
+   "imdbVotes": 2250,
    "genreIds": [
     18
    ],
@@ -4213,7 +2707,7 @@
    "imdbId": "tt0085334",
    "year": 1983,
    "imdbRating": 7.9,
-   "imdbVotes": 184239,
+   "imdbVotes": 184255,
    "genreIds": [
     35,
     10751
@@ -4272,7 +2766,7 @@
    "imdbId": "tt0105695",
    "year": 1992,
    "imdbRating": 8.2,
-   "imdbVotes": 479212,
+   "imdbVotes": 479243,
    "genreIds": [
     37
    ],
@@ -4362,7 +2856,7 @@
    "imdbId": "tt4154796",
    "year": 2019,
    "imdbRating": 8.4,
-   "imdbVotes": 1533720,
+   "imdbVotes": 1534025,
    "genreIds": [
     12,
     878,
@@ -4393,7 +2887,7 @@
    "imdbId": "tt38058097",
    "year": 2026,
    "imdbRating": 7.9,
-   "imdbVotes": 14858,
+   "imdbVotes": 14912,
    "genreIds": [
     18,
     35
@@ -4516,7 +3010,7 @@
    "imdbId": "tt0047673",
    "year": 1954,
    "imdbRating": 7.6,
-   "imdbVotes": 59990,
+   "imdbVotes": 59998,
    "genreIds": [
     35,
     10402,
@@ -4547,7 +3041,7 @@
    "imdbId": "tt0096061",
    "year": 1988,
    "imdbRating": 6.9,
-   "imdbVotes": 133937,
+   "imdbVotes": 133960,
    "genreIds": [
     14,
     35,
@@ -4558,1547 +3052,6 @@
    ],
    "source": "imdb",
    "tmdbTitle": "孤寒财主"
-  },
-  {
-   "rank": 51,
-   "id": 1381273,
-   "tmdbId": 1381273,
-   "title": "纸老虎",
-   "sourceTitle": "Paper Tiger",
-   "mediaType": "movie",
-   "releaseDate": "2026-11-13",
-   "genreTitle": "犯罪,剧情,惊悚",
-   "description": "1986年的纽约皇后区，两兄弟联手参与一桩与俄罗斯黑手党有关的灰色交易。原本看似美好的致富契机逐渐演变成噩梦，家庭、尊严与兄弟情谊均面临严峻考验。",
-   "overview": "1986年的纽约皇后区，两兄弟联手参与一桩与俄罗斯黑手党有关的灰色交易。原本看似美好的致富契机逐渐演变成噩梦，家庭、尊严与兄弟情谊均面临严峻考验。",
-   "posterPath": "/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
-   "backdropPath": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-   "rating": 7.0,
-   "voteCount": 243,
-   "popularity": null,
-   "imdbId": "tt34385689",
-   "year": 2026,
-   "imdbRating": 6.7,
-   "imdbVotes": 14802,
-   "genreIds": [
-    80,
-    18,
-    53
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "纸老虎"
-  },
-  {
-   "rank": 52,
-   "id": 840430,
-   "tmdbId": 840430,
-   "title": "留校联盟",
-   "sourceTitle": "The Holdovers",
-   "mediaType": "movie",
-   "releaseDate": "2023-10-27",
-   "genreTitle": "剧情,喜剧",
-   "description": "新英格兰一所预科学校里，一位古板苛刻的老师被迫在圣诞假期留守校园，照看几个无处可去的学生。最终，他与其中一人——一个内心受创却聪明的捣蛋鬼，以及刚在越战中失去儿子的学校主厨——建立了意外的联系。",
-   "overview": "新英格兰一所预科学校里，一位古板苛刻的老师被迫在圣诞假期留守校园，照看几个无处可去的学生。最终，他与其中一人——一个内心受创却聪明的捣蛋鬼，以及刚在越战中失去儿子的学校主厨——建立了意外的联系。",
-   "posterPath": "/vVsUEGGlkdHJ9vjGsAbzT2zttpY.jpg",
-   "backdropPath": "/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-   "rating": 7.654,
-   "voteCount": 2948,
-   "popularity": null,
-   "imdbId": "tt14849194",
-   "year": 2023,
-   "imdbRating": 7.9,
-   "imdbVotes": 283700,
-   "genreIds": [
-    18,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "留校联盟"
-  },
-  {
-   "rank": 53,
-   "id": 950028,
-   "tmdbId": 950028,
-   "title": "激情邀约",
-   "sourceTitle": "The Invite",
-   "mediaType": "movie",
-   "releaseDate": "2026-06-25",
-   "genreTitle": "喜剧,剧情,爱情",
-   "description": "影片改编自西班牙电影《多愁善感》。一对夫妇邀请楼上的邻居到家中做客，一场意想不到的夜晚逐渐揭开彼此深藏的情感与未曾探索的性欲。",
-   "overview": "影片改编自西班牙电影《多愁善感》。一对夫妇邀请楼上的邻居到家中做客，一场意想不到的夜晚逐渐揭开彼此深藏的情感与未曾探索的性欲。",
-   "posterPath": "/3T3FolKgLQtYGcFHUAWRCwCKTsp.jpg",
-   "backdropPath": "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
-   "rating": 7.2,
-   "voteCount": 1260,
-   "popularity": null,
-   "imdbId": "tt14173636",
-   "year": 2026,
-   "imdbRating": 7.3,
-   "imdbVotes": 132194,
-   "genreIds": [
-    35,
-    18,
-    10749
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "激情邀约"
-  },
-  {
-   "rank": 54,
-   "id": 1551025,
-   "tmdbId": 1551025,
-   "title": "守护星",
-   "sourceTitle": "Guarding Stars",
-   "mediaType": "movie",
-   "releaseDate": "2026-11-18",
-   "genreTitle": "爱情,喜剧",
-   "description": "一名不苟言笑的保镖奉命在假期保护一位魅力四射的动作明星，结果两人擦出火花，秘密接连曝光，圣诞节也变得异常复杂。",
-   "overview": "一名不苟言笑的保镖奉命在假期保护一位魅力四射的动作明星，结果两人擦出火花，秘密接连曝光，圣诞节也变得异常复杂。",
-   "posterPath": "/kyjjzPqMVlGo2BggtyetZgGBRkw.jpg",
-   "backdropPath": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-   "rating": 6.649,
-   "voteCount": 382,
-   "popularity": null,
-   "imdbId": "tt6611324",
-   "year": 2026,
-   "imdbRating": 6.1,
-   "imdbVotes": 23373,
-   "genreIds": [
-    10749,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "守护星"
-  },
-  {
-   "rank": 55,
-   "id": 426063,
-   "tmdbId": 426063,
-   "title": "诺斯费拉图",
-   "sourceTitle": "Nosferatu",
-   "mediaType": "movie",
-   "releaseDate": "2024-12-25",
-   "genreTitle": "恐怖,奇幻",
-   "description": "影片讲述了一个哥特故事，被鬼附身的年轻女子艾伦·亨特（莉莉-罗丝·德普 饰）和迷恋她的可怕的吸血鬼伯爵（比尔·斯卡斯加德 饰）之间的痴恋，造成了难以言喻的恐怖。",
-   "overview": "影片讲述了一个哥特故事，被鬼附身的年轻女子艾伦·亨特（莉莉-罗丝·德普 饰）和迷恋她的可怕的吸血鬼伯爵（比尔·斯卡斯加德 饰）之间的痴恋，造成了难以言喻的恐怖。",
-   "posterPath": "/cu8noFwP8Ke6hHnwzcUGsueddZK.jpg",
-   "backdropPath": "/uWOJbarUXfVf6B4o0368dh138eR.jpg",
-   "rating": 6.8,
-   "voteCount": 4343,
-   "popularity": null,
-   "imdbId": "tt5040012",
-   "year": 2024,
-   "imdbRating": 7.1,
-   "imdbVotes": 289438,
-   "genreIds": [
-    27,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "诺斯费拉图"
-  },
-  {
-   "rank": 56,
-   "id": 508965,
-   "tmdbId": 508965,
-   "title": "克劳斯：圣诞节的秘密",
-   "sourceTitle": "Klaus",
-   "mediaType": "movie",
-   "releaseDate": "2019-11-08",
-   "genreTitle": "动画,家庭,喜剧",
-   "description": "贾斯帕（詹森·舒瓦兹曼饰）被认为是邮政学院最差的学生，他驻扎在北极圈内的一个冰冻岛屿上，那里的当地人之间几乎不交流，更不用说写信了。当贾斯帕准备放弃之时，他找到了自己的盟友阿尔娃（当地的一名教师，拉什达·琼斯饰），并发现了克劳斯（奥斯卡奖得主 J·K·西蒙斯饰），克劳斯是一个神秘的木匠，独自住在一个满是手工玩具的小屋里。这几段不可思议的友谊让斯密伦斯堡又重新充满了欢声笑语，创造出了新的故事，这里有慷慨的邻居、神奇的传说和小心翼翼挂在烟囱上的长袜。《克劳斯：圣诞节的秘密》是一部节日喜剧动画片，由《神偷奶爸》联合创剧人塞尔希奥·巴勃罗斯担任导演，由琼·库萨克、威尔·萨索和诺曼·麦克唐纳徳联袂主演。",
-   "overview": "贾斯帕（詹森·舒瓦兹曼饰）被认为是邮政学院最差的学生，他驻扎在北极圈内的一个冰冻岛屿上，那里的当地人之间几乎不交流，更不用说写信了。当贾斯帕准备放弃之时，他找到了自己的盟友阿尔娃（当地的一名教师，拉什达·琼斯饰），并发现了克劳斯（奥斯卡奖得主 J·K·西蒙斯饰），克劳斯是一个神秘的木匠，独自住在一个满是手工玩具的小屋里。这几段不可思议的友谊让斯密伦斯堡又重新充满了欢声笑语，创造出了新的故事，这里有慷慨的邻居、神奇的传说和小心翼翼挂在烟囱上的长袜。《克劳斯：圣诞节的秘密》是一部节日喜剧动画片，由《神偷奶爸》联合创剧人塞尔希奥·巴勃罗斯担任导演，由琼·库萨克、威尔·萨索和诺曼·麦克唐纳徳联袂主演。",
-   "posterPath": "/bmW1Dh32V7DZWptpMOTAYQVLjTV.jpg",
-   "backdropPath": "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-   "rating": 8.208,
-   "voteCount": 5100,
-   "popularity": null,
-   "imdbId": "tt4729430",
-   "year": 2019,
-   "imdbRating": 8.2,
-   "imdbVotes": 253461,
-   "genreIds": [
-    16,
-    10751,
-    35
-   ],
-   "origin": [
-    "ES"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "克劳斯：圣诞节的秘密"
-  },
-  {
-   "rank": 57,
-   "id": 5255,
-   "tmdbId": 5255,
-   "title": "极地特快",
-   "sourceTitle": "The Polar Express",
-   "mediaType": "movie",
-   "releaseDate": "2004-11-10",
-   "genreTitle": "冒险,动画,家庭,奇幻",
-   "description": "信则灵。小男孩始终坚信圣诞老人的存在，但周围的大人和玩伴都认为这只是他天真的一厢情愿。圣诞前夕，小男孩终于因为他的坚持而得到了回报，睡梦中的他忽然感到屋子颤抖起来了，一列长长的火车停在了他的家门口。当他战战兢兢打开房门时，和蔼的列车长邀请他参加北极的圣诞派对。惴惴不安的克 劳斯踏上了火车，发现很多和他一样的小伙伴们。于是，兴奋不已的小男孩开始了他的北极狂欢之旅。",
-   "overview": "信则灵。小男孩始终坚信圣诞老人的存在，但周围的大人和玩伴都认为这只是他天真的一厢情愿。圣诞前夕，小男孩终于因为他的坚持而得到了回报，睡梦中的他忽然感到屋子颤抖起来了，一列长长的火车停在了他的家门口。当他战战兢兢打开房门时，和蔼的列车长邀请他参加北极的圣诞派对。惴惴不安的克 劳斯踏上了火车，发现很多和他一样的小伙伴们。于是，兴奋不已的小男孩开始了他的北极狂欢之旅。",
-   "posterPath": "/8lH49KeBWjrgqasmNvTBlCqkEUD.jpg",
-   "backdropPath": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-   "rating": 6.733,
-   "voteCount": 7332,
-   "popularity": null,
-   "imdbId": "tt0338348",
-   "year": 2004,
-   "imdbRating": 6.6,
-   "imdbVotes": 283099,
-   "genreIds": [
-    12,
-    16,
-    10751,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "极地特快"
-  },
-  {
-   "rank": 58,
-   "id": 1090869,
-   "tmdbId": 1090869,
-   "title": "指环王：猎捕咕噜",
-   "sourceTitle": "The Lord of the Rings: The Hunt for Gollum",
-   "mediaType": "movie",
-   "releaseDate": "2027-12-15",
-   "genreTitle": "奇幻,冒险,动作",
-   "description": "甘道夫得知咕噜掌握着至尊魔戒的重要线索，遂派遣北方游侠阿拉贡追寻他的下落。随着搜寻深入，中土世界潜藏的黑暗势力逐渐显露，咕噜的过往也成为揭开魔戒秘密的关键。",
-   "overview": "甘道夫得知咕噜掌握着至尊魔戒的重要线索，遂派遣北方游侠阿拉贡追寻他的下落。随着搜寻深入，中土世界潜藏的黑暗势力逐渐显露，咕噜的过往也成为揭开魔戒秘密的关键。",
-   "posterPath": "/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
-   "backdropPath": "/ApVDOyCTBPtPszRYSeD7mz5Pz3n.jpg",
-   "rating": null,
-   "voteCount": null,
-   "popularity": null,
-   "imdbId": "tt32328070",
-   "year": 2027,
-   "imdbRating": null,
-   "imdbVotes": 0,
-   "genreIds": [
-    14,
-    12,
-    28
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "指环王：猎捕咕噜"
-  },
-  {
-   "rank": 59,
-   "id": 845781,
-   "tmdbId": 845781,
-   "title": "红色一号：冬日行动",
-   "sourceTitle": "Red One",
-   "mediaType": "movie",
-   "releaseDate": "2024-10-31",
-   "genreTitle": "动作,冒险,喜剧,奇幻",
-   "description": "圣诞老人被神秘绑架，北极安保主管不得已与全世界最臭名昭著的赏金猎人展开合作，他们寻遍全球、打遍天下，力求拯救圣诞节。",
-   "overview": "圣诞老人被神秘绑架，北极安保主管不得已与全世界最臭名昭著的赏金猎人展开合作，他们寻遍全球、打遍天下，力求拯救圣诞节。",
-   "posterPath": "/ue9hlIfbk5wfOtGuGjybqxEicnX.jpg",
-   "backdropPath": "/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-   "rating": 6.9,
-   "voteCount": 3379,
-   "popularity": null,
-   "imdbId": "tt14948432",
-   "year": 2024,
-   "imdbRating": 6.2,
-   "imdbVotes": 169085,
-   "genreIds": [
-    28,
-    12,
-    35,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "红色一号：冬日行动"
-  },
-  {
-   "rank": 60,
-   "id": 1588626,
-   "tmdbId": 1588626,
-   "title": "重返心动圣诞",
-   "sourceTitle": "In a Holidaze",
-   "mediaType": "movie",
-   "releaseDate": "2026-12-02",
-   "genreTitle": "爱情,喜剧,奇幻",
-   "description": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
-   "overview": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
-   "posterPath": "/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
-   "backdropPath": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-   "rating": 5.986,
-   "voteCount": 211,
-   "popularity": null,
-   "imdbId": "tt34691287",
-   "year": 2026,
-   "imdbRating": 5.6,
-   "imdbVotes": 13317,
-   "genreIds": [
-    10749,
-    35,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "重返心动圣诞"
-  },
-  {
-   "rank": 61,
-   "id": 1570488,
-   "tmdbId": 1570488,
-   "title": "狗狗的完美圣诞节",
-   "sourceTitle": "A Dog's Perfect Christmas",
-   "mediaType": "movie",
-   "releaseDate": "2026-11-04",
-   "genreTitle": "喜剧,剧情",
-   "description": "影片改编自《一条狗的使命》系列作者W·布鲁斯·卡梅伦的同名小说。一次医疗紧急状况导致戈斯一家四分五裂，意志坚定的狗狗温斯特决定竭尽全力，赶在平安夜前让家人重聚。",
-   "overview": "影片改编自《一条狗的使命》系列作者W·布鲁斯·卡梅伦的同名小说。一次医疗紧急状况导致戈斯一家四分五裂，意志坚定的狗狗温斯特决定竭尽全力，赶在平安夜前让家人重聚。",
-   "posterPath": "/8cC6qQaUNucpUCX1xcGtXvkBcOY.jpg",
-   "backdropPath": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-   "rating": 6.857,
-   "voteCount": 175,
-   "popularity": null,
-   "imdbId": "tt38515310",
-   "year": 2026,
-   "imdbRating": 6.4,
-   "imdbVotes": 9512,
-   "genreIds": [
-    35,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "狗狗的完美圣诞节"
-  },
-  {
-   "rank": 62,
-   "id": 1147572,
-   "tmdbId": 1147572,
-   "title": "纳尼亚传奇：魔法师的外甥",
-   "sourceTitle": "Narnia: The Magician's Nephew",
-   "mediaType": "movie",
-   "releaseDate": "2027-02-10",
-   "genreTitle": "动作,奇幻,家庭",
-   "description": "剧情溯源至纳尼亚世界的诞生，讲述两个孩子因安德鲁舅舅对魔法的痴迷，意外开启了通往异世界的大门，并将邪恶势力带回了20世纪初的伦敦。",
-   "overview": "剧情溯源至纳尼亚世界的诞生，讲述两个孩子因安德鲁舅舅对魔法的痴迷，意外开启了通往异世界的大门，并将邪恶势力带回了20世纪初的伦敦。",
-   "posterPath": "/95bqgrAWf0LLHtEFKRn5eSuIID3.jpg",
-   "backdropPath": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
-   "rating": null,
-   "voteCount": null,
-   "popularity": null,
-   "imdbId": "tt9077514",
-   "year": 2027,
-   "imdbRating": null,
-   "imdbVotes": 0,
-   "genreIds": [
-    28,
-    14,
-    10751
-   ],
-   "origin": [
-    "US",
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "纳尼亚传奇：魔法师的外甥"
-  },
-  {
-   "rank": 63,
-   "id": 1458099,
-   "tmdbId": 1458099,
-   "title": "纽约最后的扒手",
-   "sourceTitle": "The Only Living Pickpocket in New York",
-   "mediaType": "movie",
-   "releaseDate": "2026-10-16",
-   "genreTitle": "剧情,惊悚,犯罪",
-   "description": "哈里·莱曼是一名日渐式微的老派扒手，在科技迅速改变的纽约，他靠行窃勉强维持生计，同时照顾残疾的妻子。一次意外中，他偷走了一件价值不菲的USB设备，并将其转卖给销赃者，由此招惹上一个睚眦必报的犯罪家族，不得不争分夺秒地追回赃物。",
-   "overview": "哈里·莱曼是一名日渐式微的老派扒手，在科技迅速改变的纽约，他靠行窃勉强维持生计，同时照顾残疾的妻子。一次意外中，他偷走了一件价值不菲的USB设备，并将其转卖给销赃者，由此招惹上一个睚眦必报的犯罪家族，不得不争分夺秒地追回赃物。",
-   "posterPath": "/fRTSvJcrAOiGofHT7TQLJhvijHw.jpg",
-   "backdropPath": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-   "rating": 7.032,
-   "voteCount": 188,
-   "popularity": null,
-   "imdbId": "tt36482679",
-   "year": 2026,
-   "imdbRating": 7,
-   "imdbVotes": 15431,
-   "genreIds": [
-    18,
-    53,
-    80
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "纽约最后的扒手"
-  },
-  {
-   "rank": 64,
-   "id": 1248832,
-   "tmdbId": 1248832,
-   "title": "挖掘者",
-   "sourceTitle": "Digger",
-   "mediaType": "movie",
-   "releaseDate": "2026-09-28",
-   "genreTitle": "喜剧,剧情",
-   "description": "世界上最有权势的男子极力证明自己其实是人类的救世主，结果等来了他酝酿的灾难要摧毁万物。",
-   "overview": "世界上最有权势的男子极力证明自己其实是人类的救世主，结果等来了他酝酿的灾难要摧毁万物。",
-   "posterPath": "/c8UJ50GM0jiVIk6YO9hEiqEe0dP.jpg",
-   "backdropPath": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-   "rating": 7.317,
-   "voteCount": 768,
-   "popularity": null,
-   "imdbId": "tt31450459",
-   "year": 2026,
-   "imdbRating": 7.4,
-   "imdbVotes": 64732,
-   "genreIds": [
-    35,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "挖掘者"
-  },
-  {
-   "rank": 65,
-   "id": 353486,
-   "tmdbId": 353486,
-   "title": "勇敢者游戏：决战丛林",
-   "sourceTitle": "Jumanji: Welcome to the Jungle",
-   "mediaType": "movie",
-   "releaseDate": "2017-12-20",
-   "genreTitle": "冒险,喜剧,奇幻",
-   "description": "影片主要讲述了性格迥异的四人，因为共同的课后留校聚在一起，又因让人“远离世界之路”的“勇敢者的游戏”而产生命运纠葛，共同打破次元壁，经历一场考验勇气智慧，接受成长磨炼的冒险的故事。",
-   "overview": "影片主要讲述了性格迥异的四人，因为共同的课后留校聚在一起，又因让人“远离世界之路”的“勇敢者的游戏”而产生命运纠葛，共同打破次元壁，经历一场考验勇气智慧，接受成长磨炼的冒险的故事。",
-   "posterPath": "/2UEK62PY887kyB3ly5YIkyH1M1y.jpg",
-   "backdropPath": "/xu1K9wch9iu5Pqd1wIGHFs2yTfV.jpg",
-   "rating": 6.825,
-   "voteCount": 15145,
-   "popularity": null,
-   "imdbId": "tt2283362",
-   "year": 2017,
-   "imdbRating": 6.9,
-   "imdbVotes": 521756,
-   "genreIds": [
-    12,
-    35,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "勇敢者游戏：决战丛林"
-  },
-  {
-   "rank": 66,
-   "id": 617126,
-   "tmdbId": 617126,
-   "title": "神奇四侠：初露锋芒",
-   "sourceTitle": "The Fantastic Four: First Steps",
-   "mediaType": "movie",
-   "releaseDate": "2025-07-23",
-   "genreTitle": "科幻,冒险,动作",
-   "description": "在一个充满1960年代复古未来主义色彩的世界中，神奇四侠必须在英雄使命与家庭羁绊之间取得平衡，共同抵御企图吞噬地球的宇宙神明行星吞噬者及其使者银影侠。改编自漫威漫画旗下《神奇四侠》系列漫画及相关角色。",
-   "overview": "在一个充满1960年代复古未来主义色彩的世界中，神奇四侠必须在英雄使命与家庭羁绊之间取得平衡，共同抵御企图吞噬地球的宇宙神明行星吞噬者及其使者银影侠。改编自漫威漫画旗下《神奇四侠》系列漫画及相关角色。",
-   "posterPath": "/bkCfrtEqdTKd0zTA7NMFU37rjBD.jpg",
-   "backdropPath": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-   "rating": 6.909,
-   "voteCount": 4482,
-   "popularity": null,
-   "imdbId": "tt10676052",
-   "year": 2025,
-   "imdbRating": 6.7,
-   "imdbVotes": 318850,
-   "genreIds": [
-    878,
-    12,
-    28
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "神奇四侠：初露锋芒"
-  },
-  {
-   "rank": 67,
-   "id": 1492198,
-   "tmdbId": 1492198,
-   "title": "人工智能",
-   "sourceTitle": "Artificial",
-   "mediaType": "movie",
-   "releaseDate": "2026-12-25",
-   "genreTitle": "剧情,喜剧",
-   "description": "2023年11月，在全球人工智能热潮达到顶峰之际，OpenAI联合创始人伊利亚·苏茨克维与公司董事会联手，作出了一项具有决定性意义的决策，彻底改变了我们今天所认识的这家公司：解雇现任首席执行官萨姆·奥特曼。这一备受争议的决定引发了巨大反弹，最终导致奥特曼在五天后重返公司。",
-   "overview": "2023年11月，在全球人工智能热潮达到顶峰之际，OpenAI联合创始人伊利亚·苏茨克维与公司董事会联手，作出了一项具有决定性意义的决策，彻底改变了我们今天所认识的这家公司：解雇现任首席执行官萨姆·奥特曼。这一备受争议的决定引发了巨大反弹，最终导致奥特曼在五天后重返公司。",
-   "posterPath": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-   "backdropPath": "/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-   "rating": 7.714,
-   "voteCount": 7,
-   "popularity": null,
-   "imdbId": "tt37171180",
-   "year": 2026,
-   "imdbRating": 7.3,
-   "imdbVotes": 1291,
-   "genreIds": [
-    18,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "人工智能"
-  },
-  {
-   "rank": 68,
-   "id": 11395,
-   "tmdbId": 11395,
-   "title": "圣诞老人",
-   "sourceTitle": "The Santa Clause",
-   "mediaType": "movie",
-   "releaseDate": "1994-11-11",
-   "genreTitle": "奇幻,剧情,喜剧,家庭",
-   "description": "斯科特（蒂姆·艾伦 Tim Allen 饰）拥有一段失败的婚姻，离婚之后，儿子查理（艾力克·洛伊德 Eric Lloyd 饰）跟着母亲劳拉（温迪·古逊 Wendy Crewson 饰）生活。探视日很快就到了，斯科特兴致勃勃的准备去享受和儿子之间相处的短暂时光，但正当他准备出门之时，却发现有一个人在他家的屋顶上鬼鬼祟祟的不知道干着什么。斯科特一声大喝吓得屋顶上的人跌落下来，这时斯科特才震惊的发现，这个人居然是圣诞老人。  斯科特令圣诞老人无法工作，为了赎罪，他只能代替他成为新的圣诞老人，就这样，和查理一起，斯科特来到了圣诞老人的大本营，在这里，斯科特必须学习如何成为一名合格的圣诞老人。",
-   "overview": "斯科特（蒂姆·艾伦 Tim Allen 饰）拥有一段失败的婚姻，离婚之后，儿子查理（艾力克·洛伊德 Eric Lloyd 饰）跟着母亲劳拉（温迪·古逊 Wendy Crewson 饰）生活。探视日很快就到了，斯科特兴致勃勃的准备去享受和儿子之间相处的短暂时光，但正当他准备出门之时，却发现有一个人在他家的屋顶上鬼鬼祟祟的不知道干着什么。斯科特一声大喝吓得屋顶上的人跌落下来，这时斯科特才震惊的发现，这个人居然是圣诞老人。  斯科特令圣诞老人无法工作，为了赎罪，他只能代替他成为新的圣诞老人，就这样，和查理一起，斯科特来到了圣诞老人的大本营，在这里，斯科特必须学习如何成为一名合格的圣诞老人。",
-   "posterPath": "/xAgAtehCu5uqjLJD2r0I4SUajXK.jpg",
-   "backdropPath": "/eXV8aqu3KWM0KbDUeTAdb4Ua4NX.jpg",
-   "rating": 6.539,
-   "voteCount": 2475,
-   "popularity": null,
-   "imdbId": "tt0111070",
-   "year": 1994,
-   "imdbRating": 6.6,
-   "imdbVotes": 153137,
-   "genreIds": [
-    14,
-    18,
-    35,
-    10751
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "圣诞老人"
-  },
-  {
-   "rank": 69,
-   "id": 1384216,
-   "tmdbId": 1384216,
-   "title": "末世行者",
-   "sourceTitle": "The Dog Stars",
-   "mediaType": "movie",
-   "releaseDate": "2026-08-26",
-   "genreTitle": "动作,惊悚,科幻",
-   "description": "在残酷的末世中，年轻飞行员希格与军事生存专家班格利建立了一个与世隔绝的居所。当一段神秘的无线电信号传来，希格决定踏入未知世界，寻找他仍然相信存在的希望与人性。改编自彼得·海勒的同名小说。",
-   "overview": "在残酷的末世中，年轻飞行员希格与军事生存专家班格利建立了一个与世隔绝的居所。当一段神秘的无线电信号传来，希格决定踏入未知世界，寻找他仍然相信存在的希望与人性。改编自彼得·海勒的同名小说。",
-   "posterPath": "/wRayQFDXZZfZ0kj0ESniCgEh66a.jpg",
-   "backdropPath": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-   "rating": 7.06,
-   "voteCount": 1412,
-   "popularity": null,
-   "imdbId": "tt21285562",
-   "year": 2026,
-   "imdbRating": 6.2,
-   "imdbVotes": 55294,
-   "genreIds": [
-    28,
-    53,
-    878
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "末世行者"
-  },
-  {
-   "rank": 70,
-   "id": 986056,
-   "tmdbId": 986056,
-   "title": "雷霆特攻队*",
-   "sourceTitle": "Thunderbolts*",
-   "mediaType": "movie",
-   "releaseDate": "2025-04-30",
-   "genreTitle": "动作,科幻,冒险",
-   "description": "娜塔莎牺牲后，叶莲娜·贝洛娃始终无法释怀，也逐渐厌倦替瓦伦蒂娜执行秘密任务。一次行动中，她与约翰·沃克、幽灵和模仿大师相遇，发现彼此竟被安排互相灭口。随着巴基·巴恩斯、红色守卫者阿列克谢和神秘男子鲍勃卷入，一群各怀心事的反英雄被迫联手，共同面对一场危机。改编自漫威漫画旗下《雷霆特攻队》系列漫画及相关角色。",
-   "overview": "娜塔莎牺牲后，叶莲娜·贝洛娃始终无法释怀，也逐渐厌倦替瓦伦蒂娜执行秘密任务。一次行动中，她与约翰·沃克、幽灵和模仿大师相遇，发现彼此竟被安排互相灭口。随着巴基·巴恩斯、红色守卫者阿列克谢和神秘男子鲍勃卷入，一群各怀心事的反英雄被迫联手，共同面对一场危机。改编自漫威漫画旗下《雷霆特攻队》系列漫画及相关角色。",
-   "posterPath": "/5Ae62mex6WuHueuFuEh1WIuaT5I.jpg",
-   "backdropPath": "/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-   "rating": 7.274,
-   "voteCount": 4650,
-   "popularity": null,
-   "imdbId": "tt20969586",
-   "year": 2025,
-   "imdbRating": 7.1,
-   "imdbVotes": 332784,
-   "genreIds": [
-    28,
-    878,
-    12
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "雷霆特攻队*"
-  },
-  {
-   "rank": 71,
-   "id": 10437,
-   "tmdbId": 10437,
-   "title": "圣诞欢歌",
-   "sourceTitle": "The Muppet Christmas Carol",
-   "mediaType": "movie",
-   "releaseDate": "1992-12-11",
-   "genreTitle": "音乐,喜剧,家庭,奇幻,剧情",
-   "description": "改编自查尔斯·狄更斯的小说《圣诞颂歌》。圣诞夜，吝啬冷酷的商人埃比尼泽·斯克鲁奇接连受到过去、现在和未来三位圣诞幽灵的造访。在他们的引导下，斯克鲁奇重新审视自己的人生，逐渐领悟圣诞节的真正意义。",
-   "overview": "改编自查尔斯·狄更斯的小说《圣诞颂歌》。圣诞夜，吝啬冷酷的商人埃比尼泽·斯克鲁奇接连受到过去、现在和未来三位圣诞幽灵的造访。在他们的引导下，斯克鲁奇重新审视自己的人生，逐渐领悟圣诞节的真正意义。",
-   "posterPath": "/6Ixv31beDl6V08YbkshVf0aovDf.jpg",
-   "backdropPath": "/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-   "rating": 7.479,
-   "voteCount": 1318,
-   "popularity": null,
-   "imdbId": "tt0104940",
-   "year": 1992,
-   "imdbRating": 7.8,
-   "imdbVotes": 89366,
-   "genreIds": [
-    10402,
-    35,
-    10751,
-    14,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "圣诞欢歌"
-  },
-  {
-   "rank": 72,
-   "id": 360920,
-   "tmdbId": 360920,
-   "title": "绿毛怪格林奇",
-   "sourceTitle": "The Grinch",
-   "mediaType": "movie",
-   "releaseDate": "2018-11-08",
-   "genreTitle": "动画,喜剧,家庭,奇幻",
-   "description": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠的心。",
-   "overview": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠的心。",
-   "posterPath": "/b9rYVqq1yfI9rGArsEAGFEO5JtR.jpg",
-   "backdropPath": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-   "rating": 6.869,
-   "voteCount": 4697,
-   "popularity": null,
-   "imdbId": "tt2709692",
-   "year": 2018,
-   "imdbRating": 6.4,
-   "imdbVotes": 122373,
-   "genreIds": [
-    16,
-    35,
-    10751,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "绿毛怪格林奇"
-  },
-  {
-   "rank": 73,
-   "id": 429,
-   "tmdbId": 429,
-   "title": "黄金三镖客",
-   "sourceTitle": "The Good, the Bad and the Ugly",
-   "mediaType": "movie",
-   "releaseDate": "1966-12-23",
-   "genreTitle": "西部",
-   "description": "对三个男人而言，内战并非地狱……而只是热身！克林特·伊斯特伍德再度化身“无名客”，此番联手两名枪手，共同追寻一批价值20万美元的黄金，决不让任何人阻挡——哪怕是内战中的交战派系。",
-   "overview": "对三个男人而言，内战并非地狱……而只是热身！克林特·伊斯特伍德再度化身“无名客”，此番联手两名枪手，共同追寻一批价值20万美元的黄金，决不让任何人阻挡——哪怕是内战中的交战派系。",
-   "posterPath": "/ygpxeqs0gPqQhCSdm7VtVID6PH0.jpg",
-   "backdropPath": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
-   "rating": 8.469,
-   "voteCount": 10345,
-   "popularity": null,
-   "imdbId": "tt0060196",
-   "year": 1966,
-   "imdbRating": 8.8,
-   "imdbVotes": 911802,
-   "genreIds": [
-    37
-   ],
-   "origin": [
-    "IT"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黄金三镖客"
-  },
-  {
-   "rank": 74,
-   "id": 1204680,
-   "tmdbId": 1204680,
-   "title": "歪心狼对阵ACME",
-   "sourceTitle": "Coyote vs. Acme",
-   "mediaType": "movie",
-   "releaseDate": "2026-08-20",
-   "genreTitle": "喜剧,冒险,家庭,动画",
-   "description": "改编自1990年《纽约客》的一篇同名文章。饱受ACME产品故障之苦的歪心狼决定反击，与律师凯文·艾弗里联手，将这家唯利是图的跨国企业告上法庭。",
-   "overview": "改编自1990年《纽约客》的一篇同名文章。饱受ACME产品故障之苦的歪心狼决定反击，与律师凯文·艾弗里联手，将这家唯利是图的跨国企业告上法庭。",
-   "posterPath": "/xONOMna5Z102bw0jMPBM4H73B9m.jpg",
-   "backdropPath": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-   "rating": 8.037,
-   "voteCount": 1855,
-   "popularity": null,
-   "imdbId": "tt1756855",
-   "year": 2026,
-   "imdbRating": 7.2,
-   "imdbVotes": 64392,
-   "genreIds": [
-    35,
-    12,
-    10751,
-    16
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "歪心狼对阵ACME"
-  },
-  {
-   "rank": 75,
-   "id": 936075,
-   "tmdbId": 936075,
-   "title": "迈克尔·杰克逊：巨星之路",
-   "sourceTitle": "Michael",
-   "mediaType": "movie",
-   "releaseDate": "2026-04-22",
-   "genreTitle": "音乐,剧情",
-   "description": "　　本片将通过一段从未展现过的深度视角，真实记录传奇巨星迈克尔·杰克逊的复杂人生。影片不仅再现了他最具标志性的艺术表演瞬间，更深入挖掘了他的内心世界——从天才神童的成长阵痛到全球偶像背后的争议与坚韧，全面呈现这位伟大艺术家的辉煌与坎坷。",
-   "overview": "　　本片将通过一段从未展现过的深度视角，真实记录传奇巨星迈克尔·杰克逊的复杂人生。影片不仅再现了他最具标志性的艺术表演瞬间，更深入挖掘了他的内心世界——从天才神童的成长阵痛到全球偶像背后的争议与坚韧，全面呈现这位伟大艺术家的辉煌与坎坷。",
-   "posterPath": "/1hPSbiyfAhtWAIBf2XtDPA0NyvS.jpg",
-   "backdropPath": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-   "rating": 8.495,
-   "voteCount": 5024,
-   "popularity": null,
-   "imdbId": "tt11378946",
-   "year": 2026,
-   "imdbRating": 7.3,
-   "imdbVotes": 213175,
-   "genreIds": [
-    10402,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "迈克尔·杰克逊：巨星之路"
-  },
-  {
-   "rank": 76,
-   "id": 9714,
-   "tmdbId": 9714,
-   "title": "小鬼当家3",
-   "sourceTitle": "Home Alone 3",
-   "mediaType": "movie",
-   "releaseDate": "1997-12-12",
-   "genreTitle": "喜剧,家庭",
-   "description": "8岁的亚历克斯因患水痘独自留在家中。一群国际罪犯将藏有美国国防部机密资料的电脑芯片藏进玩具车，阴差阳错落入亚历克斯手中。为了找回芯片，罪犯们闯入他的社区，而亚历克斯早已准备好各种机关陷阱。",
-   "overview": "8岁的亚历克斯因患水痘独自留在家中。一群国际罪犯将藏有美国国防部机密资料的电脑芯片藏进玩具车，阴差阳错落入亚历克斯手中。为了找回芯片，罪犯们闯入他的社区，而亚历克斯早已准备好各种机关陷阱。",
-   "posterPath": "/k6XjSzno69DTkC3V31hapiQdJAy.jpg",
-   "backdropPath": "/hGo6On1kVo5gJhSgDFZpx0ipRvL.jpg",
-   "rating": 5.3,
-   "voteCount": 3481,
-   "popularity": null,
-   "imdbId": "tt0119303",
-   "year": 1997,
-   "imdbRating": 4.7,
-   "imdbVotes": 142886,
-   "genreIds": [
-    35,
-    10751
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "小鬼当家3"
-  },
-  {
-   "rank": 77,
-   "id": 13223,
-   "tmdbId": 13223,
-   "title": "老爷车",
-   "sourceTitle": "Gran Torino",
-   "mediaType": "movie",
-   "releaseDate": "2008-12-12",
-   "genreTitle": "剧情",
-   "description": "曾参加过朝鲜战争的福特车厂退休老工人沃尔特•科瓦尔斯基（克林特•伊斯特伍德 Clint Eastwood 饰）在妻子去世后独自居住在密歇根州小城的低收入亚洲移民区。邻居是个苗族大家庭，其中一对兄妹引起了沃尔特的注意。姐姐苏（安蕾•荷 Ahney Her 饰）幽默善谈，逐步与固执又有点种族主义的老沃尔特成为了朋友；沉默寡言的弟弟涛（比•王 Bee Vang 饰）则被自己的远房表兄强迫加入当地的苗族黑帮，第一次行动就被指派去偷沃尔特视为珍宝的1972年福特老爷车。偷车不成，涛被家人强迫，给沃尔特打工赎罪，却没曾想与沃尔特建立了深厚的友谊。而当地的苗族帮派却不肯就此罢手，为了苏与涛的安全和社区的安宁，老战士沃尔特该如何行动呢？",
-   "overview": "曾参加过朝鲜战争的福特车厂退休老工人沃尔特•科瓦尔斯基（克林特•伊斯特伍德 Clint Eastwood 饰）在妻子去世后独自居住在密歇根州小城的低收入亚洲移民区。邻居是个苗族大家庭，其中一对兄妹引起了沃尔特的注意。姐姐苏（安蕾•荷 Ahney Her 饰）幽默善谈，逐步与固执又有点种族主义的老沃尔特成为了朋友；沉默寡言的弟弟涛（比•王 Bee Vang 饰）则被自己的远房表兄强迫加入当地的苗族黑帮，第一次行动就被指派去偷沃尔特视为珍宝的1972年福特老爷车。偷车不成，涛被家人强迫，给沃尔特打工赎罪，却没曾想与沃尔特建立了深厚的友谊。而当地的苗族帮派却不肯就此罢手，为了苏与涛的安全和社区的安宁，老战士沃尔特该如何行动呢？",
-   "posterPath": "/csBdp0dKwln1BnRBMGuVV9xpFMG.jpg",
-   "backdropPath": "/6jfs6scixoYyPdbTZfzkDI7yc02.jpg",
-   "rating": 7.987,
-   "voteCount": 12197,
-   "popularity": null,
-   "imdbId": "tt1205489",
-   "year": 2008,
-   "imdbRating": 8.1,
-   "imdbVotes": 879028,
-   "genreIds": [
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "老爷车"
-  },
-  {
-   "rank": 78,
-   "id": 278,
-   "tmdbId": 278,
-   "title": "肖申克的救赎",
-   "sourceTitle": "The Shawshank Redemption",
-   "mediaType": "movie",
-   "releaseDate": "1994-09-23",
-   "genreTitle": "剧情,犯罪",
-   "description": "银行家安迪·杜弗伦被控谋杀妻子及其情人，含冤入狱，被判两个终身监禁。在肖申克监狱中，他与同为囚犯的瑞德逐渐建立起深厚友谊，并在残酷的牢狱生活中始终怀抱对自由的希望。改编自斯蒂芬·金的同名中篇小说。",
-   "overview": "银行家安迪·杜弗伦被控谋杀妻子及其情人，含冤入狱，被判两个终身监禁。在肖申克监狱中，他与同为囚犯的瑞德逐渐建立起深厚友谊，并在残酷的牢狱生活中始终怀抱对自由的希望。改编自斯蒂芬·金的同名中篇小说。",
-   "posterPath": "/aAdnwqwkKX5PPcr8EdtaiA8AZVl.jpg",
-   "backdropPath": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
-   "rating": 8.7,
-   "voteCount": 32288,
-   "popularity": null,
-   "imdbId": "tt0111161",
-   "year": 1994,
-   "imdbRating": 9.3,
-   "imdbVotes": 3282239,
-   "genreIds": [
-    18,
-    80
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "肖申克的救赎"
-  },
-  {
-   "rank": 79,
-   "id": 120,
-   "tmdbId": 120,
-   "title": "指环王1：护戒使者",
-   "sourceTitle": "The Lord of the Rings: The Fellowship of the Ring",
-   "mediaType": "movie",
-   "releaseDate": "2001-12-18",
-   "genreTitle": "冒险,奇幻,动作",
-   "description": "年轻的霍比特人弗罗多·巴金斯继承了一枚拥有强大力量的魔戒。为了阻止黑暗魔君索伦利用魔戒统治中土世界，弗罗多在甘道夫、阿拉贡及其他伙伴的陪伴下，踏上前往末日火山摧毁魔戒的旅程。改编自英国作家J.R.R.托尔金的奇幻小说《魔戒》三部曲第一部《护戒使者》。",
-   "overview": "年轻的霍比特人弗罗多·巴金斯继承了一枚拥有强大力量的魔戒。为了阻止黑暗魔君索伦利用魔戒统治中土世界，弗罗多在甘道夫、阿拉贡及其他伙伴的陪伴下，踏上前往末日火山摧毁魔戒的旅程。改编自英国作家J.R.R.托尔金的奇幻小说《魔戒》三部曲第一部《护戒使者》。",
-   "posterPath": "/dvNHlWMxba5f9r8xS9tILLUig8m.jpg",
-   "backdropPath": "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
-   "rating": 8.454,
-   "voteCount": 29319,
-   "popularity": null,
-   "imdbId": "tt0120737",
-   "year": 2001,
-   "imdbRating": 8.9,
-   "imdbVotes": 2265872,
-   "genreIds": [
-    12,
-    14,
-    28
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "指环王1：护戒使者"
-  },
-  {
-   "rank": 80,
-   "id": 10510,
-   "tmdbId": 10510,
-   "title": "34街的奇迹",
-   "sourceTitle": "Miracle on 34th Street",
-   "mediaType": "movie",
-   "releaseDate": "1994-11-18",
-   "genreTitle": "奇幻,剧情,家庭",
-   "description": "　　苏珊的妈妈达瑞斯总是很忙，没有时间陪她。即使是在感恩节，她仍旧在组织欢乐游行的工作。可是意外发生了，游行队伍中扮演圣诞老人的那位老人竟然在游行前喝醉了，于是达瑞斯就找了一个看上去很和蔼的老人临时替代，可是让她吃惊的是，这位老人竟然在游行结束之后竟然坚持说自己就是圣诞老人。达瑞斯和她女儿都认为这位老人精神上有点问题，可是在一次意外中，苏珊发现这位老人真的有点与众不同……",
-   "overview": "　　苏珊的妈妈达瑞斯总是很忙，没有时间陪她。即使是在感恩节，她仍旧在组织欢乐游行的工作。可是意外发生了，游行队伍中扮演圣诞老人的那位老人竟然在游行前喝醉了，于是达瑞斯就找了一个看上去很和蔼的老人临时替代，可是让她吃惊的是，这位老人竟然在游行结束之后竟然坚持说自己就是圣诞老人。达瑞斯和她女儿都认为这位老人精神上有点问题，可是在一次意外中，苏珊发现这位老人真的有点与众不同……",
-   "posterPath": "/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
-   "backdropPath": "/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
-   "rating": 6.789,
-   "voteCount": 1267,
-   "popularity": null,
-   "imdbId": "tt0110527",
-   "year": 1994,
-   "imdbRating": 6.7,
-   "imdbVotes": 54530,
-   "genreIds": [
-    14,
-    18,
-    10751
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "34街的奇迹"
-  },
-  {
-   "rank": 81,
-   "id": 299536,
-   "tmdbId": 299536,
-   "title": "复仇者联盟3：无限战争",
-   "sourceTitle": "Avengers: Infinity War",
-   "mediaType": "movie",
-   "releaseDate": "2018-04-25",
-   "genreTitle": "冒险,动作,科幻",
-   "description": "随着强大的灭霸即将给宇宙带来毁灭，复仇者联盟及其超级英雄盟友将赌上一切，迎接一场史无前例的终极对决。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
-   "overview": "随着强大的灭霸即将给宇宙带来毁灭，复仇者联盟及其超级英雄盟友将赌上一切，迎接一场史无前例的终极对决。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
-   "posterPath": "/bexcd0yH5lmX3fH2Amc1JQAWTMS.jpg",
-   "backdropPath": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-   "rating": 8.247,
-   "voteCount": 33863,
-   "popularity": null,
-   "imdbId": "tt4154756",
-   "year": 2018,
-   "imdbRating": 8.4,
-   "imdbVotes": 1446103,
-   "genreIds": [
-    12,
-    28,
-    878
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "复仇者联盟3：无限战争"
-  },
-  {
-   "rank": 82,
-   "id": 1106739,
-   "tmdbId": 1106739,
-   "title": "二号陪审员",
-   "sourceTitle": "Juror #2",
-   "mediaType": "movie",
-   "releaseDate": "2024-10-30",
-   "genreTitle": "剧情,惊悚",
-   "description": "克林特·伊斯特伍德最后一部导演作品《二号陪审员》，讲述一个谋杀案件陪审团的成员怀疑他自己跟受害者的死有一定关系，陷入了道德困境：是利用陪审员的身份来迷惑他人、保护自己，还是对他正在参与的法律系统自首？",
-   "overview": "克林特·伊斯特伍德最后一部导演作品《二号陪审员》，讲述一个谋杀案件陪审团的成员怀疑他自己跟受害者的死有一定关系，陷入了道德困境：是利用陪审员的身份来迷惑他人、保护自己，还是对他正在参与的法律系统自首？",
-   "posterPath": "/l9rofTnMtLPrAGbRdXKkNtvEoW9.jpg",
-   "backdropPath": "/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
-   "rating": 6.904,
-   "voteCount": 2819,
-   "popularity": null,
-   "imdbId": "tt27403986",
-   "year": 2024,
-   "imdbRating": 7,
-   "imdbVotes": 136628,
-   "genreIds": [
-    18,
-    53
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "二号陪审员"
-  },
-  {
-   "rank": 83,
-   "id": 512200,
-   "tmdbId": 512200,
-   "title": "勇敢者游戏2：再战巅峰",
-   "sourceTitle": "Jumanji: The Next Level",
-   "mediaType": "movie",
-   "releaseDate": "2019-12-04",
-   "genreTitle": "冒险,喜剧,奇幻",
-   "description": "《勇敢者游戏2：再战巅峰》是2017年全球卖座动作冒险巨制《勇敢者游戏：决战丛林》的续篇。四名勇敢者再次穿越回到险象环生的游戏世界中，开启全新冒险。与上次不同的是，变身勇石博士 (道恩·强森 饰) 的是斯宾塞的爷爷，爷爷的好友则变身为语言学家 (凯文· 哈特 饰)，高大威猛的弗里奇变成了中年发福地质学家 (杰克·布莱克 饰)，只有学霸玛莎依旧化身性感打女 (凯伦·吉兰 饰)，斯宾塞和贝瑟尼却不知所踪。为营救消失的伙伴，四人必须进入全面失控的未知世界，面对难度爆表危险重重的致命关卡，强森领队挑战极限玩命闯关。山崩石裂的险境中命悬一线，与突如其来的凶猛野兽死战到底，他们唯有绷紧神经并肩作战，才能通过生死考验逃出生天。一场惊险刺激又充满惊喜的冒险之旅即将展开！",
-   "overview": "《勇敢者游戏2：再战巅峰》是2017年全球卖座动作冒险巨制《勇敢者游戏：决战丛林》的续篇。四名勇敢者再次穿越回到险象环生的游戏世界中，开启全新冒险。与上次不同的是，变身勇石博士 (道恩·强森 饰) 的是斯宾塞的爷爷，爷爷的好友则变身为语言学家 (凯文· 哈特 饰)，高大威猛的弗里奇变成了中年发福地质学家 (杰克·布莱克 饰)，只有学霸玛莎依旧化身性感打女 (凯伦·吉兰 饰)，斯宾塞和贝瑟尼却不知所踪。为营救消失的伙伴，四人必须进入全面失控的未知世界，面对难度爆表危险重重的致命关卡，强森领队挑战极限玩命闯关。山崩石裂的险境中命悬一线，与突如其来的凶猛野兽死战到底，他们唯有绷紧神经并肩作战，才能通过生死考验逃出生天。一场惊险刺激又充满惊喜的冒险之旅即将展开！",
-   "posterPath": "/rvEHIUXGKfbTsfEFZncUeo8m8gE.jpg",
-   "backdropPath": "/zTxHf9iIOCqRbxvl8W5QYKrsMLq.jpg",
-   "rating": 6.858,
-   "voteCount": 9877,
-   "popularity": null,
-   "imdbId": "tt7975244",
-   "year": 2019,
-   "imdbRating": 6.6,
-   "imdbVotes": 332524,
-   "genreIds": [
-    12,
-    35,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "勇敢者游戏2：再战巅峰"
-  },
-  {
-   "rank": 84,
-   "id": 674,
-   "tmdbId": 674,
-   "title": "哈利·波特与火焰杯",
-   "sourceTitle": "Harry Potter and the Goblet of Fire",
-   "mediaType": "movie",
-   "releaseDate": "2005-11-16",
-   "genreTitle": "冒险,奇幻",
-   "description": "霍格沃茨将举办阔别已久的三强争霸赛，来自三所魔法学校的勇士将参与一系列危险考验。尽管尚未达到参赛年龄，哈利却意外成为第四名勇士，被迫卷入一场充满未知危险的比赛。改编自英国作家J.K.罗琳的同名小说。",
-   "overview": "霍格沃茨将举办阔别已久的三强争霸赛，来自三所魔法学校的勇士将参与一系列危险考验。尽管尚未达到参赛年龄，哈利却意外成为第四名勇士，被迫卷入一场充满未知危险的比赛。改编自英国作家J.K.罗琳的同名小说。",
-   "posterPath": "/wJVfG0J3mavCcDar2Jwnba96ohN.jpg",
-   "backdropPath": "/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg",
-   "rating": 7.801,
-   "voteCount": 23230,
-   "popularity": null,
-   "imdbId": "tt0330373",
-   "year": 2005,
-   "imdbRating": 7.7,
-   "imdbVotes": 779655,
-   "genreIds": [
-    12,
-    14
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "哈利·波特与火焰杯"
-  },
-  {
-   "rank": 85,
-   "id": 1302904,
-   "tmdbId": 1302904,
-   "title": "魔法情缘",
-   "sourceTitle": "Practical Magic 2",
-   "mediaType": "movie",
-   "releaseDate": "2026-09-09",
-   "genreTitle": "爱情,奇幻,喜剧",
-   "description": "一个世代都是女巫的家族，被诅咒几个世纪都无法拥有爱情，他们试​​图通过直面黑暗的秘密和为彼此牺牲来打破诅咒。",
-   "overview": "一个世代都是女巫的家族，被诅咒几个世纪都无法拥有爱情，他们试​​图通过直面黑暗的秘密和为彼此牺牲来打破诅咒。",
-   "posterPath": "/bJbQFamy07IPMxZHcPLKCTY4b6t.jpg",
-   "backdropPath": "/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
-   "rating": 7.034,
-   "voteCount": 509,
-   "popularity": null,
-   "imdbId": "tt32588798",
-   "year": 2026,
-   "imdbRating": 5.9,
-   "imdbVotes": 27530,
-   "genreIds": [
-    10749,
-    14,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "魔法情缘"
-  },
-  {
-   "rank": 86,
-   "id": 1422041,
-   "tmdbId": 1422041,
-   "title": "黑球",
-   "sourceTitle": "La bola negra",
-   "mediaType": "movie",
-   "releaseDate": "2026-09-25",
-   "genreTitle": "剧情,战争",
-   "description": "1932年、1937年、2017年的西班牙，三个男人，三个时代。他们的命运与性、欲望、痛苦和传承紧密相连。灵感源自阿尔韦托·科内赫罗的戏剧《黑石》，以及费德里科·加西亚·洛尔迦未完成的戏剧《黑球》。",
-   "overview": "1932年、1937年、2017年的西班牙，三个男人，三个时代。他们的命运与性、欲望、痛苦和传承紧密相连。灵感源自阿尔韦托·科内赫罗的戏剧《黑石》，以及费德里科·加西亚·洛尔迦未完成的戏剧《黑球》。",
-   "posterPath": "/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
-   "backdropPath": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
-   "rating": 7.791,
-   "voteCount": 477,
-   "popularity": null,
-   "imdbId": "tt35511966",
-   "year": 2026,
-   "imdbRating": 8,
-   "imdbVotes": 29091,
-   "genreIds": [
-    18,
-    10752
-   ],
-   "origin": [
-    "ES"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黑球"
-  },
-  {
-   "rank": 87,
-   "id": 672,
-   "tmdbId": 672,
-   "title": "哈利·波特与密室",
-   "sourceTitle": "Harry Potter and the Chamber of Secrets",
-   "mediaType": "movie",
-   "releaseDate": "2002-11-13",
-   "genreTitle": "冒险,奇幻",
-   "description": "哈利重返霍格沃茨开始第二学年的学习，却接连发生学生遭到袭击的神秘事件。一则关于密室开启的传闻逐渐浮出水面，哈利、罗恩和赫敏决定查明真相，阻止校园内的危险继续蔓延。改编自英国作家J.K.罗琳的同名小说。",
-   "overview": "哈利重返霍格沃茨开始第二学年的学习，却接连发生学生遭到袭击的神秘事件。一则关于密室开启的传闻逐渐浮出水面，哈利、罗恩和赫敏决定查明真相，阻止校园内的危险继续蔓延。改编自英国作家J.K.罗琳的同名小说。",
-   "posterPath": "/314kPYq0WQNj7ts7ifSdpgXboTU.jpg",
-   "backdropPath": "/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg",
-   "rating": 7.707,
-   "voteCount": 24699,
-   "popularity": null,
-   "imdbId": "tt0295297",
-   "year": 2002,
-   "imdbRating": 7.5,
-   "imdbVotes": 793495,
-   "genreIds": [
-    12,
-    14
-   ],
-   "origin": [
-    "GB"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "哈利·波特与密室"
-  },
-  {
-   "rank": 88,
-   "id": 1054867,
-   "tmdbId": 1054867,
-   "title": "一战再战",
-   "sourceTitle": "One Battle After Another",
-   "mediaType": "movie",
-   "releaseDate": "2025-09-23",
-   "genreTitle": "惊悚,犯罪,喜剧",
-   "description": "曾经投身激进运动的鲍勃如今早已远离过去，与女儿薇拉过着与世隔绝的生活。十六年来，他始终无法摆脱对危险的警惕，而薇拉也在父亲过度保护下逐渐长大。直到某一天，鲍勃昔日的宿敌突然重新出现，薇拉随之失踪。为了找回女儿，这个早已落魄的前革命者不得不重新联系昔日伙伴，再次踏入那个他竭力逃离多年的世界，而十六年前留下的恩怨也随之重新浮出水面……",
-   "overview": "曾经投身激进运动的鲍勃如今早已远离过去，与女儿薇拉过着与世隔绝的生活。十六年来，他始终无法摆脱对危险的警惕，而薇拉也在父亲过度保护下逐渐长大。直到某一天，鲍勃昔日的宿敌突然重新出现，薇拉随之失踪。为了找回女儿，这个早已落魄的前革命者不得不重新联系昔日伙伴，再次踏入那个他竭力逃离多年的世界，而十六年前留下的恩怨也随之重新浮出水面……",
-   "posterPath": "/yp36G3PQsTcFM6qOGBmUGrZdj30.jpg",
-   "backdropPath": "/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-   "rating": 7.338,
-   "voteCount": 4812,
-   "popularity": null,
-   "imdbId": "tt30144839",
-   "year": 2025,
-   "imdbRating": 7.6,
-   "imdbVotes": 469793,
-   "genreIds": [
-    53,
-    80,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "一战再战"
-  },
-  {
-   "rank": 89,
-   "id": 1400336,
-   "tmdbId": 1400336,
-   "title": "拜见岳父大人4",
-   "sourceTitle": "Focker In-Law",
-   "mediaType": "movie",
-   "releaseDate": "2026-11-21",
-   "genreTitle": "喜剧,爱情",
-   "description": "格雷格得知儿子亨利准备向女友奥利维亚求婚后，焦虑不已。全家都接纳了奥利维亚，连岳父杰克也对她青睐有加。心存怀疑的格雷格试图揭穿她的真面目，一场混乱的周末引发新的家庭纷争。",
-   "overview": "格雷格得知儿子亨利准备向女友奥利维亚求婚后，焦虑不已。全家都接纳了奥利维亚，连岳父杰克也对她青睐有加。心存怀疑的格雷格试图揭穿她的真面目，一场混乱的周末引发新的家庭纷争。",
-   "posterPath": "/1hUfXjYYhJE0WOoj9weOUEcr2il.jpg",
-   "backdropPath": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-   "rating": 6.725,
-   "voteCount": 280,
-   "popularity": null,
-   "imdbId": "tt34966140",
-   "year": 2026,
-   "imdbRating": 6.2,
-   "imdbVotes": 17475,
-   "genreIds": [
-    35,
-    10749
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "拜见岳父大人4"
-  },
-  {
-   "rank": 90,
-   "id": 1275779,
-   "tmdbId": 1275779,
-   "title": "揭秘日",
-   "sourceTitle": "Disclosure Day",
-   "mediaType": "movie",
-   "releaseDate": "2026-06-10",
-   "genreTitle": "科幻,惊悚",
-   "description": "如果有人告诉你，我们并非宇宙中唯一的智慧生命，并且向你展示、证明了这一点，你会感到恐惧吗？今年夏天，真相将属于七十亿人。我们正一步步接近……揭秘日。",
-   "overview": "如果有人告诉你，我们并非宇宙中唯一的智慧生命，并且向你展示、证明了这一点，你会感到恐惧吗？今年夏天，真相将属于七十亿人。我们正一步步接近……揭秘日。",
-   "posterPath": "/gMGu5lyv6fjeaoYQGW54eHVA7H8.jpg",
-   "backdropPath": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-   "rating": 7.345,
-   "voteCount": 4365,
-   "popularity": null,
-   "imdbId": "tt15047880",
-   "year": 2026,
-   "imdbRating": 6.3,
-   "imdbVotes": 201189,
-   "genreIds": [
-    878,
-    53
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "揭秘日"
-  },
-  {
-   "rank": 91,
-   "id": 1083381,
-   "tmdbId": 1083381,
-   "title": "后室",
-   "sourceTitle": "Backrooms",
-   "mediaType": "movie",
-   "releaseDate": "2026-05-27",
-   "genreTitle": "恐怖,悬疑,科幻",
-   "description": "一位心理治疗师的病人，在一次诡异的事故中“切入”到了一个超越现实的奇异维度。为了带回病人，这位治疗师不得不亲自踏入那片无边无际、充满黄色壁纸和嗡嗡荧光灯响声的未知迷宫。",
-   "overview": "一位心理治疗师的病人，在一次诡异的事故中“切入”到了一个超越现实的奇异维度。为了带回病人，这位治疗师不得不亲自踏入那片无边无际、充满黄色壁纸和嗡嗡荧光灯响声的未知迷宫。",
-   "posterPath": "/7flxvNLk48fvJel8zHDGqMFvQ9C.jpg",
-   "backdropPath": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-   "rating": 6.96,
-   "voteCount": 4479,
-   "popularity": null,
-   "imdbId": "tt26657236",
-   "year": 2026,
-   "imdbRating": 6.7,
-   "imdbVotes": 274446,
-   "genreIds": [
-    27,
-    9648,
-    878
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "后室"
-  },
-  {
-   "rank": 92,
-   "id": 1195803,
-   "tmdbId": 1195803,
-   "title": "编个丈夫",
-   "sourceTitle": "Wicker",
-   "mediaType": "movie",
-   "releaseDate": "2026-10-21",
-   "genreTitle": "爱情,喜剧,奇幻",
-   "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-   "overview": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
-   "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-   "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-   "rating": 7.3,
-   "voteCount": 221,
-   "popularity": null,
-   "imdbId": "tt29611136",
-   "year": 2026,
-   "imdbRating": 7.2,
-   "imdbVotes": 23373,
-   "genreIds": [
-    10749,
-    35,
-    14
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "编个丈夫"
-  },
-  {
-   "rank": 93,
-   "id": 1375441,
-   "tmdbId": 1375441,
-   "title": "黄金时段",
-   "sourceTitle": "Primetime",
-   "mediaType": "movie",
-   "releaseDate": "2026-09-23",
-   "genreTitle": "惊悚,剧情,犯罪",
-   "description": "聚焦电视主持人克里斯·汉森与他推出的一档真人秀节目“猎捕恋童癖”，该节目利用人员在网络上伪装成未成年人，引诱恋童癖进入摄影棚，并将其逮捕。",
-   "overview": "聚焦电视主持人克里斯·汉森与他推出的一档真人秀节目“猎捕恋童癖”，该节目利用人员在网络上伪装成未成年人，引诱恋童癖进入摄影棚，并将其逮捕。",
-   "posterPath": "/6rjSYr7NoSWKwzSZbuHogNXgF1O.jpg",
-   "backdropPath": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-   "rating": 6.6,
-   "voteCount": 681,
-   "popularity": null,
-   "imdbId": "tt34206385",
-   "year": 2026,
-   "imdbRating": 6.7,
-   "imdbVotes": 66493,
-   "genreIds": [
-    53,
-    18,
-    80
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "黄金时段"
-  },
-  {
-   "rank": 94,
-   "id": 15121,
-   "tmdbId": 15121,
-   "title": "音乐之声",
-   "sourceTitle": "The Sound of Music",
-   "mediaType": "movie",
-   "releaseDate": "1965-03-29",
-   "genreTitle": "剧情,家庭,音乐,爱情",
-   "description": "　　玛利亚是一个年轻活泼、热爱歌唱的奥地利修女，她到退役海军上校特拉普家中为他七个失去母亲的孩子担任家庭教师，用音乐和爱温暖了上校家七个顽皮的孩子，同样也融化了上校的心。纳粹德国吞并了奥地利，要求上校加入德国海军为其效力。忠于祖国的上校坚决不从。他们全家利用一次公开表演的机会在修女们的帮助下逃出了魔掌，奔向自由。\r 　　有趣的故事、悦耳的歌曲、美丽的山河、活泼的孩子、可爱的修女、温馨的人情、天真无邪的笑料，构成了这部曾打破影史上最高卖座纪录的歌舞片，并曾获最佳影片等5项奥斯卡金像奖。片中表达玛利亚对大自然热爱的主题曲《音乐之声》、轻松愉快的《孤独的牧羊人》、特拉普演唱的深情无限的《雪绒花》、欢乐有趣的《哆来咪》、以及可爱的孩子们在比赛和客厅里演唱的《晚安，再见！》等等，都成了我们记忆中最值得细细回味的旋律。",
-   "overview": "　　玛利亚是一个年轻活泼、热爱歌唱的奥地利修女，她到退役海军上校特拉普家中为他七个失去母亲的孩子担任家庭教师，用音乐和爱温暖了上校家七个顽皮的孩子，同样也融化了上校的心。纳粹德国吞并了奥地利，要求上校加入德国海军为其效力。忠于祖国的上校坚决不从。他们全家利用一次公开表演的机会在修女们的帮助下逃出了魔掌，奔向自由。\r 　　有趣的故事、悦耳的歌曲、美丽的山河、活泼的孩子、可爱的修女、温馨的人情、天真无邪的笑料，构成了这部曾打破影史上最高卖座纪录的歌舞片，并曾获最佳影片等5项奥斯卡金像奖。片中表达玛利亚对大自然热爱的主题曲《音乐之声》、轻松愉快的《孤独的牧羊人》、特拉普演唱的深情无限的《雪绒花》、欢乐有趣的《哆来咪》、以及可爱的孩子们在比赛和客厅里演唱的《晚安，再见！》等等，都成了我们记忆中最值得细细回味的旋律。",
-   "posterPath": "/6DKMWqCivb22X6NBhk04lhare85.jpg",
-   "backdropPath": "/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
-   "rating": 7.73,
-   "voteCount": 3874,
-   "popularity": null,
-   "imdbId": "tt0059742",
-   "year": 1965,
-   "imdbRating": 8.1,
-   "imdbVotes": 299426,
-   "genreIds": [
-    18,
-    10751,
-    10402,
-    10749
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "音乐之声"
-  },
-  {
-   "rank": 95,
-   "id": 1101383,
-   "tmdbId": 1101383,
-   "title": "逃出绝命街",
-   "sourceTitle": "The End of Oak Street",
-   "mediaType": "movie",
-   "releaseDate": "2026-08-12",
-   "genreTitle": "科幻,悬疑,惊悚",
-   "description": "居住在花谷街的一对夫妻，察觉到社区里发生了一些细微的变化。当一场剧烈的雷暴袭来后，他们连同他们的孩子和邻居醒来发现自己竟被“传送回了史前时代”，身边被恐龙和其他野生生物包围。",
-   "overview": "居住在花谷街的一对夫妻，察觉到社区里发生了一些细微的变化。当一场剧烈的雷暴袭来后，他们连同他们的孩子和邻居醒来发现自己竟被“传送回了史前时代”，身边被恐龙和其他野生生物包围。",
-   "posterPath": "/a3rWaD4nbPlJ6kSOMO26j8fKS8a.jpg",
-   "backdropPath": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-   "rating": 6.89,
-   "voteCount": 2932,
-   "popularity": null,
-   "imdbId": "tt27165187",
-   "year": 2026,
-   "imdbRating": 6.1,
-   "imdbVotes": 134850,
-   "genreIds": [
-    878,
-    9648,
-    53
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "逃出绝命街"
-  },
-  {
-   "rank": 96,
-   "id": 1458300,
-   "tmdbId": 1458300,
-   "title": "蚊子杯：最后一役",
-   "sourceTitle": "The Mosquito Bowl",
-   "mediaType": "movie",
-   "releaseDate": "2026-10-29",
-   "genreTitle": "战争,剧情",
-   "description": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
-   "overview": "根据巴兹·贝辛格的同名非虚构作品改编。珍珠港事件后，四位大学生橄榄球明星加入了海军陆战队，体会到了兄弟情谊的力量和战争的代价。",
-   "posterPath": "/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
-   "backdropPath": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-   "rating": 7.265,
-   "voteCount": 285,
-   "popularity": null,
-   "imdbId": "tt36413910",
-   "year": 2026,
-   "imdbRating": 6.6,
-   "imdbVotes": 18685,
-   "genreIds": [
-    10752,
-    18
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "蚊子杯：最后一役"
-  },
-  {
-   "rank": 97,
-   "id": 1300926,
-   "tmdbId": 1300926,
-   "title": "愤怒的小鸟3",
-   "sourceTitle": "The Angry Birds Movie 3",
-   "mediaType": "movie",
-   "releaseDate": "2026-12-23",
-   "genreTitle": "动画,冒险,喜剧,家庭,科幻",
-   "description": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
-   "overview": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
-   "posterPath": "/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
-   "backdropPath": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-   "rating": 6.6,
-   "voteCount": 29,
-   "popularity": null,
-   "imdbId": "tt32557122",
-   "year": 2026,
-   "imdbRating": 5.5,
-   "imdbVotes": 1797,
-   "genreIds": [
-    16,
-    12,
-    35,
-    10751,
-    878
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "愤怒的小鸟3"
-  },
-  {
-   "rank": 98,
-   "id": 984,
-   "tmdbId": 984,
-   "title": "肮脏的哈里",
-   "sourceTitle": "Dirty Harry",
-   "mediaType": "movie",
-   "releaseDate": "1971-12-23",
-   "genreTitle": "动作,犯罪,惊悚",
-   "description": "当一名自称\"天蝎杀手\"的罪犯威胁城市安全时，旧金山警局强硬如铁的督察哈利·卡拉汉受命追捕这名心理变态者。\"我知道你现在想什么。他开了六枪还是五枪？说实话，在这般激烈交火中，我自己也记不清了。但既然这把44口径马格南是世上最强力的手枪，足以把你脑袋轰飞，你只需要问自己一个问题：'我今天走运吗？' 嘿，混蛋，你觉得呢？\"",
-   "overview": "当一名自称\"天蝎杀手\"的罪犯威胁城市安全时，旧金山警局强硬如铁的督察哈利·卡拉汉受命追捕这名心理变态者。\"我知道你现在想什么。他开了六枪还是五枪？说实话，在这般激烈交火中，我自己也记不清了。但既然这把44口径马格南是世上最强力的手枪，足以把你脑袋轰飞，你只需要问自己一个问题：'我今天走运吗？' 嘿，混蛋，你觉得呢？\"",
-   "posterPath": "/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
-   "backdropPath": "/mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
-   "rating": 7.453,
-   "voteCount": 3002,
-   "popularity": null,
-   "imdbId": "tt0066999",
-   "year": 1971,
-   "imdbRating": 7.7,
-   "imdbVotes": 186260,
-   "genreIds": [
-    28,
-    80,
-    53
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "肮脏的哈里"
-  },
-  {
-   "rank": 99,
-   "id": 310131,
-   "tmdbId": 310131,
-   "title": "女巫",
-   "sourceTitle": "The Witch",
-   "mediaType": "movie",
-   "releaseDate": "2016-02-19",
-   "genreTitle": "恐怖,奇幻,悬疑",
-   "description": "1630年，新英格兰。一位英国农民面临被教会驱逐的威胁，带着妻子和五个孩子离开殖民种植园，迁至一片不祥森林边缘的偏僻土地——林中潜伏着未知的邪恶。几乎立刻，诡异骇人之事接连发生：牲畜变得邪异，庄稼枯萎凋败，一个孩子失踪，另一个则仿佛被恶灵附身。随着猜疑与偏执日益加剧，家庭成员指控正值青春期的女儿托马辛施行巫术，但她坚决否认。当处境愈发凶险，每个家庭成员的信仰、忠诚与爱都将经受震撼而难忘的考验。[A24]",
-   "overview": "1630年，新英格兰。一位英国农民面临被教会驱逐的威胁，带着妻子和五个孩子离开殖民种植园，迁至一片不祥森林边缘的偏僻土地——林中潜伏着未知的邪恶。几乎立刻，诡异骇人之事接连发生：牲畜变得邪异，庄稼枯萎凋败，一个孩子失踪，另一个则仿佛被恶灵附身。随着猜疑与偏执日益加剧，家庭成员指控正值青春期的女儿托马辛施行巫术，但她坚决否认。当处境愈发凶险，每个家庭成员的信仰、忠诚与爱都将经受震撼而难忘的考验。[A24]",
-   "posterPath": "/rsOXBPIhfa8av3mL0IQlOeyghQD.jpg",
-   "backdropPath": "/nKtwArjSVoS5EmOfVhlMid9SWRv.jpg",
-   "rating": 7.011,
-   "voteCount": 8193,
-   "popularity": null,
-   "imdbId": "tt4263482",
-   "year": 2015,
-   "imdbRating": 7,
-   "imdbVotes": 368449,
-   "genreIds": [
-    27,
-    14,
-    9648
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "女巫"
-  },
-  {
-   "rank": 100,
-   "id": 927,
-   "tmdbId": 927,
-   "title": "小精灵",
-   "sourceTitle": "Gremlins",
-   "mediaType": "movie",
-   "releaseDate": "1984-06-08",
-   "genreTitle": "奇幻,恐怖,喜剧",
-   "description": "比利的父亲在唐人街买了一份圣诞礼物给比利，尽管比利对这份礼物――小魔怪宠爱有加，但原来养小魔怪有三大规条：一，别让它接触水；二，别让它接触阳光；三，千万不要午夜后喂它。比利没料到违反规条竟会带来天大的麻烦，而麻烦正以倍数急剧增长，令比利的小镇陷入空前的混乱，一向宁静的圣诞夜变成小魔怪肆虐的狂欢捣乱夜……  幕后制作：本片有黑色幽默的味道，而1990年的续集更像是针砭时政的讽刺喜剧。",
-   "overview": "比利的父亲在唐人街买了一份圣诞礼物给比利，尽管比利对这份礼物――小魔怪宠爱有加，但原来养小魔怪有三大规条：一，别让它接触水；二，别让它接触阳光；三，千万不要午夜后喂它。比利没料到违反规条竟会带来天大的麻烦，而麻烦正以倍数急剧增长，令比利的小镇陷入空前的混乱，一向宁静的圣诞夜变成小魔怪肆虐的狂欢捣乱夜……  幕后制作：本片有黑色幽默的味道，而1990年的续集更像是针砭时政的讽刺喜剧。",
-   "posterPath": "/gQgieG0OKcPxUXqlTexxqBeR1Ck.jpg",
-   "backdropPath": "/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
-   "rating": 7.151,
-   "voteCount": 7402,
-   "popularity": null,
-   "imdbId": "tt0087363",
-   "year": 1984,
-   "imdbRating": 7.3,
-   "imdbVotes": 284324,
-   "genreIds": [
-    14,
-    27,
-    35
-   ],
-   "origin": [
-    "US"
-   ],
-   "source": "imdb",
-   "tmdbTitle": "小精灵"
   }
  ]
 }

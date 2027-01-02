@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-03T01:42:39+08:00",
- "total": 289,
+ "generated_at": "2027-01-03T02:31:50+08:00",
+ "total": 288,
  "counts": {
   "tmdb_raw": 250,
-  "tmdb_genre_excluded": 144,
-  "tmdb": 106,
+  "tmdb_genre_excluded": 145,
+  "tmdb": 105,
   "douban_raw": 240,
   "douban_merged": 133,
   "douban_genre_excluded": 5,
@@ -22,13 +22,13 @@
   },
   "rrf_k": 10.0,
   "tmdb_bayes_m": 300.0,
-  "tmdb_pool_mean": 8.564,
-  "rrf_union": 289,
+  "tmdb_pool_mean": 8.565,
+  "rrf_union": 288,
   "rrf_candidate_tail": 4,
   "rrf_candidate_total": 4,
-  "merged": 289,
+  "merged": 288,
   "region": {
-   "US": 126,
+   "US": 125,
    "GB": 43,
    "KR": 29,
    "CN": 27,
@@ -63,8 +63,8 @@
    "genreTitle": 0.99,
    "ended": 1.0,
    "lastAirDate": 0.993,
-   "_n": 289,
-   "_tv_n": 289
+   "_n": 288,
+   "_tv_n": 288
   }
  },
  "sources": {
@@ -683,6 +683,24 @@
     "lastAirDate": "2013-05-16"
    },
    {
+    "tmdbId": 259909,
+    "id": 259909,
+    "title": "嗜血法医：杀魔复生",
+    "mediaType": "tv",
+    "releaseDate": "2025-07-13",
+    "genreTitle": "犯罪,剧情,悬疑",
+    "rating": 8.581,
+    "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+    "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+    "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
+    "voteCount": 875,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-12-27"
+   },
+   {
     "tmdbId": 36189,
     "id": 36189,
     "title": "幕后花絮",
@@ -699,24 +717,6 @@
     ],
     "ended": true,
     "lastAirDate": "2022-10-26"
-   },
-   {
-    "tmdbId": 259909,
-    "id": 259909,
-    "title": "嗜血法医：杀魔复生",
-    "mediaType": "tv",
-    "releaseDate": "2025-07-13",
-    "genreTitle": "犯罪,剧情,悬疑",
-    "rating": 8.6,
-    "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-    "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-    "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
-    "voteCount": 872,
-    "origin": [
-     "US"
-    ],
-    "ended": false,
-    "lastAirDate": "2026-12-27"
    },
    {
     "tmdbId": 46896,
@@ -1769,11 +1769,11 @@
     "mediaType": "tv",
     "releaseDate": "2024-03-09",
     "genreTitle": "剧情,喜剧",
-    "rating": 8.421,
+    "rating": 8.422,
     "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
     "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
     "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
-    "voteCount": 542,
+    "voteCount": 543,
     "origin": [
      "KR"
     ],
@@ -1791,7 +1791,7 @@
     "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
     "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
     "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
-    "voteCount": 2061,
+    "voteCount": 2063,
     "origin": [
      "US"
     ],
@@ -1805,16 +1805,34 @@
     "mediaType": "tv",
     "releaseDate": "2020-10-23",
     "genreTitle": "剧情",
-    "rating": 8.42,
+    "rating": 8.419,
     "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
     "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
     "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
-    "voteCount": 6072,
+    "voteCount": 6076,
     "origin": [
      "US"
     ],
     "ended": true,
     "lastAirDate": "2020-10-23"
+   },
+   {
+    "tmdbId": 76479,
+    "id": 76479,
+    "title": "黑袍纠察队",
+    "mediaType": "tv",
+    "releaseDate": "2019-07-25",
+    "genreTitle": "科幻奇幻,动作冒险",
+    "rating": 8.416,
+    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
+    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
+    "voteCount": 13867,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2026-05-20"
    },
    {
     "tmdbId": 58841,
@@ -1833,24 +1851,6 @@
     ],
     "ended": false,
     "lastAirDate": "2026-12-09"
-   },
-   {
-    "tmdbId": 76479,
-    "id": 76479,
-    "title": "黑袍纠察队",
-    "mediaType": "tv",
-    "releaseDate": "2019-07-25",
-    "genreTitle": "科幻奇幻,动作冒险",
-    "rating": 8.416,
-    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
-    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-    "voteCount": 13864,
-    "origin": [
-     "US"
-    ],
-    "ended": true,
-    "lastAirDate": "2026-05-20"
    },
    {
     "tmdbId": 100834,
@@ -1899,7 +1899,7 @@
     "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
     "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
     "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-    "voteCount": 1389,
+    "voteCount": 1391,
     "origin": [
      "US"
     ],
@@ -1913,34 +1913,16 @@
     "mediaType": "tv",
     "releaseDate": "2020-08-10",
     "genreTitle": "剧情,家庭,喜剧",
-    "rating": 8.406,
+    "rating": 8.404,
     "posterPath": "/adlxt3FEucnTfHLzobT3xSu1gx8.jpg",
     "backdropPath": "/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
     "description": "因为家庭变故，三个没有血缘关系的小孩成为了彼此新的家人。青梅竹马一起长大的三兄妹，一同经历，相互扶持，不因来时坎坷而沮丧，也不因前路漫漫而退缩。然而，原生家庭造成的心理问题如影随形，他们谒望被爱，却更加害怕失去。而曾经伤害过他们的人也再次闯入，打着家人的旗号想把他们分开。一边是彼此认定相互珍惜的新家人，一边是无法选择关系谈漠的亲生父母，他们艰难抉择却还是顾此失彼。他们不想新家人受到伤害，也不想人生被拖向深渊。面对两难的境遇，他们勇敢面对， 也努力让父母直面了自己的问题。在不同关系的爱中， 他们教会了自己成长，明晰了自己的内心一唯有直面原生家庭的影响，以家人之名相互治愈，才能清醒无畏的走下去， ",
-    "voteCount": 217,
+    "voteCount": 218,
     "origin": [
      "CN"
     ],
     "ended": true,
     "lastAirDate": "2020-09-02"
-   },
-   {
-    "tmdbId": 79460,
-    "id": 79460,
-    "title": "吸血鬼后裔",
-    "mediaType": "tv",
-    "releaseDate": "2018-10-25",
-    "genreTitle": "科幻奇幻,剧情",
-    "rating": 8.405,
-    "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
-    "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
-    "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
-    "voteCount": 3081,
-    "origin": [
-     "US"
-    ],
-    "ended": true,
-    "lastAirDate": "2022-06-16"
    },
    {
     "tmdbId": 44006,
@@ -7684,11 +7666,11 @@
    "imdbRating": 9.0,
    "ended": true,
    "lastAirDate": "2013-05-16",
-   "rrfScore": 2.8596,
+   "rrfScore": 2.8707,
    "sourceRanks": {
     "douban": 46,
     "imdb": 12,
-    "tmdb": 33
+    "tmdb": 32
    }
   },
   {
@@ -7861,30 +7843,6 @@
    }
   },
   {
-   "tmdbId": 259909,
-   "id": 259909,
-   "title": "嗜血法医：杀魔复生",
-   "mediaType": "tv",
-   "releaseDate": "2025-07-13",
-   "genreTitle": "犯罪,剧情,悬疑",
-   "rating": 8.579,
-   "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-   "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
-   "voteCount": 872,
-   "origin": [
-    "US"
-   ],
-   "imdbRating": 9.0,
-   "ended": false,
-   "lastAirDate": "2026-12-27",
-   "rrfScore": 1.9846,
-   "sourceRanks": {
-    "imdb": 14,
-    "tmdb": 28
-   }
-  },
-  {
    "tmdbId": 320986,
    "id": 320986,
    "title": "毛骗 终结篇",
@@ -7928,6 +7886,30 @@
    "rrfScore": 1.9444,
    "sourceRanks": {
     "imdb": 8
+   }
+  },
+  {
+   "tmdbId": 259909,
+   "id": 259909,
+   "title": "嗜血法医：杀魔复生",
+   "mediaType": "tv",
+   "releaseDate": "2025-07-13",
+   "genreTitle": "犯罪,剧情,悬疑",
+   "rating": 8.579,
+   "posterPath": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+   "backdropPath": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "description": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
+   "voteCount": 875,
+   "origin": [
+    "US"
+   ],
+   "imdbRating": 9.0,
+   "ended": false,
+   "lastAirDate": "2026-12-27",
+   "rrfScore": 1.8931,
+   "sourceRanks": {
+    "imdb": 14,
+    "tmdb": 36
    }
   },
   {
@@ -8042,10 +8024,10 @@
    "imdbRating": 9.0,
    "ended": true,
    "lastAirDate": "1964-06-19",
-   "rrfScore": 1.6587,
+   "rrfScore": 1.6538,
    "sourceRanks": {
     "imdb": 16,
-    "tmdb": 54
+    "tmdb": 55
    }
   },
   {
@@ -9660,28 +9642,6 @@
    }
   },
   {
-   "tmdbId": 200709,
-   "id": 200709,
-   "title": "弱小英雄",
-   "mediaType": "tv",
-   "releaseDate": "2022-11-18",
-   "genreTitle": "动作冒险,剧情",
-   "rating": 8.693,
-   "posterPath": "/bz5XuVcMYlc0btR96UCOnBCrCKN.jpg",
-   "backdropPath": "/cLTAda6fMRirkCY1xfO4pmcHVkk.jpg",
-   "description": "在意想不到的朋友的帮助下，一名富有天赋却内向的学生对抗霸凌者和暴力的敌人，却不知他的世界将会变得多么危险。",
-   "voteCount": 585,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2025-04-25",
-   "rrfScore": 0.7143,
-   "sourceRanks": {
-    "tmdb": 18
-   }
-  },
-  {
    "tmdbId": 2207,
    "id": 2207,
    "title": "弗尔蒂旅馆",
@@ -9842,6 +9802,28 @@
    "sourceRanks": {
     "imdb": 122,
     "tmdb": 37
+   }
+  },
+  {
+   "tmdbId": 200709,
+   "id": 200709,
+   "title": "弱小英雄",
+   "mediaType": "tv",
+   "releaseDate": "2022-11-18",
+   "genreTitle": "动作冒险,剧情",
+   "rating": 8.693,
+   "posterPath": "/bz5XuVcMYlc0btR96UCOnBCrCKN.jpg",
+   "backdropPath": "/cLTAda6fMRirkCY1xfO4pmcHVkk.jpg",
+   "description": "在意想不到的朋友的帮助下，一名富有天赋却内向的学生对抗霸凌者和暴力的敌人，却不知他的世界将会变得多么危险。",
+   "voteCount": 585,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2025-04-25",
+   "rrfScore": 0.6897,
+   "sourceRanks": {
+    "tmdb": 19
    }
   },
   {
@@ -10460,7 +10442,7 @@
    "posterPath": "/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
    "backdropPath": "/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
    "description": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-   "voteCount": 1390,
+   "voteCount": 1391,
    "origin": [
     "US"
    ],
@@ -10552,7 +10534,7 @@
    "posterPath": "/t1eSI5NU4nXcT0DHjwgDjjQP0k6.jpg",
    "backdropPath": "/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
    "description": "1600年的日本正值世纪性内战前夕，大名吉井虎永遭到摄政会议其他成员联手围剿。此时，一艘神秘的欧洲船只搁浅在附近渔村，英国领航员约翰·布莱克索恩的到来，牵动了各方势力的权力争斗。他与虎永的命运，也与翻译户田鞠子紧密交织。改编自詹姆斯·克拉维尔的同名小说。",
-   "voteCount": 2062,
+   "voteCount": 2063,
    "origin": [
     "US"
    ],
@@ -10683,6 +10665,28 @@
    }
   },
   {
+   "tmdbId": 62914,
+   "id": 62914,
+   "title": "校园哲学家",
+   "mediaType": "tv",
+   "releaseDate": "2015-09-14",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.592,
+   "posterPath": "/wQaGnuwIHhmB1jgY6CM3rJgScYR.jpg",
+   "backdropPath": "/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
+   "description": "故事主角是中年失业、带着儿子投奔老母亲的哲学老师梅利（Merlí）。他性格古怪、自私、毒舌，甚至有点好色，但他走进教室的那一刻，他就是亚里士多德转世。他把他的学生们称为“逍遥学派（Peripatetics）”，每一集都以一位哲学家命名（如：苏格拉底、尼采、叔本华等）。\n\n梅利不教学生怎么考试，他教学生怎么**“反叛”**。他鼓励 Pol（就是衍生剧男主）去面对家庭的贫穷，鼓励他的儿子 Bruno 接受自己的性取向，鼓励所有学生去质疑法律、道德和家庭。这 3 季记录了这群少年从高一到毕业的三年时光，直到最后那个让人心碎又感叹不已的结局。",
+   "voteCount": 1198,
+   "origin": [
+    "ES"
+   ],
+   "ended": true,
+   "lastAirDate": "2018-01-15",
+   "rrfScore": 0.5128,
+   "sourceRanks": {
+    "tmdb": 29
+   }
+  },
+  {
    "tmdbId": 46234,
    "id": 46234,
    "title": "胜者即是正义",
@@ -10703,28 +10707,6 @@
    "rrfScore": 0.5056,
    "sourceRanks": {
     "douban": 79
-   }
-  },
-  {
-   "tmdbId": 62914,
-   "id": 62914,
-   "title": "校园哲学家",
-   "mediaType": "tv",
-   "releaseDate": "2015-09-14",
-   "genreTitle": "喜剧,剧情",
-   "rating": 8.592,
-   "posterPath": "/wQaGnuwIHhmB1jgY6CM3rJgScYR.jpg",
-   "backdropPath": "/1p7cUZ0X9YXX4FZ4aTdLYLdH64S.jpg",
-   "description": "故事主角是中年失业、带着儿子投奔老母亲的哲学老师梅利（Merlí）。他性格古怪、自私、毒舌，甚至有点好色，但他走进教室的那一刻，他就是亚里士多德转世。他把他的学生们称为“逍遥学派（Peripatetics）”，每一集都以一位哲学家命名（如：苏格拉底、尼采、叔本华等）。\n\n梅利不教学生怎么考试，他教学生怎么**“反叛”**。他鼓励 Pol（就是衍生剧男主）去面对家庭的贫穷，鼓励他的儿子 Bruno 接受自己的性取向，鼓励所有学生去质疑法律、道德和家庭。这 3 季记录了这群少年从高一到毕业的三年时光，直到最后那个让人心碎又感叹不已的结局。",
-   "voteCount": 1198,
-   "origin": [
-    "ES"
-   ],
-   "ended": true,
-   "lastAirDate": "2018-01-15",
-   "rrfScore": 0.5,
-   "sourceRanks": {
-    "tmdb": 30
    }
   },
   {
@@ -10899,7 +10881,7 @@
    "posterPath": "/n6KHGilNYdb90eDPAE1IAzr2Vt1.jpg",
    "backdropPath": "/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
    "description": "改编自沃尔特·特维斯的同名小说。20世纪50年代，一名孤儿院女孩展现出惊人的国际象棋天赋，踏上意外成名之路，同时努力与成瘾问题抗争。",
-   "voteCount": 6072,
+   "voteCount": 6076,
    "origin": [
     "US"
    ],
@@ -10969,7 +10951,7 @@
    "posterPath": "/3FmvkVnH3wASaBOxW2Mcrw97IzO.jpg",
    "backdropPath": "/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
    "description": "在超级英雄被沃特国际包装成明星与救世主的世界里，普通人休伊因女友惨死加入比利·布彻尔领导的“黑袍纠察队”，与一群同样痛恨超级英雄的人展开调查，逐步揭开“七巨头”及沃特国际隐藏的秘密，并与祖国人等强大超人类展开漫长对抗。",
-   "voteCount": 13864,
+   "voteCount": 13867,
    "origin": [
     "US"
    ],
@@ -11026,6 +11008,28 @@
    "rrfScore": 0.4605,
    "sourceRanks": {
     "imdb": 66
+   }
+  },
+  {
+   "tmdbId": 46896,
+   "id": 46896,
+   "title": "初代吸血鬼",
+   "mediaType": "tv",
+   "releaseDate": "2013-10-03",
+   "genreTitle": "科幻奇幻,剧情,悬疑",
+   "rating": 8.579,
+   "posterPath": "/keJOhJXGiLL54EW6QocbyvQGquA.jpg",
+   "backdropPath": "/2OAoGOvysScieVhIazrWTXj2ESp.jpg",
+   "description": "家族凝聚力量。千年前始祖吸血鬼家族相互以此为誓。他们约定生死相随，不离不弃。如今，千年已逝，家族纽带不再牢固。岁月、悲惨经历和对权利的渴求让始祖家族四分五裂。当Klaus Mikaelson——始祖吸血鬼与狼人的混血，收到神秘信息得知一股反抗他暗潮的正在超自然力量涌动的新奥尔良法国区内酝酿成型，于是他回到了这个曾经由他的家族帮助建立的城市。Klaus的探求行为不可避免地导向与他自己曾经邪恶门生Marcel的重聚，而这位魅力非凡的吸血鬼正完全统治着新奥尔良地区的无论人类还是吸血鬼市民们。而Elijah为帮助寻找亲弟的救赎，追随Klaus来到了新奥尔良，并在随后发现同样来到法国区追寻失落家族历史线",
+   "voteCount": 3722,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2018-08-01",
+   "rrfScore": 0.4545,
+   "sourceRanks": {
+    "tmdb": 34
    }
   },
   {
@@ -11118,28 +11122,6 @@
    "rrfScore": 0.4487,
    "sourceRanks": {
     "imdb": 68
-   }
-  },
-  {
-   "tmdbId": 46896,
-   "id": 46896,
-   "title": "初代吸血鬼",
-   "mediaType": "tv",
-   "releaseDate": "2013-10-03",
-   "genreTitle": "科幻奇幻,剧情,悬疑",
-   "rating": 8.579,
-   "posterPath": "/keJOhJXGiLL54EW6QocbyvQGquA.jpg",
-   "backdropPath": "/2OAoGOvysScieVhIazrWTXj2ESp.jpg",
-   "description": "家族凝聚力量。千年前始祖吸血鬼家族相互以此为誓。他们约定生死相随，不离不弃。如今，千年已逝，家族纽带不再牢固。岁月、悲惨经历和对权利的渴求让始祖家族四分五裂。当Klaus Mikaelson——始祖吸血鬼与狼人的混血，收到神秘信息得知一股反抗他暗潮的正在超自然力量涌动的新奥尔良法国区内酝酿成型，于是他回到了这个曾经由他的家族帮助建立的城市。Klaus的探求行为不可避免地导向与他自己曾经邪恶门生Marcel的重聚，而这位魅力非凡的吸血鬼正完全统治着新奥尔良地区的无论人类还是吸血鬼市民们。而Elijah为帮助寻找亲弟的救赎，追随Klaus来到了新奥尔良，并在随后发现同样来到法国区追寻失落家族历史线",
-   "voteCount": 3722,
-   "origin": [
-    "US"
-   ],
-   "ended": true,
-   "lastAirDate": "2018-08-01",
-   "rrfScore": 0.4444,
-   "sourceRanks": {
-    "tmdb": 35
    }
   },
   {
@@ -12128,28 +12110,6 @@
    }
   },
   {
-   "tmdbId": 92468,
-   "id": 92468,
-   "title": "邻里一家人",
-   "mediaType": "tv",
-   "releaseDate": "2013-05-05",
-   "genreTitle": "喜剧",
-   "rating": 8.5,
-   "posterPath": "/vjsvZ2Tf4NAGuy7vv0r2RaAS5PC.jpg",
-   "backdropPath": "/aZ1bhzWcNLXCE20heOhCS8tcCsz.jpg",
-   "description": "",
-   "voteCount": 511,
-   "origin": [
-    "MX"
-   ],
-   "ended": false,
-   "lastAirDate": "2018-01-28",
-   "rrfScore": 0.303,
-   "sourceRanks": {
-    "tmdb": 56
-   }
-  },
-  {
    "tmdbId": 254002,
    "id": 254002,
    "title": "关键角色",
@@ -12170,6 +12130,28 @@
    "rrfScore": 0.2991,
    "sourceRanks": {
     "imdb": 107
+   }
+  },
+  {
+   "tmdbId": 92468,
+   "id": 92468,
+   "title": "邻里一家人",
+   "mediaType": "tv",
+   "releaseDate": "2013-05-05",
+   "genreTitle": "喜剧",
+   "rating": 8.5,
+   "posterPath": "/vjsvZ2Tf4NAGuy7vv0r2RaAS5PC.jpg",
+   "backdropPath": "/aZ1bhzWcNLXCE20heOhCS8tcCsz.jpg",
+   "description": "",
+   "voteCount": 511,
+   "origin": [
+    "MX"
+   ],
+   "ended": false,
+   "lastAirDate": "2018-01-28",
+   "rrfScore": 0.2985,
+   "sourceRanks": {
+    "tmdb": 57
    }
   },
   {
@@ -12647,28 +12629,6 @@
    }
   },
   {
-   "tmdbId": 68349,
-   "id": 68349,
-   "title": "举重妖精金福珠",
-   "mediaType": "tv",
-   "releaseDate": "2016-11-16",
-   "genreTitle": "喜剧,剧情",
-   "rating": 8.499,
-   "posterPath": "/34VRYsNWXbOexW1qSt1owUC1tGT.jpg",
-   "backdropPath": "/ktlhFbvJaOvsQJCBtVLMaGDZKjW.jpg",
-   "description": "年方21岁的体育大学举重部学生金福珠（李圣经饰）是一个努力向着梦想和目标奔跑的女孩，虽然外表看似直率爽朗，但却有一颗柔软的玻璃心。在机缘巧合之下，她遇到同校游泳部的男同学郑俊亨（南柱赫饰），一个不太走运游泳天才选手，由此展开一段充满罗曼蒂克的初恋故事。",
-   "voteCount": 974,
-   "origin": [
-    "KR"
-   ],
-   "ended": true,
-   "lastAirDate": "2017-01-11",
-   "rrfScore": 0.2564,
-   "sourceRanks": {
-    "tmdb": 68
-   }
-  },
-  {
    "tmdbId": 114068,
    "id": 114068,
    "title": "参与其中",
@@ -12689,6 +12649,28 @@
    "rrfScore": 0.2555,
    "sourceRanks": {
     "imdb": 127
+   }
+  },
+  {
+   "tmdbId": 68349,
+   "id": 68349,
+   "title": "举重妖精金福珠",
+   "mediaType": "tv",
+   "releaseDate": "2016-11-16",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.499,
+   "posterPath": "/34VRYsNWXbOexW1qSt1owUC1tGT.jpg",
+   "backdropPath": "/ktlhFbvJaOvsQJCBtVLMaGDZKjW.jpg",
+   "description": "年方21岁的体育大学举重部学生金福珠（李圣经饰）是一个努力向着梦想和目标奔跑的女孩，虽然外表看似直率爽朗，但却有一颗柔软的玻璃心。在机缘巧合之下，她遇到同校游泳部的男同学郑俊亨（南柱赫饰），一个不太走运游泳天才选手，由此展开一段充满罗曼蒂克的初恋故事。",
+   "voteCount": 974,
+   "origin": [
+    "KR"
+   ],
+   "ended": true,
+   "lastAirDate": "2017-01-11",
+   "rrfScore": 0.2532,
+   "sourceRanks": {
+    "tmdb": 69
    }
   },
   {
@@ -12737,28 +12719,6 @@
    }
   },
   {
-   "tmdbId": 97186,
-   "id": 97186,
-   "title": "爱你，维克托",
-   "mediaType": "tv",
-   "releaseDate": "2020-06-17",
-   "genreTitle": "喜剧,剧情",
-   "rating": 8.5,
-   "posterPath": "/v0NJZb0X3ZTgSMdX6W9icpOBf0Q.jpg",
-   "backdropPath": "/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
-   "description": "这部剧集以2018年开创性电影《爱你，西蒙》的世界为背景，讲述了溪木高中的新生维克托的自我发现之旅，面对家庭的挑战，适应新的城市和探索他的性取向。当这一切都显得太过沉重时，他向西蒙求援来帮助他渡过高中生活的起伏。",
-   "voteCount": 1685,
-   "origin": [
-    "US"
-   ],
-   "ended": true,
-   "lastAirDate": "2022-06-15",
-   "rrfScore": 0.2469,
-   "sourceRanks": {
-    "tmdb": 71
-   }
-  },
-  {
    "tmdbId": 321969,
    "id": 321969,
    "title": "Blackadder the Third",
@@ -12802,6 +12762,28 @@
    "rrfScore": 0.2448,
    "sourceRanks": {
     "imdb": 133
+   }
+  },
+  {
+   "tmdbId": 97186,
+   "id": 97186,
+   "title": "爱你，维克托",
+   "mediaType": "tv",
+   "releaseDate": "2020-06-17",
+   "genreTitle": "喜剧,剧情",
+   "rating": 8.5,
+   "posterPath": "/v0NJZb0X3ZTgSMdX6W9icpOBf0Q.jpg",
+   "backdropPath": "/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
+   "description": "这部剧集以2018年开创性电影《爱你，西蒙》的世界为背景，讲述了溪木高中的新生维克托的自我发现之旅，面对家庭的挑战，适应新的城市和探索他的性取向。当这一切都显得太过沉重时，他向西蒙求援来帮助他渡过高中生活的起伏。",
+   "voteCount": 1685,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2022-06-15",
+   "rrfScore": 0.2439,
+   "sourceRanks": {
+    "tmdb": 72
    }
   },
   {
@@ -13495,11 +13477,11 @@
    "mediaType": "tv",
    "releaseDate": "2024-03-09",
    "genreTitle": "剧情,喜剧",
-   "rating": 8.421,
+   "rating": 8.422,
    "posterPath": "/fFKmhXGukOoi50tDvqSHxz4dmcc.jpg",
    "backdropPath": "/wcP3FsRLog4GNEs9PFrDKKQdcof.jpg",
    "description": "是世纪婚姻还是世纪战争？ 皇后集团第三代、百货女王洪海仁和龙头里里长的儿子、超市王子白贤宇。 一对经历了三年之痒危机的夫妻奇迹般地再次相爱。",
-   "voteCount": 542,
+   "voteCount": 543,
    "origin": [
     "KR"
    ],
@@ -13887,28 +13869,6 @@
    "rrfScore": 0.1754,
    "sourceRanks": {
     "tmdb": 104
-   }
-  },
-  {
-   "tmdbId": 79460,
-   "id": 79460,
-   "title": "吸血鬼后裔",
-   "mediaType": "tv",
-   "releaseDate": "2018-10-25",
-   "genreTitle": "科幻奇幻,剧情",
-   "rating": 8.405,
-   "posterPath": "/oNk97RQ23HIiE5mhd2eNh9XKbur.jpg",
-   "backdropPath": "/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
-   "description": "CW的《吸血鬼日记 The Vampire Diaries》及《吸血鬼始祖 The Originals》共同衍生剧《吸血鬼后裔 Legacies》背景设置在Salvatore学校里，17岁的Hope Mikaelson（Danielle Rose Russell饰，狼人﹑吸血鬼 ﹑女巫三重混血种）﹑Alaric Saltzman的双胞胎Lizzie﹑Josie，及其他拥有超自然血统的的年青人在此既可能建立起自我，亦可能被冲动所蒙蔽。所以他们究竟会成为英雄，还是如血统本质下成为反派？而他们的行为都在校长Alaric Saltzman（Matthew Davis饰）的监督之下。",
-   "voteCount": 3081,
-   "origin": [
-    "US"
-   ],
-   "ended": true,
-   "lastAirDate": "2022-06-16",
-   "rrfScore": 0.1724,
-   "sourceRanks": {
-    "tmdb": 106
    }
   },
   {

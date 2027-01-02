@@ -1,0 +1,6387 @@
+{
+ "generated_at": "2027-01-03T02:34:08+08:00",
+ "total": 100,
+ "counts": {
+  "csm_raw": 55,
+  "csm": 42,
+  "csm_unmatched": 13,
+  "csm_age_excluded": 0,
+  "douban_raw": 240,
+  "douban_kept": 143,
+  "douban": 64,
+  "douban_unmatched": 79,
+  "imdb_error": "IMDb 少儿候选过滤后仅 0 条",
+  "tmdb_raw": 200,
+  "tmdb": 100,
+  "rrf_weights": {
+   "douban": 25.0,
+   "csm": 35.0,
+   "imdb": 25.0,
+   "tmdb": 15.0
+  },
+  "rrf_k": 10.0,
+  "age_gate": 6,
+  "rrf_union": 201,
+  "science_bonus_count": 36,
+  "english_bonus_count": 62,
+  "merged": 100
+ },
+ "sources": {
+  "douban": [
+   {
+    "tmdbId": 82728,
+    "id": 82728,
+    "title": "布鲁伊",
+    "mediaType": "tv",
+    "releaseDate": "2018-10-01",
+    "genreTitle": "动画,喜剧,家庭,儿童",
+    "rating": 8.589,
+    "posterPath": "/svH4CnVdgiF7LpDCBjJZSKYPUl7.jpg",
+    "backdropPath": "/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+    "description": "这部以趣味真挚的方式描绘现代家庭生活的动画片，赞扬了富有想象力的游戏是如何帮助孩子健康成长的。6岁的蓝色澳大利亚牧牛犬布鲁伊有着无穷无尽的想象力，热衷于将日常生活转变为调皮冒险。她和妹妹宾果致力于探索自己的世界，用游戏来克服她们的恐惧，并且尝试扮演成年人的角色。她们喜欢把父母（尤其是爸爸）拉进她们的游戏中。妈妈奇莉回归工作了，而爸爸班底特一边照顾孩子一边在家工作。虽然他可能以为自己能做主，但是女儿们绝对掌控了游戏时间——以及几乎所有其他的事情！",
+    "voteCount": 775,
+    "origin": [
+     "AU"
+    ],
+    "doubanRating": 9.8,
+    "ended": false,
+    "lastAirDate": "2024-04-21"
+   },
+   {
+    "tmdbId": 211770,
+    "id": 211770,
+    "title": "小明和王猫",
+    "mediaType": "tv",
+    "releaseDate": "2000-06-01",
+    "genreTitle": "儿童,动画",
+    "rating": 0.0,
+    "posterPath": "/d8TknTjVbh9quWxxCqtKA7LeeRr.jpg",
+    "backdropPath": "",
+    "description": "　　小明出生在普通的工薪家庭，妈妈是商场售货员，爸爸是一名普通会计。妈妈为让儿子将来出人头地，整天忙着给小明报各种的培训班，刚上二年级的小明苦不堪言。小明在班上学习成绩属中游水平，他最喜欢的是漂亮和气的小李老师。毎当到了晚上，就会发生一件怪异的事儿，入睡后的小明会被一双无形的大手拽进墙里，墙里住着无所不能的王猫，它能让小明出现在任何他想要到达的地方，这让小明惊喜万分，王猫还能让时光倒流，让做过的事情重新开始，并让小明进行奇特的“生活体验”。小明对王猫崇拜的五体投地，常常把白天人间发生的事情讲给它听，但王猫却有自已的主意......\n\n　　本片获首届中国动画成就奖提名。",
+    "voteCount": 0,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.7,
+    "ended": true,
+    "lastAirDate": "2000-06-15"
+   },
+   {
+    "tmdbId": 57911,
+    "id": 57911,
+    "title": "哆啦A梦",
+    "mediaType": "tv",
+    "releaseDate": "1979-04-02",
+    "genreTitle": "动作冒险,动画,喜剧,科幻奇幻,儿童,家庭",
+    "rating": 7.7,
+    "posterPath": "/wpU1TbyAg3o9xAgWaziv3WZhNY0.jpg",
+    "backdropPath": "/6oVBODwFvbDJczBFlf4J930jKZg.jpg",
+    "description": "大山羡代版电视动画是《哆啦A梦》第二次动画化，又作朝日电视台版《哆啦A梦》第一期动画（日语:朝日系列第1期）、第二代《哆啦A梦》动画、《哆啦A梦》动画第二版、《哆啦A梦》第二版动画、第二代《哆啦A梦》动画、大山版动画等。是指日本朝日电视台自1979年-2005年之间所制作的哆啦A梦电视动画。\n\n这版本动画因其主角哆啦A梦声优为大山羡代而得名，一共出了1816话，共计1806个故事（有10个分上下两话，其中有29篇计入话数的特别篇）以及哆啦A梦名作剧场的24个故事。其中大部分是以原著漫画为基础的故事，但也有不少（尤其后期）为自创的故事。此外亦有少数改编自藤子．F．不二雄其他漫画如《叮当猫》、《奇",
+    "voteCount": 630,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.6,
+    "ended": true,
+    "lastAirDate": "2005-06-24"
+   },
+   {
+    "tmdbId": 278665,
+    "id": 278665,
+    "title": "虹猫蓝兔七侠传",
+    "mediaType": "tv",
+    "releaseDate": "2006-09-05",
+    "genreTitle": "动画,动作冒险,儿童",
+    "rating": 8.5,
+    "posterPath": "/orbKuX1ozyVRWQ2rWJoBPpF0fs4.jpg",
+    "backdropPath": "/jKj7mBEbChluGUvu6gNMXYSK4dV.jpg",
+    "description": "公元397年，风景秀丽的张家界，以黑心虎为首的魔教放火烧山，荼毒生灵，欲抓森林之灵兽玉兽麒麟，妄图借喝麒麟的热血以增强内力，称霸武林。为了维护森林和平与安宁，虹猫的父亲联合蓝兔的母亲等七人，七剑合壁，最终大败黑心虎，但七剑也非伤即残。 五十年后，黑心虎带领魔教卷土重来。而唯一能阻止黑心虎的只有再次七剑合壁，但此时的七剑，除了虹猫父亲，其他六剑已分散隐居，去向不明。一场血战，虹猫父亲终因寡不敌众，英勇牺牲。少侠虹猫谨遵父亲遗命，肩负起拯救森林环境的重任，含愤下山去寻找其他六剑传人……",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.6,
+    "ended": true,
+    "lastAirDate": "2006-12-21"
+   },
+   {
+    "tmdbId": 31654,
+    "id": 31654,
+    "title": "数码宝贝",
+    "mediaType": "tv",
+    "releaseDate": "1999-03-07",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.067,
+    "posterPath": "/6RuSTSBGvFYMjBxSpxmQ56kBicn.jpg",
+    "backdropPath": "/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
+    "description": "1999年，由于数码世界资料异常增生，导致数码世界和现实世界的连接发生紊乱。地球上相应地出现奇怪的自然现象：东南亚没有下雨，池塘全部干涸；中东却因为连场大雨发生洪水；美国则遇到有史以来最寒冷的冬天。11岁的少年八神太一（藤田淑子 配音），和伙伴石田大和（风间勇刀 配音）、武之内空（水谷优子 配音）、泉光子郎（天神有海 配音）、太刀川美美（前田爱 配音）、城户丈（菊池正美 配音）、高石武（小西寛子 配音）一起参加了夏令营，一次意外却被神秘地送到了一个多彩的数码世界。在那里，他们得到了叫做“数码宝贝”的搭档。进入数码世界后，八神太一一行人遇到了凶恶的怪兽贝壳兽，眼看大家都要被抓住的时候，太一的亚古",
+    "voteCount": 962,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.5,
+    "ended": true,
+    "lastAirDate": "2001-03-25"
+   },
+   {
+    "tmdbId": 196034,
+    "id": 196034,
+    "title": "魔角侦探",
+    "mediaType": "tv",
+    "releaseDate": "2010-12-03",
+    "genreTitle": "动画,儿童,科幻奇幻,悬疑,动作冒险",
+    "rating": 8.0,
+    "posterPath": "/mPCoSIb1DVSV8FPlMbco4sGSDsP.jpg",
+    "backdropPath": "/vczM4Gqwimx8GzrArbK1V2BlLZu.jpg",
+    "description": "《魔角侦探》改编自著名少儿节目主持人陈岳的畅销书《齐乐天和老舅侦探》，讲述了在金枪鱼小镇上，少年齐乐天与伙伴们一同破案，击败邪恶的故事。该片其优秀的制作团队，真实鲜活的动画形象和迭宕起伏的故事情节，让观众感受到中国动画的无限魅力。\n\n宁静的海边小镇「金枪鱼镇」里，有一位红发问题少年齐乐天。他无意中卷入了一起错综复杂的盗窃案，在天真活泼爱喝果汁的天使菁菁、冷酷的高智能机械人霍星等伙伴的帮助下，误打误撞地协助警方侦破了这起性质恶劣的刑事案件。当众人皆以为一切顺利结束时，盗窃案的真正幕后黑手却悄悄浮现。",
+    "voteCount": 4,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.5,
+    "ended": true,
+    "lastAirDate": "2010-12-17"
+   },
+   {
+    "tmdbId": 32910,
+    "id": 32910,
+    "title": "变形金刚：领袖之证",
+    "mediaType": "tv",
+    "releaseDate": "2010-11-26",
+    "genreTitle": "动作冒险,动画,儿童",
+    "rating": 8.1,
+    "posterPath": "/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg",
+    "backdropPath": "/owhEUs8ZVyuXpxsD2BIcriBotUo.jpg",
+    "description": "故事讲述两派来到地球后，因为发生了一些“事件”，导致双方外形大变（也解释了两系列风格不同的原因）。也由于这些“事件”，变形金刚要隐藏于人类社会之中。如何去平衡一切关系是擎天柱作为领袖将要面临的考验，本作品的标题也由此而来。值得一提的是，本次两派领袖 擎天柱 和 威震天 的配音者是久违的梦幻组合：来自初代动画的 Peter Cullen 和 Frank Welker！他们在阔别电视版的变形金刚作品多年后，再次一起回来共演这双经典的死对头！",
+    "voteCount": 495,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.5,
+    "ended": true,
+    "lastAirDate": "2013-07-26"
+   },
+   {
+    "tmdbId": 280614,
+    "id": 280614,
+    "title": "魔角侦探之大三角计划",
+    "mediaType": "tv",
+    "releaseDate": "2012-07-23",
+    "genreTitle": "动画,儿童,剧情",
+    "rating": 10.0,
+    "posterPath": "/fsQ9uWwPAba71yeM8vxroGOQ1UW.jpg",
+    "backdropPath": "/ycNAgM6IiPZwcojr7N6HDu34x9l.jpg",
+    "description": "在《魔角侦探》第一季的结局中，光明之眼召唤洪水的计划被挫败，受伤的桃乐丝带着昏死的眼大人离开了崩溃的光明神舟，而光明之眼的另外两名重要骨干--Mr.K 和肉抖抖则下落不明……金枪鱼镇恢复平静，黑暗似乎彻底消散。然而，罪恶从来不会停下他的脚步……一个前所未有的惊天阴谋“大三角计划”正在暗地里悄悄地进行着，而齐乐天真正的身份也慢慢浮出了水面…… 重重疑云接踵而至，不可思议的人物与事件纷纷登场，令人目不暇接。神秘的少女芽月、寻找感情的霍星、怪人假面K、迷糊天才海医生 ……齐乐天和霍星到底从哪里来？小宠物凤凰鸡与光明之眼组织有着怎样千丝万缕的联系？如何开启浑沌之轮？大三角仪式最后会以什么样的结局收场…",
+    "voteCount": 1,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.5,
+    "ended": false,
+    "lastAirDate": "2012-07-23"
+   },
+   {
+    "tmdbId": 74280,
+    "id": 74280,
+    "title": "嗨！道奇",
+    "mediaType": "tv",
+    "releaseDate": "2014-12-17",
+    "genreTitle": "动画,儿童,喜剧,科幻奇幻",
+    "rating": 8.3,
+    "posterPath": "/mKQuIDFkEK46egmJKDy30jqdMY6.jpg",
+    "backdropPath": "/pbtj4jTJb6Y6a0SD3jXz739ljCg.jpg",
+    "description": "一部针对2至5岁儿童的英国学前教育动画连续剧。 由Grant Orchard创作，Studio AKA与BBC Studios联合制作。围绕着由一只友善和蔼的大狗狗道奇经营的道奇幼儿园（又名：松鼠俱乐部、道奇幼幼园）而展开的故事。在这里，孩子们可以参与各种各样的活动，并获得成就徽章。道奇在这里教导小动物们拥有责任心，团队合作，承担可接受的风险，最重要的是——大家在这里玩的很开心！",
+    "voteCount": 24,
+    "origin": [
+     "GB"
+    ],
+    "doubanRating": 9.5,
+    "ended": false,
+    "lastAirDate": "2025-09-26"
+   },
+   {
+    "tmdbId": 106009,
+    "id": 106009,
+    "title": "数字积木",
+    "mediaType": "tv",
+    "releaseDate": "2017-01-23",
+    "genreTitle": "儿童,动画,家庭",
+    "rating": 8.2,
+    "posterPath": "/tQ0JgBWvoFAHMcRZYg8q2IqfajB.jpg",
+    "backdropPath": "/aiop2zcnKxMis5RdAFHGwiQXUWk.jpg",
+    "description": "数字积木英国儿童动画电视剧。它于2017年1月23日在BBC上首次亮相。它由Blue-Zoo Productions和字母积木制作，这些工作室也制作字母积木，由相同的公司创建。该节目教孩子们如何计算和做简单的算术。",
+    "voteCount": 31,
+    "origin": [
+     "GB"
+    ],
+    "doubanRating": 9.5,
+    "ended": false,
+    "lastAirDate": "2026-09-11"
+   },
+   {
+    "tmdbId": 44256,
+    "id": 44256,
+    "title": "鼹鼠的故事",
+    "mediaType": "tv",
+    "releaseDate": "1957-09-13",
+    "genreTitle": "动画,儿童",
+    "rating": 7.8,
+    "posterPath": "/6hkmH6pDvrWoUBC4engxUTpiRSl.jpg",
+    "backdropPath": "/gVMRDn4okC9UHIDPIxitE15RegO.jpg",
+    "description": "捷克动画片《鼹鼠的故事》在中国几乎可说是家喻户晓了，其作者ZdenekMiler是画家，也是动画片制作家。他的第一部影片《鼹鼠做裤子》1957年首度在意大利威尼斯影展中获得最高奖，并陆续在世界各地十多个国家获奖。《鼹鼠的故事》里几乎没有对白，它之所以能牵动众多大小观众的心，靠的是俏皮轻柔的背景音乐，如水墨丹青般宁静优美的画面，当然最主要的是靠那只又聪明又傻气且心地善良的小鼹鼠。这个动画系列的所有故事都是在鼹鼠的视角中展开的，而鼹鼠不仅一只小动物，还更像一个纯真、活泼又善良的孩子。之所以该视角易于生态意蕴的生发，是因为儿童对大自然有着一种天生的依恋，在他们眼里不但万物都有性灵，而且众生也都是平等",
+    "voteCount": 75,
+    "origin": [
+     "XC"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2002-01-01"
+   },
+   {
+    "tmdbId": 87930,
+    "id": 87930,
+    "title": "甜心格格",
+    "mediaType": "tv",
+    "releaseDate": "2011-10-20",
+    "genreTitle": "儿童,动画,喜剧,家庭",
+    "rating": 8.8,
+    "posterPath": "/5cum0Q5Epl4TWSUJzdp0eCmvkzv.jpg",
+    "backdropPath": "/6nIbpNWljCZztUbMHm8FbvV0d98.jpg",
+    "description": "皇太子在一次民间出巡，邂逅了一位民间女子。这位女子为皇太子诞下一名女儿。适逢盗贼作乱，皇太子与母女俩失散。数年后，皇太子已登基成为皇上，并寻回失散的女儿——甜丝丝。丝丝在民间流落多年，沾染了民间的市井习气，加上生性懒散，皇上为之头疼。皇上为了让丝丝成为一个高贵的格格，于是把她送进尚书房学习。甜丝丝格 格那顽皮、爱捣蛋的可爱性格为皇宫带来了新冲击，故事亦由此而起。此后，甜丝丝认识了尚书房班长心柔柔、从西洋归来的华伦，以及后备武状元白米饭。这四位好友与讨厌小朋友的大臣王坤，在皇宫发生连串趣事。",
+    "voteCount": 5,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.4,
+    "ended": false,
+    "lastAirDate": "2021-03-20"
+   },
+   {
+    "tmdbId": 220204,
+    "id": 220204,
+    "title": "小青天司徒公",
+    "mediaType": "tv",
+    "releaseDate": "2007-06-01",
+    "genreTitle": "动画,儿童",
+    "rating": 0.0,
+    "posterPath": "/llU5DY5jJx1i7Z5r57gQ4zt1rN5.jpg",
+    "backdropPath": "",
+    "description": "　　明朝万历年间，司徒骏高中状元，并出任太平县县令，在任期间锄强扶弱、惩恶扬善，并与可爱善良的捕快们发生了一系列有趣的故事。该片充分运用了动画的想象、夸张、幽默的特色，制作水平精良，适合多层次年龄观众收看。",
+    "voteCount": 0,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2007-06-01"
+   },
+   {
+    "tmdbId": 9262,
+    "id": 9262,
+    "title": "企鹅家族",
+    "mediaType": "tv",
+    "releaseDate": "1986-05-28",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 6.882,
+    "posterPath": "/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg",
+    "backdropPath": "/10UOUxOjmLCwGOvNXNaiIdWXav.jpg",
+    "description": "在遥远的南极，白茫茫的一片世界中，住着Pingu一家。Pingu活泼好动，鬼点子不少，经常惹得企鹅妈妈生气，或是把家里弄得底朝天，有时还和朋友们来些大冒险，尤其是在妹妹出生以后，更甚。但在调皮淘气间，Pingu也在慢慢成长，虽然嫉妒妹妹夺走了妈妈的注意力，但Pingu依然有哥哥的自觉，在一些经历中了解事情的对错。有趣又不失温馨的故事温暖着冰天雪地的世界。由瑞士公司制作的Pingu系列动画片，是黏土动画的代表作之一，1992年被Sony公司看中带进日本市场。之后Pingu迅速风靡全球，成为人们喜爱的卡通形象之一。",
+    "voteCount": 170,
+    "origin": [
+     "CH",
+     "GB"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2006-03-03"
+   },
+   {
+    "tmdbId": 100547,
+    "id": 100547,
+    "title": "啊！设计",
+    "mediaType": "tv",
+    "releaseDate": "2011-04-02",
+    "genreTitle": "儿童,纪录",
+    "rating": 9.5,
+    "posterPath": "/7uOyhyxtcnA4oI5rGaL2X3GC6zm.jpg",
+    "backdropPath": "/pWQpE3XbyNHUVTTHRzX2PXr1Au9.jpg",
+    "description": "　　4岁的认知方式可以决定人一生的品味！“啊（あ）”是全世界孩子出生后自然而然会说的第一个音节。这部课程带孩子从这个赞赏而有感染力的音节出发，领略日常生活里，所有普通事物的美好和惊奇。这个方式不但能启发启发思维，而且可以带孩子习得美感。这个系列专题片由NHK从出品，日本当代设计大师佐藤卓监制，联合无印良品艺术总监原研哉等多位设计大师历时6年策划，专为4岁以上儿童拍摄，是对孩子进行思维认知和美育启蒙的专题片，每集15分钟。其突破性的创意曾引起设计和教育各界的关注和热议，治愈的停格动画、魔性的排版之歌等，更让世界各地孩子都喜爱有加。",
+    "voteCount": 2,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2017-09-02"
+   },
+   {
+    "tmdbId": 153770,
+    "id": 153770,
+    "title": "幸福小镇",
+    "mediaType": "tv",
+    "releaseDate": "2011-12-14",
+    "genreTitle": "动画,喜剧,儿童,动作冒险",
+    "rating": 9.833,
+    "posterPath": "/q85ZYR9shfFzuItj9lu40g8yqCE.jpg",
+    "backdropPath": "/to5d6qvR7bGODzVM5H461e2HUcz.jpg",
+    "description": "旋风岛是可米和他伙伴们的家园，他们平静并快乐的生活在那座岛上。但是这是部热血动画，所以，不可能不发生惨剧——村长被人掳走！村长啊！欠了全村人钱的村长啊！被抓走了钱问谁要啊！！！所以我们拼死也要把村长夺回来！为了房贷！为了涨价！为了孩子能上好的学校！我们，我们必须和边境王战斗到底！就算打不过，就算被打倒无数次！我们都要再站起来！因为，我们没钱坐车回春岛了啊！\n\n　　战斗吧！少年！",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2012-12-05"
+   },
+   {
+    "tmdbId": 93588,
+    "id": 93588,
+    "title": "小蜘蛛卢卡斯",
+    "mediaType": "tv",
+    "releaseDate": "2017-11-06",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 6.4,
+    "posterPath": "/15jIBAyaNkzcU3lz29Wird5IEDM.jpg",
+    "backdropPath": "/nRy8fPhHIc4I7aSq5r4kwr5KuBr.jpg",
+    "description": "跟随小蜘蛛卢卡斯的冒险！",
+    "voteCount": 5,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2021-07-29"
+   },
+   {
+    "tmdbId": 62512,
+    "id": 62512,
+    "title": "棉花小兔",
+    "mediaType": "tv",
+    "releaseDate": "2013-09-23",
+    "genreTitle": "儿童,动画",
+    "rating": 6.0,
+    "posterPath": "/yOWbrdGThAj4LcIgFKQBpctjysf.jpg",
+    "backdropPath": "/3RVOBMBFcxsDxwZDHeIPOoSJOS8.jpg",
+    "description": "故事讲述了住在棉花田里的棉花小兔Mofy的故事，主角Mofy（慕菲）她是一只害羞、温柔的小兔子，住在一个温暖的棉花球里，她总是跟朋友开启新的探险，并从中收获友谊，变得勇敢和自信。动画使用了棉花制作背景和角色，呈现软绵绵的独特视觉感受。棉花小兔Mofy是一部治愈系动画。Mofy(慕菲)将在日常经历中开启一段段情感之旅，她会体验到不同的情绪：孤独、快乐、懒惰、恐惧、勇气、嫉妒、渴望。处理以及了解这些情绪，以积极态度对待是成长的过程。从不安到脆弱中，Mofy将学会管理自己的感情，获得每一天的勇气和信心。",
+    "voteCount": 4,
+    "origin": [
+     "DE",
+     "JP",
+     "IT"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2021-02-15"
+   },
+   {
+    "tmdbId": 15886,
+    "id": 15886,
+    "title": "微观小世界",
+    "mediaType": "tv",
+    "releaseDate": "2006-10-25",
+    "genreTitle": "儿童,动画,喜剧",
+    "rating": 8.2,
+    "posterPath": "/45q9DAkks8KUAImeMRsIn9lxLgG.jpg",
+    "backdropPath": "/kCkcM20KBjqmZL6k0DMuguWO3rD.jpg",
+    "description": "这是一个微缩版的虫虫世界。每个故事的主角都是小昆虫，在5分钟的时间里，通篇没有一句语言和对白，以纪录片的风格描述虫虫们的生态环境，同时又演绎出了生动幽默的故事来。爱欺负人的瓢虫、遵守交通规则的蜜蜂、喊口令成群出动的蚂蚁们、坚持不懈滚着方形便便球的屎壳郎、幻想能快速飞驰的蜗牛、破茧成蝶的可爱毛毛虫等等，这些小昆虫的形象不仅让人眼前一亮，而且个性鲜明，也让观众看起来津津乐道……\n\n《微观小世界》系列一共只出版了三张DVD，也是两个年轻法国艺术家Thomas Szabo和Hélène Giraud的优秀动画作品集。其中，场景和声音效果都是采用现实中真实的东西，而小昆虫和小动物则是用三维动画技术设计出",
+    "voteCount": 47,
+    "origin": [
+     "FR"
+    ],
+    "doubanRating": 9.4,
+    "ended": true,
+    "lastAirDate": "2015-05-20"
+   },
+   {
+    "tmdbId": 85672,
+    "id": 85672,
+    "title": "西游记",
+    "mediaType": "tv",
+    "releaseDate": "1999-07-23",
+    "genreTitle": "动画,儿童,科幻奇幻,喜剧,动作冒险",
+    "rating": 8.4,
+    "posterPath": "/uUVbEk3eeK9hExp9dXyx5MNP1pt.jpg",
+    "backdropPath": "/idULF20VCuM9LcaQZOYcYfGfDsH.jpg",
+    "description": "本部52集大型国产动画片根据经典名著《西游记》改编制作而成，讲述唐僧带领徒弟孙悟空、猪八戒、沙和尚和白龙马西天取经的故事。唐僧师徒路经九九八十一难，终取得真经修成正果。动画片在大家耳熟能详的原型上，加入了诸多当代元素，与以往各种版本相比更具时代特色，不仅保留了古典名著的精髓，更塑造出了家喻户晓的动画版师徒形象。",
+    "voteCount": 11,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2000-07-14"
+   },
+   {
+    "tmdbId": 69195,
+    "id": 69195,
+    "title": "阿凡提的故事",
+    "mediaType": "tv",
+    "releaseDate": "1979-01-01",
+    "genreTitle": "儿童,动画",
+    "rating": 7.714,
+    "posterPath": "/ldf9O7Qf2qA1cyLInIjSReo0cX9.jpg",
+    "backdropPath": "/bGdv3dvaIFukNfo9p4lOOcpOTWk.jpg",
+    "description": "《阿凡提的故事》（维吾尔语：نەسىرىدىن ئەپەندى هىكاىيلىرى）是上海美术电影制片厂于1980年发行的一部木偶逐帧动画电影。以传说人物阿凡提为主角，整部动画电影分为十几个小故事。在人民心目中，阿凡提是智慧的化身、欢乐的化身，只要一提起他的名字，愁眉苦脸的人就会展开笑颜。他嘲笑愚蠢的世人，嘲笑投机的商人，受贿的法官、伪善的毛拉们逞威作福的万恶的社会。一句话，他嘲笑那些假仁假义的人，这些人在自己为了欺骗而制造出的宗教法律的掩护下，吸光了穷人的血。",
+    "voteCount": 7,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "1979-03-31"
+   },
+   {
+    "tmdbId": 224659,
+    "id": 224659,
+    "title": "葫芦小金刚",
+    "mediaType": "tv",
+    "releaseDate": "1989-11-10",
+    "genreTitle": "动画,儿童",
+    "rating": 8.8,
+    "posterPath": "/4YgOeLCemF5Qiul9lrs3JF6tx4q.jpg",
+    "backdropPath": "/kZeL2fuXGedZpXBKRGz7PQiBOic.jpg",
+    "description": "葫芦兄弟们化成七色峰，镇住了蛇精、蝎子精，蛇精的妹妹青蛇精知道此事后，非常生气，发誓要替姐姐姐夫报仇。于是她想尽各种办法，把七色峰一块一块挖下来，并将葫芦娃一个一个抓住，把葫芦七兄弟全扔进炼丹炉里，想炼七心丹，结果七兄弟合体变成了“金刚葫芦娃”。在与青蛇精奋力周旋中，葫芦小金刚牺牲了伙伴小蝴蝶之后才最终战胜了青蛇精，并又化作七色峰重新镇住了妖精。从此以后，山谷又恢复了往日的宁静。",
+    "voteCount": 8,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "1991-07-10"
+   },
+   {
+    "tmdbId": 103856,
+    "id": 103856,
+    "title": "神厨小福贵",
+    "mediaType": "tv",
+    "releaseDate": "2007-08-01",
+    "genreTitle": "儿童,动画",
+    "rating": 8.667,
+    "posterPath": "/kO2iVoX9lfRqVVO7Y3FH2VYfiav.jpg",
+    "backdropPath": "/baLZCWqtGKSaMI0l4nNgFPVoBzu.jpg",
+    "description": "　　故事发生在清朝末年，小福贵的爷爷是慈禧的御用厨师，深受其重用，小福贵从小就跟在爷爷身旁学习做菜的手艺，对爷爷十分敬仰。然而，爷爷却意外的被卷入了一出阴谋之中，被误当成下毒的罪魁祸首投入大牢秋后问斩。  　　为了还爷爷一个清白，查清事件的真相，小福贵毅然踏上了旅途，他要凭借自己的力量获得十八把金厨具，将洪家菜的风格发扬光大。斗志昂扬的小福贵自然吸引了幕后黑手老K的注意，亦成为了他想要除掉的对手。在冒险的途中，小福贵结识了想要刺杀慈禧太后为父母报仇的侠女小飞蝶，两人相互帮助相互扶持。最终，小福贵能否达成自己的心愿呢？",
+    "voteCount": 9,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2010-02-03"
+   },
+   {
+    "tmdbId": 97916,
+    "id": 97916,
+    "title": "大盗贼",
+    "mediaType": "tv",
+    "releaseDate": "1989-01-01",
+    "genreTitle": "动画,儿童",
+    "rating": 9.0,
+    "posterPath": "/r8h5M3B63web1ukkBacmAe0n6mc.jpg",
+    "backdropPath": "/QpNSA8nANiazGwff48xm6jXUyV.jpg",
+    "description": "“我是个大盗贼,什么也不怕，生活多自在，整天乐哈哈。” 大盗贼霍真普洛兹老爷，是小镇上鼎鼎有名的大坏蛋，藏身在神秘的大森林中，警察一直都拿他没办法。\n\n　　有一天，大盗贼抢走了老奶奶会唱歌的咖啡磨，孙子卡斯佩尔和小伙伴佐培尔决心抓住大盗贼，找回奶奶的咖啡磨。不料计谋被精明的大盗贼识破，两人反被大盗贼抓住，卡斯帕尔被卖给邪恶的大魔法师，佐培尔被关在大盗贼家做苦工。两个机灵的孩子面对险境，勇敢地与大盗贼周旋，还解救了被囚禁的巫女，上演了一幕幕惊心动魄的斗智斗勇情节。\n\n　　《大盗贼》改编自德国的奥得弗雷德•普鲁士勒的文学名著，1989年由上海美术制片厂摄制动画片完成，一直是深受孩子们的喜爱木偶动画",
+    "voteCount": 1,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "1989-02-19"
+   },
+   {
+    "tmdbId": 131937,
+    "id": 131937,
+    "title": "大耳朵图图",
+    "mediaType": "tv",
+    "releaseDate": "2004-09-01",
+    "genreTitle": "动画,儿童,喜剧,家庭",
+    "rating": 8.2,
+    "posterPath": "/jMwi0bQFlPQiyzhoJtTAX2qTWnG.jpg",
+    "backdropPath": "/u2tqTe03xBTfpO7KfdlaxOagX4h.jpg",
+    "description": "《图图》讲述了三岁小男孩胡图图快乐成长中的点滴故事，内容健康幽默童真 童趣。故事涉及了幼儿生长的每一个领域，关注孩子和父母们关心的每一个话题。整个剧集的故事在喜剧的形式下，藏着孩子们愿意接受的道理，揭示了爸爸妈 妈教育孩子过程中的困惑，在笑声中给爸爸妈妈以善意的提醒。期望孩子们的 世界得到更多的理解，期望烦恼着的父母们感到自己不是孤军作战，期望孩子 们和爸爸妈妈一起用快乐的心和开怀的笑，感受到图图温暖而欢乐的魔法。",
+    "voteCount": 8,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2016-02-20"
+   },
+   {
+    "tmdbId": 118310,
+    "id": 118310,
+    "title": "虹猫仗剑走天涯",
+    "mediaType": "tv",
+    "releaseDate": "2008-06-25",
+    "genreTitle": "儿童,动画",
+    "rating": 6.0,
+    "posterPath": "/zOuEwiAw30V5RMSu7iAVTHJqVMf.jpg",
+    "backdropPath": "/p2xNjIi3RbnbkRd6klq4TtmTq9L.jpg",
+    "description": "　　以虹猫蓝兔为首的七侠打败了魔教之后,森林大地眼看着恢复了和平，实际上却不得不面临一场更大的灾难。一颗陨星降落在蓝兔宫殿附近，蓝兔因此受到严重辐射而生命垂危，只有天狼门的金晶石才能救治。与此同时，鼠族的大祭司与鼠后则制定了一个阴险的计划:夺取传说中的全部五颗晶石，吸收陨星的能量称霸森林，于是他们精心制造阴谋嫁祸七侠，挑起天狼门与七侠的矛盾。明处，是天狼门不断的追杀；暗处，是机关陷阱的重重险象。更没想到的是，幕后黑手的背后竟然还有黑手！七侠英雄危机重重，整个森林大地随时可能再次面对黑暗的降临。\n\n为了挫败敌人的阴谋，七侠与变异的鼠族、野心膨胀中途成魔的天狼门“三郎”之间演绎了一段惊心动魄的武侠",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2008-10-10"
+   },
+   {
+    "tmdbId": 272460,
+    "id": 272460,
+    "title": "大风车",
+    "mediaType": "tv",
+    "releaseDate": "1995-06-01",
+    "genreTitle": "儿童",
+    "rating": 9.5,
+    "posterPath": "/dRboLBkOYdE0kz9xW1Z53h7CVAI.jpg",
+    "backdropPath": "/bI4IEtSeXa0vmcPpvZvuCZgH6pS.jpg",
+    "description": "《大风车（Big Pinwheel） 》栏目是中央电视台青少年中心的重点栏目，该栏目不仅在播出上一直保持较高的收视率，而且在社会上也一直具有良好的知名度。该栏目由原有的六个栏目《七巧板》、《天地之间》、《蒲公英剧场》、《同一片蓝天》、《聪明屋》、《和爸爸妈妈一起看》整合而成，于1995年6月1日正式开播，数经改版发展至今，已成为我国最具影响力的儿童电视栏目。该栏目在2002年中央电视台整体栏目总排名中位居第7位，在全台的栏目评选中也多次获得优秀栏目一等奖。",
+    "voteCount": 2,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "1995-06-01"
+   },
+   {
+    "tmdbId": 21641,
+    "id": 21641,
+    "title": "查莉成长日记",
+    "mediaType": "tv",
+    "releaseDate": "2010-04-04",
+    "genreTitle": "喜剧,家庭,儿童",
+    "rating": 7.879,
+    "posterPath": "/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
+    "backdropPath": "/u1jUHmL3oKM48HVGmwrscdRK5hy.jpg",
+    "description": "查莉成长日记是迪士尼频道2010年开播的家庭题材情景喜剧。故事围绕六口之家Duncan一家展开。原本已经有三个孩子PJ（Jason Dolley饰）, Teddy（Bridgit Mendler饰）以及Gabe（Bradley Steven Perry饰）的Duncan夫妇又生下第四个孩子，可爱的女孩Charlotte，大家都叫她Charlie。姐姐Teddy拿起DV摄像机，记录下Charlie成长中所经历的以及这个家中所发生的一切有趣、难忘、有意义的事情，以便在Charlie长大后让她看到她的成长之路，并给予她一些生活的建议。",
+    "voteCount": 464,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2014-02-16"
+   },
+   {
+    "tmdbId": 201007,
+    "id": 201007,
+    "title": "铁甲威虫之骑刃王",
+    "mediaType": "tv",
+    "releaseDate": "2012-03-01",
+    "genreTitle": "动画,儿童,动作冒险,剧情,科幻奇幻",
+    "rating": 7.0,
+    "posterPath": "/yiMMHPe5l7s12QVbVDLYlp9dZ01.jpg",
+    "backdropPath": "/d4g9G8OnrY9N7mqsEF4WoI5TOfm.jpg",
+    "description": "在昆虫世界里，一群善良的甲虫每日辛劳耕作，建设他们的家园。而在甲虫王国那个最偏僻的山茶村中，却隐藏着一个不为人知的秘密。某天，星仔（赤焰七星）驾着垦泥车开垦自家荒地时，被威龙（乌甲威龙）硬拉上山顶观看一场骑刃王比赛，为了说服对方赔自家的茶树，星仔驾驶垦泥车利用仅剩的3%能量撞翻了对手，但这也让他意外地发现，自己驾驶的垦泥车其实是赤焰家族的家传超级骑刃王——龙战骑。但得知山茶村里有这样一个人之后，狮鹫山庄第一高手钢千翅以及白虎车队队长铠甲神便相继挑战星仔试图分个高下。为了应战，原本想隐瞒事实的赤焰爷爷只得道出实情——星仔的父亲因为驾驶龙战骑比赛而死在了赛场上，而他不希望同样的悲剧和宿命在星仔身上",
+    "voteCount": 4,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2013-02-21"
+   },
+   {
+    "tmdbId": 676,
+    "id": 676,
+    "title": "猫和老鼠传奇",
+    "mediaType": "tv",
+    "releaseDate": "2006-09-23",
+    "genreTitle": "动画,儿童,喜剧,家庭",
+    "rating": 7.8,
+    "posterPath": "/tIgdeZuvdylDG9ZbCGffoc2nAB3.jpg",
+    "backdropPath": "/e7gXqszTL2hWhTOkGA1HIJFnSZ0.jpg",
+    "description": "猫和老鼠传奇（英文：Tom and Jerry Tales，台湾Cartoon Network称为新汤姆与杰利，华纳家庭娱乐在台湾发行的DVD称为汤姆猫与杰瑞鼠故事集锦）由华纳兄弟制作，现时于美国的Kids'WB中播放。故事继续由原装的汤姆猫和杰瑞老鼠搭档出演，期望可以再次缔造一部成功系列动画片。",
+    "voteCount": 155,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2008-03-22"
+   },
+   {
+    "tmdbId": 46105,
+    "id": 46105,
+    "title": "螺丝钉",
+    "mediaType": "tv",
+    "releaseDate": "2011-03-24",
+    "genreTitle": "儿童,动画",
+    "rating": 6.5,
+    "posterPath": "/6v6oxJ3qPlIeUImhqwvvYGW0EiF.jpg",
+    "backdropPath": "/xT3kcJSRTrrmiRA09dCirL3gVeE.jpg",
+    "description": "一所普通的人类公寓中，生活中不仅仅有人类家庭，还有另一个物种，那就是螺丝钉家族，他们可以变身为螺丝钉，生活在家中最常见的电器中。在这个人类家庭中，只有他们的孩子吉姆知道螺丝钉种族的存在，因为每当吉姆遇到一些常见的技术问题时，小螺丝钉家族就会出现，他们不仅仅帮助吉姆处理好他所遇到的各种科学技术难题，还将各种家用电器、生活设备的基本原理、生活常识及做人的道理传授给他，比如：电视遥控器是如何工作的、为什么闹钟可以自动打鸣、DVD 刻录机是如何记录影像的……当然，除了这个小男孩，还有他的宠物：一只吉娃娃，它也知道小螺丝钉们的存在，于是又发生了很多幽默故事。",
+    "voteCount": 19,
+    "origin": [
+     "RU"
+    ],
+    "doubanRating": 9.3,
+    "ended": false,
+    "lastAirDate": "2024-06-02"
+   },
+   {
+    "tmdbId": 46080,
+    "id": 46080,
+    "title": "玛莎和熊",
+    "mediaType": "tv",
+    "releaseDate": "2009-01-07",
+    "genreTitle": "动画,家庭,儿童,喜剧",
+    "rating": 6.8,
+    "posterPath": "/3RVv8QtkoscSnbkfFKiDrF1CMXN.jpg",
+    "backdropPath": "/mZmxNM7XMMT1QroznAQWmRf7duP.jpg",
+    "description": "在俄罗斯的原始森林里有一条铁路从中穿过，铁路旁边有个小木屋，那里生活着曾经的马戏明星大狗熊米沙和人类小女孩玛莎，发生了一件又一件令人啼笑皆非的故事……\n\n俄罗斯动漫主题日上隆重推出的两个项目之一就是可爱的《玛莎和熊》系列动画片[2]  、图书和相关衍生品。可爱、伶俐的玛莎和憨态可掬的大熊以充满了童趣的故事、热闹轻松的情节、和活泼顽皮的表演。\n\n在我们忙碌的世界，我们不可能用孩子的眼睛看世界，我们的孩子常常也不能与父母交流他们所关心和感兴趣的事情。大人和小孩的这种差距被城市化过程中所形成的家庭关系所扩大。例如：我们必须面对在现代生活中父母对孩子的责任减弱，消费主义盛行和全球化所带来的社会问题。我",
+    "voteCount": 427,
+    "origin": [
+     "RU"
+    ],
+    "doubanRating": 9.3,
+    "ended": false,
+    "lastAirDate": "2026-10-23"
+   },
+   {
+    "tmdbId": 24425,
+    "id": 24425,
+    "title": "宠物宝贝环游记",
+    "mediaType": "tv",
+    "releaseDate": "2003-10-21",
+    "genreTitle": "动画,家庭,儿童",
+    "rating": 6.0,
+    "posterPath": "/gm87PlCjPeMzkU1guNuabWtVrPr.jpg",
+    "backdropPath": "/6ee3B8iWLhsPezxegr3XF0RwIuN.jpg",
+    "description": "　聪明伶俐的小猫咪可心、学识渊博的小狗木黑、能够将画面里的物体变为现实的神奇小鸡典典、渴望成为明星的淘气小青蛙聪聪、老实憨厚纯朴善良的小兔子唐义和天真浪漫，拥有公主梦的小鸭子莎莎，这六只可爱的小动物和小主人一起住在奶奶家，一大家子人过着相依为命热热闹闹的生活。  　　虽然小动物们非常的喜欢它们的小主人，但它们同样也异常的渴望看一看森林外面丰富多彩的世界。一次偶然中，小动物们得到了一个宝贵的机会得以走出森林，追寻马可波罗当年的足迹，进行环游世界的旅行，一路上，等待着它们的是数不清的艰难险阻，但同样的，它们收获的，是无法用价格来衡量的宝贵品质。",
+    "voteCount": 1,
+    "origin": [
+     "IT"
+    ],
+    "doubanRating": 9.3,
+    "ended": true,
+    "lastAirDate": "2004-04-13"
+   },
+   {
+    "tmdbId": 78579,
+    "id": 78579,
+    "title": "瑞奇宝宝",
+    "mediaType": "tv",
+    "releaseDate": "2015-11-13",
+    "genreTitle": "动画,家庭,儿童,喜剧",
+    "rating": 6.2,
+    "posterPath": "/taWaXQyjAprKiidndCgMb8zHYDh.jpg",
+    "backdropPath": "/hEbabqFa4cMisXJN07232mw1YWf.jpg",
+    "description": "　　在孩子们的卧室里，生活着五个可爱的瑞奇宝宝。他们性格各异，相处时也会发生些小摩擦；但他们总记得关心彼此、互相帮助，一起面对挑战，共同成长……暖心有爱的故事里还巧妙地融入了认知、社交、艺术、运动等启蒙内容，帮助宝宝开启他们特有的天赋，陪伴他们健康成长。",
+    "voteCount": 9,
+    "origin": [
+     "RU"
+    ],
+    "doubanRating": 9.3,
+    "ended": false,
+    "lastAirDate": "2023-10-01"
+   },
+   {
+    "tmdbId": 1319,
+    "id": 1319,
+    "title": "葫芦兄弟",
+    "mediaType": "tv",
+    "releaseDate": "1986-12-01",
+    "genreTitle": "动画,儿童",
+    "rating": 8.68,
+    "posterPath": "/4u6uFm0PmlTYBNkITHcY3HopZ7u.jpg",
+    "backdropPath": "/eZ4AgEEQkj72tw2te6qpxKesyay.jpg",
+    "description": "　　一个善良的老爷爷种了一棵葫芦树，在他的悉心照顾下，葫芦藤很快结出了七颗大葫芦。葫芦们都很有灵性，老爷爷来了他们争先恐后的叫爷爷，老爷爷十分开心。然而一天，山里的蛇精将老爷爷捉走了，葫芦们看着十分着急，却也无能为力。随后，葫芦们一个个开始成熟了，一天，最大的那个葫芦掉在地上，一个葫芦娃从里面蹦了出来。他向兄弟们挥挥手，决定单枪匹马闯蛇洞去救出爷爷。他能成功吗？",
+    "voteCount": 25,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "1986-12-01"
+   },
+   {
+    "tmdbId": 68506,
+    "id": 68506,
+    "title": "哪吒传奇",
+    "mediaType": "tv",
+    "releaseDate": "2003-06-01",
+    "genreTitle": "动画,儿童,科幻奇幻",
+    "rating": 8.3,
+    "posterPath": "/y4jF5ZVJv0pAiasXAVFype0wD4P.jpg",
+    "backdropPath": "/hRHzVxiUmsHJvNK9nMBG3Xydyyb.jpg",
+    "description": "大魔头石矶潜伏千年，伺机向正义力量反扑，她帮助残暴的纣王镇压天下的民众。正义力量期待着一个英雄的诞生，而石矶为了自己的阴谋 ，开始不断指使她的爪牙申公豹除掉哪吒。哪吒尚未出生，就不断遭遇危险，出生后，更是在一种异乎寻常的环境中奇迹般地成长起来。但是，在父母兄弟的身边，他一直都很快乐。",
+    "voteCount": 11,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2004-05-23"
+   },
+   {
+    "tmdbId": 340134,
+    "id": 340134,
+    "title": "米老鼠和唐老鸭",
+    "mediaType": "tv",
+    "releaseDate": "1986-10-26",
+    "genreTitle": "动画,儿童",
+    "rating": 10.0,
+    "posterPath": "/8AJoTKs1nQd1pd3WYH1aprCPKp5.jpg",
+    "backdropPath": "",
+    "description": "　　1984年，迪士尼与央视达成协议播放《米老鼠和唐老鸭》，这项合作受到了双方的隆重礼遇。当时迪士尼公司刚刚上任的CEOMichael Eisner （迈克尔·艾斯纳）亲自来北京，和当时国家广电部副部长一起出席了在长城饭店举行的发布会。艾斯纳当时曾说“《米老鼠和唐老鸭》进入 中国具有标志性意义。”\n\n　　迪士尼国际配音公司在中国进行了大量的配音甄选工作，最后由董浩担任米老鼠配音，李扬担任唐老鸭配音。\n\n　　该版《米老鼠和唐老鸭》自1986年起，在当时的中央电视台1套播出，每天15分钟。其中节目汇集了迪士尼1930年代的很多米老鼠卡通。该节目仅仅播出了1年。但是深深的影响了一代（甚至几代）中国人",
+    "voteCount": 1,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "1987-02-09"
+   },
+   {
+    "tmdbId": 35276,
+    "id": 35276,
+    "title": "围棋少年",
+    "mediaType": "tv",
+    "releaseDate": "2005-07-28",
+    "genreTitle": "动画,儿童,动作冒险",
+    "rating": 8.0,
+    "posterPath": "/6X9OPTspN8XWi0PJsbzEmCM2gus.jpg",
+    "backdropPath": "/mSZviyj3f681Zb3qoWkTAp8SOoW.jpg",
+    "description": "故事发生在明朝末年，倭寇入侵，围棋界也遭受了前所未有的撼动和打击，代表着正义的围棋精神和代表着邪恶的围棋精神激烈交锋，平静的表象之下弥漫着浓烈的硝烟。江流儿（徐刚 配音）被父亲寄养在凌云寺，在那里，江流儿展现出了杰出的围棋天赋，受到了老和尚圆德（王肖兵 配音）的赏识。\n\n江流儿的父亲江灵运身为朝廷官员，在调查妖刀王（袁国庆 配音）通寇一案时发现了其中的蹊跷，随后被暗杀，江流儿成为了孤儿。在圆德和尚的鼓励之下，江流儿正式走入了围棋界，决心参加界内最权威的比赛——围棋国手大赛。然而，单纯善良的江流儿不谙世事，遭到了西金棋院的利用，他就像棋坛中的一颗炸弹，散发出了无穷的破坏力。",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2009-12-13"
+   },
+   {
+    "tmdbId": 14525,
+    "id": 14525,
+    "title": "马丁的早晨",
+    "mediaType": "tv",
+    "releaseDate": "2003-01-01",
+    "genreTitle": "动画,儿童",
+    "rating": 6.6,
+    "posterPath": "/3SNDqkeLqMdtJ25YrtR0kwiuAUE.jpg",
+    "backdropPath": "/8HmnlwlljiC0h3TA4oc0SErUIs6.jpg",
+    "description": "可爱顽皮的小马丁，跟郭莫和罗娜是非常要好的朋友。他们之间发生了一连串丰富多彩的大冒险。每天早晨醒来，马丁都会被赋予一个新的角色，然后发生各种不同寻常的事情。",
+    "voteCount": 19,
+    "origin": [
+     "FR"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2024-01-08"
+   },
+   {
+    "tmdbId": 97915,
+    "id": 97915,
+    "title": "三毛流浪记",
+    "mediaType": "tv",
+    "releaseDate": "1984-01-01",
+    "genreTitle": "儿童,动画",
+    "rating": 7.333,
+    "posterPath": "/gwiMPTNGJOA4AzaMaiRhKBmbZsN.jpg",
+    "backdropPath": "/mAmtPT4fA3ELyRnlF7jdqlLldQk.jpg",
+    "description": "大大的脑袋，顶着三根头发，普通人家的小孩三毛原本拥有幸福的童年，然而战争却让他沦为无依无靠的孤儿。没有父母的孩子连黄狗、乌鸦都欺负得，危难时刻他得到了善良的打鱼老伯的救助，体会到了久违而短暂的幸福。好景不长，恶霸抢走他们的劳动果实，匪兵又残忍枪杀老伯。可怜的三毛再度沦为孤儿，在坟头跪别老伯后，瘦小的男孩漫无目的行走，辗转便来到了大都会上海。他梦想能在这座富庶先进的大城市里吃饱饭，可是此刻正值军阀、投机商人、大资本家、外国人、青帮流氓、骗子横行的旧社会，等待他的将会是什么……\n\n本片根据著名漫画家张乐平同名连环画改编。",
+    "voteCount": 6,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "1984-01-01"
+   },
+   {
+    "tmdbId": 18457,
+    "id": 18457,
+    "title": "鸭子侦探",
+    "mediaType": "tv",
+    "releaseDate": "2000-09-04",
+    "genreTitle": "悬疑,动画,儿童",
+    "rating": 7.6,
+    "posterPath": "/mmEXtiXeFFxhx8QqARqF4Z4srmx.jpg",
+    "backdropPath": "/kyk67QDt7RhMfnkGckMblnMbgWu.jpg",
+    "description": "《鸭子侦探》是彭戈、陈玉清执导，舒蓉、沈晓谦等配音的动画片，改编自罗伯特·夸肯布什的小说《鸭子侦探》，主要讲述了鸭子侦探梅拉德用她的聪明才智破获一桩又一桩案子的故事。\n\n该动画片在2000年由中国大陆和加拿大合作制作，中方制作单位是著名的上海美术电影制片厂及上海东方电视台，是一部经典的侦探题材的动画片。",
+    "voteCount": 7,
+    "origin": [
+     "CA",
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2001-09-19"
+   },
+   {
+    "tmdbId": 95020,
+    "id": 95020,
+    "title": "云彩面包",
+    "mediaType": "tv",
+    "releaseDate": "2010-09-11",
+    "genreTitle": "动画,儿童",
+    "rating": 6.0,
+    "posterPath": "/nUvkPBC9RirgYx8fssjyAVhnC2x.jpg",
+    "backdropPath": "/etxZyOeGHGQKm9TwpkCBJPGEdEZ.jpg",
+    "description": "一个阴雨天的早晨，一小朵云挂在树梢。好奇的孩子们发现了那朵奇怪的云，并小心翼翼的把它带给妈妈。妈妈用这朵云烘烤了一些非常美味的面包。孩子们吃下了面包，开始象云一样在空中飘。当孩子们把云做的面包带给他们正在上班的爸爸时，他们的想法才显露出来，从此爸爸就不会错过早餐了。",
+    "voteCount": 1,
+    "origin": [
+     "KR",
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2016-12-31"
+   },
+   {
+    "tmdbId": 118803,
+    "id": 118803,
+    "title": "宋代足球小将",
+    "mediaType": "tv",
+    "releaseDate": "2010-07-01",
+    "genreTitle": "动画,儿童",
+    "rating": 8.5,
+    "posterPath": "/jjxpsKsqAIXkiuWSj35QGX6dnGV.jpg",
+    "backdropPath": "/mIl1kP3iBwUv3z9MCX5jhothe3i.jpg",
+    "description": "　　宋皇徽寒宗赵佶深好蹴鞠，大奸臣高俅凭出色球技而被赏，得赐高官厚禄，但为己私利残害忠良、操纵蹴鞠胜负。北方金人强盛并举兵压境，提出以蹴鞠胜负决定国家存亡。高俅不顾国家利益和民族尊严，派杀手狙杀洪风、向流云等人。幸风、云二人在“太和楼”进身“齐云社”过程中苦练成“新月如钩”、“二人小出尖”、“昆仑三脚”等绝技，在好友索玉儿、金宝贝及高城侠女秋燕等人的帮助下，终于在生死存亡的危险关头，击败金人消除灭国之灾。并携徽宗特赐金靴举家避高俅追杀远走西域，传播中华蹴鞠文化于世界。",
+    "voteCount": 2,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.2,
+    "ended": false,
+    "lastAirDate": "2010-08-09"
+   },
+   {
+    "tmdbId": 4274,
+    "id": 4274,
+    "title": "Q版猫和老鼠",
+    "mediaType": "tv",
+    "releaseDate": "1990-09-08",
+    "genreTitle": "儿童,动画,喜剧",
+    "rating": 6.426,
+    "posterPath": "/v9A4SLL3JX6bmQ0M5U1vAdXLVxa.jpg",
+    "backdropPath": "/vLCIWnDNPC9bWDN7cAEMvTdqe1j.jpg",
+    "description": "许多朋友都对儿时收看的动画片《猫和老鼠》无比怀念，在网上搜索到的大多是米高梅版的《猫和老鼠》，片中的猫及老鼠都比我们儿时在央视观看的大一号。留在80后最美好记忆中的猫和老鼠动画片实际是这部Tom and Jerry Kids show.由美国福克斯电视台1990年9月8日首播，1993年8月2日停播，共65集。每集三个故事，除了猫和老鼠外还穿插有肚皮和肚饱的父子狗对战麦克老狼的故事。这部Tom and Jerry Kids show 相比以前的猫和老鼠版本减少了暴力镜头，人物之间趋向于使用各种物品巧妙对战，猫和老鼠的形象也有改变，他们更加卡通，个头变小，更像是两个小孩。",
+    "voteCount": 142,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "1993-12-04"
+   },
+   {
+    "tmdbId": 12225,
+    "id": 12225,
+    "title": "小猪佩奇",
+    "mediaType": "tv",
+    "releaseDate": "2004-05-31",
+    "genreTitle": "动画,儿童",
+    "rating": 6.512,
+    "posterPath": "/e7qeAsiGBSbu7dxTV3hf4jzjPvF.jpg",
+    "backdropPath": "/r9QAxAW2KGQaVnEOxXKJuZ6RSJe.jpg",
+    "description": "　　佩奇是一只可爱的粉红色小猪，她有一个名叫乔治的弟弟，乔治不喜欢吃蔬菜，最喜欢的东西是巧克力蛋糕和恐龙。猪爸爸有着一个胖胖的大肚子，在一家绘图公司上班，他的上司兔先生的女儿和佩奇同在一间幼儿园上学。猪妈妈喜欢做蛋糕，而它们一家人全部都喜欢的事情，就是穿上各自的靴子，在泥坑里跳来跳去！佩奇和乔治在幼儿园里有着一大群快乐的好朋友们，它们的老师是慈祥善良的羚羊夫人。在老师和朋友们的陪伴下，小猪佩奇的每一天都是如此的快乐和幸福！",
+    "voteCount": 778,
+    "origin": [
+     "GB"
+    ],
+    "doubanRating": 9.2,
+    "ended": false,
+    "lastAirDate": "2026-09-23"
+   },
+   {
+    "tmdbId": 105996,
+    "id": 105996,
+    "title": "蓝色小考拉",
+    "mediaType": "tv",
+    "releaseDate": "2006-11-20",
+    "genreTitle": "儿童,动画",
+    "rating": 0.0,
+    "posterPath": "/t3OBovIZ7GZEXt6h0fcPdbcoEKX.jpg",
+    "backdropPath": "/mYh3Ry8Cjw69EgjXUTPF3lYxO33.jpg",
+    "description": "超级可爱的「蓝色小考拉」，是由创造出知名的「Gaspard et Lisa」系列作品的法国夫妻档安.居特曼、乔治.哈朗斯勒本共同创作系列绘本，并由日本制作团队改编成电视动画，结合原作油画风格笔触搭以最新的3D动画技术。独特的油画笔触风彩，可爱的无尾熊造型，色彩鲜明的用色，加上主角贝贝迷糊可爱的个性，无不让人为之疯狂！\n\n贝贝充满童真和可爱的举动，围绕在朋友、爸爸、妈妈、爷爷、奶奶家族间，可爱的故事在充满热闹与好奇心的每一天里发生。作者藉由和小女儿玩耍、生活中发生的一些趣事及互动启发出创作灵感，比如贝贝穿反衣服、假日去上学等有趣状况，正如同小朋友们成长过程常发生的每日可爱反应。\n\n「蓝色小考拉」",
+    "voteCount": 0,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2017-12-27"
+   },
+   {
+    "tmdbId": 66149,
+    "id": 66149,
+    "title": "飞天小女警2016",
+    "mediaType": "tv",
+    "releaseDate": "2016-04-04",
+    "genreTitle": "喜剧,动画,动作冒险,儿童,家庭",
+    "rating": 5.0,
+    "posterPath": "/xfndhCwobrzQjXH0bkp6rPQBOQy.jpg",
+    "backdropPath": "/z460fWshQixsRXAvWwOhOT6HNEj.jpg",
+    "description": "Cartoon Network旗下经典动画系列飞天小女警又卷土重来啦！\n\n糖、香料和各种美好的东西，外加神秘的黑色化学物质「X」，花花（Blossom）、 毛毛（Buttercup）、泡泡（Bubbles）就这样诞生了，她们模样可爱，嫉恶如仇，守护着小镇村的安全与和平，誓与罪犯周旋到底……",
+    "voteCount": 95,
+    "origin": [
+     "US",
+     "HK"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2019-06-16"
+   },
+   {
+    "tmdbId": 32388,
+    "id": 32388,
+    "title": "班班和莉莉的小王国",
+    "mediaType": "tv",
+    "releaseDate": "2009-04-06",
+    "genreTitle": "儿童,动画,喜剧,家庭,科幻奇幻,动作冒险",
+    "rating": 6.1,
+    "posterPath": "/iJfBAzPNojxE3LTcUhrev7TR0eH.jpg",
+    "backdropPath": "/dtwKMr3wu0C8G81ZLyCk98DUskq.jpg",
+    "description": "　　班班和莉莉的小王国讲述的是在一片灌木从中的小王国里，莉莉是个魔法小仙女，还在学习使用魔法和飞翔，他最好的朋友班班，会制作各式物品。这个花园里的小城堡，每天都有新奇好玩的故事发生。等着你来探索和玩耍。",
+    "voteCount": 31,
+    "origin": [
+     "GB"
+    ],
+    "doubanRating": 9.2,
+    "ended": true,
+    "lastAirDate": "2025-11-20"
+   },
+   {
+    "tmdbId": 240467,
+    "id": 240467,
+    "title": "生肖传奇之十二生肖闯江湖",
+    "mediaType": "tv",
+    "releaseDate": "2012-01-01",
+    "genreTitle": "动画,儿童",
+    "rating": 0.0,
+    "posterPath": "/sJJTUxDr91VwPmQCZs1LJCr9SOF.jpg",
+    "backdropPath": "",
+    "description": "《生肖传奇之十二生肖闯江湖》共52集， 每集12分钟。全剧以玉帝委命灶王爷到凡 间寻找大地守护神开篇，精彩演绎了十二 生肖克服千难万险，经受重重考验，通 过泰山选圣，晋升为十二圣兽的传奇。\n\n　　玉帝任命灶王爷前往凡间寻找十二位大地 守护神，这让身居仙班末位的灶王爷诚惶 诚恐。他奉旨而行，却因为与老鼠小贼多 来米的误打误撞，将选圣一事昭告天下。 于是，故事的主角——十二生肖悉数登 场，他们怀着各自的向往和理想，奔赴选 圣赛场：泰山。\n\n　　风尘仆仆的十二生肖，历经风光迥异的地 方，领略风俗各异的民情，从一路的奇闻 趣事与艰难险阻中不断学习与领悟，成长 为品德高尚的典范。\n\n　　在泰山的选圣比武",
+    "voteCount": 0,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.1,
+    "ended": false,
+    "lastAirDate": "2012-01-01"
+   },
+   {
+    "tmdbId": 18352,
+    "id": 18352,
+    "title": "加菲猫的幸福生活",
+    "mediaType": "tv",
+    "releaseDate": "2009-11-02",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 6.6,
+    "posterPath": "/sMdaUqEHuqqwUZcuzmeCeXldUx4.jpg",
+    "backdropPath": "/fP8cKfxDbCBA8qGVlfGjk9j2S4H.jpg",
+    "description": "世界“第一猫”首登荧幕2005年是加菲猫的26岁生日。自从1978年6月19日问世以来，它就以三格漫画的形式登上了全世界2600种报纸，关于它的漫画共售出了1300万册，并且在全世界拥有2.6亿名热心读者。大概是因为它看破红尘、语出惊人的独特魅力和人性化的自由享乐主义，这个一脸傲气表情的猫，这只完全自由的猫，这只爱说风凉话、贪睡午觉、牛饮咖啡、大嚼千层面、见蜘蛛就扁、见邮差就穷追猛打的猫，成为了全世界最受欢迎的猫。经过25年漫长的等待，这只全世界最著名的猫科动物终于在2004年迎来了自己的银幕处女电影。\n\n作品讲述加菲猫和他的朋友们的故事。",
+    "voteCount": 129,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "2016-10-24"
+   },
+   {
+    "tmdbId": 4606,
+    "id": 4606,
+    "title": "加菲猫和他的朋友们",
+    "mediaType": "tv",
+    "releaseDate": "1988-09-17",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 7.319,
+    "posterPath": "/vBfusdJEOlAyKpvKeYYwoAlqZTF.jpg",
+    "backdropPath": "/6JRfdHYuwVsix08uFVxx9SWTjCK.jpg",
+    "description": "　　全身长着橙色皮毛的加菲猫是一只生长在大都会内一个平凡街区的猫儿，他天生具有哲人般的怪想法和似乎有无止境的旺盛食欲。比萨、猪肉卷、意大利面、蛋糕乃至各种无上美味且具含高热量高脂肪的食物都是加菲的最爱，而对于青菜、老鼠等等则嗤之以鼻。对他来说，美美的吃上一顿后再打个盹，这便是最完美的猫生。而那个身为漫画家的主人乔恩，毋宁说是老天专门派来服侍他的仆人；小狗欧弟则当仁不让是加菲解闷找乐的首选对象。加菲猫自私、小气、贪婪、懒惰、虚荣、自恋，可是却得到了全世界的宠爱……\n\n　　本片根据吉姆·戴维斯的同名漫画作品改编。",
+    "voteCount": 428,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "1994-12-10"
+   },
+   {
+    "tmdbId": 23022,
+    "id": 23022,
+    "title": "铁臂阿童木",
+    "mediaType": "tv",
+    "releaseDate": "1980-10-01",
+    "genreTitle": "动画,动作冒险,科幻奇幻,喜剧,家庭,儿童",
+    "rating": 7.794,
+    "posterPath": "/35njH3rPlE1THCHuxK5HHTE17KG.jpg",
+    "backdropPath": "/acbc6CYtxLi7LKHvocJrJ6sN1ML.jpg",
+    "description": "在科学技术省任职的天马博士的儿子飞雄，在车祸中身亡。天马痛失爱子，他尝试着按照儿子生前的模样制造了一个机器人——阿童木。并赋予它超常本领：10 万匹马力和7种武器，并带回科学省。后来在油轮上，阿童木被马戏团团长骗走；但马戏团里虐待机器人，他被科学省长官茶水博士赎出，取名“阿童木”。在以后的生活里，他有时候会因作为机器人而备受歧视，但他一直想在人类和机器人之间搭起友好的桥梁，并同恶势力做斗争。",
+    "voteCount": 97,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "1981-12-23"
+   },
+   {
+    "tmdbId": 286504,
+    "id": 286504,
+    "title": "奇妙小镇",
+    "mediaType": "tv",
+    "releaseDate": "2014-02-10",
+    "genreTitle": "剧情,家庭,儿童,喜剧,科幻奇幻",
+    "rating": 10.0,
+    "posterPath": "/vJxlrJwyqUJHFyieluyFzDqqMs.jpg",
+    "backdropPath": "",
+    "description": "《奇妙小镇》是中澳双方继1997年《神奇山谷》后再次共同研发的一部形态完全创新的儿童剧。本剧共52集，每集12分钟，目标观众2—5岁儿童。52集全部都将在中国拍摄。 前期准备和后期制作将在澳大利亚完成。全剧没有台词，所以不存在任何语言障碍，它的幽默和动作必然吸引全球适龄儿童观众。",
+    "voteCount": 1,
+    "origin": [
+     "AU",
+     "CN"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "2014-03-07"
+   },
+   {
+    "tmdbId": 70617,
+    "id": 70617,
+    "title": "姆明山谷",
+    "mediaType": "tv",
+    "releaseDate": "2019-02-25",
+    "genreTitle": "动画,儿童,家庭,科幻奇幻",
+    "rating": 7.4,
+    "posterPath": "/4sQTgDDUTpHXc94GvG3qFnPtmkv.jpg",
+    "backdropPath": "/yIt45RgZW33BGcxoVH3ahXyU5QW.jpg",
+    "description": "充满好奇心和理想主义的姆明一家，和一群富有想象力的朋友，将带领我们在神奇的姆明谷里进行田园诗般的探险。“姆明”是芬兰家喻户晓的动画形象，在世界范围内也颇有知名度——号称是芬兰最大宗的文化出口产品；它形似河马，性格天真、喜欢冒险。",
+    "voteCount": 24,
+    "origin": [
+     "FI"
+    ],
+    "doubanRating": 9.1,
+    "ended": false,
+    "lastAirDate": "2024-11-13"
+   },
+   {
+    "tmdbId": 101910,
+    "id": 101910,
+    "title": "像乌鸦一样思考",
+    "mediaType": "tv",
+    "releaseDate": "2013-04-07",
+    "genreTitle": "纪录,儿童",
+    "rating": 8.0,
+    "posterPath": "/xg3IXpnzFKPgOmmdaghlsphV7xr.jpg",
+    "backdropPath": "/pTBNnzfqYnOuFXK7xOAxfbhzinG.jpg",
+    "description": "乌鸦喝水这个故事，告诉了我们一个科学的方法，我们暂且叫这个方法为“乌鸦思考法”。这个方法分四个步骤：观察、假设、实验和评估。幽默的片段展示了科学方法的前三个步骤，而第四个步骤评估，则留给观众自己思考……",
+    "voteCount": 1,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.1,
+    "ended": false,
+    "lastAirDate": "2013-09-29"
+   },
+   {
+    "tmdbId": 232933,
+    "id": 232933,
+    "title": "福五鼠之战国风云",
+    "mediaType": "tv",
+    "releaseDate": "2012-09-19",
+    "genreTitle": "动画,儿童",
+    "rating": 0.0,
+    "posterPath": "/eVGF5qvLYBMnktl3XRacA750Hmt.jpg",
+    "backdropPath": "",
+    "description": "　《福五鼠之战国风云》讲述的是猫国，鼠国，狗国，獠牙国与无畏国之间的战斗。由于鼠国疆土扩展，福福鼠他们需要时常到边疆驻守。朝廷之上，鼠王由于年事已高，就安排了自己的近臣灰灰鼠来管理国家。可是由于灰灰鼠的疏忽，致使国内出现内乱。而后不久，猫国的残余獠牙部队发起叛乱。猫鼠叛军们联合在一起进攻鼠国和猫国，并建立了獠牙国。这片大陆的战火重新燃起。",
+    "voteCount": 0,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "2013-03-13"
+   },
+   {
+    "tmdbId": 618,
+    "id": 618,
+    "title": "小布与伟仔",
+    "mediaType": "tv",
+    "releaseDate": "2004-08-21",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 7.544,
+    "posterPath": "/58Ao40FU4uA35WUTyMcd6XdN1ns.jpg",
+    "backdropPath": "/1X7jac5eNqfjyka4zh6kaiJrsaX.jpg",
+    "description": "故事发生在他们两个历经一场滑稽坠机灾难，同时侥幸存活于亚马逊河雨林当中，在经历这一场不幸之后却对彼此的友情产生变化。这对老朋友在小布与伟仔在Cilligan岛相遇，两个人都试著去存活下来，于是他们对彼此都心术不良。Lola是一位可以让生活变得多彩多姿的丛林居住者，丛林之中还包括了跪计多端的领导者以及蟒蛇、巨嘴鸟双胞胎姊妹、水獭等等。《小布与伟仔》剧情充满著有趣与冒验、他们之间的友情正面临著一场最大的考验。",
+    "voteCount": 159,
+    "origin": [
+     "US"
+    ],
+    "doubanRating": 9.1,
+    "ended": true,
+    "lastAirDate": "2006-08-25"
+   },
+   {
+    "tmdbId": 65136,
+    "id": 65136,
+    "title": "巴巴爸爸",
+    "mediaType": "tv",
+    "releaseDate": "1974-10-02",
+    "genreTitle": "儿童,动画,家庭",
+    "rating": 7.0,
+    "posterPath": "/yjvw7XrK4ZbN4spOn11Ifdpo9iZ.jpg",
+    "backdropPath": "/yDiYzbR1AeflicG7r9C9u4IL76E.jpg",
+    "description": "在一户普通人家的院子里，某天地下长出一个圆滚滚的粉红色小球。随着时间的推移，小球变得越来越大，最终他破土而出，长成椭圆形的大个子，孩子们为他起名叫巴巴爸爸。巴巴爸爸乐观善良，他柔软的身体可以随心所欲变换任何形状。不久，他遇见通体黑色、美丽动人的巴巴妈妈，两人结婚生下了七个颜色各异、性格不同的孩子，分别是巴巴祖、巴巴拉拉、巴巴利波、巴巴伯、巴巴贝尔、巴巴布莱特、巴巴布拉伯。巴巴爸爸一家和人类们和谐相处，过着充满快乐和惊奇的生活。",
+    "voteCount": 30,
+    "origin": [
+     "FR",
+     "US"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "1977-01-01"
+   },
+   {
+    "tmdbId": 19612,
+    "id": 19612,
+    "title": "魔神英雄传",
+    "mediaType": "tv",
+    "releaseDate": "1988-04-16",
+    "genreTitle": "动画,动作冒险,儿童,科幻奇幻",
+    "rating": 7.3,
+    "posterPath": "/oSVdZflIxwS3SAGwB8MdN4iYGsq.jpg",
+    "backdropPath": "/hb96dbC0aRwVpboLTilg6cAqrIE.jpg",
+    "description": "奇幻世界左开山（创界山）众神云集，山分为七层，然罪恶之神多古达统治了这个世界后，其邪恶部众把守左开山各层要地。黑暗降临，连美丽的彩虹也变成了灰色。四年级小学生战部渡（瓦塔诺）在神明的召唤下进入奇幻世界，他操纵着龙神丸与虎王、剑部施巴拉古大师以及忍部火美子（希米格）等好友为恢复左开山的光明，与多古达的暗黑军团展开一连串激烈的战斗。",
+    "voteCount": 17,
+    "origin": [
+     "JP"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "1998-09-17"
+   },
+   {
+    "tmdbId": 106221,
+    "id": 106221,
+    "title": "熊出没之秋日团团转",
+    "mediaType": "tv",
+    "releaseDate": "2016-06-09",
+    "genreTitle": "动画,儿童",
+    "rating": 8.0,
+    "posterPath": "/vuO393tUHR5S2TGioXX0dvoqnBs.jpg",
+    "backdropPath": "/ocNm2Nlxc9qNBRl2rlqK1XW6Tzn.jpg",
+    "description": "在秋天的森林里熊大熊二和光头强之间发生的和秋季有关的系列故事，如赏红枫、处理落叶、森林防火等，为了阻止光头强破坏森林，保卫自己的家园，以熊大熊二为首的丛林动物们和光头强继续展开保卫森林的斗争。",
+    "voteCount": 1,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "2017-05-04"
+   },
+   {
+    "tmdbId": 72469,
+    "id": 72469,
+    "title": "熊出没之夏日连连看",
+    "mediaType": "tv",
+    "releaseDate": "2016-02-13",
+    "genreTitle": "动画,儿童",
+    "rating": 9.3,
+    "posterPath": "/fnfTnjQ6OtbDyLDFbXmOB22EmjC.jpg",
+    "backdropPath": "/vjEOKOwUZCcP3qHpzHrW8gfKN7g.jpg",
+    "description": "本片延续该系列动画片轻松搞笑的风格，讲述了两头熊——熊大、熊二和光头强之间发生的保护森林和盗砍盗伐的搞笑环保大战。本片主要讲述的是在夏天的森林里熊大熊二和光头强之间发生的和夏季相关的搞笑故事，譬如夏季时令水果，游泳，潜水，自制电风扇等等。",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "2017-02-04"
+   },
+   {
+    "tmdbId": 155953,
+    "id": 155953,
+    "title": "弹珠传说",
+    "mediaType": "tv",
+    "releaseDate": "2010-10-01",
+    "genreTitle": "动画,动作冒险,剧情,儿童,科幻奇幻",
+    "rating": 8.833,
+    "posterPath": "/4Dwn10h7XsZ7TK8TOAZrtOV9iR8.jpg",
+    "backdropPath": "/mQ0hpCvX3cZSPEztXiVY0rdTgJj.jpg",
+    "description": "弹珠传说是由重庆视美动画艺术有限责任公司和广州天贝玩具公司联手打造的广州首部产业动画片，共有52集，由李勇、赖自强等人制作，讲述的是一群热血的弹珠战士，凭借弹珠战机的力量和自己不懈的努力，不断成长起来，最终击败邪恶的鬼伯爵的故事。",
+    "voteCount": 6,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "2010-10-26"
+   },
+   {
+    "tmdbId": 158190,
+    "id": 158190,
+    "title": "中国古诗词动漫",
+    "mediaType": "tv",
+    "releaseDate": "2017-01-23",
+    "genreTitle": "动画,儿童",
+    "rating": 9.5,
+    "posterPath": "/vKo566geZOVTC6DpwnQwFuAhWFu.jpg",
+    "backdropPath": "/aPX7WB1JgG9ZMonZRkLdkidRvm0.jpg",
+    "description": "“中国唱诗班”系列动画由中共嘉定区委宣传部投资出品，已列为嘉定800年重点项目之一。这批动画完全由中国青年团队独立原创手绘，在故事、场景、人物、服饰方面都根据历史文献，进行反复考证修改，以期能在细节上最大程度还原当时历史情景，使影片不仅成为一个有故事的动画作品，更成为一个可以管窥一个时代风貌的绘卷。",
+    "voteCount": 4,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.0,
+    "ended": false,
+    "lastAirDate": "2022-01-07"
+   },
+   {
+    "tmdbId": 105189,
+    "id": 105189,
+    "title": "镜花缘",
+    "mediaType": "tv",
+    "releaseDate": "1991-01-01",
+    "genreTitle": "动画,儿童,科幻奇幻",
+    "rating": 7.5,
+    "posterPath": "/9NLsbSGXUXDtrrjcYnDFiRklnsl.jpg",
+    "backdropPath": "/plYLTrqmsW9q9ueE8tTzwS7JY9e.jpg",
+    "description": "唐武皇时期，秀才唐敖科举失意，心怀抑郁。在妻兄林之洋的邀请下，他随船队出海经商，四海巡游。造访了君子国、女儿国、大人国、两面国、无肠国、穿胸国等民俗各异的国家，一路发生许多刺激和有趣的事情。",
+    "voteCount": 2,
+    "origin": [
+     "CN"
+    ],
+    "doubanRating": 9.0,
+    "ended": true,
+    "lastAirDate": "1991-01-01"
+   }
+  ],
+  "csm": [
+   {
+    "tmdbId": 2153,
+    "id": 2153,
+    "title": "亚瑟小子",
+    "mediaType": "tv",
+    "releaseDate": "1996-10-07",
+    "genreTitle": "动画,喜剧,儿童,家庭",
+    "rating": 6.975,
+    "posterPath": "/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+    "backdropPath": "/5k3JpB88vubqYVSHHiAhk2T8z17.jpg",
+    "description": "《亚瑟小子》主要从真实生活中取材，呈现的主题是幼儿园及小学儿童在成长中经常会面对的苦恼或麻烦，如外表或是心理、生理发展，以及有关友谊、家庭、学 校，甚至宠物的问题，阿瑟与家人、同学的写实互动，加上幽默、有趣、好玩的故事情节，深深的吸引孩子们。1976年《我爱大鼻子》出版，开启了〈阿瑟小子〉绘本系列，马克·布朗一手包办写作与绘画，不仅绘本深受欢迎，在美 国销售超过6千万册，并多次荣登《纽约时报》畅销榜首；1996年，阿瑟的故事搬上美国公共电视屏幕，不但成为该时段的收视冠军，阿瑟更成为家喻户晓的卡 通人物，是公共电视最受欢迎的招牌节目之一，更创下五度荣获美国电视卡通「艾美奖」的殊荣。",
+    "voteCount": 201,
+    "origin": [
+     "US",
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-02-21",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 3474,
+    "id": 3474,
+    "title": "神勇小白鼠",
+    "mediaType": "tv",
+    "releaseDate": "1981-09-28",
+    "genreTitle": "动画,儿童,喜剧,家庭",
+    "rating": 7.087,
+    "posterPath": "/1MLDMC8tsf92h8H920TGemN0PUo.jpg",
+    "backdropPath": "/5WIsLsYbhZA9xe8vQmHXDQFrVTH.jpg",
+    "description": "追随间谍神勇小白鼠和他笨拙助手彭福尔德完成环球飞行探险之旅，并挫败敌人的邪恶计划。",
+    "voteCount": 75,
+    "origin": [
+     "GB"
+    ],
+    "ended": true,
+    "lastAirDate": "1992-03-19",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 64401,
+    "id": 64401,
+    "title": "朵拉和朋友们",
+    "mediaType": "tv",
+    "releaseDate": "2014-08-18",
+    "genreTitle": "动画,儿童",
+    "rating": 7.906,
+    "posterPath": "/twesBvM3jIvKLwqnJxJTpEDV21q.jpg",
+    "backdropPath": "/lfGb1cnFlgqsksnFtB0CBpGw6Rs.jpg",
+    "description": "准备好和朵拉与朋友们一起进行城市大冒险吧！朵拉现在长大了！她搬到了一个个美丽的海边大都会Playa Verde，进入了一所多元化的新学校，而且比以往更加忙碌。她也遇到了一批新的朋友，他们分享学习和探索热情， 一起踏上在城市…",
+    "voteCount": 16,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2017-02-08",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 67175,
+    "id": 67175,
+    "title": "艾莲娜公主",
+    "mediaType": "tv",
+    "releaseDate": "2016-07-22",
+    "genreTitle": "动画,儿童,科幻奇幻,动作冒险",
+    "rating": 6.4,
+    "posterPath": "/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
+    "backdropPath": "/7xO1zDXvTZAqccijxA77gMNkR87.jpg",
+    "description": "很久很久以前，艾琳娜公主为了对抗霸占阿瓦拉王国的邪恶女巫，并保证外祖父母及妹妹伊莎贝尔，于是将一家人封印在阿瓦拉宝石之中。数十年后，苏菲亚公主意外发现阿瓦拉宝石的秘密，并且打破了封印，释放出艾琳娜公主一家人，帮助他们回到阿瓦拉王国。虽然艾琳娜是王位的合法继承人，但因为她只有16岁，所有由皇室的亲友担任顾问，协助艾琳娜治理国家。在熟悉王国各项事务的过程中，艾琳娜公主更进一步了解，成为伟大领导人所具备的品质。",
+    "voteCount": 89,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2020-08-23",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 124747,
+    "id": 124747,
+    "title": "埃莉诺想知道为什么",
+    "mediaType": "tv",
+    "releaseDate": "2020-09-07",
+    "genreTitle": "儿童,动画,家庭",
+    "rating": 7.0,
+    "posterPath": "/3MEwgOMnsTfuOHcPoX8hAOKrKYn.jpg",
+    "backdropPath": "/jxA4VAeT6fA11OjmeQ8EsrzzVCw.jpg",
+    "description": "《埃莉诺想知道为什么》是一部面向学龄前儿童的动画教育电视节目，由加拿大的动画公司Sinking Ship Entertainment和美国的PBS Kids联合制作。该剧于2020年9月7日在PBS Kids首播，迅速赢得了广泛的好评。节目的创作目的是通过有趣的故事和互动活动激发孩子们的好奇心和科学探索精神。\n\n节目围绕着一个充满好奇心的小兔子埃莉诺·旺德尔（Elinor Wonders Why）展开。埃莉诺与她的朋友们——聪明的蝙蝠艾瑞（Ari）和勤奋的象艾丽（Olive）——一起在他们的小镇进行各种探索和冒险。他们通过观察周围的自然环境，提出各种问题并寻找答案，从而学习科学原理和解决问题的",
+    "voteCount": 4,
+    "origin": [
+     "CA"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-08-21",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 282727,
+    "id": 282727,
+    "title": "大女孩歌蒂",
+    "mediaType": "tv",
+    "releaseDate": "2025-02-13",
+    "genreTitle": "动画,儿童",
+    "rating": 9.0,
+    "posterPath": "/rs7mfQu7fxvmiICK1HKbDT29Z3V.jpg",
+    "backdropPath": "/nk9hdDHnlu16qkgFxy90tKdQN1M.jpg",
+    "description": "跟着戈尔迪一起体验大大的冒险，看她和好友们为她心爱的小镇波伊森堡带来满满活力。他们一同学习到与众不同是件值得庆祝的事，并且充满欢乐。",
+    "voteCount": 2,
+    "origin": [
+     "CA"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-02-13",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 104752,
+    "id": 104752,
+    "title": "Hero Elementary",
+    "mediaType": "tv",
+    "releaseDate": "2020-06-01",
+    "genreTitle": "动画,儿童",
+    "rating": 4.4,
+    "posterPath": "/xLKgTnQPJ5TLN7AxBtfmLuVE790.jpg",
+    "backdropPath": "/htqz43W5fPrSdmrWB3dNyG45l32.jpg",
+    "description": "",
+    "voteCount": 5,
+    "origin": [
+     "CA",
+     "FI"
+    ],
+    "ended": false,
+    "lastAirDate": "2021-07-14",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 219779,
+    "id": 219779,
+    "title": "百变马丁",
+    "mediaType": "tv",
+    "releaseDate": "2015-12-15",
+    "genreTitle": "动画,儿童,剧情",
+    "rating": 8.7,
+    "posterPath": "/mARR5e6egBNSt87Ad6bhI6Fh7rw.jpg",
+    "backdropPath": "/eGlzynULE0e7pyEB8qrlyLc1ALb.jpg",
+    "description": "《百变马丁》上海今日动画影视文化有限公司旗下的电视剧系列动画片。是克劳德·普罗黛、Claude Prothée的电视动画片《马丁的早晨》的续集，也叫做该动画的第二部，但版权已被中国购买。\n\n《百变马丁》保留了上一系列风趣幽默的故事风格和跌宕起伏的情节设定。但是在故事内容上较前部更为饱满充实，全篇扩展到每集24分钟。讲述了一个7岁的小男孩马丁，每天早上醒来后，都会化身一个新的角色，从而开展一段完全不同的奇幻冒险的故事。",
+    "voteCount": 3,
+    "origin": [
+     "CN"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-01-03",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 3746,
+    "id": 3746,
+    "title": "Maya & Miguel",
+    "mediaType": "tv",
+    "releaseDate": "2004-10-11",
+    "genreTitle": "动画,儿童",
+    "rating": 6.6,
+    "posterPath": "/yZ26YNWZzQrufXhd9QLAoBh2DqQ.jpg",
+    "backdropPath": "/odejmBx5P5loWx89wiFit1W3DJr.jpg",
+    "description": "",
+    "voteCount": 7,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2007-10-10",
+    "csmAge": 5
+   },
+   {
+    "tmdbId": 100114,
+    "id": 100114,
+    "title": "狗狗爱看书",
+    "mediaType": "tv",
+    "releaseDate": "2020-03-02",
+    "genreTitle": "动画,儿童",
+    "rating": 0.0,
+    "posterPath": "/3yxc0Wgc1c5x0B4URWrN8eTzjx.jpg",
+    "backdropPath": "/sGW7IWylL2LrDEsSPEVdTdjtwvC.jpg",
+    "description": "狗狗爱读书是BBC Cbeebies在2021年推出的最新幼儿动画片。\n\n每集时长大概7分钟，高清1080P内嵌英文字幕。\n\n适合0-6岁的低龄英语启蒙小朋友。",
+    "voteCount": 0,
+    "origin": [
+     "GB"
+    ],
+    "ended": false,
+    "lastAirDate": "2020-06-15",
+    "csmAge": 4
+   },
+   {
+    "tmdbId": 105034,
+    "id": 105034,
+    "title": "儿歌童谣城",
+    "mediaType": "tv",
+    "releaseDate": "2020-06-19",
+    "genreTitle": "儿童,动画,家庭",
+    "rating": 7.3,
+    "posterPath": "/k2eRTQDUg2OkYao3Po6Rydlm7JF.jpg",
+    "backdropPath": "/xh0wp9cF7KDRsisMLBwp0j8qSbn.jpg",
+    "description": "在这个充满童谣角色的小镇中，两名爱玩爱闹的伙伴黛西和柯尔用音乐和想象力解决问题。",
+    "voteCount": 7,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2021-06-15",
+    "csmAge": 4
+   },
+   {
+    "tmdbId": 195407,
+    "id": 195407,
+    "title": "动物神探队",
+    "mediaType": "tv",
+    "releaseDate": "2022-04-12",
+    "genreTitle": "儿童,动画",
+    "rating": 7.9,
+    "posterPath": "/gKAPFRnjGeSf7hg5diQ49ZE00UY.jpg",
+    "backdropPath": "/nVvn89XVd5IRLbcra5BcYcWbH9I.jpg",
+    "description": "特工萨姆和凯特运用侦探技能、科学知识与酷炫装备，穿梭于世界各地，解开动物王国的种种谜团。",
+    "voteCount": 17,
+    "origin": [
+     "CN",
+     "GB",
+     "US",
+     "FR"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-02-09",
+    "csmAge": 4
+   },
+   {
+    "tmdbId": 58728,
+    "id": 58728,
+    "title": "Bali",
+    "mediaType": "tv",
+    "releaseDate": "2006-04-09",
+    "genreTitle": "动画,儿童",
+    "rating": 7.3,
+    "posterPath": "/1ETu7RMwXfCNKyxJnFaKYrQMDrf.jpg",
+    "backdropPath": "/xLCSqugqjBUoPr7lFpRG3R28L0m.jpg",
+    "description": "",
+    "voteCount": 3,
+    "origin": [
+     "FR",
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "2019-01-01",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 4620,
+    "id": 4620,
+    "title": "灵异之城",
+    "mediaType": "tv",
+    "releaseDate": "2006-07-18",
+    "genreTitle": "科幻奇幻,喜剧,剧情",
+    "rating": 7.728,
+    "posterPath": "/4twJxponEgleV4WPUayhSBZ9Ia8.jpg",
+    "backdropPath": "/8MQeyFsWrp2ILjbumtxrinmk7t4.jpg",
+    "description": "总统授权在偏远的大西洋西北进行一个住宅区发展计划。这是一个保护并且照料美国最有价值的脑力资源的地方。在那儿，我们国家最伟大的思想家，超级天才们致力于创造科学成就的新纪元，而他们的生活和工作会得到非常好的支持氛围。最好的建筑师和规划师们被委任为这些天才们设计一个受欢迎的地方定居。这个地方能为他们的孩子提供最好的教育，最好的医疗服务，最好的生活福利设施以及生活质量。这个社区的建设堪与美国最优美的田园风光小镇相媲美。只是它们之间有个重要的区别：这个小镇不会出现在任何地图上。至少无一不是被五角大楼划分于“只有眼睛”之类。  就这样尤利卡小镇诞生了。但是对于所有熟知小镇的人来说。小镇拥有一切，但没有秩序",
+    "voteCount": 770,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-07-16",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 113098,
+    "id": 113098,
+    "title": "圣提亚哥的海洋冒险",
+    "mediaType": "tv",
+    "releaseDate": "2020-10-09",
+    "genreTitle": "儿童,动作冒险",
+    "rating": 8.7,
+    "posterPath": "/3JgAFdomTwIweaopbWAvB0GJA0P.jpg",
+    "backdropPath": "/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
+    "description": "",
+    "voteCount": 6,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2023-07-27",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 129604,
+    "id": 129604,
+    "title": "阿达想当科学家",
+    "mediaType": "tv",
+    "releaseDate": "2021-09-28",
+    "genreTitle": "儿童,动画,喜剧,家庭",
+    "rating": 6.2,
+    "posterPath": "/zDBZxrPPrmvreG4SzQFosxcJsXQ.jpg",
+    "backdropPath": "/5VoPO0cVyPxeNSonjTO3u6mXAXZ.jpg",
+    "description": "　　小科学家阿达·崔思和两位最好的朋友提出一个个重要的问题，并一起努力发掘一切事物的真相！",
+    "voteCount": 12,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2023-04-22",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 70437,
+    "id": 70437,
+    "title": "故事机器人都知道",
+    "mediaType": "tv",
+    "releaseDate": "2016-08-12",
+    "genreTitle": "儿童,动画",
+    "rating": 7.0,
+    "posterPath": "/6IY8bmJcUGmgcB9ERnx8hLw7Qz5.jpg",
+    "backdropPath": "/947dkEryFtsyO0pNlVRJV53ZbEb.jpg",
+    "description": "五只好奇心旺盛的小动物为孩子们的一堆「为什么」寻找答案，像是夜晚是如何形成的，或着我们为什么需要刷牙。",
+    "voteCount": 13,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2019-08-02",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 39107,
+    "id": 39107,
+    "title": "泡泡孔雀鱼",
+    "mediaType": "tv",
+    "releaseDate": "2011-01-24",
+    "genreTitle": "动画,家庭,儿童",
+    "rating": 7.5,
+    "posterPath": "/mxZOTFDGsvQ7YD2zxWrWVInqBxw.jpg",
+    "backdropPath": "/rtcczrybvkMYid4KkqPPLB9GHlY.jpg",
+    "description": "《泡泡孔雀鱼》是一个集音乐、舞蹈、娱乐为一体的儿童动画，是北美最受欢迎的学龄前动画之一。讲述的是一群学龄前儿童在水下城市Bubbletucky中的各种经历。",
+    "voteCount": 54,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2023-06-30",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 30778,
+    "id": 30778,
+    "title": "恐龙列车",
+    "mediaType": "tv",
+    "releaseDate": "2009-09-07",
+    "genreTitle": "动画,儿童,科幻奇幻",
+    "rating": 6.491,
+    "posterPath": "/w2g5siiEMMzhZvdWl4rRk2gXLMC.jpg",
+    "backdropPath": "/zgrh4yjS6ckFirxKyz7XtKUsrBs.jpg",
+    "description": "　　《恐龙列车》是由美国PBS电视台针对学龄前儿童推出的一个知识性冒险节目，是Jim Henson公司继《科学小子西德》之后制作的第二部CGI动画片。节目趣味性强，让小朋友在玩乐中了解生命科学，自然学和古生物学。 每集介绍一种恐龙，美式发音适合5-10岁小朋友。",
+    "voteCount": 53,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-09-12",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 228272,
+    "id": 228272,
+    "title": "Milo",
+    "mediaType": "tv",
+    "releaseDate": "2024-01-05",
+    "genreTitle": "肥皂剧,剧情",
+    "rating": 8.7,
+    "posterPath": "/x5B0Y2yvMmLFNcj08V724oMu9am.jpg",
+    "backdropPath": "/xavHGCzcYrAsrevxLnwDKUnJhzd.jpg",
+    "description": "",
+    "voteCount": 3,
+    "origin": [
+     "BE"
+    ],
+    "ended": true,
+    "lastAirDate": "2025-10-23",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 1812,
+    "id": 1812,
+    "title": "小皮大世界",
+    "mediaType": "tv",
+    "releaseDate": "2004-04-12",
+    "genreTitle": "动画,儿童",
+    "rating": 8.5,
+    "posterPath": "/rAtl1zWSg8c7jsb36vwJGTTA9PE.jpg",
+    "backdropPath": "/eEEGpeoudYtUjGC8G0gGSQ0eXZD.jpg",
+    "description": "《小皮大世界》是针对2-6岁儿童培养科学探索精神及好奇心而专门制作的STEAM教育动画。\n\n池塘里、废弃的罐头盒和树丛中住着一只自以为是的蓝色小鸭-胖克、一只心地善良的黄色小鸡-小皮，和一只精明有智慧的红色知更 鸟-小布。三个性格不同但感情要好的朋友每天都会遇到很多新奇有趣的事情，每当遇到困难时，三个要好的朋友都会团结起来一起去克服。在解决问题的同时，小皮、胖克和小布也学习到了很多新的知识，体验到了许多快乐",
+    "voteCount": 14,
+    "origin": [
+     "CA",
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2011-10-14",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 62694,
+    "id": 62694,
+    "title": "佩格和小猫",
+    "mediaType": "tv",
+    "releaseDate": "2013-10-07",
+    "genreTitle": "儿童,动画",
+    "rating": 7.3,
+    "posterPath": "/lLLoF9lYMsEq4jPBNczkrCwVjrR.jpg",
+    "backdropPath": "/a7kYIsyUVVq7kX7FiZN11PLG6F4.jpg",
+    "description": "　　学龄前儿童动画片《佩格和小猫》的主人公是一名可爱有活力的小女孩佩格和她的好朋友小猫，动画根据2012年出版的儿童图书“The Chicken Problem”改编，讲述了佩格和她的小猫运用基础数学知识和方法解决一个又一个挑战的故事。她们的冒险遍及遥远的大陆、大都市的艺术中心和形形色色的宇宙空间。动画告诉观众们，孩子们领略数学的魅力永远不会嫌早。",
+    "voteCount": 13,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2018-04-27",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 282797,
+    "id": 282797,
+    "title": "Phoebe & Jay",
+    "mediaType": "tv",
+    "releaseDate": "2026-02-03",
+    "genreTitle": "动画,儿童",
+    "rating": 5.5,
+    "posterPath": "/50qaNqtIHj0Fst11e8ihfsyF7DS.jpg",
+    "backdropPath": "/n3R9bPND5sZbGri4ikeJYN7Z0UC.jpg",
+    "description": "",
+    "voteCount": 2,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-02-03",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 10048,
+    "id": 10048,
+    "title": "Reading Rainbow",
+    "mediaType": "tv",
+    "releaseDate": "1983-06-06",
+    "genreTitle": "儿童",
+    "rating": 8.34,
+    "posterPath": "/ndlSMn2zCP6MNIp6OYexGAa1Yj1.jpg",
+    "backdropPath": "/9kNBDpilniJFSOM0ciq12XUduRF.jpg",
+    "description": "",
+    "voteCount": 53,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2006-11-10",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 14766,
+    "id": 14766,
+    "title": "超级为什么",
+    "mediaType": "tv",
+    "releaseDate": "2007-09-03",
+    "genreTitle": "动画,家庭,儿童",
+    "rating": 7.2,
+    "posterPath": "/lJttSVfKx56a2wN2pg2yR4IHzwy.jpg",
+    "backdropPath": "/U9VKLLo9IeQU1aQAOA6s4Na5Pc.jpg",
+    "description": "Super Why是一次次的惊奇发现大探险哦！每次节目有24分钟长，故事发生在一个叫\"故事书\"的村庄里，而这个村庄，猜猜在哪里？就在一座儿童图书馆的书架后面！在这座村庄里，住着图书馆里那些故事书中的所有童话人物，比如你认识的小红帽；三只小猪；豌豆公主；杰克和他的豆茎……不过，在这个村庄里，这些可爱的童话人物又有了新的故事啦！一起跟着这些可爱的立体3D动画人物走进Super Why吧。",
+    "voteCount": 20,
+    "origin": [
+     "CN",
+     "US",
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "2016-05-28",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 31623,
+    "id": 31623,
+    "title": "数学城小兄妹",
+    "mediaType": "tv",
+    "releaseDate": "2010-01-25",
+    "genreTitle": "动作冒险,动画,儿童,科幻奇幻",
+    "rating": 7.9,
+    "posterPath": "/y090DrGOIK5LyrCq3GeA8TZZ4lY.jpg",
+    "backdropPath": "/pv51XFR2XdIGCXgoTxLVCxZH8IM.jpg",
+    "description": "　　《数学城小兄妹》是美国尼克公司制作的一套音乐幻想儿童动画系列，旨在增强学龄前儿童对数学概念的理解。采用二维和三维电脑动画，辅以真人效果，将图案、数字和形状的知识融入动画，帮助幼儿用数学方法解决日常生活问题。色彩感极强，适应学龄前儿童心理。",
+    "voteCount": 52,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2015-04-24",
+    "csmAge": 3
+   },
+   {
+    "tmdbId": 32037,
+    "id": 32037,
+    "title": "字母积木",
+    "mediaType": "tv",
+    "releaseDate": "2010-01-25",
+    "genreTitle": "动画,儿童,家庭",
+    "rating": 0.0,
+    "posterPath": "/3gsOZxmm8CElNdBZokCOEnxfIzT.jpg",
+    "backdropPath": "/aGiPOpWZMF1hFYIpjUR2NZe8gpL.jpg",
+    "description": "《字母积木》是由BBC的儿童教育频道CBeebies专门为3-6岁宝宝英语启蒙，学习自然拼读而制作的动画片。采用寓教于乐的方式让孩子接触自然拼读并产生拼读意识，并水到渠成的产生拼读意识；每个字母都是故事里面的人物角色，这些字母通过不同的组合给孩子们展示了一个个非常有趣的单词魔法。每一集都有一个小故事。通过这些故事，帮助学前儿童建立基本的拼读意识，同时也宣扬了友情、互助等；第一季的第一集是字母总体介绍，其他每集都介绍一个字母的常见发音及如何组合元音和辅音进行自然拼读。让小朋友观看，也可一起感受自然拼读的乐趣。",
+    "voteCount": 0,
+    "origin": [
+     "GB"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-05-30",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 114718,
+    "id": 114718,
+    "title": "可可瓜儿歌",
+    "mediaType": "tv",
+    "releaseDate": "2020-05-31",
+    "genreTitle": "动画,儿童",
+    "rating": 6.3,
+    "posterPath": "/7gliOqwY7YwFAxrjfMVcryuvnW.jpg",
+    "backdropPath": "/AbX8RjDxs29PYTpZgpBLpuTxQrN.jpg",
+    "description": "在CoComelon，我们的主要目标是让具有娱乐性和教育性的儿童视频，让全家能够一起参与，使得幼儿教育变得更加有趣。我们精美的3D动画和美妙动听的歌曲创造了一个以幼儿的日常体验为中心的世界。除了帮助儿童学习字母，数字，动物的声音，颜色等以外，这些视频传授了亲社会的生活课程，为父母提供了一个机会让他们在与孩子一起观看，教书和游戏。",
+    "voteCount": 38,
+    "origin": [
+     "GB",
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-09-16",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 209710,
+    "id": 209710,
+    "title": "可可瓜儿歌街",
+    "mediaType": "tv",
+    "releaseDate": "2023-11-17",
+    "genreTitle": "动画,儿童",
+    "rating": 7.4,
+    "posterPath": "/l5SRYNMkc8NOxQe0E0jNUrdxOR6.jpg",
+    "backdropPath": "/2lzsmQw7IQFuhngIRIp3aocEwyC.jpg",
+    "description": "在这部剧情驱动的剧集中，与你最喜爱的“可可瓜”角色一起踏上富有想象力的冒险之旅，探索他们的情感和周围的世界。",
+    "voteCount": 32,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-12-01",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 235997,
+    "id": 235997,
+    "title": "迪迪与好友的绿野仙踪",
+    "mediaType": "tv",
+    "releaseDate": "2024-02-05",
+    "genreTitle": "儿童,动画,科幻奇幻",
+    "rating": 3.0,
+    "posterPath": "/kgqmtBUy8IUVwoMrqwoj6oy8zGO.jpg",
+    "backdropPath": "/q53nYvorj8kJAGYywWRT5EaKoTM.jpg",
+    "description": "一个名叫小迪的平凡小孩被一把神秘钥匙送到了奥兹国，她由此踏上了拯救魔法的音乐之旅，还成为了这个故事里的小英雄。",
+    "voteCount": 1,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-05-20",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 133152,
+    "id": 133152,
+    "title": "和奥蒂斯合作吧",
+    "mediaType": "tv",
+    "releaseDate": "2021-10-08",
+    "genreTitle": "动画,儿童",
+    "rating": 6.6,
+    "posterPath": "/fNJHsDr3qB0gJxaGpl6vnfzG2ey.jpg",
+    "backdropPath": "/rHLs2Q9JWMFbEORqwKbFv278XL7.jpg",
+    "description": "欢迎来到龙山奶牛场，拖拉机奥蒂斯和他的朋友们的家。奥蒂斯可能很小，但他有一颗博大的心。每当他看到有需要的朋友时，他都会踩刹车看看出了什么问题，然后采取行动来帮助他们。",
+    "voteCount": 44,
+    "origin": [
+     "IE"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-09-30",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 125991,
+    "id": 125991,
+    "title": "Hello, Jack! The Kindness Show",
+    "mediaType": "tv",
+    "releaseDate": "2021-11-04",
+    "genreTitle": "家庭",
+    "rating": 5.5,
+    "posterPath": "/uAkaakld1hIpGvwegyNfYzS3yk0.jpg",
+    "backdropPath": "/l0omwtBCcsLs1Qd5CGrN8fp6opW.jpg",
+    "description": "",
+    "voteCount": 2,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-10-06",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 126284,
+    "id": 126284,
+    "title": "Kinderwood",
+    "mediaType": "tv",
+    "releaseDate": "2020-12-03",
+    "genreTitle": "动画,儿童",
+    "rating": 0.0,
+    "posterPath": "/eKxNMGD4P4A0XHCSPCndb4YZdS.jpg",
+    "backdropPath": "/5aWfVhP0lZFVkY2oFqSQRJVGE9l.jpg",
+    "description": "",
+    "voteCount": 0,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2021-02-04",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 226057,
+    "id": 226057,
+    "title": "璐璐和欢乐小伙伴",
+    "mediaType": "tv",
+    "releaseDate": "2023-04-12",
+    "genreTitle": "儿童,动画",
+    "rating": 1.0,
+    "posterPath": "/2c1dUKfpYbzbkMPCwVSbSMH1umu.jpg",
+    "backdropPath": "/8oftVWYnVNllMDwBwbw6UDUeMtw.jpg",
+    "description": "BBC旗下幼儿频道CBeebies近期推出了全新剧集《璐璐和欢乐小伙伴》。\n\n该剧以一只名叫璐璐的小瓢虫为主角，讲述她与新朋友们一同开启幼儿园生活的温馨故事。在剧中，璐璐和伙伴们通过游戏、音乐与丰富的情感体验，共同探索新奇有趣的社交生活，享受成长中的点滴快乐。\n\n这部剧集致力于向小观众传递友谊、合作与快乐的核心价值观，用温暖活泼的方式陪伴孩子迈出社交第一步。",
+    "voteCount": 1,
+    "origin": [
+     "IE",
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2023-04-12",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 282238,
+    "id": 282238,
+    "title": "瑞秋女士",
+    "mediaType": "tv",
+    "releaseDate": "2025-01-27",
+    "genreTitle": "儿童",
+    "rating": 7.625,
+    "posterPath": "/bylLFLb56ZJsZTgvFC6D1EH4xU9.jpg",
+    "backdropPath": "/HeCU5pnPLGkrx9J1B2dDSqvUa2.jpg",
+    "description": "跟随 Ms. Rachel 一起学习、玩耍、歌唱和成长，她将在一系列有趣的互动课程中，教授字母、数字、颜色、形状和动物等各种知识！",
+    "voteCount": 8,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-09-28",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 502,
+    "id": 502,
+    "title": "芝麻街",
+    "mediaType": "tv",
+    "releaseDate": "1969-11-10",
+    "genreTitle": "儿童,喜剧",
+    "rating": 7.153,
+    "posterPath": "/cO4raNOhKSHA2UMNiXkcYgr6Qrm.jpg",
+    "backdropPath": "/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+    "description": "《芝麻街》于1969年10月10日，在美国的国家教育电视台上（National Educational Television）首次播出，并于当年底，转到公共电视台（Public Broadcasting Service）播出。它是迄今为止，获得艾美奖奖项最多的一个儿童节目（71项）。这个节目综合运用了木偶、动画和真人表演等各种表现手法向儿童教授基础阅读、算术、颜色的名称、字母和数字等基本知识，有时还教一些基本的生活常识，例如，怎样安全过马路、讲卫生的重要性等等。其中许多的滑稽短剧和小栏目都已成为其他电视节目竞相模仿的典范。",
+    "voteCount": 310,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-12-14",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 225753,
+    "id": 225753,
+    "title": "Silly Sundays",
+    "mediaType": "tv",
+    "releaseDate": "2023-07-02",
+    "genreTitle": "儿童,动画,喜剧,家庭",
+    "rating": 1.0,
+    "posterPath": "/ajl5DlWQNcz72R6PMfcaZgApb54.jpg",
+    "backdropPath": "/2Wa7PTLXWn4ZsZE6dKRQOyZizL4.jpg",
+    "description": "",
+    "voteCount": 1,
+    "origin": [
+     "IE"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-06-12",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 19889,
+    "id": 19889,
+    "title": "小小羊蒂米",
+    "mediaType": "tv",
+    "releaseDate": "2009-04-06",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 6.6,
+    "posterPath": "/n4n6ROx77ex5zmOZVA4sjtoLJp8.jpg",
+    "backdropPath": "/jEiRBKwO5fzixw4Do723Qxur8px.jpg",
+    "description": "　　还记得小羊肖恩里那只嘬奶嘴抱泰迪熊、娇气却又大胆腹黑的小小羊提米吗？如今他到了上幼儿园的年龄，不用再跟着肖恩叔叔们在农场里瞎胡闹了。提米挎着崭新的书包，一蹦一跳来到了充满快乐和喜悦的幼儿园。这里有聒噪的苍鹭阿姨海瑞特和稳重的猫头鹰老师奥斯本，还有小鸭子雅巴、小猫咪特斯、小狗鲁菲、刺猬小杏、獾小纹、小猫头鹰奥特斯等一众可爱的好朋友。小家伙们每天在幼儿园做着各种游戏，也发生了许多好玩又有趣的事情，这是小小羊提米的游戏时间……\n\n　　本片是动画片《小羊肖恩》的派生作品，由WGBH-TV与Aardman Animations联合制作，在CBeebies播放，目前已播放3季。",
+    "voteCount": 34,
+    "origin": [
+     "AU",
+     "GB"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-04-30",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 81240,
+    "id": 81240,
+    "title": "趣趣知知鸟",
+    "mediaType": "tv",
+    "releaseDate": "2015-02-23",
+    "genreTitle": "动画,儿童",
+    "rating": 7.5,
+    "posterPath": "/jpUaGRdEls2jZa2IxVUhrUJwcMp.jpg",
+    "backdropPath": "/8Eul9noiJd4RoPWuebR7nNSNmcg.jpg",
+    "description": "《趣趣知知鸟》是3至5岁小朋友的处境喜剧卡通.一众角色于真实世界和小红船上历险.趣趣知知鸟乐于学习生活中不同概念，譬如「穿」、「下」和「软」，知知鸟享受其中的乐趣，是天真得意的知知鸟，特别适合3岁以下儿童英语和生活的启蒙. 适合的年龄比BBC同期播出的《阿奇幼幼园》更低幼，与《天线宝宝》相仿。",
+    "voteCount": 10,
+    "origin": [
+     "GB"
+    ],
+    "ended": false,
+    "lastAirDate": "2017-12-08",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 251604,
+    "id": 251604,
+    "title": "哟加巴加巴乐园!",
+    "mediaType": "tv",
+    "releaseDate": "2024-08-08",
+    "genreTitle": "儿童,家庭",
+    "rating": 6.8,
+    "posterPath": "/7r0X0z3DXIDCFI6I9JJ2gtq68Bb.jpg",
+    "backdropPath": "/dpgiAnV08bxWtugZfTwuKnuLEB7.jpg",
+    "description": "",
+    "voteCount": 4,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-01-29",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 317449,
+    "id": 317449,
+    "title": "BooSnoo!",
+    "mediaType": "tv",
+    "releaseDate": "2023-02-13",
+    "genreTitle": "",
+    "rating": 0.0,
+    "posterPath": "/vB2wXUbwp7FGKtq1ZwUhakKHX82.jpg",
+    "backdropPath": "/8TMs615yRtITSwBI5qVY8VPHI4B.jpg",
+    "description": "",
+    "voteCount": 0,
+    "origin": [
+     "GB"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-07-19",
+    "csmAge": 2
+   },
+   {
+    "tmdbId": 158648,
+    "id": 158648,
+    "title": "侠客小队 出动",
+    "mediaType": "tv",
+    "releaseDate": "2022-03-15",
+    "genreTitle": "动画,动作冒险,儿童",
+    "rating": 8.1,
+    "posterPath": "/jMBXG9yMIzbrJosvMJKjr9CRF1L.jpg",
+    "backdropPath": "/aBoM26f99PzgX0akDbYxZXIMWVn.jpg",
+    "description": "　　“毋以善小而不为”是这群好孩子的座右铭！奈雅、阿里、爱丽和贾斯按照帮助他人，并悄悄解决小镇的问题。",
+    "voteCount": 18,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-08-08",
+    "csmAge": 2
+   }
+  ],
+  "imdb": [],
+  "tmdb": [
+   {
+    "tmdbId": 3498,
+    "id": 3498,
+    "title": "少年魔法师",
+    "mediaType": "tv",
+    "releaseDate": "2007-10-12",
+    "genreTitle": "喜剧,科幻奇幻,儿童",
+    "rating": 8.614,
+    "posterPath": "/spVI8Zns4Ep30zzxcoO7f7nwfck.jpg",
+    "backdropPath": "/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg",
+    "description": "该影集描述居于纽约市曼哈顿格林威治村威佛利街的一个表面是经营三明治专卖店，但其实是巫师的“鲁索家庭”。鲁索家的三名青少年兄妹必须受身为家庭前任巫师的父亲训练学习巫术，在魔法之路上竞逐争取继承家族法力的权力，同时要向外界隐藏巫术秘密，以及生活中因魔法带来趣味经历。",
+    "voteCount": 1255,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-01-06"
+   },
+   {
+    "tmdbId": 31356,
+    "id": 31356,
+    "title": "与梦随行",
+    "mediaType": "tv",
+    "releaseDate": "2009-11-28",
+    "genreTitle": "喜剧,儿童",
+    "rating": 8.562,
+    "posterPath": "/34y5JjZYj2paoxA0RXEppU5LRpb.jpg",
+    "backdropPath": "/v8NIhg212wWoW4wb3Psqvjzbwfr.jpg",
+    "description": "四位少年好友原本生活在明尼阿波利斯，在肯德尔意外被古怪的唱片高管古斯塔沃·罗克发掘后，他们一同搬到洛杉矶，立志组建一支有望登顶榜单的男子乐队。他们紧紧抓住这千载难逢的机遇，踏上了一段充满欢乐与音乐的精彩旅程，誓要向自己和唱片公司证明，他们对这份全新的演艺事业是无比认真的。",
+    "voteCount": 1700,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2013-07-25"
+   },
+   {
+    "tmdbId": 3854,
+    "id": 3854,
+    "title": "神奇蜘蛛侠",
+    "mediaType": "tv",
+    "releaseDate": "2008-03-08",
+    "genreTitle": "动作冒险,动画,儿童,家庭",
+    "rating": 8.622,
+    "posterPath": "/dCNxOhXT7c4lqYuRpdM3m8s9XDp.jpg",
+    "backdropPath": "/fypGcrQCyb9vQ7L8AM6PHCjQSBC.jpg",
+    "description": "2008-2009 两季，全26集  高中生活主题，在播出期间漫威被迪士尼收购，第三季被迫停止制作，这是一个令众多粉丝遗憾的剧集，他本来有更多的可能。画面表现优秀，剧情给力，就是第三季没了。\n\n2015年10月25日起，在中央电视台电影频道（CCTV-6）的《少儿影院》栏目9：07档播出。",
+    "voteCount": 966,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2009-11-18"
+   },
+   {
+    "tmdbId": 82728,
+    "id": 82728,
+    "title": "布鲁伊",
+    "mediaType": "tv",
+    "releaseDate": "2018-10-01",
+    "genreTitle": "动画,喜剧,家庭,儿童",
+    "rating": 8.589,
+    "posterPath": "/svH4CnVdgiF7LpDCBjJZSKYPUl7.jpg",
+    "backdropPath": "/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+    "description": "这部以趣味真挚的方式描绘现代家庭生活的动画片，赞扬了富有想象力的游戏是如何帮助孩子健康成长的。6岁的蓝色澳大利亚牧牛犬布鲁伊有着无穷无尽的想象力，热衷于将日常生活转变为调皮冒险。她和妹妹宾果致力于探索自己的世界，用游戏来克服她们的恐惧，并且尝试扮演成年人的角色。她们喜欢把父母（尤其是爸爸）拉进她们的游戏中。妈妈奇莉回归工作了，而爸爸班底特一边照顾孩子一边在家工作。虽然他可能以为自己能做主，但是女儿们绝对掌控了游戏时间——以及几乎所有其他的事情！",
+    "voteCount": 775,
+    "origin": [
+     "AU"
+    ],
+    "ended": false,
+    "lastAirDate": "2024-04-21"
+   },
+   {
+    "tmdbId": 9160,
+    "id": 9160,
+    "title": "小甜甜",
+    "mediaType": "tv",
+    "releaseDate": "1976-10-01",
+    "genreTitle": "动画,剧情,儿童",
+    "rating": 8.531,
+    "posterPath": "/pR3qMnbtkUsT3LJM3NTzamoqx84.jpg",
+    "backdropPath": "/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
+    "description": "在“伯尼之家”孤儿院长大的甜甜是一个活泼开朗的疯丫头，但是当甜甜被送到富豪伊莱莎家族之后，她却过着每天都要被欺负的日子。不过在甜甜的面前又出现了她很小时候遇到的“白马王子”——十分吸引甜甜的安东尼，而且甜甜也意外地成为了安德鲁家的养女，就在她以为幸福就要到来的时候……",
+    "voteCount": 738,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1979-02-02"
+   },
+   {
+    "tmdbId": 1600,
+    "id": 1600,
+    "title": "耐德的中学校园生存手册",
+    "mediaType": "tv",
+    "releaseDate": "2004-09-12",
+    "genreTitle": "喜剧,儿童",
+    "rating": 8.465,
+    "posterPath": "/3kUXoJFmj6vOdmqMMoiYZj0eY2F.jpg",
+    "backdropPath": "/uxpYsuTkfSMdTzR2LIkkjMiaybv.jpg",
+    "description": "奈德·比格比和他最好的伙伴莫兹、库奇在詹姆斯·K·波尔克中学的荒诞冒险就此展开——身为“普通男孩”的奈德打破第四面墙，分享应对初中各种难关的妙招诀窍。奈德不算超级酷，也没有超能力，但他机智风趣、干净利落、乐观向上且有自知之明。更重要的是，在两位挚友的鼎力相助下，他已然做好准备，去攻克初中生涯里的重重雷区。无论是对抗校园霸凌、懵懂悸动的暗恋心事，还是应付古灵精怪、严苛刻薄又气场十足的老师，亦或是突击测验、学生选举、留校惩罚这些烦心事，奈德都明白，哪怕是七年级的种种挑战，也并非像看上去那般糟糕，而友谊才是重中之重。",
+    "voteCount": 1020,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2007-06-08"
+   },
+   {
+    "tmdbId": 43,
+    "id": 43,
+    "title": "31分钟",
+    "mediaType": "tv",
+    "releaseDate": "2003-03-15",
+    "genreTitle": "喜剧,儿童,家庭",
+    "rating": 8.6,
+    "posterPath": "/rI0hXEJFcgRaigCWGEuqEXQvOjY.jpg",
+    "backdropPath": "/ooFdkopLCwPp42zymuM9syg8M22.jpg",
+    "description": "一档只有木偶参与的“新闻节目”。该节目的时长为 31 分钟，其中包括“绿色音符”环节、访谈、音乐排行榜以及为儿童和成人准备的诸多精彩内容。",
+    "voteCount": 389,
+    "origin": [
+     "CL"
+    ],
+    "ended": true,
+    "lastAirDate": "2014-12-27"
+   },
+   {
+    "tmdbId": 73488,
+    "id": 73488,
+    "title": "布罗卡街的故事",
+    "mediaType": "tv",
+    "releaseDate": "1996-12-23",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 8.6,
+    "posterPath": "/mhuHrLGcWyqetfDjBkbebgw0mUI.jpg",
+    "backdropPath": "/jAgJZ3D1QVk06oeevKpLggmW1Fc.jpg",
+    "description": "",
+    "voteCount": 292,
+    "origin": [
+     "FR"
+    ],
+    "ended": true,
+    "lastAirDate": "1998-01-21"
+   },
+   {
+    "tmdbId": 32118,
+    "id": 32118,
+    "title": "变形小雷",
+    "mediaType": "tv",
+    "releaseDate": "2010-04-23",
+    "genreTitle": "动画,动作冒险,儿童,科幻奇幻",
+    "rating": 8.5,
+    "posterPath": "/swdCCVbqzQHfO2SZghZtXbdwDWi.jpg",
+    "backdropPath": "/jXiKtz7PPWOI4zKl5CdtrKyLUh8.jpg",
+    "description": "Generator Rex 是一部由 Man of Action 为 Cartoon Network 创作的美国科幻“纳米朋克”动作动画电视连续剧。 Cartoon Network Studios 的 John Fang 担任监制。 它的灵感来自 Image Comics 1999 年出版的 M. Rex 漫画。该系列于 2010 年 4 月 23 日在美国的 Cartoon Network 首播。 Generator Rex 被评为 TV-PG。 第三季的最后一集于 2013 年 1 月 3 日播出。",
+    "voteCount": 429,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-03-15"
+   },
+   {
+    "tmdbId": 3570,
+    "id": 3570,
+    "title": "美少女战士",
+    "mediaType": "tv",
+    "releaseDate": "1992-03-07",
+    "genreTitle": "动作冒险,动画,喜剧,科幻奇幻,儿童",
+    "rating": 8.349,
+    "posterPath": "/9Uz8Me0l0hNtMOlrdpH64wrYFa8.jpg",
+    "backdropPath": "/sNCpbcCcRadDBMTh6An1dBMakqr.jpg",
+    "description": "美丽可爱的月野兔是一名就读初中的普通女孩，可学业平平、任性娇弱的她在遇到了一只会说话的小猫露娜之后，她的人生就发生了天翻地覆的变化。原来，月野兔的真实身份是拥有神奇能力的水手月亮。\n\n为了保卫地球、挫败黑暗势力的野心，月野兔和水野亚美、火野丽、木野真琴、爱野美奈子等人变身成为水手服美少女战士，与入侵地球的邪恶敌人展开了连番激战。",
+    "voteCount": 1068,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1997-02-08"
+   },
+   {
+    "tmdbId": 61852,
+    "id": 61852,
+    "title": "亨利·丹格",
+    "mediaType": "tv",
+    "releaseDate": "2014-07-26",
+    "genreTitle": "喜剧,家庭,儿童,科幻奇幻",
+    "rating": 8.282,
+    "posterPath": "/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
+    "backdropPath": "/1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg",
+    "description": "当13岁的亨利·哈特（Henry Hart）找到了一份工作，成为超级英雄队长曼恩（Captain Man）训练中的伙伴Danger，他必须学会驾驭双重生活，平衡8年级的挑战和现实生活中犯罪斗士的疯狂冒险！",
+    "voteCount": 1197,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2020-03-21"
+   },
+   {
+    "tmdbId": 51817,
+    "id": 51817,
+    "title": "忍者神龟",
+    "mediaType": "tv",
+    "releaseDate": "2012-09-28",
+    "genreTitle": "儿童,动画,动作冒险,科幻奇幻,喜剧",
+    "rating": 8.3,
+    "posterPath": "/hETVZV7GWrb3d4uGMGwDsq2xjFz.jpg",
+    "backdropPath": "/r2OD0vzsClTl3RD8H1zYjI0QqJ3.jpg",
+    "description": "《忍者龟》新系列的故事发生在纽约曼哈顿，在热闹的市区的地下水道里，生活着主人公：四只少年忍者龟和一只六英尺高的老鼠——他们的老师斯普林特。 某一天，作为人类的斯普林特不幸遭受了一种神奇绿色物质的辐射，变异成了一只老鼠，而他随身携带的四只宠物龟也开始发生了变化......",
+    "voteCount": 825,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2017-11-12"
+   },
+   {
+    "tmdbId": 35894,
+    "id": 35894,
+    "title": "金童卡修",
+    "mediaType": "tv",
+    "releaseDate": "2003-04-06",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 8.456,
+    "posterPath": "/jenzNd6ILceH2q8CTZekIzrhalb.jpg",
+    "backdropPath": "/n4MfPSRk5PzHeVrm43NHam8oH5d.jpg",
+    "description": "　表面上，高岭清麿（樱井孝宏 配音）是一个性孤僻不爱上学的不良少年，但他其实是个拥有超高智商的天才少年。某日，一个外表奇特的男孩找到了清麿，男孩告诉清麿自己叫卡修（大谷育江 配音），此行前来的目的是为了报恩。就这样，清麿收留了卡修，两人的同居生活正式开始。 　　在卡修随身携带的红书里，隐藏了卡修失忆的线索，而清麿居然轻易的就读懂了上面古怪的文字，从而展开了一段魔幻奇缘。原来，在这个世界上，存在着很多像卡修这样带着魔法书的孩子们，在他们之间，以破坏其余的魔法书为目的，持续着一场浩荡的战争。而卡修和清麿，亦被卷入了这场残酷的战争中去。",
+    "voteCount": 274,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2006-03-26"
+   },
+   {
+    "tmdbId": 44931,
+    "id": 44931,
+    "title": "超级妙妙书",
+    "mediaType": "tv",
+    "releaseDate": "2011-09-01",
+    "genreTitle": "动画,儿童,家庭",
+    "rating": 8.6,
+    "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+    "backdropPath": "/gnIkkrus3fm6tEkivzQvg1RmLo6.jpg",
+    "description": "是日本龙之子分别于1981年和1983年在东京电视台播出的两部动画片，是龙之子圣经三部曲的第一部和最后一部。",
+    "voteCount": 169,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2021-05-04"
+   },
+   {
+    "tmdbId": 2085,
+    "id": 2085,
+    "title": "胆小狗英雄",
+    "mediaType": "tv",
+    "releaseDate": "1999-11-12",
+    "genreTitle": "动画,家庭,科幻奇幻,喜剧,儿童",
+    "rating": 8.23,
+    "posterPath": "/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
+    "backdropPath": "/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
+    "description": "一只被遗弃的小狗，被农妇茉莉儿带回家收养，并取名“英雄”，但却是一只名副其实的胆小狗，一旦看到离奇恐怖的事就会被吓得魂不附体。但一旦主人遇到危险，他还是会义无反顾的挺身而出，一次次的帮助他们转危为安。",
+    "voteCount": 1711,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2002-11-22"
+   },
+   {
+    "tmdbId": 220150,
+    "id": 220150,
+    "title": "宝可梦 地平线",
+    "mediaType": "tv",
+    "releaseDate": "2023-04-14",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.636,
+    "posterPath": "/5FaAX2x7lMU0CMGkkWdfo6jtRmv.jpg",
+    "backdropPath": "/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
+    "description": "宝可梦是这颗星球上非常非常不可思议的生物，在天空、大海、森林、街道之中到处都能看到它们的身影。持有不可思议吊坠的来自帕底亚的少女——莉可。持有神秘精灵球的来自关都的少年——罗伊。以广阔的宝可梦世界为舞台，莉可和罗伊的新冒险开始了！等待两人的相遇，还有命运是……这是一个通过冒险“找到”重要的东西的故事。",
+    "voteCount": 129,
+    "origin": [
+     "JP"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-12-11"
+   },
+   {
+    "tmdbId": 1988,
+    "id": 1988,
+    "title": "霹雳猫",
+    "mediaType": "tv",
+    "releaseDate": "1985-01-23",
+    "genreTitle": "动画,科幻奇幻,动作冒险,儿童",
+    "rating": 8.24,
+    "posterPath": "/6TO2Ma9S6lhlZaXRNH7OVuPwh0U.jpg",
+    "backdropPath": "/lWsof34OJY8VV691mZxNq97cKkX.jpg",
+    "description": "",
+    "voteCount": 1146,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1989-09-29"
+   },
+   {
+    "tmdbId": 31251,
+    "id": 31251,
+    "title": "胜利之歌",
+    "mediaType": "tv",
+    "releaseDate": "2010-03-27",
+    "genreTitle": "喜剧,儿童",
+    "rating": 8.214,
+    "posterPath": "/2Jc4L48qEwN9HyzqsdaSX1BCGMJ.jpg",
+    "backdropPath": "/jpR7mT5nFAzWSGPseLpfFisoUtN.jpg",
+    "description": "有抱负的歌手Tori Vega在一所名为“好莱坞艺术”的表演艺术高中生活。",
+    "voteCount": 1778,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2013-02-02"
+   },
+   {
+    "tmdbId": 86389,
+    "id": 86389,
+    "title": "超级酷乐猫",
+    "mediaType": "tv",
+    "releaseDate": "1999-10-02",
+    "genreTitle": "动画,儿童,动作冒险,喜剧",
+    "rating": 8.588,
+    "posterPath": "/rjTuVZBLV7DCNN7R0CtPziVFPb4.jpg",
+    "backdropPath": "/axCCTUxJcc8Ju03iCvsvK8OwT0o.jpg",
+    "description": "酷乐是老爷爷和老奶奶饲养的小猫，一直过着愉快的生活。然而梦想征服世界的刚博士，为了实现自己的野心，将善战的小黑猫酷乐改造成战斗机器猫。但莫名其妙被改造的酷乐，却不接受刚博士的控制，而回到主人爷爷及奶奶身边。不死心的刚博士为了打倒背叛的酷乐 便与伙伴小M制造了其他生化机械兵器，不过倒霉的刚博士似乎永远都控制不了自己制造的机器，于是再度失控的 机器人军团开始大闹樱花镇，此时就连外星人及怪兽都来凑一脚。因此为了收拾刚博士的烂摊子，酷乐、小M与 独眼龙小虎联手出击，为守护樱花镇的和平与敌人展开激烈的战斗。不过据说他们所造成的破坏似乎比敌人还多……",
+    "voteCount": 131,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2001-01-06"
+   },
+   {
+    "tmdbId": 115577,
+    "id": 115577,
+    "title": "索尼克：回家大冒险",
+    "mediaType": "tv",
+    "releaseDate": "2022-12-15",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.27,
+    "posterPath": "/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",
+    "backdropPath": "/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
+    "description": "与蛋头博士的一场大战摧毁了宇宙，索尼克争分夺秒穿越平行世界，试图和朋友们重新取得联系并拯救世界。",
+    "voteCount": 561,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-01-11"
+   },
+   {
+    "tmdbId": 4574,
+    "id": 4574,
+    "title": "X战警动画系列",
+    "mediaType": "tv",
+    "releaseDate": "1992-10-31",
+    "genreTitle": "儿童,科幻奇幻,动画,动作冒险",
+    "rating": 8.202,
+    "posterPath": "/mbkaYeg480Z4hTDJ2TBUndrA9ku.jpg",
+    "backdropPath": "/8GlKBQJTFZp9mpLXJrmNCtdTyxx.jpg",
+    "description": "本剧讲述由X教授查尔斯·泽维尔领导的变种人团队“X战警”，在一个对变种人充满恐惧与歧视的世界中，为争取人类与变种人和平共存而战的故事。成员包括金刚狼、镭射眼、暴风女、琴·葛蕾、李千欢、牌皇、野兽等。\n\n他们不仅要对抗极端主义领袖万磁王、变种人兄弟会、天启、惊恶先生等强敌，还要面对政府哨兵计划与来自未来的毁灭性威胁。剧情涵盖“未来之日”“黑凤凰”“天启降临”等经典漫画篇章，是最忠于原著的漫威动画之一。",
+    "voteCount": 1449,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1997-09-20"
+   },
+   {
+    "tmdbId": 34109,
+    "id": 34109,
+    "title": "爆丸 Battle Barwlers",
+    "mediaType": "tv",
+    "releaseDate": "2007-04-05",
+    "genreTitle": "动作冒险,动画,儿童,科幻奇幻",
+    "rating": 8.284,
+    "posterPath": "/wAqs4kdvCUNlzF9NK4OEV7WheHP.jpg",
+    "backdropPath": "/fI3m5UjTMyigglkFeQWkPJgFLSC.jpg",
+    "description": "故事讲述某年某月某日，全球各地的小朋友都收到一套不可思议的卡牌。玩家能从牌中召唤出来自异世界的、叫爆丸的怪兽进行格斗。",
+    "voteCount": 401,
+    "origin": [
+     "CA",
+     "JP",
+     "KR"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-01-26"
+   },
+   {
+    "tmdbId": 31109,
+    "id": 31109,
+    "title": "少年骇客：终极异形",
+    "mediaType": "tv",
+    "releaseDate": "2010-04-23",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.215,
+    "posterPath": "/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
+    "backdropPath": "/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
+    "description": "随着他的秘密身份被公之于众，田小班在新获得的Ultimatrix的帮助下继续以超级英雄的身份与邪恶作斗争。",
+    "voteCount": 922,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-03-31"
+   },
+   {
+    "tmdbId": 74606,
+    "id": 74606,
+    "title": "Irmão do Jorel",
+    "mediaType": "tv",
+    "releaseDate": "2014-09-22",
+    "genreTitle": "动画,喜剧,儿童,剧情",
+    "rating": 8.926,
+    "posterPath": "/tkoGsiIFHfE5iRJZ4oWhNxco7E5.jpg",
+    "backdropPath": "/su9cEuW8t9xSPoZHqCIMSKig1HN.jpg",
+    "description": "",
+    "voteCount": 61,
+    "origin": [
+     "BR"
+    ],
+    "ended": false,
+    "lastAirDate": "2025-05-16"
+   },
+   {
+    "tmdbId": 18123,
+    "id": 18123,
+    "title": "史酷比狗：神秘公司",
+    "mediaType": "tv",
+    "releaseDate": "2010-07-12",
+    "genreTitle": "动画,悬疑,家庭,科幻奇幻,儿童",
+    "rating": 8.2,
+    "posterPath": "/mu8zU2jQfPbGO5bC6RHYrSypxUd.jpg",
+    "backdropPath": "/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
+    "description": "这部受欢迎的卡通系列的化身发现史酷比和这帮人住在水晶湾，这是一个有着悠久的幽灵目击、怪物故事和其他谜团历史的小镇，侦探们可以一劳永逸地解决这些谜团。但长期居住在水晶湾的居民，他们依靠小镇的声誉来吸引游客，准备尽一切努力保护自己的地盘。",
+    "voteCount": 1158,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2013-04-05"
+   },
+   {
+    "tmdbId": 67575,
+    "id": 67575,
+    "title": "姆明一族",
+    "mediaType": "tv",
+    "releaseDate": "1990-04-12",
+    "genreTitle": "动画,家庭,儿童,科幻奇幻,喜剧",
+    "rating": 8.6,
+    "posterPath": "/p1HfBGCN5epUTKfg8wNAN606tLF.jpg",
+    "backdropPath": "/rhgQsL0c44uS3B6KSdEXZJ4gkXh.jpg",
+    "description": "身兼画家、卡通插图和作家为一身的杜芙·杰森(Tove Jansson)是姆明的妈妈。姆明的故事在海洋和森林间的充满爱和宽容的童话里，温馨的动物世界，不经意间散出淡淡的人际相处的道理，也平和的追寻着宇宙的真理。从过去到现在，从欧洲到全球，姆明的热潮从爆发开始，就从未降温。从故事到卡通、从舞台到电台广播剧、动画片、译本、纪念邮票……姆明的风采迷倒了全世界。每一年，世界各地想寻找姆明踪迹的人只增不减，他们共同的目的地只有一个——芬兰",
+    "voteCount": 105,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1992-03-26"
+   },
+   {
+    "tmdbId": 67667,
+    "id": 67667,
+    "title": "爆旋陀螺 击爆战魂",
+    "mediaType": "tv",
+    "releaseDate": "2016-04-04",
+    "genreTitle": "动作冒险,动画,喜剧,儿童,科幻奇幻,家庭",
+    "rating": 8.265,
+    "posterPath": "/5P85e9qPnJBu1umNrDRzvagu3Gf.jpg",
+    "backdropPath": "/w7PYFLVjf19azUbkJmFxid0sIt3.jpg",
+    "description": "战斗陀螺是世界上最受欢迎的陀螺战斗专用玩具，会随着陀螺手的热情在对战盘互相碰撞。而霸旋陀螺 爆刃对决就是一群少年把梦想寄托在陀螺上面奋战的故事。除了讲述热爱战斗陀螺的少年苍井霸斗成为陀螺手及他长大后遇见新时代主角的经历，也会讲述新主角因为开展有血有泪的成长旅程而遇到的人。",
+    "voteCount": 349,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-03-18"
+   },
+   {
+    "tmdbId": 33765,
+    "id": 33765,
+    "title": "小马宝莉：友谊的魔力",
+    "mediaType": "tv",
+    "releaseDate": "2010-10-10",
+    "genreTitle": "动画,喜剧,科幻奇幻,儿童",
+    "rating": 8.192,
+    "posterPath": "/e7iRrVn64fSKw7l6KBUpgswEpV6.jpg",
+    "backdropPath": "/gOyIKp7adMCzFrYjc5rxmt2PNhi.jpg",
+    "description": "小马紫悦为了执行导师宇宙公主给她的任务，与助手穗龙一起来到小马谷学习有关友谊魔法的知识，在学习和生活的过程中她结识了五位好朋友，并获得了真正的友谊，与朋友们共同守护小马利亚。",
+    "voteCount": 795,
+    "origin": [
+     "US",
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "2019-10-12"
+   },
+   {
+    "tmdbId": 11235,
+    "id": 11235,
+    "title": "徽章战士",
+    "mediaType": "tv",
+    "releaseDate": "1999-07-02",
+    "genreTitle": "科幻奇幻,动画,动作冒险,喜剧,儿童",
+    "rating": 8.343,
+    "posterPath": "/ahzidbJO3YZKD0F1Yfe7s7SPD3e.jpg",
+    "backdropPath": "/wbrbdpdEBuNCtgiqL9xObpma1zu.jpg",
+    "description": "　　有一天伊健在无意之间捡到了一个徽章之後，便从此开启了不同的生活，它利用这片徽章和低价买下来的最旧型的徽章战士模型，开始了对抗仗势欺人的恶徒…",
+    "voteCount": 197,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2001-03-30"
+   },
+   {
+    "tmdbId": 6782,
+    "id": 6782,
+    "title": "中国娃娃",
+    "mediaType": "tv",
+    "releaseDate": "2006-09-18",
+    "genreTitle": "动画,喜剧,儿童,家庭,动作冒险",
+    "rating": 8.2,
+    "posterPath": "/xQjSUOEQTrCqDoBiEYIrNlajCD.jpg",
+    "backdropPath": "/nfAUOxd3qeZZpfPESIivZOyvije.jpg",
+    "description": "Pucca 是一家中国餐馆老板的女儿，她疯狂的迷恋Garu (ninja的后代子孙)，她是一个顽皮的女孩子，但她对于Garu的爱是一种无条件的奉献，虽说Garu经常震惊于她疯狂的示爱方式。\n\nGaru (ninja的后代子孙)，他生活的目标就是重建家族的声望。自从她被Pucaa指定为她的情人时，他的心神已经为之分散，家族还是爱情，这确实是个问题......\n\nMio是Garu的宠物猫，它总跟在Garu的身边。它的举止，它的瞳孔非常像钟的指针，看着它的眼睛你将会知道时间。\n\nPucca的恋爱运动爱与被爱是世界上最棒的事儿。Guh-Ryong中国餐馆老板的最小的女儿PUCCA,非常热爱吃炸酱面(韩",
+    "voteCount": 616,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2008-08-11"
+   },
+   {
+    "tmdbId": 46922,
+    "id": 46922,
+    "title": "少年骇客：全面进化",
+    "mediaType": "tv",
+    "releaseDate": "2012-08-01",
+    "genreTitle": "动作冒险,动画,科幻奇幻,儿童",
+    "rating": 8.206,
+    "posterPath": "/Re9I5tauOspaJxYCIqRqavKT4F.jpg",
+    "backdropPath": "/2FCDydVqTYsIO0d16DT32nxm7g8.jpg",
+    "description": "故事系列发生在11岁的田小班（Ben10一年后）和16岁的田小班（ben10 ultimate alien几个月后）之间交替出现。在田小玟和凯文离开Bellwood后，16岁的小班有了一位新的搭档，一名新手，一个名叫戮克的外星水管工。让他们一起探索一个神秘的外星城市，在小班居住的城市下面，有着一个巨大的外星城市，Undertown。与此同时，一位神秘的猎人，名叫骇霸的猎人把视线瞄准小班！随着所有新的外星英雄的选择，乐趣才刚刚开始。这是个全新的Omniverse！。",
+    "voteCount": 557,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2014-11-14"
+   },
+   {
+    "tmdbId": 12504,
+    "id": 12504,
+    "title": "SilverHawks",
+    "mediaType": "tv",
+    "releaseDate": "1986-09-08",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.239,
+    "posterPath": "/mOEWtpkuqNMfY9c2UcWEIDQzo0o.jpg",
+    "backdropPath": "/lML58BqggwmVSe7FfVWxgqwKLfr.jpg",
+    "description": "",
+    "voteCount": 364,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1986-12-05"
+   },
+   {
+    "tmdbId": 237512,
+    "id": 237512,
+    "title": "侏罗纪世界：混沌理论",
+    "mediaType": "tv",
+    "releaseDate": "2024-05-24",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童,家庭",
+    "rating": 8.3,
+    "posterPath": "/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
+    "backdropPath": "/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+    "description": "白垩冒险营的营员们发现一场危及恐龙和他们自身的全球阴谋，他们齐心协力试图解开谜团。",
+    "voteCount": 209,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2025-11-20"
+   },
+   {
+    "tmdbId": 9907,
+    "id": 9907,
+    "title": "爱吃鬼乔达",
+    "mediaType": "tv",
+    "releaseDate": "2007-11-02",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 8.2,
+    "posterPath": "/gYIajTSlacI8LpqgqkvRW4oy5zl.jpg",
+    "backdropPath": "/zzaV28kJHg87Gw0aWHmYy5qjnXC.jpg",
+    "description": "故事讲述一个年纪轻轻的厨师学徒乔达和师傅梦多等人一起围绕美食发生的欢乐故事。贪吃的乔达虽然努力想要成为最棒的厨师，但是仍然还有太多需要学习。吵吵闹闹的日常生活因为乔达对美食的热爱而更加精彩。",
+    "voteCount": 469,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2010-08-07"
+   },
+   {
+    "tmdbId": 4686,
+    "id": 4686,
+    "title": "少年骇客",
+    "mediaType": "tv",
+    "releaseDate": "2005-12-27",
+    "genreTitle": "动画,科幻奇幻,动作冒险,喜剧,儿童",
+    "rating": 8.142,
+    "posterPath": "/6fpRHmLxnO6fXxHyKDQwTLgkhwo.jpg",
+    "backdropPath": "/eIRe2cNOhvwPPtGDjFVEXGaMkVg.jpg",
+    "description": "　　《少年骇客》是美国2005年Joe Casey,Joe Kelly执导科幻动画片。讲述了一个10岁少年田小班(Ben)因得到了Omnitrix而获得可以变身外星英雄的能力，从此肩负起保卫世界的任务的故事。",
+    "voteCount": 1864,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2008-04-15"
+   },
+   {
+    "tmdbId": 2660,
+    "id": 2660,
+    "title": "小孩大联盟",
+    "mediaType": "tv",
+    "releaseDate": "2002-12-06",
+    "genreTitle": "动画,动作冒险,喜剧,科幻奇幻,儿童,家庭",
+    "rating": 8.167,
+    "posterPath": "/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
+    "backdropPath": "/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
+    "description": "小孩大联盟，简称“KND”，是个由全世界的小孩们组成的秘密组织，只对13岁以下的人开放，在全世界都有他们活跃的踪迹。由于组织实在太大，只能分成不同的辖区，由某一指定地点的成员负责其方圆内一定范围的成员的所有任务和活动。比如在中国的就为C区，在牙买加的就为J区等！",
+    "voteCount": 803,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2007-11-23"
+   },
+   {
+    "tmdbId": 17572,
+    "id": 17572,
+    "title": "冒险王奇克",
+    "mediaType": "tv",
+    "releaseDate": "2010-02-13",
+    "genreTitle": "动画,动作冒险,喜剧,儿童",
+    "rating": 8.17,
+    "posterPath": "/uPlCwvvHjbYVe1nQ3hoWLr8eHin.jpg",
+    "backdropPath": "/gzoDeOxJ1mvtoBQdk94l5HzVil2.jpg",
+    "description": "该剧讲述了一个名叫奇克·巴斯基的小男孩在他忠诚的朋友甘特的帮助下立志成为世界上最伟大的冒险者的故事。",
+    "voteCount": 691,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-09-22"
+   },
+   {
+    "tmdbId": 2913,
+    "id": 2913,
+    "title": "你害怕黑暗吗？",
+    "mediaType": "tv",
+    "releaseDate": "1992-08-15",
+    "genreTitle": "悬疑,儿童,剧情",
+    "rating": 8.174,
+    "posterPath": "/hcVvglRh3l38IRhhtawlT2nUDY8.jpg",
+    "backdropPath": "/nXmuzHiT3ODY9v50x8ipfSAFaNs.jpg",
+    "description": "《你害怕黑暗吗？》是本大卫·格拉宾斯基、Alex Ebel、Ned Kandel、D.J. MacHale编剧，本大卫·格拉宾斯基执导，莉莲安娜·雷伊、萨姆·阿什·阿诺德、米娅·切赫、拉斐尔·卡索、Milo Shandel、杰里米·雷·泰勒、Tamara Smart、王卡帝、迈克尔·亚当思韦特、Fiona Vroom、Forrest Rozitis、Nevis Unipan、Matty Finochio、劳拉·贝尔特曼、Nadia Vanessa Rose、Karter Hall、Zavien Garrett、Iris Truong、Summer Barkwell、Robert Mann、艾迪",
+    "voteCount": 639,
+    "origin": [
+     "CA",
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2000-06-11"
+   },
+   {
+    "tmdbId": 5665,
+    "id": 5665,
+    "title": "超兽战队生命人",
+    "mediaType": "tv",
+    "releaseDate": "1988-02-27",
+    "genreTitle": "动作冒险,科幻奇幻,家庭,儿童",
+    "rating": 8.3,
+    "posterPath": "/gSPZ0cxv1X8jwJdMNmyxNU1CRWY.jpg",
+    "backdropPath": "/lFSoJkiH2QTJDRYeodpg2kJXvNA.jpg",
+    "description": "《超兽战队生命人》（日文：超獣戦队ライブマン）， 超级战队系列的第12部作品。播出日期是从1988年2月27日至1989年2月18日，共49集，在日本朝日电视台播放，播出时间是每周五下午5：30～5：55分。\n\n本作强调的是正义与邪恶的科学之顶尖对决，而且开始采取前段剧情仅由三人出击，后期再加入另外两人，成为超级战队有史以来第一次采取分段方式进行作战，和超级战队史上首次出现超级合体（即是由默认机器人和二号机器人合体而成的新机器人）。本片亦为昭和时代的战队系列最后一部作品。",
+    "voteCount": 187,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1989-02-18"
+   },
+   {
+    "tmdbId": 9892,
+    "id": 9892,
+    "title": "格林童话剧场",
+    "mediaType": "tv",
+    "releaseDate": "1987-10-21",
+    "genreTitle": "儿童,动画,科幻奇幻",
+    "rating": 8.3,
+    "posterPath": "/vpHfw8wNSFEFEZIrG7YGfudzlW7.jpg",
+    "backdropPath": "/vUG1FYgtFLCitIBw21168Kg4OYP.jpg",
+    "description": "《格林名作剧场》是一部根据《格林童话》由日本改编的系列动画，由朝日放送制作，并在1987年及1988年期间的每个星期三晚间六点到七点（东京时间）播出，共24集。\n\n同年10月2日至1989年3月26日播出新制作的23集，片名改为《新Grimm名作剧场》（新格林名作剧场）。该作每集讲述的都是格林童话中的故事，其中有些相对原著改编较大，如“白雪公主”、“灰姑娘”、“小红帽”等，动画相对原著增加了很多的原创的情节；但也有的是基本忠于原著的，比如像“画眉嘴国王”、“美女与野兽”等。 央视《大风车》栏目曾与九十年代初期播出过这套动画。",
+    "voteCount": 167,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1989-04-02"
+   },
+   {
+    "tmdbId": 20353,
+    "id": 20353,
+    "title": "小魔女DoReMi",
+    "mediaType": "tv",
+    "releaseDate": "1999-02-07",
+    "genreTitle": "动画,喜剧,科幻奇幻,儿童",
+    "rating": 8.4,
+    "posterPath": "/yODQ7MDKMbvc9H7T06CCDTdzgeX.jpg",
+    "backdropPath": "/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg",
+    "description": "这是一个魔女与人类共存的世界，为保证魔女身份不被揭穿，被人类发现真实身份的魔女会变成魔女青蛙，唯有另一个拥有正式身份的魔女才能解开魔法。一次偶然中，一直梦想能够成为魔女的Doremi识破了魔女莉卡的身份，无奈之下，莉卡将春风收为见习魔女。春风须经历漫长而艰苦的修炼，通过魔女考试才能获得魔女资格。\n\n故事舞台发生在架空的城市──日本美空市美空町，除此之外还有魔女世界和魔法堂等。顺带一提，虽然香港和台湾的小魔女DoReMi相关产品（漫画、精品等）仍然遵照下述译名，但动画部分，无线电视播放的版本一律称为《小魔女DoReMi》，并不作任何区分，东森幼幼台方面则是以第几部来区分。",
+    "voteCount": 107,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2004-12-11"
+   },
+   {
+    "tmdbId": 64016,
+    "id": 64016,
+    "title": "The New Scooby-Doo Mysteries",
+    "mediaType": "tv",
+    "releaseDate": "1984-09-08",
+    "genreTitle": "动画,家庭,喜剧,儿童,悬疑",
+    "rating": 8.372,
+    "posterPath": "/6npEBuY3BUjHsBJx9RMp4qNejGo.jpg",
+    "backdropPath": "/3r0cvdgoegoPh9N5qTA0HMqTgTI.jpg",
+    "description": "",
+    "voteCount": 113,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1984-12-01"
+   },
+   {
+    "tmdbId": 95599,
+    "id": 95599,
+    "title": "奇玻与幻兽的狂想纪元",
+    "mediaType": "tv",
+    "releaseDate": "2020-01-14",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.207,
+    "posterPath": "/4yPluNRnnaO68VOhwDTA46wDXVN.jpg",
+    "backdropPath": "/aWoi0U4zwoJdTxLWD4MfrqvCQ0w.jpg",
+    "description": "一个在呵护下长大却无比坚定的女孩在一个充满变异动物的世界中进行冒险，她在一群形色各异的朋友们的帮助下学会了如何生存，并发现了自己的力量。",
+    "voteCount": 251,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2020-10-12"
+   },
+   {
+    "tmdbId": 18011,
+    "id": 18011,
+    "title": "邻居",
+    "mediaType": "tv",
+    "releaseDate": "2005-07-10",
+    "genreTitle": "喜剧,家庭,儿童",
+    "rating": 8.1,
+    "posterPath": "/iFPQCS8RVEzLqsZY5ZwW8Tw4snF.jpg",
+    "backdropPath": "/vDFCOeT5KSA84AI3ATB4eCHrL6l.jpg",
+    "description": "在墨西哥城的一家社区，邻居遇到问题，彼此有愚蠢的误解。",
+    "voteCount": 1097,
+    "origin": [
+     "MX"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-03-29"
+   },
+   {
+    "tmdbId": 288,
+    "id": 288,
+    "title": "姆呷鲁加",
+    "mediaType": "tv",
+    "releaseDate": "2002-08-17",
+    "genreTitle": "儿童,喜剧,动画",
+    "rating": 8.133,
+    "posterPath": "/w12B6di7moo2otX4X4y3y3gKagz.jpg",
+    "backdropPath": "/fAK0LFIikHi8c7HLgkIQRCQQcYO.jpg",
+    "description": "动画片《姆呷鲁加》最早于2002年8月17日在Kids'WB播放，由Eddie Mort和Lili Chin创作，华纳兄弟制作。讲述的是三个主角孩子在摔跤学校学习。 其中Mucha的意思是西班牙文的擂台护栏，Lucha则是西班牙文的自由搏击。",
+    "voteCount": 412,
+    "origin": [
+     "MX",
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2005-02-26"
+   },
+   {
+    "tmdbId": 897,
+    "id": 897,
+    "title": "比利曼蒂和死神的大冒险",
+    "mediaType": "tv",
+    "releaseDate": "2001-08-24",
+    "genreTitle": "动画,喜剧,儿童",
+    "rating": 8.1,
+    "posterPath": "/kbFIKt6NGppNr7OOn288A8gBObs.jpg",
+    "backdropPath": "/7aWytAE9Gcf6UZXcS6ejJEdEhEb.jpg",
+    "description": "讲述的是俩个来自Endsville的10岁小p孩，白痴冲动的Billy和愤怒机车的Mandy在为Billy宠物-一只老掉牙的金丝熊做10岁庆生会时候，没想到招徕了准备带走老金丝熊Mr. Snuggles生命的死神the Grim Reaper。然后他们一起做了个游戏limbo，Billy就通过游戏让死神留下来和Billy,Mandy一起生活在人间。。。 -_-|||",
+    "voteCount": 1049,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2007-11-09"
+   },
+   {
+    "tmdbId": 32605,
+    "id": 32605,
+    "title": "乐一通秀场",
+    "mediaType": "tv",
+    "releaseDate": "2011-05-03",
+    "genreTitle": "动画,喜剧,家庭,儿童",
+    "rating": 8.111,
+    "posterPath": "/bZWdejWhkgJmXjdQ70DjiJS7v7O.jpg",
+    "backdropPath": "/gAZ0mAt2Fe3EB4hREXsD5jlfZCR.jpg",
+    "description": "　　兔八哥（Bugs Bunny）和达菲鸭（Daffy）又回来了！他们的模样没有改变，但是生活环境却有了翻天覆地的变化－－对喜欢搞破坏和搞恶作剧的他们来说，现代社会的广阔天地大有作为！兔八哥还像以前一样厚颜无耻，爱挖苦人，做事总想抢先一步。而达菲鸭还是那么自我陶醉，愤世嫉俗，痴心妄想。达菲鸭是兔八哥永远的朋友，或者说……永远赖在他家不走的「客人」。  　　在首集里，达菲鸭认为他和兔八哥一起参加电视游戏节目《Besties》一定能轻松弄到一笔钱。游戏很简单－－两个好朋友互相提问，然后由对方作答。可一向只顾自己的达菲鸭很快发现他对兔八哥的情况一无所知！达菲鸭想对好友作出补偿，但情况变得更糟了……",
+    "voteCount": 606,
+    "origin": [
+     "US",
+     "DK"
+    ],
+    "ended": true,
+    "lastAirDate": "2014-08-31"
+   },
+   {
+    "tmdbId": 78722,
+    "id": 78722,
+    "title": "Una familia de diez",
+    "mediaType": "tv",
+    "releaseDate": "2007-03-22",
+    "genreTitle": "喜剧,剧情,儿童,家庭",
+    "rating": 8.1,
+    "posterPath": "/ds2t2T4dFGiCFo2PeP4hlwt9NRD.jpg",
+    "backdropPath": "/nJwrbIIu4PRMuRm92NRpv9CKJK9.jpg",
+    "description": "",
+    "voteCount": 816,
+    "origin": [
+     "MX"
+    ],
+    "ended": true,
+    "lastAirDate": "2026-08-07"
+   },
+   {
+    "tmdbId": 958,
+    "id": 958,
+    "title": "变形金刚：超能勇士",
+    "mediaType": "tv",
+    "releaseDate": "1996-04-22",
+    "genreTitle": "动画,动作冒险,儿童",
+    "rating": 8.132,
+    "posterPath": "/v0tGICAWwtXawt3YQpp8SOdtspb.jpg",
+    "backdropPath": "/bhe9fryG3wwYvWQ2ZNfZ0surHDc.jpg",
+    "description": "汽车人和霸天虎的战斗绵亘了几个世纪都未曾结束，而他们的后代——巨无霸和原始兽，更将新一轮的战斗推向了史前时代。在寻找新能源的途中，霸王龙（David Kaye 配音）指挥原始兽通过时空跳跃来到史前地球，而巨无霸也在擎天圣（Garry Chalk 配音）的带领下尾随而至。双方的拉锯战仍在继续，不久连早已盘踞在该星球的外星人沃克人也卷入其中。而穿越时空者身上承载的未来的信息，让外星人大为惊恐，由此使得战斗更加激烈。在此之后，霸王龙发现了汽车人留在地球的战舰方舟号，为了改变霸天虎战败的历史，他们试图摧毁处在沉睡中的擎天柱。  攸关全宇宙命运的战斗，在远古时代提前拉开了序幕……",
+    "voteCount": 338,
+    "origin": [
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "1999-05-07"
+   },
+   {
+    "tmdbId": 93483,
+    "id": 93483,
+    "title": "外星BB撞地球",
+    "mediaType": "tv",
+    "releaseDate": "2000-03-28",
+    "genreTitle": "动画,儿童,喜剧,科幻奇幻",
+    "rating": 8.4,
+    "posterPath": "/s9SmF9cEg8HATdjGv56ysy4PgIe.jpg",
+    "backdropPath": "/1lIwuFEKNiykZwxKbGjalCq8GSL.jpg",
+    "description": "因为工作的缘故，光月未梦（名冢佳织配音）的父亲和母亲要远赴美国，两人将未梦托付给了西园寺家，在那里，未梦结识了西园寺家的儿子西园寺彷徨（三瓶由布子配音）。之后，彷徨的父亲又因故外出，留下未梦和彷徨看家，就这样，两人开始了朝夕相处的生活。\n\n一次偶然中，一个来自外星的小宝宝路路（金井美香配音）降临到了未梦的身边，随之而来的，还有一只名叫威猫（千叶千惠巳配音）的小猫。一个小小的家庭就这样组成了，只不过，未梦对外宣称路路是自己的弟弟。在学校里，彷徨是极具人气的校园偶像，姬丝汀（池泽春菜配音）就是彷徨后援团中的一员。",
+    "voteCount": 59,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2002-02-26"
+   },
+   {
+    "tmdbId": 85,
+    "id": 85,
+    "title": "Postcards from Buster",
+    "mediaType": "tv",
+    "releaseDate": "2004-10-11",
+    "genreTitle": "动画,儿童",
+    "rating": 8.3,
+    "posterPath": "/7GZ3nM8Mod24ego7IdIi9hqSSsN.jpg",
+    "backdropPath": "/9vkHfS9QFporrFCTqy1OarDZIs9.jpg",
+    "description": "",
+    "voteCount": 82,
+    "origin": [
+     "CA",
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-02-24"
+   },
+   {
+    "tmdbId": 39518,
+    "id": 39518,
+    "title": "吸血鬼保姆",
+    "mediaType": "tv",
+    "releaseDate": "2011-06-27",
+    "genreTitle": "喜剧,动作冒险,科幻奇幻,悬疑,儿童,家庭",
+    "rating": 8.119,
+    "posterPath": "/bBH0zyyMblIecCWgc4zDGT5KaNA.jpg",
+    "backdropPath": "/hzkX0Mujeika5hBQGxFd8anFEB2.jpg",
+    "description": "《吸血鬼保姆》是一部加拿大电视剧，该剧已在加拿大，法国，美国依次上映。该剧剧情紧接其同名电视电影。电影中，Ethan发现自己可以通过接触一样东西，而看见幻影，类似于我们所说的通灵者。而他的好朋友Benny居然是一个魔术师，虽然他的咒语总是会出现不一样的后果，每次都需要他的魔法师奶奶来收拾烂摊子。阴差阳错成为Ethan保姆的Sarah原来是一只新生的吸血鬼，而Ethan的好朋友Rory也变成了吸血鬼。危机化解之后，Ethan以为一切都会回归正轨，但是生活总是事与愿违。他们之间又会发生怎么样惊险刺激的故事呢？电视剧系吸血鬼保姆将会为你一一呈现。",
+    "voteCount": 370,
+    "origin": [
+     "CA",
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2012-10-05"
+   },
+   {
+    "tmdbId": 5343,
+    "id": 5343,
+    "title": "比克曼的世界",
+    "mediaType": "tv",
+    "releaseDate": "1992-09-12",
+    "genreTitle": "喜剧,儿童",
+    "rating": 8.407,
+    "posterPath": "/kbVYLjtSxG4xWnZr3Br7FC4BmF4.jpg",
+    "backdropPath": "/kje9CsNClEI4MhmxmjPymWpRKto.jpg",
+    "description": "Beakman's World 是一个教育儿童电视节目。该节目基于Jok Church 创作的Universal Press Syndicate 联合漫画《You Can with Beakman and Jax》。该系列于 1992 年 9 月 18 日在 The Learning Channel 有线网络和全国联合首播。\n\n在中国大陆由小神龙俱乐部配音播出，其中S01E24\\S02E05\\S04E26没有引进。\n\n引进版仅有VCD版本：于2000年发行。\n\n北京师范大学音像出版社、北京开明文教音像出版社 联合出版\n\n北京唐龙文化发展有限公司发行\n\n1993 年 9 月 18 日，它从国家辛",
+    "voteCount": 54,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1997-12-06"
+   },
+   {
+    "tmdbId": 65334,
+    "id": 65334,
+    "title": "奇迹少女",
+    "mediaType": "tv",
+    "releaseDate": "2015-10-19",
+    "genreTitle": "动作冒险,动画,儿童",
+    "rating": 8.07,
+    "posterPath": "/wpHrxkJzXJAFOeNUh2phKdxdJ6L.jpg",
+    "backdropPath": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
+    "description": "《奇迹少女》是一部以“超级英雄”为主题的三维动作喜剧动画系列片。自2015年9月首播以来，系列动画片已发行至在120多个国家，在Disney、Netflix、Gloob、Televisa、TFI、POP、ABC等国际知名主流媒体平台热播，长期占据电视台和新媒体榜首。 本片讲述了两名看似寻常，实则拥有秘密身份的青少年的冒险故事。他们日常的身份是学生——马丽娜和艾俊，但当危险迫近他们心爱的光之城——巴黎的时候，他们就会变身成超级英雄奇迹少女和黑猫罗尔。他们能否在每一次危机中战胜未知的敌人，保护好这座美丽的城市呢？",
+    "voteCount": 4744,
+    "origin": [
+     "FR"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-12-06"
+   },
+   {
+    "tmdbId": 12984,
+    "id": 12984,
+    "title": "Misión S.O.S",
+    "mediaType": "tv",
+    "releaseDate": "2004-08-02",
+    "genreTitle": "儿童,喜剧,家庭,肥皂剧,剧情",
+    "rating": 8.3,
+    "posterPath": "/62zeiPVo3xZiO63T3gFO4V3GswO.jpg",
+    "backdropPath": "/3jEGfFgZ1ptcOaD9eFV2o5Eokp9.jpg",
+    "description": "",
+    "voteCount": 76,
+    "origin": [
+     "MX"
+    ],
+    "ended": true,
+    "lastAirDate": "2005-01-21"
+   },
+   {
+    "tmdbId": 32910,
+    "id": 32910,
+    "title": "变形金刚：领袖之证",
+    "mediaType": "tv",
+    "releaseDate": "2010-11-26",
+    "genreTitle": "动作冒险,动画,儿童",
+    "rating": 8.1,
+    "posterPath": "/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg",
+    "backdropPath": "/owhEUs8ZVyuXpxsD2BIcriBotUo.jpg",
+    "description": "故事讲述两派来到地球后，因为发生了一些“事件”，导致双方外形大变（也解释了两系列风格不同的原因）。也由于这些“事件”，变形金刚要隐藏于人类社会之中。如何去平衡一切关系是擎天柱作为领袖将要面临的考验，本作品的标题也由此而来。值得一提的是，本次两派领袖 擎天柱 和 威震天 的配音者是久违的梦幻组合：来自初代动画的 Peter Cullen 和 Frank Welker！他们在阔别电视版的变形金刚作品多年后，再次一起回来共演这双经典的死对头！",
+    "voteCount": 495,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2013-07-26"
+   },
+   {
+    "tmdbId": 5172,
+    "id": 5172,
+    "title": "布雷斯塔警长",
+    "mediaType": "tv",
+    "releaseDate": "1987-09-14",
+    "genreTitle": "动画,动作冒险,儿童",
+    "rating": 8.169,
+    "posterPath": "/zNDqyAhOFNplKQNbTqYshdj5tpX.jpg",
+    "backdropPath": "/mXWdENI76waDRMZvBcrrH9NAONi.jpg",
+    "description": "位处宇宙深处的新德克萨斯行星上，盛产一种稀有而珍贵的水晶，因而引得来自宇宙各地的外星人寻宝挖掘。这些开采者性格各异，有好有坏，其中名为Tex-Hex的家伙则为坏蛋中的翘楚，为了得到水晶他无所不用其极。不过Tex-Hex也有令其倍感棘手和头疼的对手，那就是牛仔警官布雷斯塔。布雷斯塔警长拥有鹰的眼睛、狼的耳朵、豹的速度和熊的力量，紧急时刻他便会召唤出相应的兽灵附体，挫败敌手。为了维护和平与安宁，他同邪恶势力进行着不懈的斗争。",
+    "voteCount": 163,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1988-02-24"
+   },
+   {
+    "tmdbId": 114138,
+    "id": 114138,
+    "title": "三个老爸的护花之旅",
+    "mediaType": "tv",
+    "releaseDate": "2022-07-13",
+    "genreTitle": "剧情,喜剧,家庭,儿童",
+    "rating": 8.3,
+    "posterPath": "/3eJKmHHAb8WNP0BYPSA68acCLyO.jpg",
+    "backdropPath": "/vITWsdRG0rFA5HnRtrmrxLabqXz.jpg",
+    "description": "加丽弗妮娅收到了来自母亲伊泽尔的一份意外礼物：一辆面包车和一份委托书。在经历了9年母女分离后，她想让加丽弗妮娅来萨卡特卡斯与她团聚。加丽弗妮娅说服了她三个多疑的养父，让他们相信这趟旅程会使他们走向幸福。不久后，加丽弗妮娅、米格尔、迪亚哥和摩根开启了这段旅程，他们的生活也将发生翻天覆地的变化。他们想不到的是，有两个可笑的恶棍一直跟着他们，也跟着那个神秘的女人。",
+    "voteCount": 64,
+    "origin": [
+     "AR",
+     "MX"
+    ],
+    "ended": true,
+    "lastAirDate": "2023-11-08"
+   },
+   {
+    "tmdbId": 220513,
+    "id": 220513,
+    "title": "隐形",
+    "mediaType": "tv",
+    "releaseDate": "2024-12-13",
+    "genreTitle": "剧情,儿童,科幻奇幻",
+    "rating": 8.2,
+    "posterPath": "/lFZP4MGrihct1lUV54T2n7HrrnA.jpg",
+    "backdropPath": "/tXxWEyywGTkhkYcVMYdaEvRQhNl.jpg",
+    "description": "一名12岁男孩遭遇了一场严重事故，几乎丧命。在家养伤期间，他向心理医生透露了自己拥有隐形的能力，并且曾与一条龙一同飞翔。通过这个孩子充满幻想的视角，《隐形少年》讲述了一个可能发生在我们任何人身上的故事：一个男孩，在毫无缘由的情况下，突然开始在校园里遭受霸凌。",
+    "voteCount": 106,
+    "origin": [
+     "ES"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-12-13"
+   },
+   {
+    "tmdbId": 10048,
+    "id": 10048,
+    "title": "Reading Rainbow",
+    "mediaType": "tv",
+    "releaseDate": "1983-06-06",
+    "genreTitle": "儿童",
+    "rating": 8.34,
+    "posterPath": "/ndlSMn2zCP6MNIp6OYexGAa1Yj1.jpg",
+    "backdropPath": "/9kNBDpilniJFSOM0ciq12XUduRF.jpg",
+    "description": "",
+    "voteCount": 53,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2006-11-10"
+   },
+   {
+    "tmdbId": 518,
+    "id": 518,
+    "title": "VR Troopers",
+    "mediaType": "tv",
+    "releaseDate": "1994-09-03",
+    "genreTitle": "动作冒险,科幻奇幻,儿童",
+    "rating": 8.321,
+    "posterPath": "/71bZ8qGxCeCwPXjdAJQTyerjYe6.jpg",
+    "backdropPath": "/nLzFrOdNzBx1qTkjmKaOhRUp2iy.jpg",
+    "description": "",
+    "voteCount": 53,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1996-02-21"
+   },
+   {
+    "tmdbId": 31654,
+    "id": 31654,
+    "title": "数码宝贝",
+    "mediaType": "tv",
+    "releaseDate": "1999-03-07",
+    "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+    "rating": 8.067,
+    "posterPath": "/6RuSTSBGvFYMjBxSpxmQ56kBicn.jpg",
+    "backdropPath": "/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
+    "description": "1999年，由于数码世界资料异常增生，导致数码世界和现实世界的连接发生紊乱。地球上相应地出现奇怪的自然现象：东南亚没有下雨，池塘全部干涸；中东却因为连场大雨发生洪水；美国则遇到有史以来最寒冷的冬天。11岁的少年八神太一（藤田淑子 配音），和伙伴石田大和（风间勇刀 配音）、武之内空（水谷优子 配音）、泉光子郎（天神有海 配音）、太刀川美美（前田爱 配音）、城户丈（菊池正美 配音）、高石武（小西寛子 配音）一起参加了夏令营，一次意外却被神秘地送到了一个多彩的数码世界。在那里，他们得到了叫做“数码宝贝”的搭档。进入数码世界后，八神太一一行人遇到了凶恶的怪兽贝壳兽，眼看大家都要被抓住的时候，太一的亚古",
+    "voteCount": 962,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2001-03-25"
+   },
+   {
+    "tmdbId": 65733,
+    "id": 65733,
+    "title": "哆啦A梦",
+    "mediaType": "tv",
+    "releaseDate": "2005-04-22",
+    "genreTitle": "动作冒险,动画,喜剧,科幻奇幻,儿童,家庭",
+    "rating": 8.1,
+    "posterPath": "/2R1F6QbSefVGTwUgpDTRgFUAZin.jpg",
+    "backdropPath": "/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
+    "description": "水田山葵版电视动画（水田わさび版）简称水田版动画，又称朝日电视台版《哆啦A梦》第二季动画、第三代《哆啦A梦》动画、《哆啦A梦》动画第三版、《哆啦A梦》第三版动画、第三代《哆啦A梦》动画等。自2005年4月15日开始，在朝日电视台上映的电视动画，目前仍持续播映中，因哆啦A梦声优为水田山葵而得名。日语中将前作大山版简称作“のぶドラ”（直译：羡代哆啦/Nobu Dora），本作水田版简称作“わさドラ”（直译：山葵哆啦/Wasa Dora）。\n\n台湾华视在播出时为了与称为《哆啦A梦》的大山版分别，将其称作《新哆啦A梦》；在中国常称《哆啦A梦新番》；在香港则不做任何分别续用《多啦A梦》，然而在英文版电子",
+    "voteCount": 282,
+    "origin": [
+     "JP"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-12-31"
+   },
+   {
+    "tmdbId": 79061,
+    "id": 79061,
+    "title": "小溪仔克雷格",
+    "mediaType": "tv",
+    "releaseDate": "2018-03-30",
+    "genreTitle": "动画,动作冒险,喜剧,儿童",
+    "rating": 8.1,
+    "posterPath": "/oskBs5cVT7PpTdp8sFeyPE0yZKM.jpg",
+    "backdropPath": "/c1CBVe8UzltKScrjnM3aBFd8SA1.jpg",
+    "description": "在马里兰州巴尔的摩-特区虚构的郊区赫克尔顿镇，一个名叫克雷格·威廉姆斯的男孩和他的两个朋友凯尔西·波科利和“J.P.”默瑟 在这条同名小溪中进行了许多冒险，一个被描述为未驯服的荒野中的儿童乌托邦。在这里，不同孩子们的群体统治著各种树堡和越野车坡道。",
+    "voteCount": 272,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2025-01-25"
+   },
+   {
+    "tmdbId": 61483,
+    "id": 61483,
+    "title": "Le Petit Prince",
+    "mediaType": "tv",
+    "releaseDate": "2010-12-24",
+    "genreTitle": "家庭,动画,儿童",
+    "rating": 8.136,
+    "posterPath": "/33Qmmp50gwjz6szG9jeDeC81ZAz.jpg",
+    "backdropPath": "/fkHMiqUT0AQTXGUyaCA99p39LHx.jpg",
+    "description": "",
+    "voteCount": 151,
+    "origin": [
+     "FR"
+    ],
+    "ended": true,
+    "lastAirDate": "2016-05-08"
+   },
+   {
+    "tmdbId": 247246,
+    "id": 247246,
+    "title": "趣怪守护仙：新愿望",
+    "mediaType": "tv",
+    "releaseDate": "2024-05-17",
+    "genreTitle": "动画,科幻奇幻,儿童",
+    "rating": 8.3,
+    "posterPath": "/ePgVXUAo1z8Bs2iLewcZ5ZH2wBR.jpg",
+    "backdropPath": "/voeuYrKelMCQBqR2xWxyHgB0fS5.jpg",
+    "description": "10岁的黑兹尔·威尔斯因父亲的新工作刚搬到大城市迪马德尔菲亚。身处陌生环境，又是第一次离开刚上大学的哥哥安东尼，她孤独又缺乏自信。直到隔壁那对绿粉头发的邻居亮出真实身份——他们并非普通邻居，而是科斯莫和汪达两位神仙教父母！他们重出江湖，要帮黑兹尔实现所有愿望。",
+    "voteCount": 52,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-08-08"
+   },
+   {
+    "tmdbId": 10797,
+    "id": 10797,
+    "title": "功夫猫党",
+    "mediaType": "tv",
+    "releaseDate": "1990-02-01",
+    "genreTitle": "动画,喜剧,动作冒险,儿童",
+    "rating": 8.158,
+    "posterPath": "/dQff5hHKuok3TRPFhlu24DvKJte.jpg",
+    "backdropPath": "/wZrUquHF7N20jzORTIpWwOm6B9z.jpg",
+    "description": "故事讲述三位机械猫忍者太郎、十郎、同宝宝，平常以薄饼店员工隐藏身份暗中对抗乌鸦一族侵略的野心。",
+    "voteCount": 101,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "1991-02-12"
+   },
+   {
+    "tmdbId": 158691,
+    "id": 158691,
+    "title": "小马宝莉：我的可爱标志",
+    "mediaType": "tv",
+    "releaseDate": "2022-05-26",
+    "genreTitle": "动画,喜剧,儿童,家庭,科幻奇幻",
+    "rating": 8.1,
+    "posterPath": "/gMfq9hY6xaZO3N7tATL4maCiYh4.jpg",
+    "backdropPath": "/wQ3TZrCykgavdavDg23JGGCA2YN.jpg",
+    "description": "欢迎回到小马利亚，这里处处弥漫着小马的魔法。在好伙伴力力、希悦、小艺、琪琪和英奇的带领下，冒险旅程即将展开！",
+    "voteCount": 190,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2023-11-23"
+   },
+   {
+    "tmdbId": 188,
+    "id": 188,
+    "title": "动物远征队",
+    "mediaType": "tv",
+    "releaseDate": "1993-01-03",
+    "genreTitle": "家庭,动画,儿童",
+    "rating": 8.202,
+    "posterPath": "/mD6NVPlTolu7iCGzvnNw13wVDXV.jpg",
+    "backdropPath": "/oWPi1aZUpjJLEX9vxz0FFtTjOI2.jpg",
+    "description": "",
+    "voteCount": 62,
+    "origin": [
+     "GB"
+    ],
+    "ended": true,
+    "lastAirDate": "1995-12-21"
+   },
+   {
+    "tmdbId": 157221,
+    "id": 157221,
+    "title": "我老爸是赏金猎人",
+    "mediaType": "tv",
+    "releaseDate": "2023-02-09",
+    "genreTitle": "动作冒险,喜剧,动画,家庭,儿童",
+    "rating": 8.2,
+    "posterPath": "/cWSPHOTFFf5hs77gamKeLDhxNvm.jpg",
+    "backdropPath": "/b9DLPEpoeXH4CGgOAXVIXW9cd8p.jpg",
+    "description": "他是一名星际赏金猎人，但在自己的两个孩子意外搭上飞船与他一同前往外太空并擅自参与任务后，他作为父亲的职责受到了前所未有的挑战。",
+    "voteCount": 62,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2023-08-17"
+   },
+   {
+    "tmdbId": 98494,
+    "id": 98494,
+    "title": "电玩先锋",
+    "mediaType": "tv",
+    "releaseDate": "2020-02-21",
+    "genreTitle": "动画,科幻奇幻,儿童",
+    "rating": 8.1,
+    "posterPath": "/hQMgyyCihjbzgLy7WwtQ3dAvRzm.jpg",
+    "backdropPath": "/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
+    "description": "两名青少年表面上是在一家游戏商店工作，而他们的实际工作则是追捕闯入现实世界的电子游戏怪物。",
+    "voteCount": 155,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2020-08-17"
+   },
+   {
+    "tmdbId": 230,
+    "id": 230,
+    "title": "The New Scooby and Scrappy-Doo Show",
+    "mediaType": "tv",
+    "releaseDate": "1983-09-10",
+    "genreTitle": "动画,悬疑,家庭,喜剧,儿童",
+    "rating": 8.1,
+    "posterPath": "/bOG5pq9As7pDvjftrmgtqVd82y1.jpg",
+    "backdropPath": "/oGvZJ9D9x0gTEDDmpRTbgehKTtj.jpg",
+    "description": "",
+    "voteCount": 154,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1983-12-10"
+   },
+   {
+    "tmdbId": 77238,
+    "id": 77238,
+    "title": "假面骑士龙骑（美版）",
+    "mediaType": "tv",
+    "releaseDate": "2008-12-13",
+    "genreTitle": "动作冒险,剧情,儿童,科幻奇幻",
+    "rating": 8.133,
+    "posterPath": "/rDujM631spHzqxxQQVfQfaCfia3.jpg",
+    "backdropPath": "/2IlFCAAfrOqrjVOqGpKeWa3K6BJ.jpg",
+    "description": "《Kamen Rider Dragon Knight（美版假面骑士：龙骑）》是2009年11月17日Adness Entertainment出品播出的动作、冒险、科学奇幻类型的影视作品，由斯蒂芬·朗斯福德、马特·姆林斯主演，制片人是Steve Wang、Mike Wang、Roy McAree。\n\n主要讲述少年凯的父亲突然失踪了，他陷入思念父亲的痛苦之中，却在镜面里看到了父亲发生的一些故事。",
+    "voteCount": 98,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2009-12-26"
+   },
+   {
+    "tmdbId": 256953,
+    "id": 256953,
+    "title": "布鲁伊迷你剧",
+    "mediaType": "tv",
+    "releaseDate": "2024-06-16",
+    "genreTitle": "动画,家庭,儿童",
+    "rating": 8.216,
+    "posterPath": "/3qnVhoSlUMxLwWkRJDBm0N32WPf.jpg",
+    "backdropPath": "/t6bAceQqyEFmEigfjjb9gaqm169.jpg",
+    "description": "这部超人气学龄前动画系列剧的甜趣高光片段，以迷你短剧形式闪亮登场啦！全新角色惊喜加盟。这部屡获殊荣的儿童节目再度回归，布鲁伊和妹妹宾果携手一众新朋友，还有大家超爱的老角色，一起开启迷你欢乐大冒险。新一季的剧集里，精彩看点可不少呢！调皮鬼玛芬化身“开箱博主”，搞起了“开箱”视频，那手忙脚乱又兴奋不已的模样，萌趣十足；向来一本正经的爸爸班底特居然去纹了个身，不知道他又会整出什么令人捧腹的趣事；更有独家幕后花絮，带大家一窥布鲁伊和宾果梦幻小屋背后的故事，看看这温馨又充满奇思妙想的屋子到底是怎样“诞生”的！",
+    "voteCount": 51,
+    "origin": [
+     "AU"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-12-08"
+   },
+   {
+    "tmdbId": 1072,
+    "id": 1072,
+    "title": "Scooby's All-Stars",
+    "mediaType": "tv",
+    "releaseDate": "1977-09-10",
+    "genreTitle": "动画,喜剧,儿童,家庭,悬疑",
+    "rating": 8.1,
+    "posterPath": "/xnOyqYYx81buw4YZI6xuqxPaD6C.jpg",
+    "backdropPath": "/b1jIOCcB9QeXubzhvoguq258RNW.jpg",
+    "description": "",
+    "voteCount": 138,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1978-10-28"
+   },
+   {
+    "tmdbId": 15130,
+    "id": 15130,
+    "title": "怪物农场",
+    "mediaType": "tv",
+    "releaseDate": "1999-08-30",
+    "genreTitle": "动画,家庭,动作冒险,科幻奇幻,儿童",
+    "rating": 8.1,
+    "posterPath": "/lzh49cRWKSjNm98Cov0bBDvBww7.jpg",
+    "backdropPath": "/ttuBTSrNq4GSZyN01aPOvXYoOR3.jpg",
+    "description": "",
+    "voteCount": 133,
+    "origin": [
+     "JP"
+    ],
+    "ended": true,
+    "lastAirDate": "2001-10-07"
+   },
+   {
+    "tmdbId": 1835,
+    "id": 1835,
+    "title": "Kenan & Kel",
+    "mediaType": "tv",
+    "releaseDate": "1996-08-17",
+    "genreTitle": "家庭,喜剧,儿童",
+    "rating": 8.05,
+    "posterPath": "/ftRkgMhF1CofVSLMeonh9Hjz7a4.jpg",
+    "backdropPath": "/aAHC2D9XaLcFtJ5cWPf1BYARuJn.jpg",
+    "description": "",
+    "voteCount": 420,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2000-07-15"
+   },
+   {
+    "tmdbId": 593,
+    "id": 593,
+    "title": "薛吉史酷比趴趴走",
+    "mediaType": "tv",
+    "releaseDate": "2006-09-23",
+    "genreTitle": "动画,喜剧,家庭,儿童,悬疑",
+    "rating": 8.1,
+    "posterPath": "/5pGwh9BKmw6Ciy5EvXqm9aKPZWT.jpg",
+    "backdropPath": "/7MaeZP8g5HHztlPPBSYiRzQ2hXY.jpg",
+    "description": "薛吉的叔叔艾伯特失踪了。他和叔比搬进了艾伯特叔叔的别墅，打算找回叔叔，并防止制作叔比饼干的技术落入邪恶至极的费尼费比斯博士手中！",
+    "voteCount": 110,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2008-03-15"
+   },
+   {
+    "tmdbId": 472,
+    "id": 472,
+    "title": "低爆金刚战士 XLR",
+    "mediaType": "tv",
+    "releaseDate": "2004-05-01",
+    "genreTitle": "动画,动作冒险,喜剧,科幻奇幻,儿童",
+    "rating": 8.084,
+    "posterPath": "/d4Mc687WE8wFAk5nlmJJh4qNuIO.jpg",
+    "backdropPath": "/vhDErhLUBnyLdDNtgaeOYAfIoM2.jpg",
+    "description": "卡通ABC今天要给大家推荐的英文动画为《低爆金刚战士 XLR》，英文名为《Megas XLR》。本片的背景设定是在遥远的未来，地球被名为Glorft的外星种族袭击，人类节节败退。在眼看战败将成定局的时候，人类偶然间捕获了一台Glorft战斗机器人的原形，并将其命名为M.E.G.A.S.（机动地球防卫战斗系统的缩写），通过时间机器将其和为其训练的驾驶员Kiva送到人类和Glorft战争前夕，希望以此改变战局。没想到时间机器在传送途中出现故障，使Megas受损不说还将其送到了1970年代的美国废车场。在被当成废铁几十年后，本片男主，一名叫Coop的肥宅技工买下了Megas，用一台1970年的普利茅",
+    "voteCount": 119,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2005-01-15"
+   },
+   {
+    "tmdbId": 42719,
+    "id": 42719,
+    "title": "Poucas, Poucas Pulgas",
+    "mediaType": "tv",
+    "releaseDate": "2003-03-17",
+    "genreTitle": "儿童,肥皂剧",
+    "rating": 8.116,
+    "posterPath": "/wuJe4DcmbTBV8UPU2zKrdnQUjEA.jpg",
+    "backdropPath": "/lz1LYeKPjXQKEBfTAVmwtYwH74p.jpg",
+    "description": "",
+    "voteCount": 69,
+    "origin": [
+     "MX"
+    ],
+    "ended": true,
+    "lastAirDate": "2003-07-31"
+   },
+   {
+    "tmdbId": 212989,
+    "id": 212989,
+    "title": "乐高幻影忍者：神龙崛起",
+    "mediaType": "tv",
+    "releaseDate": "2023-06-01",
+    "genreTitle": "动画,动作冒险,儿童",
+    "rating": 8.076,
+    "posterPath": "/jRr8do6Vgy3knOSeNGCW07tlPqL.jpg",
+    "backdropPath": "/6DI5VPrWvka4f08EA2n6eUDs3Ph.jpg",
+    "description": "诸多传说中世界突然合并为一个，但它们的结合并不稳定。一位幻影忍者必须训练新一代的英雄来帮助找到元素龙，在邪恶势力使用同样的龙之能量摧毁这个新世界之前拯救地球。",
+    "voteCount": 119,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-09-03"
+   },
+   {
+    "tmdbId": 86957,
+    "id": 86957,
+    "title": "Green Eggs and Ham",
+    "mediaType": "tv",
+    "releaseDate": "2019-11-08",
+    "genreTitle": "儿童,家庭,动画,喜剧,动作冒险",
+    "rating": 8.1,
+    "posterPath": "/jkbhdhkFS6jhINuNMvGLUCTry69.jpg",
+    "backdropPath": "/xKVSklZoRM6YkBoUYfY7XYPKmVV.jpg",
+    "description": "《绿鸡蛋和火腿》的创作源于苏斯博士和一位朋友打赌，能否用五十个单词写成一个故事。于是便有了这本脍炙人口的书。故事是容易引起孩子共鸣的熟悉话题——要不要尝试新食物。故事情节发展激烈，一个拼命劝，一个玩命躲，最后的结局出人意料。苏斯博士的语言是节奏感很强的韵文，朗朗上口，书中所用词汇很少，而且句子结构大量重复，只置换少量单词，孩子一旦记住了第一句，后边的句子很容易读出来，让孩子颇有成就感。",
+    "voteCount": 70,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-04-08"
+   },
+   {
+    "tmdbId": 38949,
+    "id": 38949,
+    "title": "A gURLs wURLd",
+    "mediaType": "tv",
+    "releaseDate": "2010-11-18",
+    "genreTitle": "科幻奇幻,家庭,喜剧,剧情,儿童",
+    "rating": 8.1,
+    "posterPath": "/5ey78XIsgflQcWszs4vnjnxtsha.jpg",
+    "backdropPath": "/aHzbGXRz9xqgWsKineO7Ik30Vpu.jpg",
+    "description": "",
+    "voteCount": 65,
+    "origin": [
+     "AU",
+     "SG",
+     "DE"
+    ],
+    "ended": true,
+    "lastAirDate": "2011-07-02"
+   },
+   {
+    "tmdbId": 1878,
+    "id": 1878,
+    "title": "花园小尖兵",
+    "mediaType": "tv",
+    "releaseDate": "2004-10-11",
+    "genreTitle": "儿童,动画",
+    "rating": 8.055,
+    "posterPath": "/dIB32UlWZ81M2HDtQVp72LGq8v8.jpg",
+    "backdropPath": "/fLI3GFGDjYXIXO5ehdQkeE0zeS0.jpg",
+    "description": "《花园小尖兵》是一部音乐剧形式的冒险类CGI三维动画片，深受学龄前儿童以及家长们的喜爱。该剧有5位活泼可爱的小伙伴－Pablo, Uniqua, Tasha, Tyrone 和 Austin，依靠他们生动的想象力，将后院想象成为一处梦幻般的冒险之地，和朋友们一起踏上奇妙的旅程。",
+    "voteCount": 127,
+    "origin": [
+     "CA"
+    ],
+    "ended": true,
+    "lastAirDate": "2013-07-12"
+   },
+   {
+    "tmdbId": 92649,
+    "id": 92649,
+    "title": "幽灵与莫莉",
+    "mediaType": "tv",
+    "releaseDate": "2021-10-01",
+    "genreTitle": "动画,科幻奇幻,儿童",
+    "rating": 8.1,
+    "posterPath": "/854vXvZ0TZgoH9qOI8aXbVLlL2k.jpg",
+    "backdropPath": "/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
+    "description": "《幽灵与莫莉·麦琪》讲述的是幽灵，与……打个比方，让他起死回生的女孩之间的故事。坏脾气幽灵刮擦给活力少女莫莉·麦琪施咒，结果自己反被诅咒，不得不终日跟随莫莉。莫莉到哪，幽灵就跟到哪，莫莉做什么，幽灵也做什么……在莫莉看来，这让幽灵成了她最好的朋友！莫莉拖着不情愿的刮擦踏上她的灾难之旅，而⼀件有趣的事发生了：刮擦开始喜欢莫莉，一段本不可能的友谊开出了花朵。",
+    "voteCount": 50,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2024-01-13"
+   },
+   {
+    "tmdbId": 590,
+    "id": 590,
+    "title": "霹雳特警猫",
+    "mediaType": "tv",
+    "releaseDate": "1993-09-11",
+    "genreTitle": "动画,动作冒险,家庭,儿童",
+    "rating": 8.049,
+    "posterPath": "/5Tcu6lFuRtXkbdrhmqqta1x9Np.jpg",
+    "backdropPath": "/4kMbAmqrl8RMLXtnSUCFh15ZF8p.jpg",
+    "description": "在一个拟人化猫咪的世界里，两名被降职的战斗机飞行员化身蒙面义警，驾驶战机翱翔天际，与邪恶势力作战。",
+    "voteCount": 122,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1994-12-24"
+   },
+   {
+    "tmdbId": 6673,
+    "id": 6673,
+    "title": "杰克和鲸鱼的大冒险",
+    "mediaType": "tv",
+    "releaseDate": "2008-06-05",
+    "genreTitle": "动画,喜剧,科幻奇幻,儿童",
+    "rating": 8.022,
+    "posterPath": "/8dpk0bjBgX93ZkQxEI1daNSj3OW.jpg",
+    "backdropPath": "/80KgNNF0bpoDvU5iNXT07Lgb2wL.jpg",
+    "description": "一个在会说话的鲸鱼体内长大的小男孩，与脾气暴躁的老海盗克纳克船长一同扬帆，前往神奇的糖果岛。",
+    "voteCount": 408,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2010-08-31"
+   },
+   {
+    "tmdbId": 4025,
+    "id": 4025,
+    "title": "Ulysse 31",
+    "mediaType": "tv",
+    "releaseDate": "1981-10-03",
+    "genreTitle": "儿童,动画,科幻奇幻",
+    "rating": 8.034,
+    "posterPath": "/11BQZIJCliDSGMqV9opAJLbeAaV.jpg",
+    "backdropPath": "/g6cOkOGgeeMfMvbsJIDtM5QqxzD.jpg",
+    "description": "",
+    "voteCount": 133,
+    "origin": [
+     "FR"
+    ],
+    "ended": true,
+    "lastAirDate": "1982-03-27"
+   },
+   {
+    "tmdbId": 72468,
+    "id": 72468,
+    "title": "成为英雄吧",
+    "mediaType": "tv",
+    "releaseDate": "2017-08-01",
+    "genreTitle": "动画,喜剧,动作冒险,家庭,儿童,科幻奇幻",
+    "rating": 8.0,
+    "posterPath": "/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
+    "backdropPath": "/sdYoyoGDqonny18r7drUEJirgSG.jpg",
+    "description": "",
+    "voteCount": 90,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2019-09-06"
+   },
+   {
+    "tmdbId": 70420,
+    "id": 70420,
+    "title": "传奇探险",
+    "mediaType": "tv",
+    "releaseDate": "2017-02-24",
+    "genreTitle": "动画,儿童,喜剧",
+    "rating": 8.0,
+    "posterPath": "/mzhsNpi8hzstf2KbYuihPpnMyHy.jpg",
+    "backdropPath": "/6IWwOoiabAfFj9Ptqud63aOHngu.jpg",
+    "description": "它基于墨西哥动画家里卡多·阿尔内斯（Ricardo Arnaiz）创建的角色，是Leyendas动画系列的一部分。讲述在19世纪的美国，十二岁的狮子座（Leo）和他的幽灵同伴为保护自己的世界免受超自然的威胁的故事。",
+    "voteCount": 97,
+    "origin": [
+     "MX"
+    ],
+    "ended": true,
+    "lastAirDate": "2017-02-24"
+   },
+   {
+    "tmdbId": 111474,
+    "id": 111474,
+    "title": "盖比的娃娃屋",
+    "mediaType": "tv",
+    "releaseDate": "2021-01-05",
+    "genreTitle": "儿童,喜剧,动画,科幻奇幻",
+    "rating": 8.0,
+    "posterPath": "/u2XTz6fPauBckRSqolvZ0wXURwn.jpg",
+    "backdropPath": "/qR4tS0urUUaFh6mlRhVUkDZGN5j.jpg",
+    "description": "可爱的猫咪、古怪的技能和多彩的魔法！加入猫咪爱好者盖比和她的朋友猫熊喵，与他们一起踏上动画冒险之旅。",
+    "voteCount": 110,
+    "origin": [
+     "US"
+    ],
+    "ended": false,
+    "lastAirDate": "2026-09-14"
+   },
+   {
+    "tmdbId": 3787,
+    "id": 3787,
+    "title": "Chaotic",
+    "mediaType": "tv",
+    "releaseDate": "2006-10-07",
+    "genreTitle": "动画,儿童,科幻奇幻",
+    "rating": 8.0,
+    "posterPath": "/mUCUpVv6igtmh3ohxByu2OlG5AG.jpg",
+    "backdropPath": "/oB99DZCrboOAff9xSUJcNmQThhu.jpg",
+    "description": "",
+    "voteCount": 130,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2010-03-13"
+   },
+   {
+    "tmdbId": 38867,
+    "id": 38867,
+    "title": "超能高校生",
+    "mediaType": "tv",
+    "releaseDate": "2012-02-27",
+    "genreTitle": "喜剧,科幻奇幻,儿童",
+    "rating": 8.0,
+    "posterPath": "/jYAggUJ8Eat4XUDwyr2WLu30Cf6.jpg",
+    "backdropPath": "/qu7fEmeN0taTZj8R3L4MfbfoaHS.jpg",
+    "description": "因妈妈与发明家继父结婚，里欧搬进了由高科技电脑控制的新家。后来他在地下实验室发现了三个继父所发明、外表宛如真人的超级机器人！由于三个机器人也想成为新家的一分子，让里欧一下子多了三个手足，家里也因这三个超级机器人而引发许多新鲜事…",
+    "voteCount": 187,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2016-02-03"
+   },
+   {
+    "tmdbId": 13889,
+    "id": 13889,
+    "title": "战刀骑士",
+    "mediaType": "tv",
+    "releaseDate": "1987-09-14",
+    "genreTitle": "动画,西部,动作冒险,科幻奇幻,儿童",
+    "rating": 7.99,
+    "posterPath": "/aBAspH0ymilRgCVUixnVJrR2iWy.jpg",
+    "backdropPath": "/zIcdMVU3336SCHMppIwlQGsZ3q7.jpg",
+    "description": "在遥远的未来，人类已殖民群星。为维护人类“新边疆”的和平与秩序，地球骑兵指挥部研发出可变形战舰“兰姆罗德均衡号”，由精英特勤小队“星际警长”驾驶，保卫银河系的定居者。他们最大的威胁是扫荡者——一群来自异次元的存在，妄图凭借更先进的科技与武器征服我们的维度、奴役人类。凭借智谋、勇气与兰姆罗德，战刀骑士和他的队伍誓将彻底击败扫荡者，为宇宙带来和平！",
+    "voteCount": 52,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1988-09-02"
+   },
+   {
+    "tmdbId": 553,
+    "id": 553,
+    "title": "归乡历险记",
+    "mediaType": "tv",
+    "releaseDate": "1983-09-17",
+    "genreTitle": "动画,科幻奇幻,喜剧,动作冒险,儿童",
+    "rating": 8.0,
+    "posterPath": "/5tn1vNSYhgLAeYioZtobgfDjO5u.jpg",
+    "backdropPath": "/zgFJXU66zLmjPUpgSuA6P2TNN92.jpg",
+    "description": "几个年轻人在游乐场里玩鬼屋过山车（Dungeons & Dragons ）时被神力吸入另一世界，并各自获得了魔法，在Dungeonmaster和独角兽Uni的帮助下，他们克服重重困难，寻找归家之路",
+    "voteCount": 281,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1985-12-07"
+   },
+   {
+    "tmdbId": 82,
+    "id": 82,
+    "title": "疯狂动画",
+    "mediaType": "tv",
+    "releaseDate": "1993-09-13",
+    "genreTitle": "动画,儿童,喜剧,家庭",
+    "rating": 8.001,
+    "posterPath": "/c1b2UtrhbMOdHKISB2ZvINo9eyc.jpg",
+    "backdropPath": "/8TThBwlIZnzCFkj21rv5Nv2lTNG.jpg",
+    "description": "",
+    "voteCount": 804,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "1998-05-25"
+   },
+   {
+    "tmdbId": 2022,
+    "id": 2022,
+    "title": "新蝙蝠侠",
+    "mediaType": "tv",
+    "releaseDate": "2004-09-11",
+    "genreTitle": "动画,科幻奇幻,动作冒险,儿童",
+    "rating": 8.0,
+    "posterPath": "/3w7koeOR2x71XYMJDGpygxYtScI.jpg",
+    "backdropPath": "/k5r2N22yTSIlLZBraf9792MK1gN.jpg",
+    "description": "《蝙蝠侠》（Batman）系列动画片由华纳兄弟制作，分别出品了4部动画，一个是《蝙蝠侠：动画系列（BATMAN THE ANIMATED SERIES）》，一个是《新蝙蝠侠&罗宾冒险记（THE NEW BATMAN ADVENTURES）》，一个是《Batman Beyond》，一个是《The Batman》。中国国内引进的蝙蝠侠动画片是由第1部(Batman: The Animated Series)和第2部(The New Batman Adventures)中挑选的36集。\n\n　　本片是其中的第4部: The Batman\n\n　　主要描写在蝙蝠侠年轻时代的冒险，下巴的画风改成尖的，以美国",
+    "voteCount": 521,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2008-03-08"
+   },
+   {
+    "tmdbId": 1848,
+    "id": 1848,
+    "title": "魔法俏佳人",
+    "mediaType": "tv",
+    "releaseDate": "2004-01-28",
+    "genreTitle": "儿童,动画,科幻奇幻,动作冒险",
+    "rating": 8.0,
+    "posterPath": "/5MZwCSsG9tyWhbYSMSC6Xolblwc.jpg",
+    "backdropPath": "/gPLVnGRW1lXb8wBauIG41kQkoCX.jpg",
+    "description": "住在地球花园市的一个平凡女孩“蕾儿”，在因缘之下认识了一位仙子丝黛娜之后，进入魔法仙境的艾菲城学院就读，在那里结交了几位仙子朋友，并共同成立了“神奇仙子”。一开始来自黑云塔学院的三妖后原本主要找神奇仙子麻烦，红山泉学院的男角色也相继出现。 蕾儿逐渐发现自己的身世，并得知自己是神龙圣火的守护天女。三妖后自从被逐出黑云塔学院以后找到机会对蕾儿下手，夺走神龙圣火之力，召唤魔物大军席卷整个魔法仙境。蕾儿恢复法力，和神奇仙子同伴们阻止三妖后，最终击败三妖后夺回神龙圣火化解危机。\n\n在浩瀚无边的宇宙某处，女巫和精灵正进行正邪不两立的对峙战斗。在这称做“仙界”的奇幻世界中，精灵、人类和女巫们都必须为生存而战",
+    "voteCount": 568,
+    "origin": [
+     "IT"
+    ],
+    "ended": true,
+    "lastAirDate": "2019-09-17"
+   },
+   {
+    "tmdbId": 38974,
+    "id": 38974,
+    "title": "小洁的保姆日记",
+    "mediaType": "tv",
+    "releaseDate": "2011-09-30",
+    "genreTitle": "喜剧,儿童,剧情,家庭",
+    "rating": 8.0,
+    "posterPath": "/tspQe0FuiaUj0U1R1norNbiYTe4.jpg",
+    "backdropPath": "/jDEvpKn1Ry8U7KM4kgC2Iw6ZCJ1.jpg",
+    "description": "小洁，一个来自德克萨斯州小镇的18岁女孩，决定搬去繁华的纽约城追寻她的梦想。她接受了去富裕的罗斯家当保姆的工作，搬进了位于中央公园的价值数百万美元的豪宅里。",
+    "voteCount": 702,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2015-10-16"
+   },
+   {
+    "tmdbId": 38693,
+    "id": 38693,
+    "title": "乐高幻影忍者",
+    "mediaType": "tv",
+    "releaseDate": "2012-01-11",
+    "genreTitle": "动画,动作冒险,科幻奇幻,喜剧,家庭,儿童",
+    "rating": 8.0,
+    "posterPath": "/x0p398QKA0JsElprdDM48n1030U.jpg",
+    "backdropPath": "/flychdbFnPuxl4SjMeODR8RmuKr.jpg",
+    "description": "武艺高强的吴大师秘密训练了4位擅长幻影旋转术的幻影忍者，他们正在寻找4件威力无比的黄金幻影武器，以维护世界和平。邪恶魔王加满都和他的骷髅军团紧随其后，企图夺走武器并作恶世界。勇敢的幻影忍者们踏上征途，一路战斗、征服神龙穿行地下世界并运用强大的幻影旋转术来夺回正义的黄金武器。",
+    "voteCount": 811,
+    "origin": [
+     "US"
+    ],
+    "ended": true,
+    "lastAirDate": "2022-10-01"
+   }
+  ]
+ },
+ "items": [
+  {
+   "tmdbId": 82728,
+   "id": 82728,
+   "title": "布鲁伊",
+   "mediaType": "tv",
+   "releaseDate": "2018-10-01",
+   "genreTitle": "动画,喜剧,家庭,儿童",
+   "rating": 8.589,
+   "posterPath": "/svH4CnVdgiF7LpDCBjJZSKYPUl7.jpg",
+   "backdropPath": "/tWdNZ3xuFBhJ2ZoQ9vShNGHTb85.jpg",
+   "description": "这部以趣味真挚的方式描绘现代家庭生活的动画片，赞扬了富有想象力的游戏是如何帮助孩子健康成长的。6岁的蓝色澳大利亚牧牛犬布鲁伊有着无穷无尽的想象力，热衷于将日常生活转变为调皮冒险。她和妹妹宾果致力于探索自己的世界，用游戏来克服她们的恐惧，并且尝试扮演成年人的角色。她们喜欢把父母（尤其是爸爸）拉进她们的游戏中。妈妈奇莉回归工作了，而爸爸班底特一边照顾孩子一边在家工作。虽然他可能以为自己能做主，但是女儿们绝对掌控了游戏时间——以及几乎所有其他的事情！",
+   "voteCount": 775,
+   "origin": [
+    "AU"
+   ],
+   "doubanRating": 9.8,
+   "ended": false,
+   "lastAirDate": "2024-04-21",
+   "rrfScore": 3.5114,
+   "sourceRanks": {
+    "douban": 1,
+    "tmdb": 4
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 2153,
+   "id": 2153,
+   "title": "亚瑟小子",
+   "mediaType": "tv",
+   "releaseDate": "1996-10-07",
+   "genreTitle": "动画,喜剧,儿童,家庭",
+   "rating": 6.975,
+   "posterPath": "/nYN8okmcsmhd4bGVcqifZ5OCumB.jpg",
+   "backdropPath": "/5k3JpB88vubqYVSHHiAhk2T8z17.jpg",
+   "description": "《亚瑟小子》主要从真实生活中取材，呈现的主题是幼儿园及小学儿童在成长中经常会面对的苦恼或麻烦，如外表或是心理、生理发展，以及有关友谊、家庭、学 校，甚至宠物的问题，阿瑟与家人、同学的写实互动，加上幽默、有趣、好玩的故事情节，深深的吸引孩子们。1976年《我爱大鼻子》出版，开启了〈阿瑟小子〉绘本系列，马克·布朗一手包办写作与绘画，不仅绘本深受欢迎，在美 国销售超过6千万册，并多次荣登《纽约时报》畅销榜首；1996年，阿瑟的故事搬上美国公共电视屏幕，不但成为该时段的收视冠军，阿瑟更成为家喻户晓的卡 通人物，是公共电视最受欢迎的招牌节目之一，更创下五度荣获美国电视卡通「艾美奖」的殊荣。",
+   "voteCount": 201,
+   "origin": [
+    "US",
+    "CA"
+   ],
+   "ended": true,
+   "lastAirDate": "2022-02-21",
+   "rrfScore": 3.3409,
+   "sourceRanks": {
+    "csm": 1
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 3474,
+   "id": 3474,
+   "title": "神勇小白鼠",
+   "mediaType": "tv",
+   "releaseDate": "1981-09-28",
+   "genreTitle": "动画,儿童,喜剧,家庭",
+   "rating": 7.087,
+   "posterPath": "/1MLDMC8tsf92h8H920TGemN0PUo.jpg",
+   "backdropPath": "/5WIsLsYbhZA9xe8vQmHXDQFrVTH.jpg",
+   "description": "追随间谍神勇小白鼠和他笨拙助手彭福尔德完成环球飞行探险之旅，并挫败敌人的邪恶计划。",
+   "voteCount": 75,
+   "origin": [
+    "GB"
+   ],
+   "ended": true,
+   "lastAirDate": "1992-03-19",
+   "rrfScore": 3.0625,
+   "sourceRanks": {
+    "csm": 2
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 64401,
+   "id": 64401,
+   "title": "朵拉和朋友们",
+   "mediaType": "tv",
+   "releaseDate": "2014-08-18",
+   "genreTitle": "动画,儿童",
+   "rating": 7.906,
+   "posterPath": "/twesBvM3jIvKLwqnJxJTpEDV21q.jpg",
+   "backdropPath": "/lfGb1cnFlgqsksnFtB0CBpGw6Rs.jpg",
+   "description": "准备好和朵拉与朋友们一起进行城市大冒险吧！朵拉现在长大了！她搬到了一个个美丽的海边大都会Playa Verde，进入了一所多元化的新学校，而且比以往更加忙碌。她也遇到了一批新的朋友，他们分享学习和探索热情， 一起踏上在城市…",
+   "voteCount": 16,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2017-02-08",
+   "rrfScore": 2.8269,
+   "sourceRanks": {
+    "csm": 3
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 124747,
+   "id": 124747,
+   "title": "埃莉诺想知道为什么",
+   "mediaType": "tv",
+   "releaseDate": "2020-09-07",
+   "genreTitle": "儿童,动画,家庭",
+   "rating": 7.0,
+   "posterPath": "/3MEwgOMnsTfuOHcPoX8hAOKrKYn.jpg",
+   "backdropPath": "/jxA4VAeT6fA11OjmeQ8EsrzzVCw.jpg",
+   "description": "《埃莉诺想知道为什么》是一部面向学龄前儿童的动画教育电视节目，由加拿大的动画公司Sinking Ship Entertainment和美国的PBS Kids联合制作。该剧于2020年9月7日在PBS Kids首播，迅速赢得了广泛的好评。节目的创作目的是通过有趣的故事和互动活动激发孩子们的好奇心和科学探索精神。\n\n节目围绕着一个充满好奇心的小兔子埃莉诺·旺德尔（Elinor Wonders Why）展开。埃莉诺与她的朋友们——聪明的蝙蝠艾瑞（Ari）和勤奋的象艾丽（Olive）——一起在他们的小镇进行各种探索和冒险。他们通过观察周围的自然环境，提出各种问题并寻找答案，从而学习科学原理和解决问题的",
+   "voteCount": 4,
+   "origin": [
+    "CA"
+   ],
+   "ended": false,
+   "lastAirDate": "2025-08-21",
+   "rrfScore": 2.6833,
+   "sourceRanks": {
+    "csm": 5
+   },
+   "csmAge": 5,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 67175,
+   "id": 67175,
+   "title": "艾莲娜公主",
+   "mediaType": "tv",
+   "releaseDate": "2016-07-22",
+   "genreTitle": "动画,儿童,科幻奇幻,动作冒险",
+   "rating": 6.4,
+   "posterPath": "/rnMgIX5Uc9S4r8WvZZByczz2kF7.jpg",
+   "backdropPath": "/7xO1zDXvTZAqccijxA77gMNkR87.jpg",
+   "description": "很久很久以前，艾琳娜公主为了对抗霸占阿瓦拉王国的邪恶女巫，并保证外祖父母及妹妹伊莎贝尔，于是将一家人封印在阿瓦拉宝石之中。数十年后，苏菲亚公主意外发现阿瓦拉宝石的秘密，并且打破了封印，释放出艾琳娜公主一家人，帮助他们回到阿瓦拉王国。虽然艾琳娜是王位的合法继承人，但因为她只有16岁，所有由皇室的亲友担任顾问，协助艾琳娜治理国家。在熟悉王国各项事务的过程中，艾琳娜公主更进一步了解，成为伟大领导人所具备的品质。",
+   "voteCount": 89,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2020-08-23",
+   "rrfScore": 2.625,
+   "sourceRanks": {
+    "csm": 4
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 104752,
+   "id": 104752,
+   "title": "Hero Elementary",
+   "mediaType": "tv",
+   "releaseDate": "2020-06-01",
+   "genreTitle": "动画,儿童",
+   "rating": 4.4,
+   "posterPath": "/xLKgTnQPJ5TLN7AxBtfmLuVE790.jpg",
+   "backdropPath": "/htqz43W5fPrSdmrWB3dNyG45l32.jpg",
+   "description": "",
+   "voteCount": 5,
+   "origin": [
+    "CA",
+    "FI"
+   ],
+   "ended": false,
+   "lastAirDate": "2021-07-14",
+   "rrfScore": 2.3676,
+   "sourceRanks": {
+    "csm": 7
+   },
+   "csmAge": 5,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 282727,
+   "id": 282727,
+   "title": "大女孩歌蒂",
+   "mediaType": "tv",
+   "releaseDate": "2025-02-13",
+   "genreTitle": "动画,儿童",
+   "rating": 9.0,
+   "posterPath": "/rs7mfQu7fxvmiICK1HKbDT29Z3V.jpg",
+   "backdropPath": "/nk9hdDHnlu16qkgFxy90tKdQN1M.jpg",
+   "description": "跟着戈尔迪一起体验大大的冒险，看她和好友们为她心爱的小镇波伊森堡带来满满活力。他们一同学习到与众不同是件值得庆祝的事，并且充满欢乐。",
+   "voteCount": 2,
+   "origin": [
+    "CA"
+   ],
+   "ended": false,
+   "lastAirDate": "2025-02-13",
+   "rrfScore": 2.2969,
+   "sourceRanks": {
+    "csm": 6
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 57911,
+   "id": 57911,
+   "title": "哆啦A梦",
+   "mediaType": "tv",
+   "releaseDate": "1979-04-02",
+   "genreTitle": "动作冒险,动画,喜剧,科幻奇幻,儿童,家庭",
+   "rating": 7.7,
+   "posterPath": "/wpU1TbyAg3o9xAgWaziv3WZhNY0.jpg",
+   "backdropPath": "/6oVBODwFvbDJczBFlf4J930jKZg.jpg",
+   "description": "大山羡代版电视动画是《哆啦A梦》第二次动画化，又作朝日电视台版《哆啦A梦》第一期动画（日语:朝日系列第1期）、第二代《哆啦A梦》动画、《哆啦A梦》动画第二版、《哆啦A梦》第二版动画、第二代《哆啦A梦》动画、大山版动画等。是指日本朝日电视台自1979年-2005年之间所制作的哆啦A梦电视动画。\n\n这版本动画因其主角哆啦A梦声优为大山羡代而得名，一共出了1816话，共计1806个故事（有10个分上下两话，其中有29篇计入话数的特别篇）以及哆啦A梦名作剧场的24个故事。其中大部分是以原著漫画为基础的故事，但也有不少（尤其后期）为自创的故事。此外亦有少数改编自藤子．F．不二雄其他漫画如《叮当猫》、《奇",
+   "voteCount": 630,
+   "origin": [
+    "JP"
+   ],
+   "doubanRating": 9.6,
+   "ended": true,
+   "lastAirDate": "2005-06-24",
+   "rrfScore": 2.1286,
+   "sourceRanks": {
+    "douban": 3,
+    "tmdb": 63
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 211770,
+   "id": 211770,
+   "title": "小明和王猫",
+   "mediaType": "tv",
+   "releaseDate": "2000-06-01",
+   "genreTitle": "儿童,动画",
+   "rating": 0.0,
+   "posterPath": "/d8TknTjVbh9quWxxCqtKA7LeeRr.jpg",
+   "backdropPath": "",
+   "description": "　　小明出生在普通的工薪家庭，妈妈是商场售货员，爸爸是一名普通会计。妈妈为让儿子将来出人头地，整天忙着给小明报各种的培训班，刚上二年级的小明苦不堪言。小明在班上学习成绩属中游水平，他最喜欢的是漂亮和气的小李老师。毎当到了晚上，就会发生一件怪异的事儿，入睡后的小明会被一双无形的大手拽进墙里，墙里住着无所不能的王猫，它能让小明出现在任何他想要到达的地方，这让小明惊喜万分，王猫还能让时光倒流，让做过的事情重新开始，并让小明进行奇特的“生活体验”。小明对王猫崇拜的五体投地，常常把白天人间发生的事情讲给它听，但王猫却有自已的主意......\n\n　　本片获首届中国动画成就奖提名。",
+   "voteCount": 0,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.7,
+   "ended": true,
+   "lastAirDate": "2000-06-15",
+   "rrfScore": 2.0833,
+   "sourceRanks": {
+    "douban": 2
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 31654,
+   "id": 31654,
+   "title": "数码宝贝",
+   "mediaType": "tv",
+   "releaseDate": "1999-03-07",
+   "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+   "rating": 8.067,
+   "posterPath": "/6RuSTSBGvFYMjBxSpxmQ56kBicn.jpg",
+   "backdropPath": "/naP3oYVX0vSxpx0HjUkdeKbkfiA.jpg",
+   "description": "1999年，由于数码世界资料异常增生，导致数码世界和现实世界的连接发生紊乱。地球上相应地出现奇怪的自然现象：东南亚没有下雨，池塘全部干涸；中东却因为连场大雨发生洪水；美国则遇到有史以来最寒冷的冬天。11岁的少年八神太一（藤田淑子 配音），和伙伴石田大和（风间勇刀 配音）、武之内空（水谷优子 配音）、泉光子郎（天神有海 配音）、太刀川美美（前田爱 配音）、城户丈（菊池正美 配音）、高石武（小西寛子 配音）一起参加了夏令营，一次意外却被神秘地送到了一个多彩的数码世界。在那里，他们得到了叫做“数码宝贝”的搭档。进入数码世界后，八神太一一行人遇到了凶恶的怪兽贝壳兽，眼看大家都要被抓住的时候，太一的亚古",
+   "voteCount": 962,
+   "origin": [
+    "JP"
+   ],
+   "doubanRating": 9.5,
+   "ended": true,
+   "lastAirDate": "2001-03-25",
+   "rrfScore": 2.0625,
+   "sourceRanks": {
+    "douban": 5,
+    "tmdb": 62
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 100114,
+   "id": 100114,
+   "title": "狗狗爱看书",
+   "mediaType": "tv",
+   "releaseDate": "2020-03-02",
+   "genreTitle": "动画,儿童",
+   "rating": 0.0,
+   "posterPath": "/3yxc0Wgc1c5x0B4URWrN8eTzjx.jpg",
+   "backdropPath": "/sGW7IWylL2LrDEsSPEVdTdjtwvC.jpg",
+   "description": "狗狗爱读书是BBC Cbeebies在2021年推出的最新幼儿动画片。\n\n每集时长大概7分钟，高清1080P内嵌英文字幕。\n\n适合0-6岁的低龄英语启蒙小朋友。",
+   "voteCount": 0,
+   "origin": [
+    "GB"
+   ],
+   "ended": false,
+   "lastAirDate": "2020-06-15",
+   "rrfScore": 2.0125,
+   "sourceRanks": {
+    "csm": 10
+   },
+   "csmAge": 4,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 219779,
+   "id": 219779,
+   "title": "百变马丁",
+   "mediaType": "tv",
+   "releaseDate": "2015-12-15",
+   "genreTitle": "动画,儿童,剧情",
+   "rating": 8.7,
+   "posterPath": "/mARR5e6egBNSt87Ad6bhI6Fh7rw.jpg",
+   "backdropPath": "/eGlzynULE0e7pyEB8qrlyLc1ALb.jpg",
+   "description": "《百变马丁》上海今日动画影视文化有限公司旗下的电视剧系列动画片。是克劳德·普罗黛、Claude Prothée的电视动画片《马丁的早晨》的续集，也叫做该动画的第二部，但版权已被中国购买。\n\n《百变马丁》保留了上一系列风趣幽默的故事风格和跌宕起伏的情节设定。但是在故事内容上较前部更为饱满充实，全篇扩展到每集24分钟。讲述了一个7岁的小男孩马丁，每天早上醒来后，都会化身一个新的角色，从而开展一段完全不同的奇幻冒险的故事。",
+   "voteCount": 3,
+   "origin": [
+    "CN"
+   ],
+   "ended": false,
+   "lastAirDate": "2024-01-03",
+   "rrfScore": 1.9444,
+   "sourceRanks": {
+    "csm": 8
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 3746,
+   "id": 3746,
+   "title": "Maya & Miguel",
+   "mediaType": "tv",
+   "releaseDate": "2004-10-11",
+   "genreTitle": "动画,儿童",
+   "rating": 6.6,
+   "posterPath": "/yZ26YNWZzQrufXhd9QLAoBh2DqQ.jpg",
+   "backdropPath": "/odejmBx5P5loWx89wiFit1W3DJr.jpg",
+   "description": "",
+   "voteCount": 7,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2007-10-10",
+   "rrfScore": 1.9342,
+   "sourceRanks": {
+    "csm": 9
+   },
+   "csmAge": 5,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 195407,
+   "id": 195407,
+   "title": "动物神探队",
+   "mediaType": "tv",
+   "releaseDate": "2022-04-12",
+   "genreTitle": "儿童,动画",
+   "rating": 7.9,
+   "posterPath": "/gKAPFRnjGeSf7hg5diQ49ZE00UY.jpg",
+   "backdropPath": "/nVvn89XVd5IRLbcra5BcYcWbH9I.jpg",
+   "description": "特工萨姆和凯特运用侦探技能、科学知识与酷炫装备，穿梭于世界各地，解开动物王国的种种谜团。",
+   "voteCount": 17,
+   "origin": [
+    "CN",
+    "GB",
+    "US",
+    "FR"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-02-09",
+   "rrfScore": 1.8295,
+   "sourceRanks": {
+    "csm": 12
+   },
+   "csmAge": 4,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 278665,
+   "id": 278665,
+   "title": "虹猫蓝兔七侠传",
+   "mediaType": "tv",
+   "releaseDate": "2006-09-05",
+   "genreTitle": "动画,动作冒险,儿童",
+   "rating": 8.5,
+   "posterPath": "/orbKuX1ozyVRWQ2rWJoBPpF0fs4.jpg",
+   "backdropPath": "/jKj7mBEbChluGUvu6gNMXYSK4dV.jpg",
+   "description": "公元397年，风景秀丽的张家界，以黑心虎为首的魔教放火烧山，荼毒生灵，欲抓森林之灵兽玉兽麒麟，妄图借喝麒麟的热血以增强内力，称霸武林。为了维护森林和平与安宁，虹猫的父亲联合蓝兔的母亲等七人，七剑合壁，最终大败黑心虎，但七剑也非伤即残。 五十年后，黑心虎带领魔教卷土重来。而唯一能阻止黑心虎的只有再次七剑合壁，但此时的七剑，除了虹猫父亲，其他六剑已分散隐居，去向不明。一场血战，虹猫父亲终因寡不敌众，英勇牺牲。少侠虹猫谨遵父亲遗命，肩负起拯救森林环境的重任，含愤下山去寻找其他六剑传人……",
+   "voteCount": 3,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.6,
+   "ended": true,
+   "lastAirDate": "2006-12-21",
+   "rrfScore": 1.7857,
+   "sourceRanks": {
+    "douban": 4
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 32910,
+   "id": 32910,
+   "title": "变形金刚：领袖之证",
+   "mediaType": "tv",
+   "releaseDate": "2010-11-26",
+   "genreTitle": "动作冒险,动画,儿童",
+   "rating": 8.1,
+   "posterPath": "/ilOKsGRHYc78R2tSMusAd3xGJWq.jpg",
+   "backdropPath": "/owhEUs8ZVyuXpxsD2BIcriBotUo.jpg",
+   "description": "故事讲述两派来到地球后，因为发生了一些“事件”，导致双方外形大变（也解释了两系列风格不同的原因）。也由于这些“事件”，变形金刚要隐藏于人类社会之中。如何去平衡一切关系是擎天柱作为领袖将要面临的考验，本作品的标题也由此而来。值得一提的是，本次两派领袖 擎天柱 和 威震天 的配音者是久违的梦幻组合：来自初代动画的 Peter Cullen 和 Frank Welker！他们在阔别电视版的变形金刚作品多年后，再次一起回来共演这双经典的死对头！",
+   "voteCount": 495,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 9.5,
+   "ended": true,
+   "lastAirDate": "2013-07-26",
+   "rrfScore": 1.7828,
+   "sourceRanks": {
+    "douban": 7,
+    "tmdb": 56
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 105034,
+   "id": 105034,
+   "title": "儿歌童谣城",
+   "mediaType": "tv",
+   "releaseDate": "2020-06-19",
+   "genreTitle": "儿童,动画,家庭",
+   "rating": 7.3,
+   "posterPath": "/k2eRTQDUg2OkYao3Po6Rydlm7JF.jpg",
+   "backdropPath": "/xh0wp9cF7KDRsisMLBwp0j8qSbn.jpg",
+   "description": "在这个充满童谣角色的小镇中，两名爱玩爱闹的伙伴黛西和柯尔用音乐和想象力解决问题。",
+   "voteCount": 7,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2021-06-15",
+   "rrfScore": 1.75,
+   "sourceRanks": {
+    "csm": 11
+   },
+   "csmAge": 4,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 4620,
+   "id": 4620,
+   "title": "灵异之城",
+   "mediaType": "tv",
+   "releaseDate": "2006-07-18",
+   "genreTitle": "科幻奇幻,喜剧,剧情",
+   "rating": 7.728,
+   "posterPath": "/4twJxponEgleV4WPUayhSBZ9Ia8.jpg",
+   "backdropPath": "/8MQeyFsWrp2ILjbumtxrinmk7t4.jpg",
+   "description": "总统授权在偏远的大西洋西北进行一个住宅区发展计划。这是一个保护并且照料美国最有价值的脑力资源的地方。在那儿，我们国家最伟大的思想家，超级天才们致力于创造科学成就的新纪元，而他们的生活和工作会得到非常好的支持氛围。最好的建筑师和规划师们被委任为这些天才们设计一个受欢迎的地方定居。这个地方能为他们的孩子提供最好的教育，最好的医疗服务，最好的生活福利设施以及生活质量。这个社区的建设堪与美国最优美的田园风光小镇相媲美。只是它们之间有个重要的区别：这个小镇不会出现在任何地图上。至少无一不是被五角大楼划分于“只有眼睛”之类。  就这样尤利卡小镇诞生了。但是对于所有熟知小镇的人来说。小镇拥有一切，但没有秩序",
+   "voteCount": 770,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2012-07-16",
+   "rrfScore": 1.6771,
+   "sourceRanks": {
+    "csm": 14
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 113098,
+   "id": 113098,
+   "title": "圣提亚哥的海洋冒险",
+   "mediaType": "tv",
+   "releaseDate": "2020-10-09",
+   "genreTitle": "儿童,动作冒险",
+   "rating": 8.7,
+   "posterPath": "/3JgAFdomTwIweaopbWAvB0GJA0P.jpg",
+   "backdropPath": "/j3Qq5lkGhQ78cSJZY1riLZcwgB3.jpg",
+   "description": "",
+   "voteCount": 6,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2023-07-27",
+   "rrfScore": 1.61,
+   "sourceRanks": {
+    "csm": 15
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 58728,
+   "id": 58728,
+   "title": "Bali",
+   "mediaType": "tv",
+   "releaseDate": "2006-04-09",
+   "genreTitle": "动画,儿童",
+   "rating": 7.3,
+   "posterPath": "/1ETu7RMwXfCNKyxJnFaKYrQMDrf.jpg",
+   "backdropPath": "/xLCSqugqjBUoPr7lFpRG3R28L0m.jpg",
+   "description": "",
+   "voteCount": 3,
+   "origin": [
+    "FR",
+    "CA"
+   ],
+   "ended": true,
+   "lastAirDate": "2019-01-01",
+   "rrfScore": 1.5978,
+   "sourceRanks": {
+    "csm": 13
+   },
+   "csmAge": 3,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 196034,
+   "id": 196034,
+   "title": "魔角侦探",
+   "mediaType": "tv",
+   "releaseDate": "2010-12-03",
+   "genreTitle": "动画,儿童,科幻奇幻,悬疑,动作冒险",
+   "rating": 8.0,
+   "posterPath": "/mPCoSIb1DVSV8FPlMbco4sGSDsP.jpg",
+   "backdropPath": "/vczM4Gqwimx8GzrArbK1V2BlLZu.jpg",
+   "description": "《魔角侦探》改编自著名少儿节目主持人陈岳的畅销书《齐乐天和老舅侦探》，讲述了在金枪鱼小镇上，少年齐乐天与伙伴们一同破案，击败邪恶的故事。该片其优秀的制作团队，真实鲜活的动画形象和迭宕起伏的故事情节，让观众感受到中国动画的无限魅力。\n\n宁静的海边小镇「金枪鱼镇」里，有一位红发问题少年齐乐天。他无意中卷入了一起错综复杂的盗窃案，在天真活泼爱喝果汁的天使菁菁、冷酷的高智能机械人霍星等伙伴的帮助下，误打误撞地协助警方侦破了这起性质恶劣的刑事案件。当众人皆以为一切顺利结束时，盗窃案的真正幕后黑手却悄悄浮现。",
+   "voteCount": 4,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.5,
+   "ended": true,
+   "lastAirDate": "2010-12-17",
+   "rrfScore": 1.5625,
+   "sourceRanks": {
+    "douban": 6
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 129604,
+   "id": 129604,
+   "title": "阿达想当科学家",
+   "mediaType": "tv",
+   "releaseDate": "2021-09-28",
+   "genreTitle": "儿童,动画,喜剧,家庭",
+   "rating": 6.2,
+   "posterPath": "/zDBZxrPPrmvreG4SzQFosxcJsXQ.jpg",
+   "backdropPath": "/5VoPO0cVyPxeNSonjTO3u6mXAXZ.jpg",
+   "description": "　　小科学家阿达·崔思和两位最好的朋友提出一个个重要的问题，并一起努力发掘一切事物的真相！",
+   "voteCount": 12,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2023-04-22",
+   "rrfScore": 1.5481,
+   "sourceRanks": {
+    "csm": 16
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 74280,
+   "id": 74280,
+   "title": "嗨！道奇",
+   "mediaType": "tv",
+   "releaseDate": "2014-12-17",
+   "genreTitle": "动画,儿童,喜剧,科幻奇幻",
+   "rating": 8.3,
+   "posterPath": "/mKQuIDFkEK46egmJKDy30jqdMY6.jpg",
+   "backdropPath": "/pbtj4jTJb6Y6a0SD3jXz739ljCg.jpg",
+   "description": "一部针对2至5岁儿童的英国学前教育动画连续剧。 由Grant Orchard创作，Studio AKA与BBC Studios联合制作。围绕着由一只友善和蔼的大狗狗道奇经营的道奇幼儿园（又名：松鼠俱乐部、道奇幼幼园）而展开的故事。在这里，孩子们可以参与各种各样的活动，并获得成就徽章。道奇在这里教导小动物们拥有责任心，团队合作，承担可接受的风险，最重要的是——大家在这里玩的很开心！",
+   "voteCount": 24,
+   "origin": [
+    "GB"
+   ],
+   "doubanRating": 9.5,
+   "ended": false,
+   "lastAirDate": "2025-09-26",
+   "rrfScore": 1.5132,
+   "sourceRanks": {
+    "douban": 9
+   },
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 70437,
+   "id": 70437,
+   "title": "故事机器人都知道",
+   "mediaType": "tv",
+   "releaseDate": "2016-08-12",
+   "genreTitle": "儿童,动画",
+   "rating": 7.0,
+   "posterPath": "/6IY8bmJcUGmgcB9ERnx8hLw7Qz5.jpg",
+   "backdropPath": "/947dkEryFtsyO0pNlVRJV53ZbEb.jpg",
+   "description": "五只好奇心旺盛的小动物为孩子们的一堆「为什么」寻找答案，像是夜晚是如何形成的，或着我们为什么需要刷牙。",
+   "voteCount": 13,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2019-08-02",
+   "rrfScore": 1.4907,
+   "sourceRanks": {
+    "csm": 17
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 3498,
+   "id": 3498,
+   "title": "少年魔法师",
+   "mediaType": "tv",
+   "releaseDate": "2007-10-12",
+   "genreTitle": "喜剧,科幻奇幻,儿童",
+   "rating": 8.614,
+   "posterPath": "/spVI8Zns4Ep30zzxcoO7f7nwfck.jpg",
+   "backdropPath": "/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg",
+   "description": "该影集描述居于纽约市曼哈顿格林威治村威佛利街的一个表面是经营三明治专卖店，但其实是巫师的“鲁索家庭”。鲁索家的三名青少年兄妹必须受身为家庭前任巫师的父亲训练学习巫术，在魔法之路上竞逐争取继承家族法力的权力，同时要向外界隐藏巫术秘密，以及生活中因魔法带来趣味经历。",
+   "voteCount": 1255,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2012-01-06",
+   "rrfScore": 1.4318,
+   "sourceRanks": {
+    "tmdb": 1
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 10048,
+   "id": 10048,
+   "title": "Reading Rainbow",
+   "mediaType": "tv",
+   "releaseDate": "1983-06-06",
+   "genreTitle": "儿童",
+   "rating": 8.34,
+   "posterPath": "/ndlSMn2zCP6MNIp6OYexGAa1Yj1.jpg",
+   "backdropPath": "/9kNBDpilniJFSOM0ciq12XUduRF.jpg",
+   "description": "",
+   "voteCount": 53,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2006-11-10",
+   "rrfScore": 1.4303,
+   "sourceRanks": {
+    "csm": 24,
+    "tmdb": 60
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 280614,
+   "id": 280614,
+   "title": "魔角侦探之大三角计划",
+   "mediaType": "tv",
+   "releaseDate": "2012-07-23",
+   "genreTitle": "动画,儿童,剧情",
+   "rating": 10.0,
+   "posterPath": "/fsQ9uWwPAba71yeM8vxroGOQ1UW.jpg",
+   "backdropPath": "/ycNAgM6IiPZwcojr7N6HDu34x9l.jpg",
+   "description": "在《魔角侦探》第一季的结局中，光明之眼召唤洪水的计划被挫败，受伤的桃乐丝带着昏死的眼大人离开了崩溃的光明神舟，而光明之眼的另外两名重要骨干--Mr.K 和肉抖抖则下落不明……金枪鱼镇恢复平静，黑暗似乎彻底消散。然而，罪恶从来不会停下他的脚步……一个前所未有的惊天阴谋“大三角计划”正在暗地里悄悄地进行着，而齐乐天真正的身份也慢慢浮出了水面…… 重重疑云接踵而至，不可思议的人物与事件纷纷登场，令人目不暇接。神秘的少女芽月、寻找感情的霍星、怪人假面K、迷糊天才海医生 ……齐乐天和霍星到底从哪里来？小宠物凤凰鸡与光明之眼组织有着怎样千丝万缕的联系？如何开启浑沌之轮？大三角仪式最后会以什么样的结局收场…",
+   "voteCount": 1,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.5,
+   "ended": false,
+   "lastAirDate": "2012-07-23",
+   "rrfScore": 1.3889,
+   "sourceRanks": {
+    "douban": 8
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 30778,
+   "id": 30778,
+   "title": "恐龙列车",
+   "mediaType": "tv",
+   "releaseDate": "2009-09-07",
+   "genreTitle": "动画,儿童,科幻奇幻",
+   "rating": 6.491,
+   "posterPath": "/w2g5siiEMMzhZvdWl4rRk2gXLMC.jpg",
+   "backdropPath": "/zgrh4yjS6ckFirxKyz7XtKUsrBs.jpg",
+   "description": "　　《恐龙列车》是由美国PBS电视台针对学龄前儿童推出的一个知识性冒险节目，是Jim Henson公司继《科学小子西德》之后制作的第二部CGI动画片。节目趣味性强，让小朋友在玩乐中了解生命科学，自然学和古生物学。 每集介绍一种恐龙，美式发音适合5-10岁小朋友。",
+   "voteCount": 53,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2025-09-12",
+   "rrfScore": 1.3879,
+   "sourceRanks": {
+    "csm": 19
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 31356,
+   "id": 31356,
+   "title": "与梦随行",
+   "mediaType": "tv",
+   "releaseDate": "2009-11-28",
+   "genreTitle": "喜剧,儿童",
+   "rating": 8.562,
+   "posterPath": "/34y5JjZYj2paoxA0RXEppU5LRpb.jpg",
+   "backdropPath": "/v8NIhg212wWoW4wb3Psqvjzbwfr.jpg",
+   "description": "四位少年好友原本生活在明尼阿波利斯，在肯德尔意外被古怪的唱片高管古斯塔沃·罗克发掘后，他们一同搬到洛杉矶，立志组建一支有望登顶榜单的男子乐队。他们紧紧抓住这千载难逢的机遇，踏上了一段充满欢乐与音乐的精彩旅程，誓要向自己和唱片公司证明，他们对这份全新的演艺事业是无比认真的。",
+   "voteCount": 1700,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2013-07-25",
+   "rrfScore": 1.3125,
+   "sourceRanks": {
+    "tmdb": 2
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 106009,
+   "id": 106009,
+   "title": "数字积木",
+   "mediaType": "tv",
+   "releaseDate": "2017-01-23",
+   "genreTitle": "儿童,动画,家庭",
+   "rating": 8.2,
+   "posterPath": "/tQ0JgBWvoFAHMcRZYg8q2IqfajB.jpg",
+   "backdropPath": "/aiop2zcnKxMis5RdAFHGwiQXUWk.jpg",
+   "description": "数字积木英国儿童动画电视剧。它于2017年1月23日在BBC上首次亮相。它由Blue-Zoo Productions和字母积木制作，这些工作室也制作字母积木，由相同的公司创建。该节目教孩子们如何计算和做简单的算术。",
+   "voteCount": 31,
+   "origin": [
+    "GB"
+   ],
+   "doubanRating": 9.5,
+   "ended": false,
+   "lastAirDate": "2026-09-11",
+   "rrfScore": 1.3125,
+   "sourceRanks": {
+    "douban": 10
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 39107,
+   "id": 39107,
+   "title": "泡泡孔雀鱼",
+   "mediaType": "tv",
+   "releaseDate": "2011-01-24",
+   "genreTitle": "动画,家庭,儿童",
+   "rating": 7.5,
+   "posterPath": "/mxZOTFDGsvQ7YD2zxWrWVInqBxw.jpg",
+   "backdropPath": "/rtcczrybvkMYid4KkqPPLB9GHlY.jpg",
+   "description": "《泡泡孔雀鱼》是一个集音乐、舞蹈、娱乐为一体的儿童动画，是北美最受欢迎的学龄前动画之一。讲述的是一群学龄前儿童在水下城市Bubbletucky中的各种经历。",
+   "voteCount": 54,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2023-06-30",
+   "rrfScore": 1.3125,
+   "sourceRanks": {
+    "csm": 18
+   },
+   "csmAge": 3,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 44256,
+   "id": 44256,
+   "title": "鼹鼠的故事",
+   "mediaType": "tv",
+   "releaseDate": "1957-09-13",
+   "genreTitle": "动画,儿童",
+   "rating": 7.8,
+   "posterPath": "/6hkmH6pDvrWoUBC4engxUTpiRSl.jpg",
+   "backdropPath": "/gVMRDn4okC9UHIDPIxitE15RegO.jpg",
+   "description": "捷克动画片《鼹鼠的故事》在中国几乎可说是家喻户晓了，其作者ZdenekMiler是画家，也是动画片制作家。他的第一部影片《鼹鼠做裤子》1957年首度在意大利威尼斯影展中获得最高奖，并陆续在世界各地十多个国家获奖。《鼹鼠的故事》里几乎没有对白，它之所以能牵动众多大小观众的心，靠的是俏皮轻柔的背景音乐，如水墨丹青般宁静优美的画面，当然最主要的是靠那只又聪明又傻气且心地善良的小鼹鼠。这个动画系列的所有故事都是在鼹鼠的视角中展开的，而鼹鼠不仅一只小动物，还更像一个纯真、活泼又善良的孩子。之所以该视角易于生态意蕴的生发，是因为儿童对大自然有着一种天生的依恋，在他们眼里不但万物都有性灵，而且众生也都是平等",
+   "voteCount": 75,
+   "origin": [
+    "XC"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2002-01-01",
+   "rrfScore": 1.3095,
+   "sourceRanks": {
+    "douban": 11
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 1812,
+   "id": 1812,
+   "title": "小皮大世界",
+   "mediaType": "tv",
+   "releaseDate": "2004-04-12",
+   "genreTitle": "动画,儿童",
+   "rating": 8.5,
+   "posterPath": "/rAtl1zWSg8c7jsb36vwJGTTA9PE.jpg",
+   "backdropPath": "/eEEGpeoudYtUjGC8G0gGSQ0eXZD.jpg",
+   "description": "《小皮大世界》是针对2-6岁儿童培养科学探索精神及好奇心而专门制作的STEAM教育动画。\n\n池塘里、废弃的罐头盒和树丛中住着一只自以为是的蓝色小鸭-胖克、一只心地善良的黄色小鸡-小皮，和一只精明有智慧的红色知更 鸟-小布。三个性格不同但感情要好的朋友每天都会遇到很多新奇有趣的事情，每当遇到困难时，三个要好的朋友都会团结起来一起去克服。在解决问题的同时，小皮、胖克和小布也学习到了很多新的知识，体验到了许多快乐",
+   "voteCount": 14,
+   "origin": [
+    "CA",
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2011-10-14",
+   "rrfScore": 1.2984,
+   "sourceRanks": {
+    "csm": 21
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 228272,
+   "id": 228272,
+   "title": "Milo",
+   "mediaType": "tv",
+   "releaseDate": "2024-01-05",
+   "genreTitle": "肥皂剧,剧情",
+   "rating": 8.7,
+   "posterPath": "/x5B0Y2yvMmLFNcj08V724oMu9am.jpg",
+   "backdropPath": "/xavHGCzcYrAsrevxLnwDKUnJhzd.jpg",
+   "description": "",
+   "voteCount": 3,
+   "origin": [
+    "BE"
+   ],
+   "ended": true,
+   "lastAirDate": "2025-10-23",
+   "rrfScore": 1.2833,
+   "sourceRanks": {
+    "csm": 20
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 62694,
+   "id": 62694,
+   "title": "佩格和小猫",
+   "mediaType": "tv",
+   "releaseDate": "2013-10-07",
+   "genreTitle": "儿童,动画",
+   "rating": 7.3,
+   "posterPath": "/lLLoF9lYMsEq4jPBNczkrCwVjrR.jpg",
+   "backdropPath": "/a7kYIsyUVVq7kX7FiZN11PLG6F4.jpg",
+   "description": "　　学龄前儿童动画片《佩格和小猫》的主人公是一名可爱有活力的小女孩佩格和她的好朋友小猫，动画根据2012年出版的儿童图书“The Chicken Problem”改编，讲述了佩格和她的小猫运用基础数学知识和方法解决一个又一个挑战的故事。她们的冒险遍及遥远的大陆、大都市的艺术中心和形形色色的宇宙空间。动画告诉观众们，孩子们领略数学的魅力永远不会嫌早。",
+   "voteCount": 13,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2018-04-27",
+   "rrfScore": 1.2578,
+   "sourceRanks": {
+    "csm": 22
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 3854,
+   "id": 3854,
+   "title": "神奇蜘蛛侠",
+   "mediaType": "tv",
+   "releaseDate": "2008-03-08",
+   "genreTitle": "动作冒险,动画,儿童,家庭",
+   "rating": 8.622,
+   "posterPath": "/dCNxOhXT7c4lqYuRpdM3m8s9XDp.jpg",
+   "backdropPath": "/fypGcrQCyb9vQ7L8AM6PHCjQSBC.jpg",
+   "description": "2008-2009 两季，全26集  高中生活主题，在播出期间漫威被迪士尼收购，第三季被迫停止制作，这是一个令众多粉丝遗憾的剧集，他本来有更多的可能。画面表现优秀，剧情给力，就是第三季没了。\n\n2015年10月25日起，在中央电视台电影频道（CCTV-6）的《少儿影院》栏目9：07档播出。",
+   "voteCount": 966,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2009-11-18",
+   "rrfScore": 1.2115,
+   "sourceRanks": {
+    "tmdb": 3
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 14766,
+   "id": 14766,
+   "title": "超级为什么",
+   "mediaType": "tv",
+   "releaseDate": "2007-09-03",
+   "genreTitle": "动画,家庭,儿童",
+   "rating": 7.2,
+   "posterPath": "/lJttSVfKx56a2wN2pg2yR4IHzwy.jpg",
+   "backdropPath": "/U9VKLLo9IeQU1aQAOA6s4Na5Pc.jpg",
+   "description": "Super Why是一次次的惊奇发现大探险哦！每次节目有24分钟长，故事发生在一个叫\"故事书\"的村庄里，而这个村庄，猜猜在哪里？就在一座儿童图书馆的书架后面！在这座村庄里，住着图书馆里那些故事书中的所有童话人物，比如你认识的小红帽；三只小猪；豌豆公主；杰克和他的豆茎……不过，在这个村庄里，这些可爱的童话人物又有了新的故事啦！一起跟着这些可爱的立体3D动画人物走进Super Why吧。",
+   "voteCount": 20,
+   "origin": [
+    "CN",
+    "US",
+    "CA"
+   ],
+   "ended": true,
+   "lastAirDate": "2016-05-28",
+   "rrfScore": 1.15,
+   "sourceRanks": {
+    "csm": 25
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 87930,
+   "id": 87930,
+   "title": "甜心格格",
+   "mediaType": "tv",
+   "releaseDate": "2011-10-20",
+   "genreTitle": "儿童,动画,喜剧,家庭",
+   "rating": 8.8,
+   "posterPath": "/5cum0Q5Epl4TWSUJzdp0eCmvkzv.jpg",
+   "backdropPath": "/6nIbpNWljCZztUbMHm8FbvV0d98.jpg",
+   "description": "皇太子在一次民间出巡，邂逅了一位民间女子。这位女子为皇太子诞下一名女儿。适逢盗贼作乱，皇太子与母女俩失散。数年后，皇太子已登基成为皇上，并寻回失散的女儿——甜丝丝。丝丝在民间流落多年，沾染了民间的市井习气，加上生性懒散，皇上为之头疼。皇上为了让丝丝成为一个高贵的格格，于是把她送进尚书房学习。甜丝丝格 格那顽皮、爱捣蛋的可爱性格为皇宫带来了新冲击，故事亦由此而起。此后，甜丝丝认识了尚书房班长心柔柔、从西洋归来的华伦，以及后备武状元白米饭。这四位好友与讨厌小朋友的大臣王坤，在皇宫发生连串趣事。",
+   "voteCount": 5,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.4,
+   "ended": false,
+   "lastAirDate": "2021-03-20",
+   "rrfScore": 1.1364,
+   "sourceRanks": {
+    "douban": 12
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 31623,
+   "id": 31623,
+   "title": "数学城小兄妹",
+   "mediaType": "tv",
+   "releaseDate": "2010-01-25",
+   "genreTitle": "动作冒险,动画,儿童,科幻奇幻",
+   "rating": 7.9,
+   "posterPath": "/y090DrGOIK5LyrCq3GeA8TZZ4lY.jpg",
+   "backdropPath": "/pv51XFR2XdIGCXgoTxLVCxZH8IM.jpg",
+   "description": "　　《数学城小兄妹》是美国尼克公司制作的一套音乐幻想儿童动画系列，旨在增强学龄前儿童对数学概念的理解。采用二维和三维电脑动画，辅以真人效果，将图案、数字和形状的知识融入动画，帮助幼儿用数学方法解决日常生活问题。色彩感极强，适应学龄前儿童心理。",
+   "voteCount": 52,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2015-04-24",
+   "rrfScore": 1.1181,
+   "sourceRanks": {
+    "csm": 26
+   },
+   "csmAge": 3,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 282797,
+   "id": 282797,
+   "title": "Phoebe & Jay",
+   "mediaType": "tv",
+   "releaseDate": "2026-02-03",
+   "genreTitle": "动画,儿童",
+   "rating": 5.5,
+   "posterPath": "/50qaNqtIHj0Fst11e8ihfsyF7DS.jpg",
+   "backdropPath": "/n3R9bPND5sZbGri4ikeJYN7Z0UC.jpg",
+   "description": "",
+   "voteCount": 2,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-02-03",
+   "rrfScore": 1.1136,
+   "sourceRanks": {
+    "csm": 23
+   },
+   "csmAge": 3,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 100547,
+   "id": 100547,
+   "title": "啊！设计",
+   "mediaType": "tv",
+   "releaseDate": "2011-04-02",
+   "genreTitle": "儿童,纪录",
+   "rating": 9.5,
+   "posterPath": "/7uOyhyxtcnA4oI5rGaL2X3GC6zm.jpg",
+   "backdropPath": "/pWQpE3XbyNHUVTTHRzX2PXr1Au9.jpg",
+   "description": "　　4岁的认知方式可以决定人一生的品味！“啊（あ）”是全世界孩子出生后自然而然会说的第一个音节。这部课程带孩子从这个赞赏而有感染力的音节出发，领略日常生活里，所有普通事物的美好和惊奇。这个方式不但能启发启发思维，而且可以带孩子习得美感。这个系列专题片由NHK从出品，日本当代设计大师佐藤卓监制，联合无印良品艺术总监原研哉等多位设计大师历时6年策划，专为4岁以上儿童拍摄，是对孩子进行思维认知和美育启蒙的专题片，每集15分钟。其突破性的创意曾引起设计和教育各界的关注和热议，治愈的停格动画、魔性的排版之歌等，更让世界各地孩子都喜爱有加。",
+   "voteCount": 2,
+   "origin": [
+    "JP"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2017-09-02",
+   "rrfScore": 1.1,
+   "sourceRanks": {
+    "douban": 15
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 9262,
+   "id": 9262,
+   "title": "企鹅家族",
+   "mediaType": "tv",
+   "releaseDate": "1986-05-28",
+   "genreTitle": "动画,喜剧,儿童",
+   "rating": 6.882,
+   "posterPath": "/nLE7NR3EsEbv2NfG0bLIaOEhGfY.jpg",
+   "backdropPath": "/10UOUxOjmLCwGOvNXNaiIdWXav.jpg",
+   "description": "在遥远的南极，白茫茫的一片世界中，住着Pingu一家。Pingu活泼好动，鬼点子不少，经常惹得企鹅妈妈生气，或是把家里弄得底朝天，有时还和朋友们来些大冒险，尤其是在妹妹出生以后，更甚。但在调皮淘气间，Pingu也在慢慢成长，虽然嫉妒妹妹夺走了妈妈的注意力，但Pingu依然有哥哥的自觉，在一些经历中了解事情的对错。有趣又不失温馨的故事温暖着冰天雪地的世界。由瑞士公司制作的Pingu系列动画片，是黏土动画的代表作之一，1992年被Sony公司看中带进日本市场。之后Pingu迅速风靡全球，成为人们喜爱的卡通形象之一。",
+   "voteCount": 170,
+   "origin": [
+    "CH",
+    "GB"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2006-03-03",
+   "rrfScore": 1.0938,
+   "sourceRanks": {
+    "douban": 14
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 32037,
+   "id": 32037,
+   "title": "字母积木",
+   "mediaType": "tv",
+   "releaseDate": "2010-01-25",
+   "genreTitle": "动画,儿童,家庭",
+   "rating": 0.0,
+   "posterPath": "/3gsOZxmm8CElNdBZokCOEnxfIzT.jpg",
+   "backdropPath": "/aGiPOpWZMF1hFYIpjUR2NZe8gpL.jpg",
+   "description": "《字母积木》是由BBC的儿童教育频道CBeebies专门为3-6岁宝宝英语启蒙，学习自然拼读而制作的动画片。采用寓教于乐的方式让孩子接触自然拼读并产生拼读意识，并水到渠成的产生拼读意识；每个字母都是故事里面的人物角色，这些字母通过不同的组合给孩子们展示了一个个非常有趣的单词魔法。每一集都有一个小故事。通过这些故事，帮助学前儿童建立基本的拼读意识，同时也宣扬了友情、互助等；第一季的第一集是字母总体介绍，其他每集都介绍一个字母的常见发音及如何组合元音和辅音进行自然拼读。让小朋友观看，也可一起感受自然拼读的乐趣。",
+   "voteCount": 0,
+   "origin": [
+    "GB"
+   ],
+   "ended": false,
+   "lastAirDate": "2025-05-30",
+   "rrfScore": 1.0878,
+   "sourceRanks": {
+    "csm": 27
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 220204,
+   "id": 220204,
+   "title": "小青天司徒公",
+   "mediaType": "tv",
+   "releaseDate": "2007-06-01",
+   "genreTitle": "动画,儿童",
+   "rating": 0.0,
+   "posterPath": "/llU5DY5jJx1i7Z5r57gQ4zt1rN5.jpg",
+   "backdropPath": "",
+   "description": "　　明朝万历年间，司徒骏高中状元，并出任太平县县令，在任期间锄强扶弱、惩恶扬善，并与可爱善良的捕快们发生了一系列有趣的故事。该片充分运用了动画的想象、夸张、幽默的特色，制作水平精良，适合多层次年龄观众收看。",
+   "voteCount": 0,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2007-06-01",
+   "rrfScore": 1.087,
+   "sourceRanks": {
+    "douban": 13
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 114718,
+   "id": 114718,
+   "title": "可可瓜儿歌",
+   "mediaType": "tv",
+   "releaseDate": "2020-05-31",
+   "genreTitle": "动画,儿童",
+   "rating": 6.3,
+   "posterPath": "/7gliOqwY7YwFAxrjfMVcryuvnW.jpg",
+   "backdropPath": "/AbX8RjDxs29PYTpZgpBLpuTxQrN.jpg",
+   "description": "在CoComelon，我们的主要目标是让具有娱乐性和教育性的儿童视频，让全家能够一起参与，使得幼儿教育变得更加有趣。我们精美的3D动画和美妙动听的歌曲创造了一个以幼儿的日常体验为中心的世界。除了帮助儿童学习字母，数字，动物的声音，颜色等以外，这些视频传授了亲社会的生活课程，为父母提供了一个机会让他们在与孩子一起观看，教书和游戏。",
+   "voteCount": 38,
+   "origin": [
+    "GB",
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2024-09-16",
+   "rrfScore": 1.0592,
+   "sourceRanks": {
+    "csm": 28
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 209710,
+   "id": 209710,
+   "title": "可可瓜儿歌街",
+   "mediaType": "tv",
+   "releaseDate": "2023-11-17",
+   "genreTitle": "动画,儿童",
+   "rating": 7.4,
+   "posterPath": "/l5SRYNMkc8NOxQe0E0jNUrdxOR6.jpg",
+   "backdropPath": "/2lzsmQw7IQFuhngIRIp3aocEwyC.jpg",
+   "description": "在这部剧情驱动的剧集中，与你最喜爱的“可可瓜”角色一起踏上富有想象力的冒险之旅，探索他们的情感和周围的世界。",
+   "voteCount": 32,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2025-12-01",
+   "rrfScore": 1.0321,
+   "sourceRanks": {
+    "csm": 29
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 9160,
+   "id": 9160,
+   "title": "小甜甜",
+   "mediaType": "tv",
+   "releaseDate": "1976-10-01",
+   "genreTitle": "动画,剧情,儿童",
+   "rating": 8.531,
+   "posterPath": "/pR3qMnbtkUsT3LJM3NTzamoqx84.jpg",
+   "backdropPath": "/9A5h3Z1nIZCb3zUXQIOlAe9NSjm.jpg",
+   "description": "在“伯尼之家”孤儿院长大的甜甜是一个活泼开朗的疯丫头，但是当甜甜被送到富豪伊莱莎家族之后，她却过着每天都要被欺负的日子。不过在甜甜的面前又出现了她很小时候遇到的“白马王子”——十分吸引甜甜的安东尼，而且甜甜也意外地成为了安德鲁家的养女，就在她以为幸福就要到来的时候……",
+   "voteCount": 738,
+   "origin": [
+    "JP"
+   ],
+   "ended": true,
+   "lastAirDate": "1979-02-02",
+   "rrfScore": 1.0,
+   "sourceRanks": {
+    "tmdb": 5
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 1600,
+   "id": 1600,
+   "title": "耐德的中学校园生存手册",
+   "mediaType": "tv",
+   "releaseDate": "2004-09-12",
+   "genreTitle": "喜剧,儿童",
+   "rating": 8.465,
+   "posterPath": "/3kUXoJFmj6vOdmqMMoiYZj0eY2F.jpg",
+   "backdropPath": "/uxpYsuTkfSMdTzR2LIkkjMiaybv.jpg",
+   "description": "奈德·比格比和他最好的伙伴莫兹、库奇在詹姆斯·K·波尔克中学的荒诞冒险就此展开——身为“普通男孩”的奈德打破第四面墙，分享应对初中各种难关的妙招诀窍。奈德不算超级酷，也没有超能力，但他机智风趣、干净利落、乐观向上且有自知之明。更重要的是，在两位挚友的鼎力相助下，他已然做好准备，去攻克初中生涯里的重重雷区。无论是对抗校园霸凌、懵懂悸动的暗恋心事，还是应付古灵精怪、严苛刻薄又气场十足的老师，亦或是突击测验、学生选举、留校惩罚这些烦心事，奈德都明白，哪怕是七年级的种种挑战，也并非像看上去那般糟糕，而友谊才是重中之重。",
+   "voteCount": 1020,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2007-06-08",
+   "rrfScore": 0.9844,
+   "sourceRanks": {
+    "tmdb": 6
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 133152,
+   "id": 133152,
+   "title": "和奥蒂斯合作吧",
+   "mediaType": "tv",
+   "releaseDate": "2021-10-08",
+   "genreTitle": "动画,儿童",
+   "rating": 6.6,
+   "posterPath": "/fNJHsDr3qB0gJxaGpl6vnfzG2ey.jpg",
+   "backdropPath": "/rHLs2Q9JWMFbEORqwKbFv278XL7.jpg",
+   "description": "欢迎来到龙山奶牛场，拖拉机奥蒂斯和他的朋友们的家。奥蒂斯可能很小，但他有一颗博大的心。每当他看到有需要的朋友时，他都会踩刹车看看出了什么问题，然后采取行动来帮助他们。",
+   "voteCount": 44,
+   "origin": [
+    "IE"
+   ],
+   "ended": true,
+   "lastAirDate": "2022-09-30",
+   "rrfScore": 0.9817,
+   "sourceRanks": {
+    "csm": 31
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 93588,
+   "id": 93588,
+   "title": "小蜘蛛卢卡斯",
+   "mediaType": "tv",
+   "releaseDate": "2017-11-06",
+   "genreTitle": "动画,喜剧,儿童",
+   "rating": 6.4,
+   "posterPath": "/15jIBAyaNkzcU3lz29Wird5IEDM.jpg",
+   "backdropPath": "/nRy8fPhHIc4I7aSq5r4kwr5KuBr.jpg",
+   "description": "跟随小蜘蛛卢卡斯的冒险！",
+   "voteCount": 5,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2021-07-29",
+   "rrfScore": 0.9722,
+   "sourceRanks": {
+    "douban": 17
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 153770,
+   "id": 153770,
+   "title": "幸福小镇",
+   "mediaType": "tv",
+   "releaseDate": "2011-12-14",
+   "genreTitle": "动画,喜剧,儿童,动作冒险",
+   "rating": 9.833,
+   "posterPath": "/q85ZYR9shfFzuItj9lu40g8yqCE.jpg",
+   "backdropPath": "/to5d6qvR7bGODzVM5H461e2HUcz.jpg",
+   "description": "旋风岛是可米和他伙伴们的家园，他们平静并快乐的生活在那座岛上。但是这是部热血动画，所以，不可能不发生惨剧——村长被人掳走！村长啊！欠了全村人钱的村长啊！被抓走了钱问谁要啊！！！所以我们拼死也要把村长夺回来！为了房贷！为了涨价！为了孩子能上好的学校！我们，我们必须和边境王战斗到底！就算打不过，就算被打倒无数次！我们都要再站起来！因为，我们没钱坐车回春岛了啊！\n\n　　战斗吧！少年！",
+   "voteCount": 3,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2012-12-05",
+   "rrfScore": 0.9615,
+   "sourceRanks": {
+    "douban": 16
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 125991,
+   "id": 125991,
+   "title": "Hello, Jack! The Kindness Show",
+   "mediaType": "tv",
+   "releaseDate": "2021-11-04",
+   "genreTitle": "家庭",
+   "rating": 5.5,
+   "posterPath": "/uAkaakld1hIpGvwegyNfYzS3yk0.jpg",
+   "backdropPath": "/l0omwtBCcsLs1Qd5CGrN8fp6opW.jpg",
+   "description": "",
+   "voteCount": 2,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2022-10-06",
+   "rrfScore": 0.9583,
+   "sourceRanks": {
+    "csm": 32
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 15886,
+   "id": 15886,
+   "title": "微观小世界",
+   "mediaType": "tv",
+   "releaseDate": "2006-10-25",
+   "genreTitle": "儿童,动画,喜剧",
+   "rating": 8.2,
+   "posterPath": "/45q9DAkks8KUAImeMRsIn9lxLgG.jpg",
+   "backdropPath": "/kCkcM20KBjqmZL6k0DMuguWO3rD.jpg",
+   "description": "这是一个微缩版的虫虫世界。每个故事的主角都是小昆虫，在5分钟的时间里，通篇没有一句语言和对白，以纪录片的风格描述虫虫们的生态环境，同时又演绎出了生动幽默的故事来。爱欺负人的瓢虫、遵守交通规则的蜜蜂、喊口令成群出动的蚂蚁们、坚持不懈滚着方形便便球的屎壳郎、幻想能快速飞驰的蜗牛、破茧成蝶的可爱毛毛虫等等，这些小昆虫的形象不仅让人眼前一亮，而且个性鲜明，也让观众看起来津津乐道……\n\n《微观小世界》系列一共只出版了三张DVD，也是两个年轻法国艺术家Thomas Szabo和Hélène Giraud的优秀动画作品集。其中，场景和声音效果都是采用现实中真实的东西，而小昆虫和小动物则是用三维动画技术设计出",
+   "voteCount": 47,
+   "origin": [
+    "FR"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2015-05-20",
+   "rrfScore": 0.9483,
+   "sourceRanks": {
+    "douban": 19
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 126284,
+   "id": 126284,
+   "title": "Kinderwood",
+   "mediaType": "tv",
+   "releaseDate": "2020-12-03",
+   "genreTitle": "动画,儿童",
+   "rating": 0.0,
+   "posterPath": "/eKxNMGD4P4A0XHCSPCndb4YZdS.jpg",
+   "backdropPath": "/5aWfVhP0lZFVkY2oFqSQRJVGE9l.jpg",
+   "description": "",
+   "voteCount": 0,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2021-02-04",
+   "rrfScore": 0.936,
+   "sourceRanks": {
+    "csm": 33
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 235997,
+   "id": 235997,
+   "title": "迪迪与好友的绿野仙踪",
+   "mediaType": "tv",
+   "releaseDate": "2024-02-05",
+   "genreTitle": "儿童,动画,科幻奇幻",
+   "rating": 3.0,
+   "posterPath": "/kgqmtBUy8IUVwoMrqwoj6oy8zGO.jpg",
+   "backdropPath": "/q53nYvorj8kJAGYywWRT5EaKoTM.jpg",
+   "description": "一个名叫小迪的平凡小孩被一把神秘钥匙送到了奥兹国，她由此踏上了拯救魔法的音乐之旅，还成为了这个故事里的小英雄。",
+   "voteCount": 1,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2024-05-20",
+   "rrfScore": 0.9188,
+   "sourceRanks": {
+    "csm": 30
+   },
+   "csmAge": 2,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 226057,
+   "id": 226057,
+   "title": "璐璐和欢乐小伙伴",
+   "mediaType": "tv",
+   "releaseDate": "2023-04-12",
+   "genreTitle": "儿童,动画",
+   "rating": 1.0,
+   "posterPath": "/2c1dUKfpYbzbkMPCwVSbSMH1umu.jpg",
+   "backdropPath": "/8oftVWYnVNllMDwBwbw6UDUeMtw.jpg",
+   "description": "BBC旗下幼儿频道CBeebies近期推出了全新剧集《璐璐和欢乐小伙伴》。\n\n该剧以一只名叫璐璐的小瓢虫为主角，讲述她与新朋友们一同开启幼儿园生活的温馨故事。在剧中，璐璐和伙伴们通过游戏、音乐与丰富的情感体验，共同探索新奇有趣的社交生活，享受成长中的点滴快乐。\n\n这部剧集致力于向小观众传递友谊、合作与快乐的核心价值观，用温暖活泼的方式陪伴孩子迈出社交第一步。",
+   "voteCount": 1,
+   "origin": [
+    "IE",
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2023-04-12",
+   "rrfScore": 0.9148,
+   "sourceRanks": {
+    "csm": 34
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 282238,
+   "id": 282238,
+   "title": "瑞秋女士",
+   "mediaType": "tv",
+   "releaseDate": "2025-01-27",
+   "genreTitle": "儿童",
+   "rating": 7.625,
+   "posterPath": "/bylLFLb56ZJsZTgvFC6D1EH4xU9.jpg",
+   "backdropPath": "/HeCU5pnPLGkrx9J1B2dDSqvUa2.jpg",
+   "description": "跟随 Ms. Rachel 一起学习、玩耍、歌唱和成长，她将在一系列有趣的互动课程中，教授字母、数字、颜色、形状和动物等各种知识！",
+   "voteCount": 8,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-09-28",
+   "rrfScore": 0.8944,
+   "sourceRanks": {
+    "csm": 35
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 62512,
+   "id": 62512,
+   "title": "棉花小兔",
+   "mediaType": "tv",
+   "releaseDate": "2013-09-23",
+   "genreTitle": "儿童,动画",
+   "rating": 6.0,
+   "posterPath": "/yOWbrdGThAj4LcIgFKQBpctjysf.jpg",
+   "backdropPath": "/3RVOBMBFcxsDxwZDHeIPOoSJOS8.jpg",
+   "description": "故事讲述了住在棉花田里的棉花小兔Mofy的故事，主角Mofy（慕菲）她是一只害羞、温柔的小兔子，住在一个温暖的棉花球里，她总是跟朋友开启新的探险，并从中收获友谊，变得勇敢和自信。动画使用了棉花制作背景和角色，呈现软绵绵的独特视觉感受。棉花小兔Mofy是一部治愈系动画。Mofy(慕菲)将在日常经历中开启一段段情感之旅，她会体验到不同的情绪：孤独、快乐、懒惰、恐惧、勇气、嫉妒、渴望。处理以及了解这些情绪，以积极态度对待是成长的过程。从不安到脆弱中，Mofy将学会管理自己的感情，获得每一天的勇气和信心。",
+   "voteCount": 4,
+   "origin": [
+    "DE",
+    "JP",
+    "IT"
+   ],
+   "doubanRating": 9.4,
+   "ended": true,
+   "lastAirDate": "2021-02-15",
+   "rrfScore": 0.8929,
+   "sourceRanks": {
+    "douban": 18
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 43,
+   "id": 43,
+   "title": "31分钟",
+   "mediaType": "tv",
+   "releaseDate": "2003-03-15",
+   "genreTitle": "喜剧,儿童,家庭",
+   "rating": 8.6,
+   "posterPath": "/rI0hXEJFcgRaigCWGEuqEXQvOjY.jpg",
+   "backdropPath": "/ooFdkopLCwPp42zymuM9syg8M22.jpg",
+   "description": "一档只有木偶参与的“新闻节目”。该节目的时长为 31 分钟，其中包括“绿色音符”环节、访谈、音乐排行榜以及为儿童和成人准备的诸多精彩内容。",
+   "voteCount": 389,
+   "origin": [
+    "CL"
+   ],
+   "ended": true,
+   "lastAirDate": "2014-12-27",
+   "rrfScore": 0.8824,
+   "sourceRanks": {
+    "tmdb": 7
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 502,
+   "id": 502,
+   "title": "芝麻街",
+   "mediaType": "tv",
+   "releaseDate": "1969-11-10",
+   "genreTitle": "儿童,喜剧",
+   "rating": 7.153,
+   "posterPath": "/cO4raNOhKSHA2UMNiXkcYgr6Qrm.jpg",
+   "backdropPath": "/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+   "description": "《芝麻街》于1969年10月10日，在美国的国家教育电视台上（National Educational Television）首次播出，并于当年底，转到公共电视台（Public Broadcasting Service）播出。它是迄今为止，获得艾美奖奖项最多的一个儿童节目（71项）。这个节目综合运用了木偶、动画和真人表演等各种表现手法向儿童教授基础阅读、算术、颜色的名称、字母和数字等基本知识，有时还教一些基本的生活常识，例如，怎样安全过马路、讲卫生的重要性等等。其中许多的滑稽短剧和小栏目都已成为其他电视节目竞相模仿的典范。",
+   "voteCount": 310,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-12-14",
+   "rrfScore": 0.875,
+   "sourceRanks": {
+    "csm": 36
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 73488,
+   "id": 73488,
+   "title": "布罗卡街的故事",
+   "mediaType": "tv",
+   "releaseDate": "1996-12-23",
+   "genreTitle": "动画,喜剧,儿童",
+   "rating": 8.6,
+   "posterPath": "/mhuHrLGcWyqetfDjBkbebgw0mUI.jpg",
+   "backdropPath": "/jAgJZ3D1QVk06oeevKpLggmW1Fc.jpg",
+   "description": "",
+   "voteCount": 292,
+   "origin": [
+    "FR"
+   ],
+   "ended": true,
+   "lastAirDate": "1998-01-21",
+   "rrfScore": 0.8333,
+   "sourceRanks": {
+    "tmdb": 8
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 85672,
+   "id": 85672,
+   "title": "西游记",
+   "mediaType": "tv",
+   "releaseDate": "1999-07-23",
+   "genreTitle": "动画,儿童,科幻奇幻,喜剧,动作冒险",
+   "rating": 8.4,
+   "posterPath": "/uUVbEk3eeK9hExp9dXyx5MNP1pt.jpg",
+   "backdropPath": "/idULF20VCuM9LcaQZOYcYfGfDsH.jpg",
+   "description": "本部52集大型国产动画片根据经典名著《西游记》改编制作而成，讲述唐僧带领徒弟孙悟空、猪八戒、沙和尚和白龙马西天取经的故事。唐僧师徒路经九九八十一难，终取得真经修成正果。动画片在大家耳熟能详的原型上，加入了诸多当代元素，与以往各种版本相比更具时代特色，不仅保留了古典名著的精髓，更塑造出了家喻户晓的动画版师徒形象。",
+   "voteCount": 11,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2000-07-14",
+   "rrfScore": 0.8333,
+   "sourceRanks": {
+    "douban": 20
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 103856,
+   "id": 103856,
+   "title": "神厨小福贵",
+   "mediaType": "tv",
+   "releaseDate": "2007-08-01",
+   "genreTitle": "儿童,动画",
+   "rating": 8.667,
+   "posterPath": "/kO2iVoX9lfRqVVO7Y3FH2VYfiav.jpg",
+   "backdropPath": "/baLZCWqtGKSaMI0l4nNgFPVoBzu.jpg",
+   "description": "　　故事发生在清朝末年，小福贵的爷爷是慈禧的御用厨师，深受其重用，小福贵从小就跟在爷爷身旁学习做菜的手艺，对爷爷十分敬仰。然而，爷爷却意外的被卷入了一出阴谋之中，被误当成下毒的罪魁祸首投入大牢秋后问斩。  　　为了还爷爷一个清白，查清事件的真相，小福贵毅然踏上了旅途，他要凭借自己的力量获得十八把金厨具，将洪家菜的风格发扬光大。斗志昂扬的小福贵自然吸引了幕后黑手老K的注意，亦成为了他想要除掉的对手。在冒险的途中，小福贵结识了想要刺杀慈禧太后为父母报仇的侠女小飞蝶，两人相互帮助相互扶持。最终，小福贵能否达成自己的心愿呢？",
+   "voteCount": 9,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2010-02-03",
+   "rrfScore": 0.8333,
+   "sourceRanks": {
+    "douban": 23
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 32118,
+   "id": 32118,
+   "title": "变形小雷",
+   "mediaType": "tv",
+   "releaseDate": "2010-04-23",
+   "genreTitle": "动画,动作冒险,儿童,科幻奇幻",
+   "rating": 8.5,
+   "posterPath": "/swdCCVbqzQHfO2SZghZtXbdwDWi.jpg",
+   "backdropPath": "/jXiKtz7PPWOI4zKl5CdtrKyLUh8.jpg",
+   "description": "Generator Rex 是一部由 Man of Action 为 Cartoon Network 创作的美国科幻“纳米朋克”动作动画电视连续剧。 Cartoon Network Studios 的 John Fang 担任监制。 它的灵感来自 Image Comics 1999 年出版的 M. Rex 漫画。该系列于 2010 年 4 月 23 日在美国的 Cartoon Network 首播。 Generator Rex 被评为 TV-PG。 第三季的最后一集于 2013 年 1 月 3 日播出。",
+   "voteCount": 429,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2012-03-15",
+   "rrfScore": 0.8289,
+   "sourceRanks": {
+    "tmdb": 9
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 81240,
+   "id": 81240,
+   "title": "趣趣知知鸟",
+   "mediaType": "tv",
+   "releaseDate": "2015-02-23",
+   "genreTitle": "动画,儿童",
+   "rating": 7.5,
+   "posterPath": "/jpUaGRdEls2jZa2IxVUhrUJwcMp.jpg",
+   "backdropPath": "/8Eul9noiJd4RoPWuebR7nNSNmcg.jpg",
+   "description": "《趣趣知知鸟》是3至5岁小朋友的处境喜剧卡通.一众角色于真实世界和小红船上历险.趣趣知知鸟乐于学习生活中不同概念，譬如「穿」、「下」和「软」，知知鸟享受其中的乐趣，是天真得意的知知鸟，特别适合3岁以下儿童英语和生活的启蒙. 适合的年龄比BBC同期播出的《阿奇幼幼园》更低幼，与《天线宝宝》相仿。",
+   "voteCount": 10,
+   "origin": [
+    "GB"
+   ],
+   "ended": false,
+   "lastAirDate": "2017-12-08",
+   "rrfScore": 0.8214,
+   "sourceRanks": {
+    "csm": 39
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 69195,
+   "id": 69195,
+   "title": "阿凡提的故事",
+   "mediaType": "tv",
+   "releaseDate": "1979-01-01",
+   "genreTitle": "儿童,动画",
+   "rating": 7.714,
+   "posterPath": "/ldf9O7Qf2qA1cyLInIjSReo0cX9.jpg",
+   "backdropPath": "/bGdv3dvaIFukNfo9p4lOOcpOTWk.jpg",
+   "description": "《阿凡提的故事》（维吾尔语：نەسىرىدىن ئەپەندى هىكاىيلىرى）是上海美术电影制片厂于1980年发行的一部木偶逐帧动画电影。以传说人物阿凡提为主角，整部动画电影分为十几个小故事。在人民心目中，阿凡提是智慧的化身、欢乐的化身，只要一提起他的名字，愁眉苦脸的人就会展开笑颜。他嘲笑愚蠢的世人，嘲笑投机的商人，受贿的法官、伪善的毛拉们逞威作福的万恶的社会。一句话，他嘲笑那些假仁假义的人，这些人在自己为了欺骗而制造出的宗教法律的掩护下，吸光了穷人的血。",
+   "voteCount": 7,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "1979-03-31",
+   "rrfScore": 0.8065,
+   "sourceRanks": {
+    "douban": 21
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 225753,
+   "id": 225753,
+   "title": "Silly Sundays",
+   "mediaType": "tv",
+   "releaseDate": "2023-07-02",
+   "genreTitle": "儿童,动画,喜剧,家庭",
+   "rating": 1.0,
+   "posterPath": "/ajl5DlWQNcz72R6PMfcaZgApb54.jpg",
+   "backdropPath": "/2Wa7PTLXWn4ZsZE6dKRQOyZizL4.jpg",
+   "description": "",
+   "voteCount": 1,
+   "origin": [
+    "IE"
+   ],
+   "ended": false,
+   "lastAirDate": "2024-06-12",
+   "rrfScore": 0.7819,
+   "sourceRanks": {
+    "csm": 37
+   },
+   "csmAge": 2,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 224659,
+   "id": 224659,
+   "title": "葫芦小金刚",
+   "mediaType": "tv",
+   "releaseDate": "1989-11-10",
+   "genreTitle": "动画,儿童",
+   "rating": 8.8,
+   "posterPath": "/4YgOeLCemF5Qiul9lrs3JF6tx4q.jpg",
+   "backdropPath": "/kZeL2fuXGedZpXBKRGz7PQiBOic.jpg",
+   "description": "葫芦兄弟们化成七色峰，镇住了蛇精、蝎子精，蛇精的妹妹青蛇精知道此事后，非常生气，发誓要替姐姐姐夫报仇。于是她想尽各种办法，把七色峰一块一块挖下来，并将葫芦娃一个一个抓住，把葫芦七兄弟全扔进炼丹炉里，想炼七心丹，结果七兄弟合体变成了“金刚葫芦娃”。在与青蛇精奋力周旋中，葫芦小金刚牺牲了伙伴小蝴蝶之后才最终战胜了青蛇精，并又化作七色峰重新镇住了妖精。从此以后，山谷又恢复了往日的宁静。",
+   "voteCount": 8,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "1991-07-10",
+   "rrfScore": 0.7812,
+   "sourceRanks": {
+    "douban": 22
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 158648,
+   "id": 158648,
+   "title": "侠客小队 出动",
+   "mediaType": "tv",
+   "releaseDate": "2022-03-15",
+   "genreTitle": "动画,动作冒险,儿童",
+   "rating": 8.1,
+   "posterPath": "/jMBXG9yMIzbrJosvMJKjr9CRF1L.jpg",
+   "backdropPath": "/aBoM26f99PzgX0akDbYxZXIMWVn.jpg",
+   "description": "　　“毋以善小而不为”是这群好孩子的座右铭！奈雅、阿里、爱丽和贾斯按照帮助他人，并悄悄解决小镇的问题。",
+   "voteCount": 18,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2022-08-08",
+   "rrfScore": 0.774,
+   "sourceRanks": {
+    "csm": 42
+   },
+   "csmAge": 2,
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 19889,
+   "id": 19889,
+   "title": "小小羊蒂米",
+   "mediaType": "tv",
+   "releaseDate": "2009-04-06",
+   "genreTitle": "动画,喜剧,儿童",
+   "rating": 6.6,
+   "posterPath": "/n4n6ROx77ex5zmOZVA4sjtoLJp8.jpg",
+   "backdropPath": "/jEiRBKwO5fzixw4Do723Qxur8px.jpg",
+   "description": "　　还记得小羊肖恩里那只嘬奶嘴抱泰迪熊、娇气却又大胆腹黑的小小羊提米吗？如今他到了上幼儿园的年龄，不用再跟着肖恩叔叔们在农场里瞎胡闹了。提米挎着崭新的书包，一蹦一跳来到了充满快乐和喜悦的幼儿园。这里有聒噪的苍鹭阿姨海瑞特和稳重的猫头鹰老师奥斯本，还有小鸭子雅巴、小猫咪特斯、小狗鲁菲、刺猬小杏、獾小纹、小猫头鹰奥特斯等一众可爱的好朋友。小家伙们每天在幼儿园做着各种游戏，也发生了许多好玩又有趣的事情，这是小小羊提米的游戏时间……\n\n　　本片是动画片《小羊肖恩》的派生作品，由WGBH-TV与Aardman Animations联合制作，在CBeebies播放，目前已播放3季。",
+   "voteCount": 34,
+   "origin": [
+    "AU",
+    "GB"
+   ],
+   "ended": true,
+   "lastAirDate": "2012-04-30",
+   "rrfScore": 0.7656,
+   "sourceRanks": {
+    "csm": 38
+   },
+   "csmAge": 2,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 3570,
+   "id": 3570,
+   "title": "美少女战士",
+   "mediaType": "tv",
+   "releaseDate": "1992-03-07",
+   "genreTitle": "动作冒险,动画,喜剧,科幻奇幻,儿童",
+   "rating": 8.349,
+   "posterPath": "/9Uz8Me0l0hNtMOlrdpH64wrYFa8.jpg",
+   "backdropPath": "/sNCpbcCcRadDBMTh6An1dBMakqr.jpg",
+   "description": "美丽可爱的月野兔是一名就读初中的普通女孩，可学业平平、任性娇弱的她在遇到了一只会说话的小猫露娜之后，她的人生就发生了天翻地覆的变化。原来，月野兔的真实身份是拥有神奇能力的水手月亮。\n\n为了保卫地球、挫败黑暗势力的野心，月野兔和水野亚美、火野丽、木野真琴、爱野美奈子等人变身成为水手服美少女战士，与入侵地球的邪恶敌人展开了连番激战。",
+   "voteCount": 1068,
+   "origin": [
+    "JP"
+   ],
+   "ended": true,
+   "lastAirDate": "1997-02-08",
+   "rrfScore": 0.75,
+   "sourceRanks": {
+    "tmdb": 10
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 61852,
+   "id": 61852,
+   "title": "亨利·丹格",
+   "mediaType": "tv",
+   "releaseDate": "2014-07-26",
+   "genreTitle": "喜剧,家庭,儿童,科幻奇幻",
+   "rating": 8.282,
+   "posterPath": "/f3TEP5SROTpL6e520ohhSNbUv1E.jpg",
+   "backdropPath": "/1pnaMzcTXU6LmBd9rf4ZvNGBnce.jpg",
+   "description": "当13岁的亨利·哈特（Henry Hart）找到了一份工作，成为超级英雄队长曼恩（Captain Man）训练中的伙伴Danger，他必须学会驾驭双重生活，平衡8年级的挑战和现实生活中犯罪斗士的疯狂冒险！",
+   "voteCount": 1197,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2020-03-21",
+   "rrfScore": 0.75,
+   "sourceRanks": {
+    "tmdb": 11
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 97916,
+   "id": 97916,
+   "title": "大盗贼",
+   "mediaType": "tv",
+   "releaseDate": "1989-01-01",
+   "genreTitle": "动画,儿童",
+   "rating": 9.0,
+   "posterPath": "/r8h5M3B63web1ukkBacmAe0n6mc.jpg",
+   "backdropPath": "/QpNSA8nANiazGwff48xm6jXUyV.jpg",
+   "description": "“我是个大盗贼,什么也不怕，生活多自在，整天乐哈哈。” 大盗贼霍真普洛兹老爷，是小镇上鼎鼎有名的大坏蛋，藏身在神秘的大森林中，警察一直都拿他没办法。\n\n　　有一天，大盗贼抢走了老奶奶会唱歌的咖啡磨，孙子卡斯佩尔和小伙伴佐培尔决心抓住大盗贼，找回奶奶的咖啡磨。不料计谋被精明的大盗贼识破，两人反被大盗贼抓住，卡斯帕尔被卖给邪恶的大魔法师，佐培尔被关在大盗贼家做苦工。两个机灵的孩子面对险境，勇敢地与大盗贼周旋，还解救了被囚禁的巫女，上演了一幕幕惊心动魄的斗智斗勇情节。\n\n　　《大盗贼》改编自德国的奥得弗雷德•普鲁士勒的文学名著，1989年由上海美术制片厂摄制动画片完成，一直是深受孩子们的喜爱木偶动画",
+   "voteCount": 1,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "1989-02-19",
+   "rrfScore": 0.7353,
+   "sourceRanks": {
+    "douban": 24
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 251604,
+   "id": 251604,
+   "title": "哟加巴加巴乐园!",
+   "mediaType": "tv",
+   "releaseDate": "2024-08-08",
+   "genreTitle": "儿童,家庭",
+   "rating": 6.8,
+   "posterPath": "/7r0X0z3DXIDCFI6I9JJ2gtq68Bb.jpg",
+   "backdropPath": "/dpgiAnV08bxWtugZfTwuKnuLEB7.jpg",
+   "description": "",
+   "voteCount": 4,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-01-29",
+   "rrfScore": 0.735,
+   "sourceRanks": {
+    "csm": 40
+   },
+   "csmAge": 2,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 317449,
+   "id": 317449,
+   "title": "BooSnoo!",
+   "mediaType": "tv",
+   "releaseDate": "2023-02-13",
+   "genreTitle": "",
+   "rating": 0.0,
+   "posterPath": "/vB2wXUbwp7FGKtq1ZwUhakKHX82.jpg",
+   "backdropPath": "/8TMs615yRtITSwBI5qVY8VPHI4B.jpg",
+   "description": "",
+   "voteCount": 0,
+   "origin": [
+    "GB"
+   ],
+   "ended": false,
+   "lastAirDate": "2024-07-19",
+   "rrfScore": 0.7206,
+   "sourceRanks": {
+    "csm": 41
+   },
+   "csmAge": 2,
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 51817,
+   "id": 51817,
+   "title": "忍者神龟",
+   "mediaType": "tv",
+   "releaseDate": "2012-09-28",
+   "genreTitle": "儿童,动画,动作冒险,科幻奇幻,喜剧",
+   "rating": 8.3,
+   "posterPath": "/hETVZV7GWrb3d4uGMGwDsq2xjFz.jpg",
+   "backdropPath": "/r2OD0vzsClTl3RD8H1zYjI0QqJ3.jpg",
+   "description": "《忍者龟》新系列的故事发生在纽约曼哈顿，在热闹的市区的地下水道里，生活着主人公：四只少年忍者龟和一只六英尺高的老鼠——他们的老师斯普林特。 某一天，作为人类的斯普林特不幸遭受了一种神奇绿色物质的辐射，变异成了一只老鼠，而他随身携带的四只宠物龟也开始发生了变化......",
+   "voteCount": 825,
+   "origin": [
+    "US"
+   ],
+   "ended": false,
+   "lastAirDate": "2017-11-12",
+   "rrfScore": 0.7159,
+   "sourceRanks": {
+    "tmdb": 12
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 131937,
+   "id": 131937,
+   "title": "大耳朵图图",
+   "mediaType": "tv",
+   "releaseDate": "2004-09-01",
+   "genreTitle": "动画,儿童,喜剧,家庭",
+   "rating": 8.2,
+   "posterPath": "/jMwi0bQFlPQiyzhoJtTAX2qTWnG.jpg",
+   "backdropPath": "/u2tqTe03xBTfpO7KfdlaxOagX4h.jpg",
+   "description": "《图图》讲述了三岁小男孩胡图图快乐成长中的点滴故事，内容健康幽默童真 童趣。故事涉及了幼儿生长的每一个领域，关注孩子和父母们关心的每一个话题。整个剧集的故事在喜剧的形式下，藏着孩子们愿意接受的道理，揭示了爸爸妈 妈教育孩子过程中的困惑，在笑声中给爸爸妈妈以善意的提醒。期望孩子们的 世界得到更多的理解，期望烦恼着的父母们感到自己不是孤军作战，期望孩子 们和爸爸妈妈一起用快乐的心和开怀的笑，感受到图图温暖而欢乐的魔法。",
+   "voteCount": 8,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2016-02-20",
+   "rrfScore": 0.7143,
+   "sourceRanks": {
+    "douban": 25
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 118310,
+   "id": 118310,
+   "title": "虹猫仗剑走天涯",
+   "mediaType": "tv",
+   "releaseDate": "2008-06-25",
+   "genreTitle": "儿童,动画",
+   "rating": 6.0,
+   "posterPath": "/zOuEwiAw30V5RMSu7iAVTHJqVMf.jpg",
+   "backdropPath": "/p2xNjIi3RbnbkRd6klq4TtmTq9L.jpg",
+   "description": "　　以虹猫蓝兔为首的七侠打败了魔教之后,森林大地眼看着恢复了和平，实际上却不得不面临一场更大的灾难。一颗陨星降落在蓝兔宫殿附近，蓝兔因此受到严重辐射而生命垂危，只有天狼门的金晶石才能救治。与此同时，鼠族的大祭司与鼠后则制定了一个阴险的计划:夺取传说中的全部五颗晶石，吸收陨星的能量称霸森林，于是他们精心制造阴谋嫁祸七侠，挑起天狼门与七侠的矛盾。明处，是天狼门不断的追杀；暗处，是机关陷阱的重重险象。更没想到的是，幕后黑手的背后竟然还有黑手！七侠英雄危机重重，整个森林大地随时可能再次面对黑暗的降临。\n\n为了挫败敌人的阴谋，七侠与变异的鼠族、野心膨胀中途成魔的天狼门“三郎”之间演绎了一段惊心动魄的武侠",
+   "voteCount": 3,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2008-10-10",
+   "rrfScore": 0.6944,
+   "sourceRanks": {
+    "douban": 26
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 21641,
+   "id": 21641,
+   "title": "查莉成长日记",
+   "mediaType": "tv",
+   "releaseDate": "2010-04-04",
+   "genreTitle": "喜剧,家庭,儿童",
+   "rating": 7.879,
+   "posterPath": "/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
+   "backdropPath": "/u1jUHmL3oKM48HVGmwrscdRK5hy.jpg",
+   "description": "查莉成长日记是迪士尼频道2010年开播的家庭题材情景喜剧。故事围绕六口之家Duncan一家展开。原本已经有三个孩子PJ（Jason Dolley饰）, Teddy（Bridgit Mendler饰）以及Gabe（Bradley Steven Perry饰）的Duncan夫妇又生下第四个孩子，可爱的女孩Charlotte，大家都叫她Charlie。姐姐Teddy拿起DV摄像机，记录下Charlie成长中所经历的以及这个家中所发生的一切有趣、难忘、有意义的事情，以便在Charlie长大后让她看到她的成长之路，并给予她一些生活的建议。",
+   "voteCount": 464,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2014-02-16",
+   "rrfScore": 0.6908,
+   "sourceRanks": {
+    "douban": 28
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 272460,
+   "id": 272460,
+   "title": "大风车",
+   "mediaType": "tv",
+   "releaseDate": "1995-06-01",
+   "genreTitle": "儿童",
+   "rating": 9.5,
+   "posterPath": "/dRboLBkOYdE0kz9xW1Z53h7CVAI.jpg",
+   "backdropPath": "/bI4IEtSeXa0vmcPpvZvuCZgH6pS.jpg",
+   "description": "《大风车（Big Pinwheel） 》栏目是中央电视台青少年中心的重点栏目，该栏目不仅在播出上一直保持较高的收视率，而且在社会上也一直具有良好的知名度。该栏目由原有的六个栏目《七巧板》、《天地之间》、《蒲公英剧场》、《同一片蓝天》、《聪明屋》、《和爸爸妈妈一起看》整合而成，于1995年6月1日正式开播，数经改版发展至今，已成为我国最具影响力的儿童电视栏目。该栏目在2002年中央电视台整体栏目总排名中位居第7位，在全台的栏目评选中也多次获得优秀栏目一等奖。",
+   "voteCount": 2,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "1995-06-01",
+   "rrfScore": 0.6757,
+   "sourceRanks": {
+    "douban": 27
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 46105,
+   "id": 46105,
+   "title": "螺丝钉",
+   "mediaType": "tv",
+   "releaseDate": "2011-03-24",
+   "genreTitle": "儿童,动画",
+   "rating": 6.5,
+   "posterPath": "/6v6oxJ3qPlIeUImhqwvvYGW0EiF.jpg",
+   "backdropPath": "/xT3kcJSRTrrmiRA09dCirL3gVeE.jpg",
+   "description": "一所普通的人类公寓中，生活中不仅仅有人类家庭，还有另一个物种，那就是螺丝钉家族，他们可以变身为螺丝钉，生活在家中最常见的电器中。在这个人类家庭中，只有他们的孩子吉姆知道螺丝钉种族的存在，因为每当吉姆遇到一些常见的技术问题时，小螺丝钉家族就会出现，他们不仅仅帮助吉姆处理好他所遇到的各种科学技术难题，还将各种家用电器、生活设备的基本原理、生活常识及做人的道理传授给他，比如：电视遥控器是如何工作的、为什么闹钟可以自动打鸣、DVD 刻录机是如何记录影像的……当然，除了这个小男孩，还有他的宠物：一只吉娃娃，它也知道小螺丝钉们的存在，于是又发生了很多幽默故事。",
+   "voteCount": 19,
+   "origin": [
+    "RU"
+   ],
+   "doubanRating": 9.3,
+   "ended": false,
+   "lastAirDate": "2024-06-02",
+   "rrfScore": 0.6707,
+   "sourceRanks": {
+    "douban": 31
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 44931,
+   "id": 44931,
+   "title": "超级妙妙书",
+   "mediaType": "tv",
+   "releaseDate": "2011-09-01",
+   "genreTitle": "动画,儿童,家庭",
+   "rating": 8.6,
+   "posterPath": "/4gxPU54vvA5ZGaICzwDXAQY5SvR.jpg",
+   "backdropPath": "/gnIkkrus3fm6tEkivzQvg1RmLo6.jpg",
+   "description": "是日本龙之子分别于1981年和1983年在东京电视台播出的两部动画片，是龙之子圣经三部曲的第一部和最后一部。",
+   "voteCount": 169,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2021-05-04",
+   "rrfScore": 0.6562,
+   "sourceRanks": {
+    "tmdb": 14
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 676,
+   "id": 676,
+   "title": "猫和老鼠传奇",
+   "mediaType": "tv",
+   "releaseDate": "2006-09-23",
+   "genreTitle": "动画,儿童,喜剧,家庭",
+   "rating": 7.8,
+   "posterPath": "/tIgdeZuvdylDG9ZbCGffoc2nAB3.jpg",
+   "backdropPath": "/e7gXqszTL2hWhTOkGA1HIJFnSZ0.jpg",
+   "description": "猫和老鼠传奇（英文：Tom and Jerry Tales，台湾Cartoon Network称为新汤姆与杰利，华纳家庭娱乐在台湾发行的DVD称为汤姆猫与杰瑞鼠故事集锦）由华纳兄弟制作，现时于美国的Kids'WB中播放。故事继续由原装的汤姆猫和杰瑞老鼠搭档出演，期望可以再次缔造一部成功系列动画片。",
+   "voteCount": 155,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2008-03-22",
+   "rrfScore": 0.6562,
+   "sourceRanks": {
+    "douban": 30
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 35894,
+   "id": 35894,
+   "title": "金童卡修",
+   "mediaType": "tv",
+   "releaseDate": "2003-04-06",
+   "genreTitle": "动画,喜剧,儿童",
+   "rating": 8.456,
+   "posterPath": "/jenzNd6ILceH2q8CTZekIzrhalb.jpg",
+   "backdropPath": "/n4MfPSRk5PzHeVrm43NHam8oH5d.jpg",
+   "description": "　表面上，高岭清麿（樱井孝宏 配音）是一个性孤僻不爱上学的不良少年，但他其实是个拥有超高智商的天才少年。某日，一个外表奇特的男孩找到了清麿，男孩告诉清麿自己叫卡修（大谷育江 配音），此行前来的目的是为了报恩。就这样，清麿收留了卡修，两人的同居生活正式开始。 　　在卡修随身携带的红书里，隐藏了卡修失忆的线索，而清麿居然轻易的就读懂了上面古怪的文字，从而展开了一段魔幻奇缘。原来，在这个世界上，存在着很多像卡修这样带着魔法书的孩子们，在他们之间，以破坏其余的魔法书为目的，持续着一场浩荡的战争。而卡修和清麿，亦被卷入了这场残酷的战争中去。",
+   "voteCount": 274,
+   "origin": [
+    "JP"
+   ],
+   "ended": true,
+   "lastAirDate": "2006-03-26",
+   "rrfScore": 0.6522,
+   "sourceRanks": {
+    "tmdb": 13
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 201007,
+   "id": 201007,
+   "title": "铁甲威虫之骑刃王",
+   "mediaType": "tv",
+   "releaseDate": "2012-03-01",
+   "genreTitle": "动画,儿童,动作冒险,剧情,科幻奇幻",
+   "rating": 7.0,
+   "posterPath": "/yiMMHPe5l7s12QVbVDLYlp9dZ01.jpg",
+   "backdropPath": "/d4g9G8OnrY9N7mqsEF4WoI5TOfm.jpg",
+   "description": "在昆虫世界里，一群善良的甲虫每日辛劳耕作，建设他们的家园。而在甲虫王国那个最偏僻的山茶村中，却隐藏着一个不为人知的秘密。某天，星仔（赤焰七星）驾着垦泥车开垦自家荒地时，被威龙（乌甲威龙）硬拉上山顶观看一场骑刃王比赛，为了说服对方赔自家的茶树，星仔驾驶垦泥车利用仅剩的3%能量撞翻了对手，但这也让他意外地发现，自己驾驶的垦泥车其实是赤焰家族的家传超级骑刃王——龙战骑。但得知山茶村里有这样一个人之后，狮鹫山庄第一高手钢千翅以及白虎车队队长铠甲神便相继挑战星仔试图分个高下。为了应战，原本想隐瞒事实的赤焰爷爷只得道出实情——星仔的父亲因为驾驶龙战骑比赛而死在了赛场上，而他不希望同样的悲剧和宿命在星仔身上",
+   "voteCount": 4,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2013-02-21",
+   "rrfScore": 0.641,
+   "sourceRanks": {
+    "douban": 29
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 24425,
+   "id": 24425,
+   "title": "宠物宝贝环游记",
+   "mediaType": "tv",
+   "releaseDate": "2003-10-21",
+   "genreTitle": "动画,家庭,儿童",
+   "rating": 6.0,
+   "posterPath": "/gm87PlCjPeMzkU1guNuabWtVrPr.jpg",
+   "backdropPath": "/6ee3B8iWLhsPezxegr3XF0RwIuN.jpg",
+   "description": "　聪明伶俐的小猫咪可心、学识渊博的小狗木黑、能够将画面里的物体变为现实的神奇小鸡典典、渴望成为明星的淘气小青蛙聪聪、老实憨厚纯朴善良的小兔子唐义和天真浪漫，拥有公主梦的小鸭子莎莎，这六只可爱的小动物和小主人一起住在奶奶家，一大家子人过着相依为命热热闹闹的生活。  　　虽然小动物们非常的喜欢它们的小主人，但它们同样也异常的渴望看一看森林外面丰富多彩的世界。一次偶然中，小动物们得到了一个宝贵的机会得以走出森林，追寻马可波罗当年的足迹，进行环游世界的旅行，一路上，等待着它们的是数不清的艰难险阻，但同样的，它们收获的，是无法用价格来衡量的宝贵品质。",
+   "voteCount": 1,
+   "origin": [
+    "IT"
+   ],
+   "doubanRating": 9.3,
+   "ended": true,
+   "lastAirDate": "2004-04-13",
+   "rrfScore": 0.6395,
+   "sourceRanks": {
+    "douban": 33
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 2085,
+   "id": 2085,
+   "title": "胆小狗英雄",
+   "mediaType": "tv",
+   "releaseDate": "1999-11-12",
+   "genreTitle": "动画,家庭,科幻奇幻,喜剧,儿童",
+   "rating": 8.23,
+   "posterPath": "/dzD8EWDvtg7rBCINu0RCH5EUejh.jpg",
+   "backdropPath": "/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
+   "description": "一只被遗弃的小狗，被农妇茉莉儿带回家收养，并取名“英雄”，但却是一只名副其实的胆小狗，一旦看到离奇恐怖的事就会被吓得魂不附体。但一旦主人遇到危险，他还是会义无反顾的挺身而出，一次次的帮助他们转危为安。",
+   "voteCount": 1711,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2002-11-22",
+   "rrfScore": 0.63,
+   "sourceRanks": {
+    "tmdb": 15
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 78579,
+   "id": 78579,
+   "title": "瑞奇宝宝",
+   "mediaType": "tv",
+   "releaseDate": "2015-11-13",
+   "genreTitle": "动画,家庭,儿童,喜剧",
+   "rating": 6.2,
+   "posterPath": "/taWaXQyjAprKiidndCgMb8zHYDh.jpg",
+   "backdropPath": "/hEbabqFa4cMisXJN07232mw1YWf.jpg",
+   "description": "　　在孩子们的卧室里，生活着五个可爱的瑞奇宝宝。他们性格各异，相处时也会发生些小摩擦；但他们总记得关心彼此、互相帮助，一起面对挑战，共同成长……暖心有爱的故事里还巧妙地融入了认知、社交、艺术、运动等启蒙内容，帮助宝宝开启他们特有的天赋，陪伴他们健康成长。",
+   "voteCount": 9,
+   "origin": [
+    "RU"
+   ],
+   "doubanRating": 9.3,
+   "ended": false,
+   "lastAirDate": "2023-10-01",
+   "rrfScore": 0.625,
+   "sourceRanks": {
+    "douban": 34
+   },
+   "scienceBonus": true,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 46080,
+   "id": 46080,
+   "title": "玛莎和熊",
+   "mediaType": "tv",
+   "releaseDate": "2009-01-07",
+   "genreTitle": "动画,家庭,儿童,喜剧",
+   "rating": 6.8,
+   "posterPath": "/3RVv8QtkoscSnbkfFKiDrF1CMXN.jpg",
+   "backdropPath": "/mZmxNM7XMMT1QroznAQWmRf7duP.jpg",
+   "description": "在俄罗斯的原始森林里有一条铁路从中穿过，铁路旁边有个小木屋，那里生活着曾经的马戏明星大狗熊米沙和人类小女孩玛莎，发生了一件又一件令人啼笑皆非的故事……\n\n俄罗斯动漫主题日上隆重推出的两个项目之一就是可爱的《玛莎和熊》系列动画片[2]  、图书和相关衍生品。可爱、伶俐的玛莎和憨态可掬的大熊以充满了童趣的故事、热闹轻松的情节、和活泼顽皮的表演。\n\n在我们忙碌的世界，我们不可能用孩子的眼睛看世界，我们的孩子常常也不能与父母交流他们所关心和感兴趣的事情。大人和小孩的这种差距被城市化过程中所形成的家庭关系所扩大。例如：我们必须面对在现代生活中父母对孩子的责任减弱，消费主义盛行和全球化所带来的社会问题。我",
+   "voteCount": 427,
+   "origin": [
+    "RU"
+   ],
+   "doubanRating": 9.3,
+   "ended": false,
+   "lastAirDate": "2026-10-23",
+   "rrfScore": 0.5952,
+   "sourceRanks": {
+    "douban": 32
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 1988,
+   "id": 1988,
+   "title": "霹雳猫",
+   "mediaType": "tv",
+   "releaseDate": "1985-01-23",
+   "genreTitle": "动画,科幻奇幻,动作冒险,儿童",
+   "rating": 8.24,
+   "posterPath": "/6TO2Ma9S6lhlZaXRNH7OVuPwh0U.jpg",
+   "backdropPath": "/lWsof34OJY8VV691mZxNq97cKkX.jpg",
+   "description": "",
+   "voteCount": 1146,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "1989-09-29",
+   "rrfScore": 0.5833,
+   "sourceRanks": {
+    "tmdb": 17
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 220150,
+   "id": 220150,
+   "title": "宝可梦 地平线",
+   "mediaType": "tv",
+   "releaseDate": "2023-04-14",
+   "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+   "rating": 8.636,
+   "posterPath": "/5FaAX2x7lMU0CMGkkWdfo6jtRmv.jpg",
+   "backdropPath": "/d0axpGojOqDag5lDa0eNSEtw11l.jpg",
+   "description": "宝可梦是这颗星球上非常非常不可思议的生物，在天空、大海、森林、街道之中到处都能看到它们的身影。持有不可思议吊坠的来自帕底亚的少女——莉可。持有神秘精灵球的来自关都的少年——罗伊。以广阔的宝可梦世界为舞台，莉可和罗伊的新冒险开始了！等待两人的相遇，还有命运是……这是一个通过冒险“找到”重要的东西的故事。",
+   "voteCount": 129,
+   "origin": [
+    "JP"
+   ],
+   "ended": false,
+   "lastAirDate": "2026-12-11",
+   "rrfScore": 0.5769,
+   "sourceRanks": {
+    "tmdb": 16
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 115577,
+   "id": 115577,
+   "title": "索尼克：回家大冒险",
+   "mediaType": "tv",
+   "releaseDate": "2022-12-15",
+   "genreTitle": "动画,动作冒险,科幻奇幻,儿童",
+   "rating": 8.27,
+   "posterPath": "/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",
+   "backdropPath": "/pYiIcenKt7L2cMrhn67xAxCGgzR.jpg",
+   "description": "与蛋头博士的一场大战摧毁了宇宙，索尼克争分夺秒穿越平行世界，试图和朋友们重新取得联系并拯救世界。",
+   "voteCount": 561,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2024-01-11",
+   "rrfScore": 0.575,
+   "sourceRanks": {
+    "tmdb": 20
+   },
+   "scienceBonus": true,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 31251,
+   "id": 31251,
+   "title": "胜利之歌",
+   "mediaType": "tv",
+   "releaseDate": "2010-03-27",
+   "genreTitle": "喜剧,儿童",
+   "rating": 8.214,
+   "posterPath": "/2Jc4L48qEwN9HyzqsdaSX1BCGMJ.jpg",
+   "backdropPath": "/jpR7mT5nFAzWSGPseLpfFisoUtN.jpg",
+   "description": "有抱负的歌手Tori Vega在一所名为“好莱坞艺术”的表演艺术高中生活。",
+   "voteCount": 1778,
+   "origin": [
+    "US"
+   ],
+   "ended": true,
+   "lastAirDate": "2013-02-02",
+   "rrfScore": 0.5625,
+   "sourceRanks": {
+    "tmdb": 18
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 340134,
+   "id": 340134,
+   "title": "米老鼠和唐老鸭",
+   "mediaType": "tv",
+   "releaseDate": "1986-10-26",
+   "genreTitle": "动画,儿童",
+   "rating": 10.0,
+   "posterPath": "/8AJoTKs1nQd1pd3WYH1aprCPKp5.jpg",
+   "backdropPath": "",
+   "description": "　　1984年，迪士尼与央视达成协议播放《米老鼠和唐老鸭》，这项合作受到了双方的隆重礼遇。当时迪士尼公司刚刚上任的CEOMichael Eisner （迈克尔·艾斯纳）亲自来北京，和当时国家广电部副部长一起出席了在长城饭店举行的发布会。艾斯纳当时曾说“《米老鼠和唐老鸭》进入 中国具有标志性意义。”\n\n　　迪士尼国际配音公司在中国进行了大量的配音甄选工作，最后由董浩担任米老鼠配音，李扬担任唐老鸭配音。\n\n　　该版《米老鼠和唐老鸭》自1986年起，在当时的中央电视台1套播出，每天15分钟。其中节目汇集了迪士尼1930年代的很多米老鼠卡通。该节目仅仅播出了1年。但是深深的影响了一代（甚至几代）中国人",
+   "voteCount": 1,
+   "origin": [
+    "US"
+   ],
+   "doubanRating": 9.2,
+   "ended": true,
+   "lastAirDate": "1987-02-09",
+   "rrfScore": 0.5585,
+   "sourceRanks": {
+    "douban": 37
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  },
+  {
+   "tmdbId": 1319,
+   "id": 1319,
+   "title": "葫芦兄弟",
+   "mediaType": "tv",
+   "releaseDate": "1986-12-01",
+   "genreTitle": "动画,儿童",
+   "rating": 8.68,
+   "posterPath": "/4u6uFm0PmlTYBNkITHcY3HopZ7u.jpg",
+   "backdropPath": "/eZ4AgEEQkj72tw2te6qpxKesyay.jpg",
+   "description": "　　一个善良的老爷爷种了一棵葫芦树，在他的悉心照顾下，葫芦藤很快结出了七颗大葫芦。葫芦们都很有灵性，老爷爷来了他们争先恐后的叫爷爷，老爷爷十分开心。然而一天，山里的蛇精将老爷爷捉走了，葫芦们看着十分着急，却也无能为力。随后，葫芦们一个个开始成熟了，一天，最大的那个葫芦掉在地上，一个葫芦娃从里面蹦了出来。他向兄弟们挥挥手，决定单枪匹马闯蛇洞去救出爷爷。他能成功吗？",
+   "voteCount": 25,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.2,
+   "ended": true,
+   "lastAirDate": "1986-12-01",
+   "rrfScore": 0.5556,
+   "sourceRanks": {
+    "douban": 35
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 68506,
+   "id": 68506,
+   "title": "哪吒传奇",
+   "mediaType": "tv",
+   "releaseDate": "2003-06-01",
+   "genreTitle": "动画,儿童,科幻奇幻",
+   "rating": 8.3,
+   "posterPath": "/y4jF5ZVJv0pAiasXAVFype0wD4P.jpg",
+   "backdropPath": "/hRHzVxiUmsHJvNK9nMBG3Xydyyb.jpg",
+   "description": "大魔头石矶潜伏千年，伺机向正义力量反扑，她帮助残暴的纣王镇压天下的民众。正义力量期待着一个英雄的诞生，而石矶为了自己的阴谋 ，开始不断指使她的爪牙申公豹除掉哪吒。哪吒尚未出生，就不断遭遇危险，出生后，更是在一种异乎寻常的环境中奇迹般地成长起来。但是，在父母兄弟的身边，他一直都很快乐。",
+   "voteCount": 11,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.2,
+   "ended": true,
+   "lastAirDate": "2004-05-23",
+   "rrfScore": 0.5435,
+   "sourceRanks": {
+    "douban": 36
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 35276,
+   "id": 35276,
+   "title": "围棋少年",
+   "mediaType": "tv",
+   "releaseDate": "2005-07-28",
+   "genreTitle": "动画,儿童,动作冒险",
+   "rating": 8.0,
+   "posterPath": "/6X9OPTspN8XWi0PJsbzEmCM2gus.jpg",
+   "backdropPath": "/mSZviyj3f681Zb3qoWkTAp8SOoW.jpg",
+   "description": "故事发生在明朝末年，倭寇入侵，围棋界也遭受了前所未有的撼动和打击，代表着正义的围棋精神和代表着邪恶的围棋精神激烈交锋，平静的表象之下弥漫着浓烈的硝烟。江流儿（徐刚 配音）被父亲寄养在凌云寺，在那里，江流儿展现出了杰出的围棋天赋，受到了老和尚圆德（王肖兵 配音）的赏识。\n\n江流儿的父亲江灵运身为朝廷官员，在调查妖刀王（袁国庆 配音）通寇一案时发现了其中的蹊跷，随后被暗杀，江流儿成为了孤儿。在圆德和尚的鼓励之下，江流儿正式走入了围棋界，决心参加界内最权威的比赛——围棋国手大赛。然而，单纯善良的江流儿不谙世事，遭到了西金棋院的利用，他就像棋坛中的一颗炸弹，散发出了无穷的破坏力。",
+   "voteCount": 3,
+   "origin": [
+    "CN"
+   ],
+   "doubanRating": 9.2,
+   "ended": true,
+   "lastAirDate": "2009-12-13",
+   "rrfScore": 0.5208,
+   "sourceRanks": {
+    "douban": 38
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 86389,
+   "id": 86389,
+   "title": "超级酷乐猫",
+   "mediaType": "tv",
+   "releaseDate": "1999-10-02",
+   "genreTitle": "动画,儿童,动作冒险,喜剧",
+   "rating": 8.588,
+   "posterPath": "/rjTuVZBLV7DCNN7R0CtPziVFPb4.jpg",
+   "backdropPath": "/axCCTUxJcc8Ju03iCvsvK8OwT0o.jpg",
+   "description": "酷乐是老爷爷和老奶奶饲养的小猫，一直过着愉快的生活。然而梦想征服世界的刚博士，为了实现自己的野心，将善战的小黑猫酷乐改造成战斗机器猫。但莫名其妙被改造的酷乐，却不接受刚博士的控制，而回到主人爷爷及奶奶身边。不死心的刚博士为了打倒背叛的酷乐 便与伙伴小M制造了其他生化机械兵器，不过倒霉的刚博士似乎永远都控制不了自己制造的机器，于是再度失控的 机器人军团开始大闹樱花镇，此时就连外星人及怪兽都来凑一脚。因此为了收拾刚博士的烂摊子，酷乐、小M与 独眼龙小虎联手出击，为守护樱花镇的和平与敌人展开激烈的战斗。不过据说他们所造成的破坏似乎比敌人还多……",
+   "voteCount": 131,
+   "origin": [
+    "JP"
+   ],
+   "ended": true,
+   "lastAirDate": "2001-01-06",
+   "rrfScore": 0.5172,
+   "sourceRanks": {
+    "tmdb": 19
+   },
+   "scienceBonus": false,
+   "englishBonus": false
+  },
+  {
+   "tmdbId": 18457,
+   "id": 18457,
+   "title": "鸭子侦探",
+   "mediaType": "tv",
+   "releaseDate": "2000-09-04",
+   "genreTitle": "悬疑,动画,儿童",
+   "rating": 7.6,
+   "posterPath": "/mmEXtiXeFFxhx8QqARqF4Z4srmx.jpg",
+   "backdropPath": "/kyk67QDt7RhMfnkGckMblnMbgWu.jpg",
+   "description": "《鸭子侦探》是彭戈、陈玉清执导，舒蓉、沈晓谦等配音的动画片，改编自罗伯特·夸肯布什的小说《鸭子侦探》，主要讲述了鸭子侦探梅拉德用她的聪明才智破获一桩又一桩案子的故事。\n\n该动画片在2000年由中国大陆和加拿大合作制作，中方制作单位是著名的上海美术电影制片厂及上海东方电视台，是一部经典的侦探题材的动画片。",
+   "voteCount": 7,
+   "origin": [
+    "CA",
+    "CN"
+   ],
+   "doubanRating": 9.2,
+   "ended": true,
+   "lastAirDate": "2001-09-19",
+   "rrfScore": 0.5147,
+   "sourceRanks": {
+    "douban": 41
+   },
+   "scienceBonus": false,
+   "englishBonus": true
+  }
+ ]
+}

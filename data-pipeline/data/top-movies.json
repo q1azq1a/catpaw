@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-03T01:42:39+08:00",
+ "generated_at": "2027-01-03T02:31:50+08:00",
  "total": 400,
  "counts": {
   "tmdb_raw": 250,
-  "tmdb": 247,
+  "tmdb": 248,
   "douban_raw": 250,
   "douban_merged": 250,
   "douban": 246,
@@ -19,8 +19,8 @@
   },
   "rrf_k": 10.0,
   "tmdb_bayes_m": 300.0,
-  "tmdb_pool_mean": 8.25,
-  "rrf_union": 514,
+  "tmdb_pool_mean": 8.249,
+  "rrf_union": 515,
   "rrf_candidate_tail": 0,
   "rrf_candidate_total": 30,
   "merged": 400,
@@ -2306,19 +2306,19 @@
     ]
    },
    {
-    "tmdbId": 284,
-    "id": 284,
-    "title": "桃色公寓",
+    "tmdbId": 995133,
+    "id": 995133,
+    "title": "男孩、鼹鼠、狐狸和马",
     "mediaType": "movie",
-    "releaseDate": "1960-06-21",
-    "genreTitle": "喜剧,剧情,爱情",
+    "releaseDate": "2022-12-25",
+    "genreTitle": "动画,家庭,剧情,冒险",
     "rating": 8.188,
-    "posterPath": "/neFYFnQEzwInLgicb15TFnAZfj3.jpg",
-    "backdropPath": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
-    "description": "C. C. Baxter是纽约一个大公司的小职员，他的单身公寓经常被公司的高层们用去当作幽会的场所，Baxter也因此获得不少升迁的机会。Baxter暗恋着公司的电梯女郎Fran Kubelik，这天他终于鼓起勇气约了她晚上一起去看一出戏剧。然而Baxter等了一晚却未见Fran的踪影，原来Fran是公司的高管有妇之夫Jeffery Sheldrake的地下情人，那晚他们还在Baxter的公寓幽会。Jeffery信誓旦旦向Fran表示，他将和他的妻子离婚然后和她名正言顺地在一起。Fran相信了，然而几个星期后她又从Jeffery的上一任情人知晓了Jeffery所说的不过是个谎言。另一方面，在一",
-    "voteCount": 2920,
+    "posterPath": "/g6Gtd7cDF61a5WGqsczLeit5gaO.jpg",
+    "backdropPath": "/wO0MIGcA7w7tBI9Ey80Q4Z7qnPm.jpg",
+    "description": "　　查理·麦克西的同名绘本改编的手绘动画，关于善良、友谊、勇气和希望，通过一段辛酸而真挚的旅程，讲述了一个男孩、一只鼹鼠、一只狐狸和一匹马，四个孤独的灵魂在寻找家的过程中结伴而行，并在彼此身上找到了自己存在的意义。",
+    "voteCount": 810,
     "origin": [
-     "US"
+     "GB"
     ]
    },
    {
@@ -2332,9 +2332,25 @@
     "posterPath": "/bTMf8M7rZ21fChGdtsZtJj4Dfqh.jpg",
     "backdropPath": "/gd9kxeEEONj5SECs4GA8Ddn3czI.jpg",
     "description": "天劫之后，哪吒和敖丙的灵魂虽然得以保全，却因失去肉身而面临魂飞魄散的危险。为了救下二人，太乙真人决定借助七色宝莲为他们重塑肉身。然而重塑的过程并不顺利，一场新的危机也随之而来。经历天劫后本应迎来新生的哪吒与敖丙，再次站在命运的十字路口，他们又将面对怎样的考验……",
-    "voteCount": 907,
+    "voteCount": 908,
     "origin": [
      "CN"
+    ]
+   },
+   {
+    "tmdbId": 284,
+    "id": 284,
+    "title": "桃色公寓",
+    "mediaType": "movie",
+    "releaseDate": "1960-06-21",
+    "genreTitle": "喜剧,剧情,爱情",
+    "rating": 8.188,
+    "posterPath": "/neFYFnQEzwInLgicb15TFnAZfj3.jpg",
+    "backdropPath": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+    "description": "C. C. Baxter是纽约一个大公司的小职员，他的单身公寓经常被公司的高层们用去当作幽会的场所，Baxter也因此获得不少升迁的机会。Baxter暗恋着公司的电梯女郎Fran Kubelik，这天他终于鼓起勇气约了她晚上一起去看一出戏剧。然而Baxter等了一晚却未见Fran的踪影，原来Fran是公司的高管有妇之夫Jeffery Sheldrake的地下情人，那晚他们还在Baxter的公寓幽会。Jeffery信誓旦旦向Fran表示，他将和他的妻子离婚然后和她名正言顺地在一起。Fran相信了，然而几个星期后她又从Jeffery的上一任情人知晓了Jeffery所说的不过是个谎言。另一方面，在一",
+    "voteCount": 2921,
+    "origin": [
+     "US"
     ]
    },
    {
@@ -2380,7 +2396,7 @@
     "posterPath": "/OA6oYh2CwTrWXTjGDIIs8MUHsy.jpg",
     "backdropPath": "/5EsNYcIdFTeXR5PjZBM8D6LkZXZ.jpg",
     "description": "上一部中，超级电脑“天网”阻止人类抵抗领袖约翰·康纳诞生的行动失败，时隔13年后，在“审判日”到来之前，“天网”派出了更加先进的生化机器人T-1000（罗伯特·帕特里克 饰）从公元2029年回到洛杉矶追杀已经长大的约翰，与此同时，约翰也派出了机器人T-800（阿诺· 施瓦辛格 饰）回去保护年幼的自己。\r 此时，萨拉·康纳（琳达·汉密尔顿 饰）因为怪异的言行而住进了精神疗养院，约翰则和养父母住在一起，行为叛逆。T-800找到他们，在逃避T-1000追杀过程中，获得了二人的信任。\r 为了改变未来的历史，挽救人类的命运，萨拉、约翰和T-800 Model 101找到了“天网”之父，迈尔斯·戴森（乔·",
-    "voteCount": 15476,
+    "voteCount": 15482,
     "origin": [
      "US",
      "FR"
@@ -2419,6 +2435,22 @@
     ]
    },
    {
+    "tmdbId": 290098,
+    "id": 290098,
+    "title": "小姐",
+    "mediaType": "movie",
+    "releaseDate": "2016-06-01",
+    "genreTitle": "惊悚,剧情,爱情",
+    "rating": 8.178,
+    "posterPath": "/4XSCTGx7qAkvcrFXMjrM1SpGPu0.jpg",
+    "backdropPath": "/eUKJrORgXWAMFoBwTqJgwqSFprs.jpg",
+    "description": "日据时期的朝鲜，以扒手为生的淑姬受冒充日本贵族的骗子所邀，进入一座偏僻的宅邸当女佣。即将继承巨额家产的秀子小姐，在严厉的姨父监视下读书，过着受限的生活。假伯爵打算引诱秀子、夺取她的财产；淑姬分到的任务，则是怂恿小姐爱上他。淑姬装出淳朴女佣的样子，在近旁伺候，渐渐对依赖她的秀子产生了意料之外的感情。随着伯爵出入宅邸推进计划，必须打动小姐心意的淑姬，连自己心里怀着的感情都越来越难藏住。各怀不同欲望的人聚在同一屋檐下，就连谁在欺骗谁，也变得模糊不清。",
+    "voteCount": 4695,
+    "origin": [
+     "KR"
+    ]
+   },
+   {
     "tmdbId": 348,
     "id": 348,
     "title": "异形",
@@ -2429,7 +2461,7 @@
     "posterPath": "/62Z3qXj2X3b3f97CIjKaran2wAV.jpg",
     "backdropPath": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
     "description": "未来的世界，人类已能轻松穿梭于星际之间，在太空中展开商业活动。“诺斯特罗莫”是在太空活动的众多星际商业运输船之一。一次，它完成任务满载太空矿石返航地球时，突然收到了一组奇怪的信号，由于这可能是求救信号，飞船接到指令前往信号源地进行搜救。经过一段飞行后，飞船终于抵达信号源发出的地方。船员们发现此处果然有一艘坠毁的飞船，只是，经过一番搜索，他们发现该船的船员们都早已死亡，化为化石。此时，留在“诺斯特罗莫”号的第三指挥官蕾普莉已经破译出该信号并不是求救信号，而是警告信号！队员的生死搏斗开始了！",
-    "voteCount": 17424,
+    "voteCount": 17429,
     "origin": [
      "US"
     ]
@@ -2451,22 +2483,6 @@
     ]
    },
    {
-    "tmdbId": 290098,
-    "id": 290098,
-    "title": "小姐",
-    "mediaType": "movie",
-    "releaseDate": "2016-06-01",
-    "genreTitle": "惊悚,剧情,爱情",
-    "rating": 8.178,
-    "posterPath": "/4XSCTGx7qAkvcrFXMjrM1SpGPu0.jpg",
-    "backdropPath": "/eUKJrORgXWAMFoBwTqJgwqSFprs.jpg",
-    "description": "日据时期的朝鲜，以扒手为生的淑姬受冒充日本贵族的骗子所邀，进入一座偏僻的宅邸当女佣。即将继承巨额家产的秀子小姐，在严厉的姨父监视下读书，过着受限的生活。假伯爵打算引诱秀子、夺取她的财产；淑姬分到的任务，则是怂恿小姐爱上他。淑姬装出淳朴女佣的样子，在近旁伺候，渐渐对依赖她的秀子产生了意料之外的感情。随着伯爵出入宅邸推进计划，必须打动小姐心意的淑姬，连自己心里怀着的感情都越来越难藏住。各怀不同欲望的人聚在同一屋檐下，就连谁在欺骗谁，也变得模糊不清。",
-    "voteCount": 4695,
-    "origin": [
-     "KR"
-    ]
-   },
-   {
     "tmdbId": 77,
     "id": 77,
     "title": "记忆碎片",
@@ -2477,23 +2493,7 @@
     "posterPath": "/rO9d5ES2v5h2xDDZzVWUfQwdZ42.jpg",
     "backdropPath": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
     "description": "警方不予受理后，伦纳德·谢尔比执意追查强奸杀害妻子的凶手。然而，一种罕见且无法治愈的失忆症，使他踏上复仇之路难上加难。",
-    "voteCount": 17315,
-    "origin": [
-     "US"
-    ]
-   },
-   {
-    "tmdbId": 1084244,
-    "id": 1084244,
-    "title": "玩具总动员5",
-    "mediaType": "movie",
-    "releaseDate": "2026-06-17",
-    "genreTitle": "动画,家庭,喜剧,冒险",
-    "rating": 8.2,
-    "posterPath": "/oo46YfPuMcV9t7KsTiaMVUVRjvJ.jpg",
-    "backdropPath": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-    "description": "伍迪、巴斯光年、翠丝和其他玩具面临新的挑战：他们遇上了青蛙造型的智能平板电脑莉莉板。作为邦妮的新宠，莉莉板对孩子需要什么有着自己的想法，也让玩具们重新面对科技对游戏时间带来的冲击。",
-    "voteCount": 3111,
+    "voteCount": 17318,
     "origin": [
      "US"
     ]
@@ -2521,11 +2521,27 @@
     "mediaType": "movie",
     "releaseDate": "2023-10-13",
     "genreTitle": "音乐",
-    "rating": 8.172,
+    "rating": 8.2,
     "posterPath": "/rnlaiN3nL1guH1RdsdUFUE6CRZt.jpg",
     "backdropPath": "/4Wvvkkz3S4hZSrLTqYWRFjPoug9.jpg",
     "description": "体验由独一无二的泰勒·斯威夫特带来的、令人叹为观止的“时代巡回演唱会”。 《泰勒·斯威夫特：时代巡回演唱会》（Taylor Swift: The Eras Tour）是一部于2023年上映的演唱会音乐纪录电影，由美国创作歌手泰勒·斯威夫特亲自担任制片并主演，萨姆·伦奇执导。影片全程拍摄于巡演2023年8月3日至5日在美国洛杉矶SoFi体育场举办的三场演唱会，是“泰勒·斯威夫特 'Eras' 世界巡回演唱会”的电影版本。 该片于2023年10月13日在北美正式上映，12月13日上线流媒体点播平台，12月31日在中国大陆上映。2023年10月11日（美国时间），电影首映礼在洛杉矶隆重举行。 值得关",
     "voteCount": 567,
+    "origin": [
+     "US"
+    ]
+   },
+   {
+    "tmdbId": 1084244,
+    "id": 1084244,
+    "title": "玩具总动员5",
+    "mediaType": "movie",
+    "releaseDate": "2026-06-17",
+    "genreTitle": "动画,家庭,喜剧,冒险",
+    "rating": 8.173,
+    "posterPath": "/oo46YfPuMcV9t7KsTiaMVUVRjvJ.jpg",
+    "backdropPath": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "description": "伍迪、巴斯光年、翠丝和其他玩具面临新的挑战：他们遇上了青蛙造型的智能平板电脑莉莉板。作为邦妮的新宠，莉莉板对孩子需要什么有着自己的想法，也让玩具们重新面对科技对游戏时间带来的冲击。",
+    "voteCount": 3115,
     "origin": [
      "US"
     ]
@@ -2573,7 +2589,7 @@
     "posterPath": "/oAZXx2Zt8Ikrm3BpLMsXYHRabWM.jpg",
     "backdropPath": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
     "description": "凭借这部斩获奥斯卡奖的佳作，演员兼编剧马特·达蒙和本·阿弗莱克共同创作了一部探讨人际联结之美，以及人在世间寻找自我定位之艰难的剧情片。影片的核心人物是威尔·亨廷，一位来自波士顿工薪阶层、身世坎坷的年轻清洁工，却恰好是一位数学天才。因一次触犯法律而面临牢狱之灾时，他在两位男士的帮助下，直面自己巨大的潜能与深藏的心理创伤：一位是发现威尔非凡才华的麻省理工学院教授，另一位则是看透他竭力掩饰的内心创伤、不拘一格的心理咨询师。在情感洞察力敏锐的导演格斯·范·桑特执导下，本片成就了一项难得的壮举——既是一部深受大众喜爱的娱乐作品，其内核又极具个人色彩、真挚动人。[CC]",
-    "voteCount": 14880,
+    "voteCount": 14882,
     "origin": [
      "US"
     ]
@@ -3585,7 +3601,7 @@
     "posterPath": "/y3aIdTIHa1bLXmmWpdH1i4WGHil.jpg",
     "backdropPath": "/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg",
     "description": "查韦斯（哈利·戴恩·斯坦通 饰）迷失在德州荒无人烟的沙漠中，因为身体虚弱而昏迷。医院联系了他的弟弟沃特（迪恩·斯托克维尔 饰）来接他。出院的查韦斯一直沉默，直到看见“巴黎，德州”的牌子，才终于开口。 回 到洛杉矶弟弟家，查韦斯见到了儿子——亨特（亨特·卡森 饰演），弟弟弟妹其实是养父养母。但是亨特对突如其来的父亲并不接受。后来，查韦斯用很特别的方式收复了孩子的心。通过交流，查韦斯了解到孩子的生母——简（娜塔莎·金斯基 饰）的下落。于是，父子踏上了一条寻母之路……",
-    "voteCount": 2439,
+    "voteCount": 2438,
     "origin": [
      "DE"
     ]
@@ -3601,7 +3617,7 @@
     "posterPath": "/8zlGq6uR7z16f1O22e40CaEs9o8.jpg",
     "backdropPath": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
     "description": "　　艾迪（尼克·莫伦）思维敏捷，是个玩牌高手。在三个好友的支持下，艾迪携巨资参加了黑社会的高额赌局，不想落入圈套，欠下50万的赌债。为了还清赌债，艾迪和朋友们绞尽脑汁，最终算计到一群毒贩身上，并为打劫购买了两杆老式烟枪。不想这群不安分的毒贩，正惦念着他们毒品供应商的钱，并在同一天实施了打劫。在毒贩们费劲周折，把毒品供应商熨的整整齐齐的钱款拿到手后，艾迪他们幸运的坐享其成。可是他们不知道，这看似简单的抢劫案背后，更有厉害的角色参与其中。他们手里的两杆破烟枪也隐藏着不少故事。在无知与莽撞中置身漩涡的他们能侥幸脱身么？笑料迭出的偶发事件里，穿插着小人物与大人物的辛酸幽默。",
-    "voteCount": 7678,
+    "voteCount": 7675,
     "origin": [
      "GB"
     ]
@@ -3639,6 +3655,22 @@
     ]
    },
    {
+    "tmdbId": 1327819,
+    "id": 1327819,
+    "title": "河狸变身计划",
+    "mediaType": "movie",
+    "releaseDate": "2026-03-04",
+    "genreTitle": "动画,冒险,喜剧,家庭,科幻",
+    "rating": 8.079,
+    "posterPath": "/ozcJfJiwPsIw3kNQZ9exCfUgcFp.jpg",
+    "backdropPath": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+    "description": "梅宝是一位对动物世界充满好奇的年轻女孩，她利用先进的意识上传技术，将自己的思维注入一只机械河狸体内。以这种独特的形态，梅宝结识了河狸王国的乔治国王等动物伙伴。然而，一个由房地产开发计划带来的威胁，正试图破坏动物们的栖息地。梅宝与她的新朋友们联手，利用机械河狸的能力和人类的智慧，共同对抗这个危机，守护动物们的家园。",
+    "voteCount": 2671,
+    "origin": [
+     "US"
+    ]
+   },
+   {
     "tmdbId": 664767,
     "id": 664767,
     "title": "真人快打传奇：蝎子的复仇",
@@ -3665,7 +3697,7 @@
     "posterPath": "/yhyY94umEO1XkaxJAZJSMJk9hgt.jpg",
     "backdropPath": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
     "description": "乔·加德纳一名中学乐队教师，终于获得在顶级爵士俱乐部演出的机会。但一次意外让他来到“生之彼岸”，在那里他遇见了对人类生活毫无兴趣的灵魂22。为了回到自己的生活，乔试图让22发现活着的美好，也重新思考人生最重要的问题。",
-    "voteCount": 12088,
+    "voteCount": 12087,
     "origin": [
      "US"
     ]
@@ -3687,19 +3719,19 @@
     ]
    },
    {
-    "tmdbId": 1327819,
-    "id": 1327819,
-    "title": "河狸变身计划",
+    "tmdbId": 19,
+    "id": 19,
+    "title": "大都会",
     "mediaType": "movie",
-    "releaseDate": "2026-03-04",
-    "genreTitle": "动画,冒险,喜剧,家庭,科幻",
-    "rating": 8.079,
-    "posterPath": "/ozcJfJiwPsIw3kNQZ9exCfUgcFp.jpg",
-    "backdropPath": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-    "description": "梅宝是一位对动物世界充满好奇的年轻女孩，她利用先进的意识上传技术，将自己的思维注入一只机械河狸体内。以这种独特的形态，梅宝结识了河狸王国的乔治国王等动物伙伴。然而，一个由房地产开发计划带来的威胁，正试图破坏动物们的栖息地。梅宝与她的新朋友们联手，利用机械河狸的能力和人类的智慧，共同对抗这个危机，守护动物们的家园。",
-    "voteCount": 2672,
+    "releaseDate": "1927-01-10",
+    "genreTitle": "剧情,科幻",
+    "rating": 8.08,
+    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
+    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
+    "voteCount": 3320,
     "origin": [
-     "US"
+     "DE"
     ]
    },
    {
@@ -3713,25 +3745,9 @@
     "posterPath": "/ugnWt4exo81PP4bZ87DQO5jDlDl.jpg",
     "backdropPath": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
     "description": "　　1982年冬天，挪威科考队的一架直升机突然打破了南极大陆的平静，直升机疯狂的追逐一只雪橇犬，最后坠毁在美国科考营地的附近。美国科考队员对挪威考察队近期人员骤减的情况有所耳闻，于是飞行员麦克（Kurt Russell 饰）与众人赶赴挪威营地，结果看到的是一地破败中四处散落着奇怪的尸体，并有证据表明挪威人得到了某种冰封状态中的生物。医生布莱尔（Wilford Brimley 饰）研究了尸体的变异却无法破解成因。当晚，犬笼中的狗遭到袭击并发生了变异，一种不可知的生物正在这孤寂的南极大陆威胁着科考队员们的生命……\r 　　本片翻拍自1951年由霍华德•霍克斯指导的《The Thing From An",
-    "voteCount": 8616,
+    "voteCount": 8615,
     "origin": [
      "US"
-    ]
-   },
-   {
-    "tmdbId": 19,
-    "id": 19,
-    "title": "大都会",
-    "mediaType": "movie",
-    "releaseDate": "1927-01-10",
-    "genreTitle": "剧情,科幻",
-    "rating": 8.079,
-    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
-    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
-    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
-    "voteCount": 3321,
-    "origin": [
-     "DE"
     ]
    },
    {
@@ -3745,7 +3761,7 @@
     "posterPath": "/BWP852NTzheLTLsbN67gJoEnmV.jpg",
     "backdropPath": "/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
     "description": "哈利、罗恩与赫敏继续寻找并摧毁剩余的魂器，最终返回霍格沃茨。伏地魔率领黑暗势力向魔法学校发动全面进攻，巫师世界迎来决定命运的最终决战。改编自英国作家J.K.罗琳的同名小说。",
-    "voteCount": 23035,
+    "voteCount": 23030,
     "origin": [
      "GB"
     ]
@@ -3761,7 +3777,7 @@
     "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
     "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
     "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
-    "voteCount": 1840,
+    "voteCount": 1839,
     "origin": [
      "JP"
     ]
@@ -3793,9 +3809,25 @@
     "posterPath": "/qIp51f6npMfEbNNYhzQ6C2yiGmf.jpg",
     "backdropPath": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
     "description": "1930年代，动荡的芝加哥时常被强盗集团骚扰。乔（托尼·柯蒂斯 饰）和杰利（杰克·莱蒙 饰）本是乐团成员，两人因偶然目睹盗匪史巴克的手下在车库内射杀告密者而被穷追不舍。走投无路之下，他们男扮女装加入一女性乐团，并随该团来到迈阿密。该团中有位名叫秀珈（玛丽莲·梦露 饰）的异常美丽性感女郎，乔晓得她一心想钓有钱人时，便化身石油王的公子企图得到她的芳心；另一面，杰利也对秀珈情有独钟，可是他却得到一位不知他是男儿身的富翁的不断纠缠，笑话迭生。不久，乔和杰利又遇史巴克一伙，只得再次逃亡，场面更加逗笑。",
-    "voteCount": 4154,
+    "voteCount": 4151,
     "origin": [
      "US"
+    ]
+   },
+   {
+    "tmdbId": 1398,
+    "id": 1398,
+    "title": "潜行者",
+    "mediaType": "movie",
+    "releaseDate": "1979-05-25",
+    "genreTitle": "科幻,剧情",
+    "rating": 8.072,
+    "posterPath": "/fcGWnTnMtVIFitU12Sie7n9ADV5.jpg",
+    "backdropPath": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
+    "description": "安德烈·塔可夫斯基在苏联时期的最后一部作品，是一次穿越神秘后末日景观的形而上学旅程，亦是一场独一无二的精妙观影体验。受雇的向导——“潜行者”——带领一位作家和一位教授深入“区”的核心地带，这个长期封闭的灾难禁区中，三人最终逼近了传说中的“房间”：一个据称能实现人内心深处最隐秘愿望的地方。改编自阿尔卡季与鲍里斯·斯特鲁加茨基兄弟的科幻小说，塔可夫斯基以丰富的物质细节和有机的氛围感，构建出一个沉浸式的世界。作为一则宗教寓言、对当时政治焦虑的反思，亦或是对电影本身的冥想——本片通过展开多重可能的意涵，将观众全然包围。[标准收藏]",
+    "voteCount": 2745,
+    "origin": [
+     "SU"
     ]
    },
    {
@@ -3821,29 +3853,13 @@
     "mediaType": "movie",
     "releaseDate": "1988-04-16",
     "genreTitle": "奇幻,动画,家庭",
-    "rating": 8.1,
+    "rating": 8.071,
     "posterPath": "/pwDrh5XM59ULSFEsaUlJgt0WsOA.jpg",
     "backdropPath": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
     "description": "小月和四岁的妹妹小梅随父亲搬到乡间生活，以便离因病住院的母亲更近。姐妹俩对新家和周围的一切充满好奇，也逐渐发现这里栖息着只有孩子才能看见的奇妙精灵。小梅在森林深处偶遇巨大而温和的龙猫，随后小月也与它成为朋友，并在龙猫和伙伴们的陪伴下经历了一连串不可思议的奇遇。可当母亲原定回家的计划因病情变化而取消，姐妹俩平静的生活也迎来了一场意外考验……",
-    "voteCount": 9424,
+    "voteCount": 9422,
     "origin": [
      "JP"
-    ]
-   },
-   {
-    "tmdbId": 1398,
-    "id": 1398,
-    "title": "潜行者",
-    "mediaType": "movie",
-    "releaseDate": "1979-05-25",
-    "genreTitle": "科幻,剧情",
-    "rating": 8.072,
-    "posterPath": "/fcGWnTnMtVIFitU12Sie7n9ADV5.jpg",
-    "backdropPath": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
-    "description": "安德烈·塔可夫斯基在苏联时期的最后一部作品，是一次穿越神秘后末日景观的形而上学旅程，亦是一场独一无二的精妙观影体验。受雇的向导——“潜行者”——带领一位作家和一位教授深入“区”的核心地带，这个长期封闭的灾难禁区中，三人最终逼近了传说中的“房间”：一个据称能实现人内心深处最隐秘愿望的地方。改编自阿尔卡季与鲍里斯·斯特鲁加茨基兄弟的科幻小说，塔可夫斯基以丰富的物质细节和有机的氛围感，构建出一个沉浸式的世界。作为一则宗教寓言、对当时政治焦虑的反思，亦或是对电影本身的冥想——本片通过展开多重可能的意涵，将观众全然包围。[标准收藏]",
-    "voteCount": 2746,
-    "origin": [
-     "SU"
     ]
    },
    {
@@ -12917,10 +12933,10 @@
     "HK"
    ],
    "doubanRating": 9.6,
-   "rrfScore": 3.8466,
+   "rrfScore": 3.8462,
    "sourceRanks": {
     "douban": 2,
-    "tmdb": 197
+    "tmdb": 198
    }
   },
   {
@@ -12964,11 +12980,11 @@
    ],
    "doubanRating": 9.4,
    "imdbRating": 8.5,
-   "rrfScore": 3.5078,
+   "rrfScore": 3.5109,
    "sourceRanks": {
     "douban": 8,
     "imdb": 36,
-    "tmdb": 71
+    "tmdb": 70
    }
   },
   {
@@ -13087,11 +13103,11 @@
    ],
    "doubanRating": 9.4,
    "imdbRating": 8.2,
-   "rrfScore": 2.6469,
+   "rrfScore": 2.6463,
    "sourceRanks": {
     "douban": 10,
     "imdb": 113,
-    "tmdb": 168
+    "tmdb": 169
    }
   },
   {
@@ -13111,11 +13127,11 @@
    ],
    "doubanRating": 9.3,
    "imdbRating": 8.4,
-   "rrfScore": 2.3342,
+   "rrfScore": 2.3337,
    "sourceRanks": {
     "douban": 16,
     "imdb": 59,
-    "tmdb": 198
+    "tmdb": 199
    }
   },
   {
@@ -13252,11 +13268,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.4,
-   "rrfScore": 2.0819,
+   "rrfScore": 2.081,
    "sourceRanks": {
     "douban": 20,
     "imdb": 69,
-    "tmdb": 134
+    "tmdb": 135
    }
   },
   {
@@ -13298,11 +13314,11 @@
    ],
    "doubanRating": 9.6,
    "imdbRating": 8.4,
-   "rrfScore": 2.0625,
+   "rrfScore": 2.0615,
    "sourceRanks": {
     "douban": 18,
     "imdb": 102,
-    "tmdb": 130
+    "tmdb": 131
    }
   },
   {
@@ -13678,11 +13694,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.5,
-   "rrfScore": 1.5832,
+   "rrfScore": 1.5851,
    "sourceRanks": {
     "douban": 58,
     "imdb": 38,
-    "tmdb": 94
+    "tmdb": 93
    }
   },
   {
@@ -13792,11 +13808,11 @@
    ],
    "doubanRating": 8.9,
    "imdbRating": 8.5,
-   "rrfScore": 1.4315,
+   "rrfScore": 1.4305,
    "sourceRanks": {
     "douban": 85,
     "imdb": 33,
-    "tmdb": 129
+    "tmdb": 130
    }
   },
   {
@@ -13810,17 +13826,17 @@
    "posterPath": "/pwDrh5XM59ULSFEsaUlJgt0WsOA.jpg",
    "backdropPath": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
    "description": "小月和四岁的妹妹小梅随父亲搬到乡间生活，以便离因病住院的母亲更近。姐妹俩对新家和周围的一切充满好奇，也逐渐发现这里栖息着只有孩子才能看见的奇妙精灵。小梅在森林深处偶遇巨大而温和的龙猫，随后小月也与它成为朋友，并在龙猫和伙伴们的陪伴下经历了一连串不可思议的奇遇。可当母亲原定回家的计划因病情变化而取消，姐妹俩平静的生活也迎来了一场意外考验……",
-   "voteCount": 9424,
+   "voteCount": 9422,
    "origin": [
     "JP"
    ],
    "doubanRating": 9.2,
    "imdbRating": 8.1,
-   "rrfScore": 1.4302,
+   "rrfScore": 1.4232,
    "sourceRanks": {
     "douban": 28,
     "imdb": 208,
-    "tmdb": 224
+    "tmdb": 245
    }
   },
   {
@@ -13880,7 +13896,7 @@
    "posterPath": "/OA6oYh2CwTrWXTjGDIIs8MUHsy.jpg",
    "backdropPath": "/5EsNYcIdFTeXR5PjZBM8D6LkZXZ.jpg",
    "description": "上一部中，超级电脑“天网”阻止人类抵抗领袖约翰·康纳诞生的行动失败，时隔13年后，在“审判日”到来之前，“天网”派出了更加先进的生化机器人T-1000（罗伯特·帕特里克 饰）从公元2029年回到洛杉矶追杀已经长大的约翰，与此同时，约翰也派出了机器人T-800（阿诺· 施瓦辛格 饰）回去保护年幼的自己。\r 此时，萨拉·康纳（琳达·汉密尔顿 饰）因为怪异的言行而住进了精神疗养院，约翰则和养父母住在一起，行为叛逆。T-800找到他们，在逃避T-1000追杀过程中，获得了二人的信任。\r 为了改变未来的历史，挽救人类的命运，萨拉、约翰和T-800 Model 101找到了“天网”之父，迈尔斯·戴森（乔·",
-   "voteCount": 15476,
+   "voteCount": 15482,
    "origin": [
     "US",
     "FR"
@@ -14167,10 +14183,10 @@
     "US"
    ],
    "imdbRating": 8.6,
-   "rrfScore": 1.2245,
+   "rrfScore": 1.2236,
    "sourceRanks": {
     "imdb": 22,
-    "tmdb": 143
+    "tmdb": 144
    }
   },
   {
@@ -14343,17 +14359,17 @@
    "posterPath": "/oAZXx2Zt8Ikrm3BpLMsXYHRabWM.jpg",
    "backdropPath": "/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
    "description": "凭借这部斩获奥斯卡奖的佳作，演员兼编剧马特·达蒙和本·阿弗莱克共同创作了一部探讨人际联结之美，以及人在世间寻找自我定位之艰难的剧情片。影片的核心人物是威尔·亨廷，一位来自波士顿工薪阶层、身世坎坷的年轻清洁工，却恰好是一位数学天才。因一次触犯法律而面临牢狱之灾时，他在两位男士的帮助下，直面自己巨大的潜能与深藏的心理创伤：一位是发现威尔非凡才华的麻省理工学院教授，另一位则是看透他竭力掩饰的内心创伤、不拘一格的心理咨询师。在情感洞察力敏锐的导演格斯·范·桑特执导下，本片成就了一项难得的壮举——既是一部深受大众喜爱的娱乐作品，其内核又极具个人色彩、真挚动人。[CC]",
-   "voteCount": 14880,
+   "voteCount": 14882,
    "origin": [
     "US"
    ],
    "doubanRating": 9.0,
    "imdbRating": 8.4,
-   "rrfScore": 1.1112,
+   "rrfScore": 1.1103,
    "sourceRanks": {
     "douban": 84,
     "imdb": 60,
-    "tmdb": 141
+    "tmdb": 142
    }
   },
   {
@@ -14375,11 +14391,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.4,
-   "rrfScore": 1.1011,
+   "rrfScore": 1.1006,
    "sourceRanks": {
     "douban": 51,
     "imdb": 125,
-    "tmdb": 182
+    "tmdb": 183
    }
   },
   {
@@ -14695,10 +14711,10 @@
     "US"
    ],
    "imdbRating": 8.5,
-   "rrfScore": 0.9072,
+   "rrfScore": 0.9066,
    "sourceRanks": {
     "imdb": 34,
-    "tmdb": 169
+    "tmdb": 170
    }
   },
   {
@@ -14718,11 +14734,11 @@
    ],
    "doubanRating": 8.9,
    "imdbRating": 8.2,
-   "rrfScore": 0.8974,
+   "rrfScore": 0.8981,
    "sourceRanks": {
     "douban": 83,
     "imdb": 111,
-    "tmdb": 151
+    "tmdb": 150
    }
   },
   {
@@ -14736,17 +14752,17 @@
    "posterPath": "/rO9d5ES2v5h2xDDZzVWUfQwdZ42.jpg",
    "backdropPath": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
    "description": "警方不予受理后，伦纳德·谢尔比执意追查强奸杀害妻子的凶手。然而，一种罕见且无法治愈的失忆症，使他踏上复仇之路难上加难。",
-   "voteCount": 17315,
+   "voteCount": 17318,
    "origin": [
     "US"
    ],
    "doubanRating": 8.7,
    "imdbRating": 8.4,
-   "rrfScore": 0.8896,
+   "rrfScore": 0.8887,
    "sourceRanks": {
     "douban": 181,
     "imdb": 57,
-    "tmdb": 142
+    "tmdb": 143
    }
   },
   {
@@ -14826,7 +14842,7 @@
    "posterPath": "/BWP852NTzheLTLsbN67gJoEnmV.jpg",
    "backdropPath": "/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
    "description": "哈利、罗恩与赫敏继续寻找并摧毁剩余的魂器，最终返回霍格沃茨。伏地魔率领黑暗势力向魔法学校发动全面进攻，巫师世界迎来决定命运的最终决战。改编自英国作家J.K.罗琳的同名小说。",
-   "voteCount": 23035,
+   "voteCount": 23030,
    "origin": [
     "US",
     "GB"
@@ -14872,7 +14888,7 @@
    "posterPath": "/8zlGq6uR7z16f1O22e40CaEs9o8.jpg",
    "backdropPath": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
    "description": "　　艾迪（尼克·莫伦）思维敏捷，是个玩牌高手。在三个好友的支持下，艾迪携巨资参加了黑社会的高额赌局，不想落入圈套，欠下50万的赌债。为了还清赌债，艾迪和朋友们绞尽脑汁，最终算计到一群毒贩身上，并为打劫购买了两杆老式烟枪。不想这群不安分的毒贩，正惦念着他们毒品供应商的钱，并在同一天实施了打劫。在毒贩们费劲周折，把毒品供应商熨的整整齐齐的钱款拿到手后，艾迪他们幸运的坐享其成。可是他们不知道，这看似简单的抢劫案背后，更有厉害的角色参与其中。他们手里的两杆破烟枪也隐藏着不少故事。在无知与莽撞中置身漩涡的他们能侥幸脱身么？笑料迭出的偶发事件里，穿插着小人物与大人物的辛酸幽默。",
-   "voteCount": 7678,
+   "voteCount": 7675,
    "origin": [
     "GB"
    ],
@@ -14901,10 +14917,10 @@
     "US"
    ],
    "imdbRating": 8.5,
-   "rrfScore": 0.8242,
+   "rrfScore": 0.8236,
    "sourceRanks": {
     "imdb": 39,
-    "tmdb": 172
+    "tmdb": 173
    }
   },
   {
@@ -14973,11 +14989,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.3,
-   "rrfScore": 0.817,
+   "rrfScore": 0.8166,
    "sourceRanks": {
     "douban": 100,
     "imdb": 100,
-    "tmdb": 213
+    "tmdb": 214
    }
   },
   {
@@ -15042,11 +15058,11 @@
    ],
    "doubanRating": 8.7,
    "imdbRating": 8.3,
-   "rrfScore": 0.7339,
+   "rrfScore": 0.7335,
    "sourceRanks": {
     "douban": 169,
     "imdb": 79,
-    "tmdb": 214
+    "tmdb": 215
    }
   },
   {
@@ -15311,11 +15327,11 @@
    ],
    "doubanRating": 8.9,
    "imdbRating": 8.1,
-   "rrfScore": 0.6654,
+   "rrfScore": 0.6651,
    "sourceRanks": {
     "douban": 92,
     "imdb": 230,
-    "tmdb": 245
+    "tmdb": 246
    }
   },
   {
@@ -15400,11 +15416,11 @@
    ],
    "doubanRating": 9.1,
    "imdbRating": 8.3,
-   "rrfScore": 0.6452,
+   "rrfScore": 0.6447,
    "sourceRanks": {
     "douban": 175,
     "imdb": 105,
-    "tmdb": 195
+    "tmdb": 196
    }
   },
   {
@@ -15635,15 +15651,15 @@
    "posterPath": "/62Z3qXj2X3b3f97CIjKaran2wAV.jpg",
    "backdropPath": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
    "description": "未来的世界，人类已能轻松穿梭于星际之间，在太空中展开商业活动。“诺斯特罗莫”是在太空活动的众多星际商业运输船之一。一次，它完成任务满载太空矿石返航地球时，突然收到了一组奇怪的信号，由于这可能是求救信号，飞船接到指令前往信号源地进行搜救。经过一段飞行后，飞船终于抵达信号源发出的地方。船员们发现此处果然有一艘坠毁的飞船，只是，经过一番搜索，他们发现该船的船员们都早已死亡，化为化石。此时，留在“诺斯特罗莫”号的第三指挥官蕾普莉已经破译出该信号并不是求救信号，而是警告信号！队员的生死搏斗开始了！",
-   "voteCount": 17424,
+   "voteCount": 17429,
    "origin": [
     "US"
    ],
    "imdbRating": 8.4,
-   "rrfScore": 0.5893,
+   "rrfScore": 0.5886,
    "sourceRanks": {
     "imdb": 64,
-    "tmdb": 162
+    "tmdb": 163
    }
   },
   {
@@ -15798,10 +15814,10 @@
     "US"
    ],
    "imdbRating": 8.4,
-   "rrfScore": 0.5576,
+   "rrfScore": 0.5571,
    "sourceRanks": {
     "imdb": 67,
-    "tmdb": 184
+    "tmdb": 185
    }
   },
   {
@@ -16285,10 +16301,10 @@
     "US"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.4564,
+   "rrfScore": 0.4558,
    "sourceRanks": {
     "imdb": 90,
-    "tmdb": 178
+    "tmdb": 179
    }
   },
   {
@@ -16399,28 +16415,6 @@
    }
   },
   {
-   "tmdbId": 414419,
-   "id": 414419,
-   "title": "杀死比尔：血色全传",
-   "mediaType": "movie",
-   "releaseDate": "2011-03-27",
-   "genreTitle": "动作,犯罪",
-   "rating": 8.117,
-   "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-   "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
-   "description": "昆汀·塔伦蒂诺的本片将第一卷与第二卷合二为一，呈现出一部未分级的完整史诗一一完全以导演原本意图呈现，并包含一段前所未见的新动画片段。新娘（乌玛·瑟曼 Uma Thurman 饰）曾是暗杀组织中的一名成员，也是组织首脑比尔（大卫·卡拉丁 David Carradine 饰）的情人，金盆洗手后的她结识了一个单纯的小伙子并准备忘掉过去与之结婚。没想到，婚礼当天比尔突然出现，并带领手下大开杀戒，霎时间，圣洁的教堂变成人间地狱。新娘头部中弹昏迷4年，醒来后脑中首先想起的便是昏迷前的几张残酷的面孔，他们是曾经的同僚和爱人，是如今的敌人。满腔怒火的新娘要一一找到这些人，开启血色复仇……",
-   "voteCount": 1538,
-   "origin": [
-    "US"
-   ],
-   "imdbRating": 8.7,
-   "rrfScore": 0.4378,
-   "sourceRanks": {
-    "imdb": 93,
-    "tmdb": 194
-   }
-  },
-  {
    "tmdbId": 595228,
    "id": 595228,
    "title": "英勇赞曲",
@@ -16439,6 +16433,28 @@
    "rrfScore": 0.4375,
    "sourceRanks": {
     "imdb": 70
+   }
+  },
+  {
+   "tmdbId": 414419,
+   "id": 414419,
+   "title": "杀死比尔：血色全传",
+   "mediaType": "movie",
+   "releaseDate": "2011-03-27",
+   "genreTitle": "动作,犯罪",
+   "rating": 8.117,
+   "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
+   "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
+   "description": "昆汀·塔伦蒂诺的本片将第一卷与第二卷合二为一，呈现出一部未分级的完整史诗一一完全以导演原本意图呈现，并包含一段前所未见的新动画片段。新娘（乌玛·瑟曼 Uma Thurman 饰）曾是暗杀组织中的一名成员，也是组织首脑比尔（大卫·卡拉丁 David Carradine 饰）的情人，金盆洗手后的她结识了一个单纯的小伙子并准备忘掉过去与之结婚。没想到，婚礼当天比尔突然出现，并带领手下大开杀戒，霎时间，圣洁的教堂变成人间地狱。新娘头部中弹昏迷4年，醒来后脑中首先想起的便是昏迷前的几张残酷的面孔，他们是曾经的同僚和爱人，是如今的敌人。满腔怒火的新娘要一一找到这些人，开启血色复仇……",
+   "voteCount": 1538,
+   "origin": [
+    "US"
+   ],
+   "imdbRating": 8.7,
+   "rrfScore": 0.4374,
+   "sourceRanks": {
+    "imdb": 93,
+    "tmdb": 195
    }
   },
   {
@@ -16654,10 +16670,10 @@
     "GB"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.411,
+   "rrfScore": 0.4107,
    "sourceRanks": {
     "imdb": 98,
-    "tmdb": 220
+    "tmdb": 221
    }
   },
   {
@@ -16698,10 +16714,10 @@
     "HK"
    ],
    "doubanRating": 8.8,
-   "rrfScore": 0.4091,
+   "rrfScore": 0.4088,
    "sourceRanks": {
     "douban": 130,
-    "tmdb": 218
+    "tmdb": 219
    }
   },
   {
@@ -16787,10 +16803,10 @@
     "DE"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.3975,
+   "rrfScore": 0.3971,
    "sourceRanks": {
     "imdb": 104,
-    "tmdb": 211
+    "tmdb": 212
    }
   },
   {
@@ -16851,10 +16867,10 @@
     "CA"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.3875,
+   "rrfScore": 0.3871,
    "sourceRanks": {
     "imdb": 108,
-    "tmdb": 210
+    "tmdb": 211
    }
   },
   {
@@ -16889,7 +16905,7 @@
    "posterPath": "/neFYFnQEzwInLgicb15TFnAZfj3.jpg",
    "backdropPath": "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
    "description": "C. C. Baxter是纽约一个大公司的小职员，他的单身公寓经常被公司的高层们用去当作幽会的场所，Baxter也因此获得不少升迁的机会。Baxter暗恋着公司的电梯女郎Fran Kubelik，这天他终于鼓起勇气约了她晚上一起去看一出戏剧。然而Baxter等了一晚却未见Fran的踪影，原来Fran是公司的高管有妇之夫Jeffery Sheldrake的地下情人，那晚他们还在Baxter的公寓幽会。Jeffery信誓旦旦向Fran表示，他将和他的妻子离婚然后和她名正言顺地在一起。Fran相信了，然而几个星期后她又从Jeffery的上一任情人知晓了Jeffery所说的不过是个谎言。另一方面，在一",
-   "voteCount": 2920,
+   "voteCount": 2921,
    "origin": [
     "US"
    ],
@@ -16987,10 +17003,10 @@
     "US"
    ],
    "doubanRating": 8.8,
-   "rrfScore": 0.3703,
+   "rrfScore": 0.37,
    "sourceRanks": {
     "douban": 144,
-    "tmdb": 246
+    "tmdb": 247
    }
   },
   {
@@ -17081,28 +17097,6 @@
    }
   },
   {
-   "tmdbId": 185,
-   "id": 185,
-   "title": "发条橙",
-   "mediaType": "movie",
-   "releaseDate": "1971-10-28",
-   "genreTitle": "科幻,犯罪",
-   "rating": 8.2,
-   "posterPath": "/gsxrwT2lS6ykiGr0MIfC5quCo5l.jpg",
-   "backdropPath": "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
-   "description": "　　阿利斯是一位无恶不作的少年，他的特殊喜好是边听贝多芬的交响曲边奸淫女性，某次他进入一所别墅抢劫一番后，打残了该别墅的主人——一名小说家，并用特殊喜好蹂躏了其妻子。后来因为杀了一名单身女子，阿利斯入狱并接受了特殊的人格治疗，出狱后，他对淫乐之事产生彻底的厌倦。但当阿利斯回到家时，周围人群没改变对他的旧看法，在种种歧视的重压下，他跑到郊外一所别墅想喘口气，不想这所别墅正是他以前抢劫过的小说家的那所。而作为反政府组织首领的该小说家为了达到某种目的，软禁了阿利斯。当这件事暴露小说家被捕时，其手下为了对抗政府，扬言要把阿利斯恢复原来的性情，完全不理一旁的阿利斯大叫“我完全好了”。",
-   "voteCount": 14518,
-   "origin": [
-    "US"
-   ],
-   "imdbRating": 8.2,
-   "rrfScore": 0.3605,
-   "sourceRanks": {
-    "imdb": 129,
-    "tmdb": 174
-   }
-  },
-  {
    "tmdbId": 51739,
    "id": 51739,
    "title": "借东西的小人阿莉埃蒂",
@@ -17124,6 +17118,28 @@
    }
   },
   {
+   "tmdbId": 185,
+   "id": 185,
+   "title": "发条橙",
+   "mediaType": "movie",
+   "releaseDate": "1971-10-28",
+   "genreTitle": "科幻,犯罪",
+   "rating": 8.2,
+   "posterPath": "/gsxrwT2lS6ykiGr0MIfC5quCo5l.jpg",
+   "backdropPath": "/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
+   "description": "　　阿利斯是一位无恶不作的少年，他的特殊喜好是边听贝多芬的交响曲边奸淫女性，某次他进入一所别墅抢劫一番后，打残了该别墅的主人——一名小说家，并用特殊喜好蹂躏了其妻子。后来因为杀了一名单身女子，阿利斯入狱并接受了特殊的人格治疗，出狱后，他对淫乐之事产生彻底的厌倦。但当阿利斯回到家时，周围人群没改变对他的旧看法，在种种歧视的重压下，他跑到郊外一所别墅想喘口气，不想这所别墅正是他以前抢劫过的小说家的那所。而作为反政府组织首领的该小说家为了达到某种目的，软禁了阿利斯。当这件事暴露小说家被捕时，其手下为了对抗政府，扬言要把阿利斯恢复原来的性情，完全不理一旁的阿利斯大叫“我完全好了”。",
+   "voteCount": 14518,
+   "origin": [
+    "US"
+   ],
+   "imdbRating": 8.2,
+   "rrfScore": 0.3599,
+   "sourceRanks": {
+    "imdb": 129,
+    "tmdb": 175
+   }
+  },
+  {
    "tmdbId": 500,
    "id": 500,
    "title": "落水狗",
@@ -17139,10 +17155,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3587,
+   "rrfScore": 0.3583,
    "sourceRanks": {
     "imdb": 119,
-    "tmdb": 219
+    "tmdb": 220
    }
   },
   {
@@ -17218,7 +17234,7 @@
    "posterPath": "/yhyY94umEO1XkaxJAZJSMJk9hgt.jpg",
    "backdropPath": "/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
    "description": "乔·加德纳一名中学乐队教师，终于获得在顶级爵士俱乐部演出的机会。但一次意外让他来到“生之彼岸”，在那里他遇见了对人类生活毫无兴趣的灵魂22。为了回到自己的生活，乔试图让22发现活着的美好，也重新思考人生最重要的问题。",
-   "voteCount": 12088,
+   "voteCount": 12087,
    "origin": [
     "US"
    ],
@@ -17252,28 +17268,6 @@
    }
   },
   {
-   "tmdbId": 361743,
-   "id": 361743,
-   "title": "Top Gun: Maverick",
-   "mediaType": "movie",
-   "releaseDate": "2022-05-21",
-   "genreTitle": "动作,剧情",
-   "rating": 8.147,
-   "posterPath": "/aHniPlfAQykMFhmbUzfn5qtorC7.jpg",
-   "backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-   "description": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。",
-   "voteCount": 12169,
-   "origin": [
-    "US"
-   ],
-   "imdbRating": 8.2,
-   "rrfScore": 0.3536,
-   "sourceRanks": {
-    "imdb": 130,
-    "tmdb": 183
-   }
-  },
-  {
    "tmdbId": 265195,
    "id": 265195,
    "title": "荒蛮故事",
@@ -17295,6 +17289,28 @@
    "sourceRanks": {
     "douban": 203,
     "imdb": 236
+   }
+  },
+  {
+   "tmdbId": 361743,
+   "id": 361743,
+   "title": "Top Gun: Maverick",
+   "mediaType": "movie",
+   "releaseDate": "2022-05-21",
+   "genreTitle": "动作,剧情",
+   "rating": 8.147,
+   "posterPath": "/aHniPlfAQykMFhmbUzfn5qtorC7.jpg",
+   "backdropPath": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+   "description": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。",
+   "voteCount": 12169,
+   "origin": [
+    "US"
+   ],
+   "imdbRating": 8.2,
+   "rrfScore": 0.3531,
+   "sourceRanks": {
+    "imdb": 130,
+    "tmdb": 184
    }
   },
   {
@@ -17385,28 +17401,6 @@
    }
   },
   {
-   "tmdbId": 508965,
-   "id": 508965,
-   "title": "克劳斯：圣诞节的秘密",
-   "mediaType": "movie",
-   "releaseDate": "2019-11-08",
-   "genreTitle": "动画,家庭,喜剧",
-   "rating": 8.208,
-   "posterPath": "/bmW1Dh32V7DZWptpMOTAYQVLjTV.jpg",
-   "backdropPath": "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-   "description": "贾斯帕（詹森·舒瓦兹曼饰）被认为是邮政学院最差的学生，他驻扎在北极圈内的一个冰冻岛屿上，那里的当地人之间几乎不交流，更不用说写信了。当贾斯帕准备放弃之时，他找到了自己的盟友阿尔娃（当地的一名教师，拉什达·琼斯饰），并发现了克劳斯（奥斯卡奖得主 J·K·西蒙斯饰），克劳斯是一个神秘的木匠，独自住在一个满是手工玩具的小屋里。这几段不可思议的友谊让斯密伦斯堡又重新充满了欢声笑语，创造出了新的故事，这里有慷慨的邻居、神奇的传说和小心翼翼挂在烟囱上的长袜。《克劳斯：圣诞节的秘密》是一部节日喜剧动画片，由《神偷奶爸》联合创剧人塞尔希奥·巴勃罗斯担任导演，由琼·库萨克、威尔·萨索和诺曼·麦克唐纳徳联袂主演。",
-   "voteCount": 5100,
-   "origin": [
-    "ES"
-   ],
-   "imdbRating": 8.2,
-   "rrfScore": 0.3442,
-   "sourceRanks": {
-    "imdb": 163,
-    "tmdb": 131
-   }
-  },
-  {
    "tmdbId": 162,
    "id": 162,
    "title": "剪刀手爱德华",
@@ -17425,6 +17419,28 @@
    "rrfScore": 0.3435,
    "sourceRanks": {
     "douban": 121
+   }
+  },
+  {
+   "tmdbId": 508965,
+   "id": 508965,
+   "title": "克劳斯：圣诞节的秘密",
+   "mediaType": "movie",
+   "releaseDate": "2019-11-08",
+   "genreTitle": "动画,家庭,喜剧",
+   "rating": 8.208,
+   "posterPath": "/bmW1Dh32V7DZWptpMOTAYQVLjTV.jpg",
+   "backdropPath": "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+   "description": "贾斯帕（詹森·舒瓦兹曼饰）被认为是邮政学院最差的学生，他驻扎在北极圈内的一个冰冻岛屿上，那里的当地人之间几乎不交流，更不用说写信了。当贾斯帕准备放弃之时，他找到了自己的盟友阿尔娃（当地的一名教师，拉什达·琼斯饰），并发现了克劳斯（奥斯卡奖得主 J·K·西蒙斯饰），克劳斯是一个神秘的木匠，独自住在一个满是手工玩具的小屋里。这几段不可思议的友谊让斯密伦斯堡又重新充满了欢声笑语，创造出了新的故事，这里有慷慨的邻居、神奇的传说和小心翼翼挂在烟囱上的长袜。《克劳斯：圣诞节的秘密》是一部节日喜剧动画片，由《神偷奶爸》联合创剧人塞尔希奥·巴勃罗斯担任导演，由琼·库萨克、威尔·萨索和诺曼·麦克唐纳徳联袂主演。",
+   "voteCount": 5100,
+   "origin": [
+    "ES"
+   ],
+   "imdbRating": 8.2,
+   "rrfScore": 0.3432,
+   "sourceRanks": {
+    "imdb": 163,
+    "tmdb": 132
    }
   },
   {
@@ -17529,32 +17545,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3378,
+   "rrfScore": 0.3374,
    "sourceRanks": {
     "imdb": 132,
-    "tmdb": 209
-   }
-  },
-  {
-   "tmdbId": 25237,
-   "id": 25237,
-   "title": "自己去看",
-   "mediaType": "movie",
-   "releaseDate": "1985-10-17",
-   "genreTitle": "剧情,战争,历史,恐怖",
-   "rating": 8.197,
-   "posterPath": "/oaa1ytczZ5YLqY2R9Yi2xjgKnIN.jpg",
-   "backdropPath": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-   "description": "这是一部很特殊的战争题材电影，它真实地描写了德占区人民的悲惨遭遇和场面，以及人们面对突如其来的灾难的恐惧，反映了战争的真实面目。它既不同于《斯大林格勒保卫战》、《攻占柏林》这些正面战场的血肉横飞、排山倒海、摧枯拉朽，也不同与《这里的黎明静悄悄》、《星》所描写的局部战斗中体现的平凡悲壮，更不是战地浪漫曲，而是降临在平民百姓头上血淋淋的残酷。影片的事件和恐怖场面远超过任何一部描写德军集中营的电影，令人毛骨悚然，提醒胆小和心软者慎看。",
-   "voteCount": 2093,
-   "origin": [
-    "SU"
-   ],
-   "imdbRating": 8.3,
-   "rrfScore": 0.3372,
-   "sourceRanks": {
-    "imdb": 164,
-    "tmdb": 137
+    "tmdb": 210
    }
   },
   {
@@ -17576,6 +17570,28 @@
    "rrfScore": 0.3365,
    "sourceRanks": {
     "imdb": 94
+   }
+  },
+  {
+   "tmdbId": 25237,
+   "id": 25237,
+   "title": "自己去看",
+   "mediaType": "movie",
+   "releaseDate": "1985-10-17",
+   "genreTitle": "剧情,战争,历史,恐怖",
+   "rating": 8.197,
+   "posterPath": "/oaa1ytczZ5YLqY2R9Yi2xjgKnIN.jpg",
+   "backdropPath": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
+   "description": "这是一部很特殊的战争题材电影，它真实地描写了德占区人民的悲惨遭遇和场面，以及人们面对突如其来的灾难的恐惧，反映了战争的真实面目。它既不同于《斯大林格勒保卫战》、《攻占柏林》这些正面战场的血肉横飞、排山倒海、摧枯拉朽，也不同与《这里的黎明静悄悄》、《星》所描写的局部战斗中体现的平凡悲壮，更不是战地浪漫曲，而是降临在平民百姓头上血淋淋的残酷。影片的事件和恐怖场面远超过任何一部描写德军集中营的电影，令人毛骨悚然，提醒胆小和心软者慎看。",
+   "voteCount": 2093,
+   "origin": [
+    "SU"
+   ],
+   "imdbRating": 8.3,
+   "rrfScore": 0.3363,
+   "sourceRanks": {
+    "imdb": 164,
+    "tmdb": 138
    }
   },
   {
@@ -17719,10 +17735,10 @@
     "US"
    ],
    "imdbRating": 8.3,
-   "rrfScore": 0.3132,
+   "rrfScore": 0.3129,
    "sourceRanks": {
     "imdb": 146,
-    "tmdb": 215
+    "tmdb": 216
    }
   },
   {
@@ -17819,7 +17835,7 @@
    "posterPath": "/ugnWt4exo81PP4bZ87DQO5jDlDl.jpg",
    "backdropPath": "/r9leYNa8nTRCceZrZhP1DXkgKVb.jpg",
    "description": "　　1982年冬天，挪威科考队的一架直升机突然打破了南极大陆的平静，直升机疯狂的追逐一只雪橇犬，最后坠毁在美国科考营地的附近。美国科考队员对挪威考察队近期人员骤减的情况有所耳闻，于是飞行员麦克（Kurt Russell 饰）与众人赶赴挪威营地，结果看到的是一地破败中四处散落着奇怪的尸体，并有证据表明挪威人得到了某种冰封状态中的生物。医生布莱尔（Wilford Brimley 饰）研究了尸体的变异却无法破解成因。当晚，犬笼中的狗遭到袭击并发生了变异，一种不可知的生物正在这孤寂的南极大陆威胁着科考队员们的生命……\r 　　本片翻拍自1951年由霍华德•霍克斯指导的《The Thing From An",
-   "voteCount": 8616,
+   "voteCount": 8615,
    "origin": [
     "US"
    ],
@@ -17866,10 +17882,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.3067,
+   "rrfScore": 0.3063,
    "sourceRanks": {
     "imdb": 149,
-    "tmdb": 221
+    "tmdb": 222
    }
   },
   {
@@ -17959,28 +17975,6 @@
    }
   },
   {
-   "tmdbId": 50014,
-   "id": 50014,
-   "title": "相助",
-   "mediaType": "movie",
-   "releaseDate": "2011-08-09",
-   "genreTitle": "剧情",
-   "rating": 8.202,
-   "posterPath": "/xicyi8t2KqSdoaDmZMhYJROE2MH.jpg",
-   "backdropPath": "/yDwL5qAHeSyaozgXXcYnAOp4AUF.jpg",
-   "description": "　　上世纪60年代，在密西西比州，黑佣艾比里恩（维奥拉•戴维斯 Viola Davis 饰）勤勤恳恳照顾女主人的女儿，后者因产后抑郁症只顾与闺蜜贪欢。密西西比大学毕业生斯基特（艾玛•斯通 Emma Stone 饰）在报社负责家庭主妇信箱，并由此开始黑佣的生存状态。其中，希利（布莱丝•达拉斯•霍华德 Bryce Dallas Howard 饰）无疑是反面教材，她态度傲慢，对黑佣米妮（奥克塔维亚•斯宾瑟 Octavia Spencer 饰）抱有偏见，并力主黑佣不能与主人共用厕所。最终因不堪受辱，米妮愤然离去，并以牙还牙，假借道歉之机让她蒙羞。斯基特开始采访艾比里恩和米妮，希望了解黑佣的生存状态，并",
-   "voteCount": 9524,
-   "origin": [
-    "US"
-   ],
-   "imdbRating": 8.1,
-   "rrfScore": 0.3018,
-   "sourceRanks": {
-    "imdb": 200,
-    "tmdb": 138
-   }
-  },
-  {
    "tmdbId": 60243,
    "id": 60243,
    "title": "一次别离",
@@ -17999,6 +17993,28 @@
    "rrfScore": 0.3017,
    "sourceRanks": {
     "imdb": 106
+   }
+  },
+  {
+   "tmdbId": 50014,
+   "id": 50014,
+   "title": "相助",
+   "mediaType": "movie",
+   "releaseDate": "2011-08-09",
+   "genreTitle": "剧情",
+   "rating": 8.202,
+   "posterPath": "/xicyi8t2KqSdoaDmZMhYJROE2MH.jpg",
+   "backdropPath": "/yDwL5qAHeSyaozgXXcYnAOp4AUF.jpg",
+   "description": "　　上世纪60年代，在密西西比州，黑佣艾比里恩（维奥拉•戴维斯 Viola Davis 饰）勤勤恳恳照顾女主人的女儿，后者因产后抑郁症只顾与闺蜜贪欢。密西西比大学毕业生斯基特（艾玛•斯通 Emma Stone 饰）在报社负责家庭主妇信箱，并由此开始黑佣的生存状态。其中，希利（布莱丝•达拉斯•霍华德 Bryce Dallas Howard 饰）无疑是反面教材，她态度傲慢，对黑佣米妮（奥克塔维亚•斯宾瑟 Octavia Spencer 饰）抱有偏见，并力主黑佣不能与主人共用厕所。最终因不堪受辱，米妮愤然离去，并以牙还牙，假借道歉之机让她蒙羞。斯基特开始采访艾比里恩和米妮，希望了解黑佣的生存状态，并",
+   "voteCount": 9524,
+   "origin": [
+    "US"
+   ],
+   "imdbRating": 8.1,
+   "rrfScore": 0.3009,
+   "sourceRanks": {
+    "imdb": 200,
+    "tmdb": 139
    }
   },
   {
@@ -18159,7 +18175,7 @@
    "posterPath": "/qIp51f6npMfEbNNYhzQ6C2yiGmf.jpg",
    "backdropPath": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
    "description": "1930年代，动荡的芝加哥时常被强盗集团骚扰。乔（托尼·柯蒂斯 饰）和杰利（杰克·莱蒙 饰）本是乐团成员，两人因偶然目睹盗匪史巴克的手下在车库内射杀告密者而被穷追不舍。走投无路之下，他们男扮女装加入一女性乐团，并随该团来到迈阿密。该团中有位名叫秀珈（玛丽莲·梦露 饰）的异常美丽性感女郎，乔晓得她一心想钓有钱人时，便化身石油王的公子企图得到她的芳心；另一面，杰利也对秀珈情有独钟，可是他却得到一位不知他是男儿身的富翁的不断纠缠，笑话迭生。不久，乔和杰利又遇史巴克一伙，只得再次逃亡，场面更加逗笑。",
-   "voteCount": 4154,
+   "voteCount": 4151,
    "origin": [
     "US"
    ],
@@ -18229,10 +18245,10 @@
     "IT"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.2898,
+   "rrfScore": 0.2891,
    "sourceRanks": {
     "imdb": 188,
-    "tmdb": 167
+    "tmdb": 168
    }
   },
   {
@@ -18629,7 +18645,7 @@
    "posterPath": "/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
    "backdropPath": "/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
    "description": "这部1927年的鸿篇巨制或许堪称默片时代的巅峰成就，弗里茨·朗将二十年代通俗小说狂热的叙事节奏，与自身对人性幽暗面的深刻洞察熔铸一体。",
-   "voteCount": 3321,
+   "voteCount": 3320,
    "origin": [
     "DE"
    ],
@@ -18873,10 +18889,10 @@
     "US"
    ],
    "imdbRating": 8.2,
-   "rrfScore": 0.2517,
+   "rrfScore": 0.2512,
    "sourceRanks": {
     "imdb": 220,
-    "tmdb": 191
+    "tmdb": 192
    }
   },
   {
@@ -19157,6 +19173,28 @@
    }
   },
   {
+   "tmdbId": 11878,
+   "id": 11878,
+   "title": "用心棒",
+   "mediaType": "movie",
+   "releaseDate": "1961-04-25",
+   "genreTitle": "剧情,惊悚,动作",
+   "rating": 8.078,
+   "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
+   "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
+   "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
+   "voteCount": 1839,
+   "origin": [
+    "JP"
+   ],
+   "imdbRating": 8.2,
+   "rrfScore": 0.2355,
+   "sourceRanks": {
+    "imdb": 221,
+    "tmdb": 228
+   }
+  },
+  {
    "tmdbId": 490,
    "id": 490,
    "title": "第七封印",
@@ -19172,32 +19210,10 @@
     "SE"
    ],
    "imdbRating": 8.1,
-   "rrfScore": 0.236,
-   "sourceRanks": {
-    "imdb": 242,
-    "tmdb": 196
-   }
-  },
-  {
-   "tmdbId": 11878,
-   "id": 11878,
-   "title": "用心棒",
-   "mediaType": "movie",
-   "releaseDate": "1961-04-25",
-   "genreTitle": "剧情,惊悚,动作",
-   "rating": 8.078,
-   "posterPath": "/kdYdtkSSF3stq0nicVUNuhgvkzk.jpg",
-   "backdropPath": "/5BBwSVytssbFuSPZE4DtJVhROjN.jpg",
-   "description": "无与伦比的三船敏郎在黑泽明这部视觉震撼、充满黑色幽默的影片中担纲主演。为扫清一座被恐怖笼罩的村庄里的腐败势力，足智多谋的浪人武士三十郎巧妙利用两个邪恶家族间的势力争斗，将局势导向对自己有利的方向。本片先后被塞尔吉奥·莱奥内与沃尔特·希尔翻拍，这部酣畅淋漓的类型颠覆之作，至今仍是影史上最具影响力且娱乐性极强的经典之一。[标准收藏公司]",
-   "voteCount": 1840,
-   "origin": [
-    "JP"
-   ],
-   "imdbRating": 8.2,
    "rrfScore": 0.2355,
    "sourceRanks": {
-    "imdb": 221,
-    "tmdb": 228
+    "imdb": 242,
+    "tmdb": 197
    }
   },
   {
@@ -19390,28 +19406,6 @@
    }
   },
   {
-   "tmdbId": 406,
-   "id": 406,
-   "title": "怒火青春",
-   "mediaType": "movie",
-   "releaseDate": "1995-05-31",
-   "genreTitle": "剧情",
-   "rating": 8.096,
-   "posterPath": "/ydg1FXl7c3laQogLj4DobNeTvMn.jpg",
-   "backdropPath": "/viGCwLxupyoaLsa6hrnu1gYrB0B.jpg",
-   "description": "影片以1993年在巴黎18区发生的一起警察暴力的真实事件为背景：一名警察在巡逻期间枪杀了一名17岁的扎伊尔少年Makomé M'Bowolé。而在影片当中，巴黎街头，一群反政府青年。纠纷由其中一人被警察殴打重伤而起，众人怀恨在心。文兹（文森特·卡塞尔 Vincent Cassel饰）弄到一把真枪，决心还以颜色。他们的仇恨与愤怒随处可见，这场与警察之间的大规模冲突，一触即发。混战中，文兹被警察开枪打死，他的同党也颤抖着对准了警察的头，枪声响起……无论是警察还是街头混混，每个人都失去了控制。这青春期里的不安与躁动，就像失控的怒火一般，无人幸免。 导演马修·卡索维茨荣获第48届戛纳电影节(1995)",
-   "voteCount": 4903,
-   "origin": [
-    "FR"
-   ],
-   "imdbRating": 8.1,
-   "rrfScore": 0.2273,
-   "sourceRanks": {
-    "imdb": 238,
-    "tmdb": 222
-   }
-  },
-  {
    "tmdbId": 82690,
    "id": 82690,
    "title": "无敌破坏王",
@@ -19430,6 +19424,28 @@
    "rrfScore": 0.2273,
    "sourceRanks": {
     "douban": 188
+   }
+  },
+  {
+   "tmdbId": 406,
+   "id": 406,
+   "title": "怒火青春",
+   "mediaType": "movie",
+   "releaseDate": "1995-05-31",
+   "genreTitle": "剧情",
+   "rating": 8.096,
+   "posterPath": "/ydg1FXl7c3laQogLj4DobNeTvMn.jpg",
+   "backdropPath": "/viGCwLxupyoaLsa6hrnu1gYrB0B.jpg",
+   "description": "影片以1993年在巴黎18区发生的一起警察暴力的真实事件为背景：一名警察在巡逻期间枪杀了一名17岁的扎伊尔少年Makomé M'Bowolé。而在影片当中，巴黎街头，一群反政府青年。纠纷由其中一人被警察殴打重伤而起，众人怀恨在心。文兹（文森特·卡塞尔 Vincent Cassel饰）弄到一把真枪，决心还以颜色。他们的仇恨与愤怒随处可见，这场与警察之间的大规模冲突，一触即发。混战中，文兹被警察开枪打死，他的同党也颤抖着对准了警察的头，枪声响起……无论是警察还是街头混混，每个人都失去了控制。这青春期里的不安与躁动，就像失控的怒火一般，无人幸免。 导演马修·卡索维茨荣获第48届戛纳电影节(1995)",
+   "voteCount": 4903,
+   "origin": [
+    "FR"
+   ],
+   "imdbRating": 8.1,
+   "rrfScore": 0.227,
+   "sourceRanks": {
+    "imdb": 238,
+    "tmdb": 223
    }
   },
   {
@@ -20405,26 +20421,6 @@
    }
   },
   {
-   "tmdbId": 1139087,
-   "id": 1139087,
-   "title": "从前有个工作室",
-   "mediaType": "movie",
-   "releaseDate": "2023-09-24",
-   "genreTitle": "动画,家庭,奇幻,剧情,喜剧",
-   "rating": 8.247,
-   "posterPath": "/bp9LCzr9BEJ30j30NDrcgYDYHXs.jpg",
-   "backdropPath": "/8KJMOKyl9rpgb9ELEwhfBMIaTHw.jpg",
-   "description": "短片为迪士尼成立满100周年的纪念作品，导演崔伦特·柯瑞和丹·亚伯拉罕花了大约八个月时间构思，他们称该短片是写给华特迪士尼动画工作室的“情书”，也是“对过去一百年来与电影产生联系的观众表达感谢”。该短片登场的角色多达400多个，其中包括《石中剑》的梅林、《公主与青蛙》的蒂安娜、《冰雪奇缘系列》的艾莎、《星际宝贝系列》的史迪奇以及《四眼天鸡》的鸡丁，并由40多名配音员声演。",
-   "voteCount": 466,
-   "origin": [
-    "US"
-   ],
-   "rrfScore": 0.1942,
-   "sourceRanks": {
-    "tmdb": 93
-   }
-  },
-  {
    "tmdbId": 12429,
    "id": 12429,
    "title": "崖上的波妞",
@@ -20486,6 +20482,26 @@
    "rrfScore": 0.1931,
    "sourceRanks": {
     "douban": 223
+   }
+  },
+  {
+   "tmdbId": 1139087,
+   "id": 1139087,
+   "title": "从前有个工作室",
+   "mediaType": "movie",
+   "releaseDate": "2023-09-24",
+   "genreTitle": "动画,家庭,奇幻,剧情,喜剧",
+   "rating": 8.247,
+   "posterPath": "/bp9LCzr9BEJ30j30NDrcgYDYHXs.jpg",
+   "backdropPath": "/8KJMOKyl9rpgb9ELEwhfBMIaTHw.jpg",
+   "description": "短片为迪士尼成立满100周年的纪念作品，导演崔伦特·柯瑞和丹·亚伯拉罕花了大约八个月时间构思，他们称该短片是写给华特迪士尼动画工作室的“情书”，也是“对过去一百年来与电影产生联系的观众表达感谢”。该短片登场的角色多达400多个，其中包括《石中剑》的梅林、《公主与青蛙》的蒂安娜、《冰雪奇缘系列》的艾莎、《星际宝贝系列》的史迪奇以及《四眼天鸡》的鸡丁，并由40多名配音员声演。",
+   "voteCount": 466,
+   "origin": [
+    "US"
+   ],
+   "rrfScore": 0.1923,
+   "sourceRanks": {
+    "tmdb": 94
    }
   },
   {

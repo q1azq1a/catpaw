@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T01:45:57+08:00",
+ "generated_at": "2027-01-03T02:34:25+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -2549,34 +2549,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq8046224809008300",
-    "title": "长白山猎人传说2",
-    "displayTitle": "长白山猎人传说2",
-    "teaser": "灰仙娶亲引连环命案",
-    "tags": [
-     "惊悚",
-     "魔幻",
-     "奇幻"
-    ],
-    "year": "2026",
-    "tmdbId": 1675806,
-    "mediaType": "movie",
-    "posterPath": "/cYzNIMWXB0NHVAAeWN8QYWQlwWZ.jpg",
-    "backdropPath": "/fDprUvSNebeW5g2BoAyUVlgdxth.jpg",
-    "genreIds": [
-     14,
-     9648,
-     53,
-     12
-    ],
-    "releaseDate": "2026-04-25",
-    "lastUpdateDate": "2026-04-25",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.9979
-   },
-   {
-    "source": "iq",
     "cid": "iq7639526724287400",
     "title": "不留活口",
     "displayTitle": "不留活口",
@@ -2714,6 +2686,27 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 0.4445
+   },
+   {
+    "source": "iq",
+    "cid": "iq4011330595052000",
+    "title": "阿望的奇妙旅途",
+    "displayTitle": "阿望的奇妙旅途",
+    "teaser": "笨小孩意外得超能力",
+    "tags": [
+     "魔幻",
+     "奇幻"
+    ],
+    "year": "2026",
+    "tmdbId": 1684571,
+    "mediaType": "movie",
+    "posterPath": "/peQWetmSL7XptlRfAOqDCE6d4rp.jpg",
+    "backdropPath": "/1HNHIKdoasEWKBxYsndTOv72JtG.jpg",
+    "releaseDate": "2026-04-20",
+    "lastUpdateDate": "2026-04-20",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.1223
    },
    {
     "source": "mgtv",
@@ -4066,6 +4059,32 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg926355",
+    "title": "好好生活",
+    "displayTitle": "好好生活",
+    "teaser": "探索好好生活的N种方式",
+    "tags": [
+     "真人秀"
+    ],
+    "year": "2026",
+    "tmdbId": 343957,
+    "mediaType": "tv",
+    "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
+    "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-11-28",
+    "lastUpdateDate": "2027-01-02",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 1.683
+   },
+   {
+    "source": "mgtv",
     "cid": "mg918510",
     "title": "旷野地图加载中",
     "displayTitle": "旷野地图加载中",
@@ -4091,32 +4110,6 @@
     "rating": 0.0,
     "voteCount": 0,
     "popularity": 2.6364
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg926355",
-    "title": "好好生活",
-    "displayTitle": "好好生活",
-    "teaser": "探索好好生活的N种方式",
-    "tags": [
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 343957,
-    "mediaType": "tv",
-    "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
-    "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-11-28",
-    "lastUpdateDate": "2027-01-02",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 1.683
    },
    {
     "source": "mgtv",
