@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.44",
+  version: "1.3.45",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6346,13 +6346,89 @@ async function loadMergedHotMovies(params){
     ["tmdb",function(){return loadTodayHotMovies({page:page,language:"zh-CN"});}]
   ]);
 }
+// 豆瓣高分剧集多季合并 + TMDB 匹配（2027-01-02 用户：老友记多季重复、进去没季度信息卡）
+// 豆瓣按季建条目（老友记第二/五/六…季各一条，40 条里占 10 条），且裸 douban 型
+// 无 TMDB 身份，宿主详情无季度/信息卡。处理：剥季号同剧合并一条（保留排序最前
+// 即评分最高那条、标题用剧名），再按剧名精确匹配 TMDB 转 tmdb 型，集数富集转
+// url 型 yingshi-air，loadDetail 还原原生详情（季度+信息卡）；匹配不到保持豆瓣
+// 条目不丢。转 TMDB 身份后与 TMDB/IMDb 源同剧也能按 id 去重。
+function __ysBaseTitle(t){
+  var s=String(t||"").trim();
+  s=s.replace(/[\s·・:：\-—_]*第[0-9一二三四五六七八九十百]+[季部]\s*$/,"");
+  s=s.replace(/[\s·・:：\-—_]*Season\s*\d+\s*$/i,"");
+  s=s.replace(/\s+$/,"");
+  return s||String(t||"").trim();
+}
+function __ysNormTitle(t){return String(t||"").replace(/[\s·・:：\-—_]/g,"").toLowerCase();}
+async function __ysMatchDoubanTv(item){
+  var base=__ysBaseTitle(item.title);
+  var cacheKey="ys-douban-tmdb:v1:"+__ysNormTitle(base);
+  var hit=null;
+  try{
+    var cv=Widget.storage.get(cacheKey); cv=typeof cv==="string"?JSON.parse(cv):cv;
+    if(cv&&typeof cv.id==="number"&&Date.now()-(Number(cv.ts)||0)<(cv.id>0?30*86400000:86400000)) hit=cv;
+  }catch(e){}
+  var found=hit&&hit.id>0?hit:null;
+  if(!hit){
+    try{
+      var body=await __ysEpisodeInfo.tmdbGet("search/tv",{query:base,language:"zh-CN",include_adult:"false"});
+      var yearM=String(item.releaseDate||"").match(/^(\d{4})/);
+      var itemYear=yearM?Number(yearM[1]):0;
+      var cands=((body&&body.results)||[]).filter(function(r){
+        if(![r.name,r.original_name].some(function(t){return __ysNormTitle(t)===__ysNormTitle(base);})) return false;
+        var fy=Number(String(r.first_air_date||"").slice(0,4))||0;
+        // 季条目年份是该季年份，剧首播年应不晚于季年份，晚于的疑似同名异剧
+        return !(itemYear&&fy&&fy>itemYear);
+      });
+      // 有候选首播年落在季年份 ±1 内优先（同名多版防错配，如白色巨塔 2003），
+      // 否则取票数最高（老友记/绝命毒师等长寿剧首播远早于季年份）
+      var near=cands.filter(function(r){
+        var fy=Number(String(r.first_air_date||"").slice(0,4))||0;
+        return itemYear&&fy&&fy>=itemYear-1&&fy<=itemYear;
+      });
+      var pool=near.length?near:cands;
+      pool.sort(function(a,b){return (Number(b.vote_count)||0)-(Number(a.vote_count)||0);});
+      var best=pool[0]||null;
+      if(best) found={id:Number(best.id),poster:String(best.poster_path||""),backdrop:String(best.backdrop_path||""),firstAir:String(best.first_air_date||"")};
+      try{Widget.storage.set(cacheKey,Object.assign({id:found?found.id:0,ts:Date.now()},found||{}));}catch(e){}
+    }catch(e){}
+  }
+  item.title=base;
+  if(found&&found.id>0){
+    item.id=String(found.id); item.type="tmdb"; item.mediaType="tv";
+    if(found.poster) item.posterPath=found.poster;
+    if(found.backdrop) item.backdropPath=found.backdrop;
+    if(/^\d{4}-\d{2}-\d{2}$/.test(found.firstAir||"")) item.releaseDate=found.firstAir;
+    delete item.subtype;
+  }
+  return item;
+}
+async function __ysLoadDoubanTopTV(page){
+  // 多季合并后条目锐减，拉两页合并后取 40（page 为合并入口页码）
+  var pages=await Promise.all([page*2-1,page*2].map(function(pg){
+    return loadDoubanRecommendShows({category:"\u5168\u90e8",sort:"S",page:pg,limit:"40"}).catch(function(){return[];});
+  }));
+  var seen={},out=[];
+  pages.forEach(function(arr){(arr||[]).forEach(function(it){
+    if(!it||!it.title) return;
+    var k=__ysNormTitle(__ysBaseTitle(it.title));
+    if(seen[k]) return; seen[k]=1; out.push(it);
+  });});
+  out=out.slice(0,40);
+  await Promise.all(out.map(function(it){return __ysMatchDoubanTv(it).catch(function(){});}));
+  // 转 tmdb 型后补集数/季 tag 并转 url 型（详情还原原生季度信息卡），副标题重算
+  await __ysEpisodeInfo.apply(out);
+  __ysApplySubtitle(out,"tv");
+  return out;
+}
 async function loadMergedTopTV(params){
   var page=(params&&params.page)||1;
   var defs=[
     ["tmdb",function(){return tmdbTopRated({type:"tv",language:"zh-CN",page:page});}],
     // 豆瓣无剧集 Top250 合集（tv_top250 实测 404，只有 movie_top250）；
-    // 高分剧集走豆瓣剧集推荐官方「高分优先」排序 sort=S（大明王朝1566 9.8 打头）
-    ["douban",function(){return loadDoubanRecommendShows({category:"\u5168\u90e8",sort:"S",page:page,limit:"40"});}],
+    // 高分剧集走豆瓣剧集推荐官方「高分优先」排序 sort=S（大明王朝1566 9.8 打头），
+    // 多季合并 + TMDB 匹配见 __ysLoadDoubanTopTV
+    ["douban",function(){return __ysLoadDoubanTopTV(page);}],
     ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250",limit:"40"});}]
   ];
   var src=(params&&params.source)||"all";
