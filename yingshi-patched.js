@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.43",
+  version: "1.3.44",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -1127,7 +1127,7 @@ WidgetMetadata = {
         { name: "page", title: "页码", type: "page", startPage: 1 }
         ]
     },
-    {title:"热门剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotTV",functionName:"loadMergedHotTV",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"全球",value:"global"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"热门电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotMovies",functionName:"loadMergedHotMovies",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"平台",value:"platform"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopTV",functionName:"loadMergedTopTV",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopMovies",functionName:"loadMergedTopMovies",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},
+    {title:"热门剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotTV",functionName:"loadMergedHotTV",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"全球",value:"global"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"热门电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedHotMovies",functionName:"loadMergedHotMovies",cacheDuration:3600,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"平台",value:"platform"},{title:"豆瓣",value:"douban"},{title:"TMDB",value:"tmdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分剧集（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopTV",functionName:"loadMergedTopTV",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},{title:"高分电影（合并）",description:"多源合并去重，分类可筛来源",requiresWebView:false,id:"loadMergedTopMovies",functionName:"loadMergedTopMovies",cacheDuration:604800,params:[{name:"source",title:"来源",type:"enumeration",value:"all",enumOptions:[{title:"全部来源",value:"all"},{title:"TMDB",value:"tmdb"},{title:"豆瓣",value:"douban"},{title:"IMDb",value:"imdb"}]},{name:"page",title:"页码",type:"page",startPage:1}]},
     {
       id: "loadResource",
       title: "播放资源",
@@ -1423,6 +1423,7 @@ async function fetchTmdbData(api, params) {
                 backdropPath: item.backdrop_path,
                 posterPath: item.poster_path,
                 rating: item.vote_average,
+                voteCount: Number(item.vote_count) || 0,
                 mediaType: mediaType,
                 genreTitle: genreTitle
             };
@@ -2691,6 +2692,7 @@ async function loadDoubanRecommendItems(params = {}, mediaType = "movie") {
   if (category === "\u5168\u90e8" || category === "all") {
     url = `https://m.douban.com/rexxar/api/v2/${mediaType}/recommend?refresh=0&start=${start}&count=${limit}&selected_categories=${encodeURIComponent(JSON.stringify(params.selected_categories || {}))}&uncollect=false&score_range=0,10`;
     if (encodedTags) url += `&tags=${encodedTags}`;
+    if (params.sort) url += `&sort=${encodeURIComponent(params.sort)}`;
   } else {
     url = `https://m.douban.com/rexxar/api/v2/subject/recent_hot/${mediaType}?start=${start}&count=${limit}&category=${encodeURIComponent(category)}&type=${encodeURIComponent(subType)}`;
   }
@@ -5990,7 +5992,7 @@ const __ysEpisodeInfo = {
       item.link = link;
       // 字段白名单修剪：只保留已验证链路同形字段，其余（tmdb 身份、genreItems、
       // backdropPaths、peoples 等）全部剥离，避免宿主按 TMDB 身份重建或字段表过滤丢弃
-      const keep = { id: 1, link: 1, type: 1, title: 1, mediaType: 1, description: 1, genreTitle: 1, releaseDate: 1, posterPath: 1, backdropPath: 1, coverUrl: 1, detailPoster: 1, rating: 1, durationText: 1, subtitle: 1, bgm_id: 1 };
+      const keep = { id: 1, link: 1, type: 1, title: 1, mediaType: 1, description: 1, genreTitle: 1, releaseDate: 1, posterPath: 1, backdropPath: 1, coverUrl: 1, detailPoster: 1, rating: 1, durationText: 1, subtitle: 1, bgm_id: 1, voteCount: 1 };
       for (const k of Object.keys(item)) { if (!keep[k]) delete item[k]; }
     }
   },
@@ -6346,10 +6348,31 @@ async function loadMergedHotMovies(params){
 }
 async function loadMergedTopTV(params){
   var page=(params&&params.page)||1;
-  return __ysMerged(params,[
+  var defs=[
     ["tmdb",function(){return tmdbTopRated({type:"tv",language:"zh-CN",page:page});}],
+    // 豆瓣无剧集 Top250 合集（tv_top250 实测 404，只有 movie_top250）；
+    // 高分剧集走豆瓣剧集推荐官方「高分优先」排序 sort=S（大明王朝1566 9.8 打头）
+    ["douban",function(){return loadDoubanRecommendShows({category:"\u5168\u90e8",sort:"S",page:page,limit:"40"});}],
     ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250",limit:"40"});}]
-  ]);
+  ];
+  var src=(params&&params.source)||"all";
+  if(src!=="all") return __ysMerged(params,defs);
+  var lists=await Promise.all(defs.map(function(d){return Promise.resolve().then(d[1]).catch(function(){return[];});}));
+  lists=lists.map(function(a){return Array.isArray(a)?a:[];});
+  // TMDB 独有（豆瓣/IMDb 都没有）且评分人数 <500 的排除（2027-01-02 用户定）；
+  // 与豆瓣/IMDb 重合的保留（多榜互证），voteCount 缺失不误杀
+  var otherKeys={};
+  var stripSeason=function(t){return String(t||"").replace(/第[0-9一二三四五六七八九十]+[季部]/g,"");};
+  var keysOf=function(it){var ks=__ysMergeKeys(it);var t=stripSeason(it&&it.title).replace(/[\s·・:：\-—_]/g,"").toLowerCase();if(t)ks.push("t:"+t);return ks;};
+  lists.slice(1).forEach(function(arr){arr.forEach(function(it){keysOf(it).forEach(function(k){otherKeys[k]=1;});});});
+  lists[0]=lists[0].filter(function(it){
+    var vc=Number(it&&it.voteCount);
+    if(!(vc>0&&vc<500)) return true;
+    return keysOf(it).some(function(k){return otherKeys[k];});
+  });
+  var out=__ysMergeLists(lists,40);
+  out.forEach(function(it){delete it.voteCount;});
+  return out;
 }
 async function loadMergedTopMovies(params){
   var page=(params&&params.page)||1;
