@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.47",
+  version: "2.2.48",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1983,7 +1983,7 @@ const TmdbInfo = {
         let fseg = "";
         if (fst.ended && fst.total > 0) fseg = "全" + fst.total + fu;
         else if (fst.cur > 0 && fst.total > fst.cur) fseg = fst.total > 100 ? String(fst.cur) : fst.cur + "/" + fst.total + fu;
-        else if (fst.cur > 0) fseg = String(fst.cur) + fu;
+        else if (fst.cur > 0) fseg = fst.cur > 100 && !fu ? String(fst.cur) : fst.cur + (fu || "集");
         else if (fst.total > 0) fseg = fst.total > 100 ? "" : "全" + fst.total + fu;
         const fr = Number(it.rating) > 0 ? "★" + (Math.round(Number(it.rating) * 10) / 10).toFixed(1) : "";
         if (fym && fseg) it.subtitle = fym + "·" + fseg + (fr ? " " + fr : "");
@@ -2108,7 +2108,7 @@ const TmdbInfo = {
         if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = "全" + t + u; }
         else if (/^S\d+E\d+$/i.test(dur)) epSeg = dur;
         else if (cur > 0 && total > 0 && emitTotal) epSeg = total > 100 ? String(cur) : cur + "/" + total + u;
-        else if (cur > 0) epSeg = String(cur) + u;
+        else if (cur > 0) epSeg = cur > 100 && !u ? String(cur) : cur + (u || "集");
         else if (total > 0) epSeg = total > 100 ? "" : "全" + total + u;
         const rTxt = rating > 0 ? "★" + (Math.round(rating * 10) / 10).toFixed(1) : "";
         if (ym && epSeg) it.subtitle = ym + "·" + epSeg + (rTxt ? " " + rTxt : "");

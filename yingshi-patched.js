@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "豆瓣、TMDB、IMDb、Bangumi 高分剧集与电影榜单，分类页做满 250–400 条分页，来源、地区、类型筛选与评分、时间、热度排序，集数与评分角标。（Danf 维护，fork 自阿米诺斯，致谢原作者）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.51",
+  version: "1.3.52",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6091,7 +6091,7 @@ function __ysSubtitleEpSeg(item) {
       const t = Number(total[1]);
       return t > 100 ? cur[1] : cur[1] + "/" + total[1];
     }
-    return cur[1];
+    return cur[1] + "集";
   }
   const upcoming = dur.match(/^共(\d+)集$/);
   if (upcoming) { const t = Number(upcoming[1]); return t > 100 ? "" : "全" + t; }
