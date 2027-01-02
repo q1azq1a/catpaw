@@ -36,5 +36,15 @@
   "k": 10,
   "window_days": 365,
   "cap": 40
+ },
+ "hot_variety": {
+  "weights": {
+   "douban": 45,
+   "imdb": 35,
+   "tmdb": 20
+  },
+  "k": 10,
+  "window_days": 365,
+  "cap": 40
  }
 }

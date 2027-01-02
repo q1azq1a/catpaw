@@ -1087,16 +1087,143 @@ def build_hot_documentary(matcher: TmdbMatcher,
     }
 
 
+# ---------------------------------------------------------------- 热门综艺三源 ----
+# 豆瓣45/IMDb35/TMDB20（2027-01-03 用户定，与热门纪录片同权重）。
+# IMDb advancedTitleSearch（tvSeries/tvMiniSeries + Reality-TV/
+# Talk-Show/Game-Show 任一，POPULARITY ASC）取候选 100，TMDB find
+# 精确匹配后以 TMDB genre 10764/10767 + detail 最新季日期过滤；
+# TMDB discover/tv genre10764|10767 + air_date 近1年窗口 popularity。
+# 匹配/detail 增量缓存；任一源不足 5 条整源抛错保留上一版
+# hot-variety.json，模块无文件时回退豆瓣国内60/国外40 现行口径。
+HOTSHOW_WINDOW_DAYS = 365
+HOTSHOW_CAP = 40
+HOTSHOW_MIN = 5
+HOTSHOW_IMDB_FIRST = 100
+HOTSHOW_WEIGHTS = {"douban": 45, "imdb": 35, "tmdb": 20}
+HOTSHOW_GENRES = (10764, 10767)
+HOTSHOW_QUERY = (
+    "query { advancedTitleSearch(first: %d, "
+    "sort: {sortBy: POPULARITY, sortOrder: ASC}, constraints: {"
+    "titleTypeConstraint: {anyTitleTypeIds: [\"tvSeries\", \"tvMiniSeries\"]}, "
+    "genreConstraint: {anyGenreIds: [\"Reality-TV\", \"Talk-Show\", \"Game-Show\"]}}) { total edges { node { "
+    "title { id titleText { text } releaseYear { year endYear } "
+    "titleType { text } ratingsSummary { aggregateRating voteCount } "
+    "genres { genres { text } } } } } } }"
+)
+
+
+def fetch_imdb_variety() -> list[dict]:
+    payload = http_post_json(
+        IMDB_GRAPHQL_URL, {"query": HOTSHOW_QUERY % HOTSHOW_IMDB_FIRST},
+        headers={"x-imdb-client-name": "imdb-web-next"})
+    items = parse_imdb_documentary(payload)
+    if len(items) < HOTSHOW_MIN:
+        raise FetchError(f"IMDb 综艺候选仅 {len(items)} 条，疑似异常")
+    return items
+
+
+def build_hot_variety(matcher: TmdbMatcher,
+                      previous: dict | None = None,
+                      today: str | None = None) -> dict:
+    if not matcher.enabled:
+        raise FetchError("热门综艺需 TMDB key 做匹配与最新季筛选")
+    today_date = (datetime.strptime(today, "%Y-%m-%d").date()
+                  if today else datetime.now(TZ).date())
+    today = today_date.isoformat()
+    cutoff = (today_date - timedelta(days=HOTSHOW_WINDOW_DAYS)).isoformat()
+
+    def is_show(detail):
+        gids = (detail or {}).get("genreIds") or []
+        return any(g in gids for g in HOTSHOW_GENRES)
+
+    imdb_items, seen = [], set()
+    for raw in fetch_imdb_variety():
+        if len(imdb_items) >= HOTSHOW_CAP:
+            break
+        item = base_item(rank=raw["rank"], title=raw["sourceTitle"],
+                         media_type="tv")
+        item.update({"imdbId": raw["imdbId"], "year": raw["year"],
+                     "imdbRating": raw["imdbRating"],
+                     "imdbVotes": raw["imdbVotes"], "genreIds": [],
+                     "origin": [], "source": "imdb"})
+        before = (matcher.stats["matched"] + matcher.stats["unmatched"]
+                  + matcher.stats["detail_fetched"])
+        matcher.match_imdb(item)
+        tmdb_id = int(item.get("tmdbId") or 0)
+        if (item.get("mediaType") == "tv" and tmdb_id
+                and tmdb_id not in seen and item.get("posterPath")):
+            detail = matcher.tv_detail(tmdb_id)
+            if (detail and is_show(detail)
+                    and _hotdoc_recent(detail, cutoff, today)):
+                seen.add(tmdb_id)
+                _hotdoc_apply_detail(item, detail)
+                item["rank"] = len(imdb_items) + 1
+                imdb_items.append(item)
+        if (matcher.stats["matched"] + matcher.stats["unmatched"]
+                + matcher.stats["detail_fetched"] > before):
+            time.sleep(REQUEST_DELAY / 2)
+
+    tmdb_items, seen = [], set()
+    for page in range(1, 4):
+        if len(tmdb_items) >= HOTSHOW_CAP:
+            break
+        data = matcher._tmdb_get("discover/tv", {
+            "with_genres": "10764|10767", "sort_by": "popularity.desc",
+            "air_date.gte": cutoff, "air_date.lte": today,
+            "vote_count.gte": 10, "include_adult": "false",
+            "page": page})
+        for raw in data.get("results") or []:
+            if len(tmdb_items) >= HOTSHOW_CAP:
+                break
+            tmdb_id = int(raw.get("id") or 0)
+            if not tmdb_id or tmdb_id in seen or not raw.get("poster_path"):
+                continue
+            seen.add(tmdb_id)
+            before = matcher.stats["detail_fetched"]
+            detail = matcher.tv_detail(tmdb_id)
+            if (detail and is_show(detail)
+                    and _hotdoc_recent(detail, cutoff, today)):
+                item = base_item(rank=len(tmdb_items) + 1,
+                                 title=raw.get("name") or "", media_type="tv")
+                item.update({"tmdbId": tmdb_id, "id": tmdb_id,
+                             "source": "tmdb",
+                             "genreIds": [g for g in (raw.get("genre_ids") or [])
+                                          if g in HOTSHOW_GENRES],
+                             "origin": [str(c).upper() for c in
+                                        (raw.get("origin_country") or [])
+                                        if c]})
+                _hotdoc_apply_detail(item, detail)
+                tmdb_items.append(item)
+            if matcher.stats["detail_fetched"] > before:
+                time.sleep(REQUEST_DELAY / 2)
+
+    if len(imdb_items) < HOTSHOW_MIN or len(tmdb_items) < HOTSHOW_MIN:
+        raise FetchError(
+            f"热门综艺近1年源不足：IMDb {len(imdb_items)} / "
+            f"TMDB {len(tmdb_items)}，保留上一版")
+    return {
+        "generated_at": now_iso(),
+        "source": ("IMDb advancedTitleSearch Reality-TV/Talk-Show/Game-Show "
+                   "TV popularity + TMDB discover/tv genre10764|10767 "
+                   "air_date近1年；两源均以 TMDB detail 最新季首播"
+                   "近365天过滤"),
+        "window_days": HOTSHOW_WINDOW_DAYS,
+        "weights": HOTSHOW_WEIGHTS, "k": 10,
+        "counts": {"imdb": len(imdb_items), "tmdb": len(tmdb_items)},
+        "sources": {"imdb": imdb_items, "tmdb": tmdb_items},
+    }
+
+
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "hotdoc", "top", "anime")
+SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "hotdoc", "hotshow", "top", "anime")
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="骨朵/动画疯/Bangumi/IMDb 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer,imdb,hotdoc,top,anime"
-                         "（imdb=IMDb Most Popular，hotdoc=热门纪录片，top=高分三榜，anime=最新·动漫）")
+                    help="逗号分隔：guduo,bangumi,anigamer,imdb,hotdoc,hotshow,top,anime"
+                         "（imdb=IMDb Most Popular，hotdoc=热门纪录片，hotshow=热门综艺，top=高分三榜，anime=最新·动漫）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -1179,6 +1306,11 @@ def main(argv: list[str] | None = None) -> int:
     if "hotdoc" in only:
         run("hotdoc", "hot-documentary.json",
             lambda prev: build_hot_documentary(matcher, prev),
+            lambda p: p["counts"])
+
+    if "hotshow" in only:
+        run("hotshow", "hot-variety.json",
+            lambda prev: build_hot_variety(matcher, prev),
             lambda p: p["counts"])
 
     if "top" in only:
