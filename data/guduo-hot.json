@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:12:22+08:00",
+ "generated_at": "2027-01-02T09:03:04+08:00",
  "source": "骨朵数据 d2.guduomedia.com 公开热度指数排行榜（前20）",
  "days": {
   "剧集": "2026-12-31",
@@ -7,7 +7,9 @@
   "综艺": "2026-12-31",
   "电影": "2026-12-31"
  },
- "category_errors": {},
+ "category_errors": {
+  "综艺": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out> (https://d2.guduomedia.com/api/rank?day=2026-12-31&category=VARIETY&sub=ALL&type=DAILY&limit=20)"
+ },
  "categories": {
   "剧集": [
    {
