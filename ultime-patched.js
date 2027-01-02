@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "全球趋势",
     description: "全球影视趋势、流媒体 TOP10、平台分流片库与动漫、电影、综艺聚合榜单；TMDB 集数与评分富集，集数、评分角标与副标题。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
     author: "Danf",
-    version: "1.4.24",
+    version: "1.4.25",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1641,7 +1641,7 @@ const UltimeInfo = {
       if (ended) { const t = Math.max(total, cur); if (t > 0) { dur = "全" + t + "集"; epSeg = "全" + t; } }
       else if (cur > 0 && total > 0) { dur = "更新至" + cur + "集"; epSeg = total > 100 ? String(cur) : cur + "/" + total; }
       else if (cur > 0) { dur = "更新至" + cur + "集"; epSeg = String(cur); }
-      else if (total > 0) { dur = "全" + total + "集"; epSeg = total > 100 ? "" : String(total); }
+      else if (total > 0) { dur = "全" + total + "集"; epSeg = total > 100 ? "" : "全" + total; }
       stag = this.seasonTag(info, cur, ended);
     }
     if (rating > 0) gt = gt ? gt + " / ★" + rating.toFixed(1) : "★" + rating.toFixed(1);

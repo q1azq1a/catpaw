@@ -6,10 +6,10 @@
 WidgetMetadata = {
   id: "rex.platform.patched",
   title: "影剧榜单",
-  description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目副标题年月日。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
+  description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.45",
+  version: "2.2.46",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1935,9 +1935,8 @@ const TmdbInfo = {
     const exposeAiring = !!(opts && opts.exposeAiring);
     const exposeOrigin = !!(opts && opts.exposeOrigin);
     const exposeHeat = !!(opts && opts.exposeHeat);
-    // opts.fullDate（最新栏目专用，2027-01-02 用户定）：副标题日期写
-    // YYYY-MM-DD 完整日期；只有年月/年-only 垫日期降级年月，不编日。
-    const fullDate = !!(opts && opts.fullDate);
+    // 列表页副标题日期恒 YYYY-MM（2027-01-02 用户定：最新栏目主页
+    // fulldate 模板显年月日+首个类型，分类进去与其它行同一样式年月）。
     const jobs = [];
     for (const it of items) {
       if (!it) continue;
@@ -1956,7 +1955,7 @@ const TmdbInfo = {
         const mr = Number(it.rating) > 0 ? Math.round(Number(it.rating) * 10) / 10 : 0;
         const mdate = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(it.releaseDate || ""));
         if (mdate) {
-          it.subtitle = (fullDate && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate) : mdate[1] + "-" + mdate[2]) + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
+          it.subtitle = (mdate[1] + "-" + mdate[2]) + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
           // 首页 meta 日期通道：简介补首播行（url 条目 releaseDate 可能到不了模板）
           if (!/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
             it.description = "首播：" + String(it.releaseDate) + (it.description ? "\n" + it.description : "");
@@ -1965,18 +1964,21 @@ const TmdbInfo = {
         continue;
       }
       if (it.mediaType !== "tv") continue;
+      // durationText「共N集/期/话」统一「全N集/期/话」（2027-01-02 用户定，纪录片残留）
+      if (typeof it.durationText === "string") it.durationText = it.durationText.replace(/^共\s*(\d+)\s*(集|期|话)$/, "全$1$2");
       // 兜底副标题（同步先写，富集成功后覆盖）：防富集失败/跳过时宿主拿
       // durationText「全N集」当副标题；已有 subtitle 完结段一并归一为「全N」
       // （2026-12-12 14:00 用户定：完结副标题全N不带集，防挤掉 ★评分；期/话保留全N期/全N话）。
       if (typeof it.subtitle === "string" && it.subtitle) {
         const normEnded = (pre, n, unit) => unit === "集" ? pre + "全" + n : pre + "全" + n + unit;
-        it.subtitle = it.subtitle.replace(/全\s*(\d+)\s*(集|期|话)/g, (m, n, unit) => normEnded("", n, unit))
+        it.subtitle = it.subtitle.replace(/(?:全|共)\s*(\d+)\s*(集|期|话)/g, (m, n, unit) => normEnded("", n, unit))
+          .replace(/共\s*(\d+)(?![\d集期话])/g, (m, n) => normEnded("", n, "集"))
           .replace(/全\s*(\d+)(?![\d集期话])/g, (m, n) => normEnded("", n, "集"))
           .replace(/·(\d+)(集|期|话)(?=\s★|$)/g, (m, n, unit) => normEnded("·", n, unit))
           .replace(/^(\d+)(集|期|话)(?=\s★|$)/g, (m, n, unit) => normEnded("", n, unit));
       } else {
         const fst = parseEpisodeState(it.durationText) || {};
-        const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? (fullDate ? String(it.releaseDate) : String(it.releaseDate).slice(0, 7)) : "";
+        const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate).slice(0, 7) : "";
         const fu = fst.unit && fst.unit !== "集" ? fst.unit : "";
         let fseg = "";
         if (fst.ended && fst.total > 0) fseg = "全" + fst.total + fu;
@@ -2100,7 +2102,7 @@ const TmdbInfo = {
         // （用户只要求去「集」）；SxxEyy 原样。集数段与右上药丸 durationText 分开算
         // （药丸仍用「更新至N集/全N集/共N集」旧形态，见 EXPERIENCE 13.21 待确认问题）。
         // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关。
-        const ym = airDate ? (fullDate && !/-01-01$/.test(airDate) ? airDate : airDate.slice(0, 7)) : "";
+        const ym = airDate ? airDate.slice(0, 7) : "";
         const u = unit === "集" ? "" : unit;
         let epSeg = "";
         if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = "全" + t + u; }
@@ -2263,7 +2265,7 @@ async function loadDouban(params = {}) {
       ...(params._exposeHeat ? { _voteCount: Number(raw.voteCount || raw.vote_count) || 0, _popularity: Number(raw.popularity) || 0 } : {}),
       ...(episodeText ? { durationText: episodeText } : {}) };
   }).filter(Boolean);
-  return TmdbInfo.apply(airingItems, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat, fullDate: !!params._fullDate || params.sort_type === "recent" || params.sort_type === "updated" });
+  return TmdbInfo.apply(airingItems, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat });
 }
 
 /**
@@ -2408,6 +2410,8 @@ function upcomingBadge(releaseDate, platform) {
   var d = String(releaseDate || "");
   var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
   var label = "";
+  var ymOnly = /^(\d{4})-(\d{2})$/.exec(d);
+  if (!m && ymOnly) label = Number(ymOnly[2]) + "月上线";
   if (m) {
     var target = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
     var now = new Date();
@@ -2474,10 +2478,10 @@ function toUpcomingAiringItem(item) {
     base.episodeText = badge;
     base.durationText = badge;
   }
-  const ud = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(item.releaseDate || ""));
+  const ud = /^(\d{4})-(\d{2})(?:-\d{2})?$/.exec(String(item.releaseDate || ""));
   if (ud) {
     const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
-    base.subtitle = String(item.releaseDate) + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
+    base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
   }
   return base;
 }
@@ -3286,7 +3290,7 @@ async function loadGenreRank(params = {}) {
     delete it._date;
     if (!params._exposeHeat) { delete it._popularity; delete it._voteCount; }
   }
-  return TmdbInfo.apply(items, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat, fullDate: sortRule === "time" });
+  return TmdbInfo.apply(items, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat });
 }
 
 
@@ -3825,7 +3829,7 @@ async function loadMergedTopDocumentary(params = {}) {
 // all 用管道合并序 items（缺失时本地交错合并三源），单源用 sources
 // （sources 缺失时按 items 的 source/sources 标签过滤，单源为空返空
 // 不冒充）；地区/状态过滤与排序在全量上做完再按页切 40，只富集当页
-// （首页=page1），副标题年月日 fullDate。地区口径：国漫=出品含 CN
+// （首页=page1），主页副标题年月日由 fulldate 模板渲染、列表页年月。地区口径：国漫=出品含 CN
 // 或管道标签国漫/国产/中国，日漫=出品含 JP 或标签日漫/日本，
 // 剧场版=movie 或标签剧场（国漫/日漫剧场版可同时命中两筛，同
 // __pfRegionMatch 多国合拍口径）；origin 与标签皆不可得只进「全部」。
@@ -3884,7 +3888,7 @@ async function __pfLatestAnimeFallback(page, region, src, status, sort) {
     });
   });
   if (!pool.length) return page === 1 ? Utils.emptyTips : [];
-  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true, fullDate: true };
+  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true };
   if (status !== "all") {
     var enriched = await TmdbInfo.apply(pool, applyOpts);
     enriched.forEach(function (it) { if (it.mediaType === "movie") it._ended = true; });
@@ -3953,7 +3957,7 @@ async function loadMergedLatestAnime(params = {}) {
       _popularity: Number(raw.popularity) || 0
     };
   };
-  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true, fullDate: true };
+  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true };
   var statusKnown = valid.every(function (raw) { return __pfAnimeEndedOf(raw) !== null; });
   var heatKnown = valid.some(function (raw) { return (Number(raw.voteCount || raw.vote_count) || 0) > 0 || (Number(raw.popularity) || 0) > 0; });
   if ((status !== "all" && !statusKnown) || (sort === "heat" && !heatKnown)) {

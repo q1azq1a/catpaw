@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "豆瓣、TMDB、IMDb、Bangumi 高分剧集与电影榜单，分类页做满 250–400 条分页，来源、地区、类型筛选与评分、时间、热度排序，集数与评分角标。（Danf 维护，fork 自阿米诺斯，致谢原作者）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.49",
+  version: "1.3.50",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6080,8 +6080,10 @@ function __ysMediaKind(item, fallbackKind) {
 function __ysSubtitleEpSeg(item) {
   const dur = String(item.durationText || "").trim();
   if (!dur) return "";
-  const ended = dur.match(/^全(\d+)集$/);
-  if (ended) { const t = Number(ended[1]); return "全" + t; }
+  const ended = dur.match(/^(?:全|共)(\d+)(集|期|话)$/);
+  if (ended) { const t = Number(ended[1]); return "全" + t + (ended[2] === "集" ? "" : ended[2]); }
+  const curUnit = dur.match(/^更新至(\d+)(期|话)$/);
+  if (curUnit) return curUnit[1] + curUnit[2];
   const cur = dur.match(/^更新至(\d+)集$/);
   if (cur) {
     const total = String(item.genreTitle || "").match(/总(\d+)集/);
@@ -6093,7 +6095,7 @@ function __ysSubtitleEpSeg(item) {
   }
   const upcoming = dur.match(/^共(\d+)集$/);
   if (upcoming) { const t = Number(upcoming[1]); return t > 100 ? "" : "全" + t; }
-  return dur;
+  return dur.replace(/^共(\d+)(集|期|话)$/, (m, n, u) => "全" + n + (u === "集" ? "" : u));
 }
 function __ysApplySubtitle(items, fallbackKind) {
   if (!Array.isArray(items)) return items;
