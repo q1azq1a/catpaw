@@ -11774,5 +11774,29 @@
    10751
   ],
   "checked_at": "2027-01-02T22:04:11+08:00"
+ },
+ "tv|请讲普通话": {
+  "tmdbId": 2508,
+  "id": 2508,
+  "title": "请讲普通话",
+  "mediaType": "tv",
+  "releaseDate": "1977-12-30",
+  "genreTitle": "喜剧",
+  "rating": 8.206,
+  "posterPath": "/9otTjxe8MPnxkpvQGJVod9tjQdS.jpg",
+  "backdropPath": "/dO4lLOgNzlGylCOuZ0moy5xpQtX.jpg",
+  "description": "讲述了伦敦一家成人学校英语外语课课堂所发生的各种喜剧故事，主角即英文老师杰里米·布朗需要同林林总总具有各种背景的外籍学生打交道。  请讲普通话是1977年首播于在英国独立电视台的情景喜剧，1977年至1979年间共播出3季，1979年因刻板印象嫌疑而停播。1986年由原班人马制作第4季。",
+  "voteCount": 80,
+  "origin": [
+   "GB"
+  ],
+  "_genreIds": [
+   35
+  ],
+  "checked_at": "2027-01-03T00:54:10+08:00"
+ },
+ "tv|文艺复兴教父美第奇家族": {
+  "miss": true,
+  "checked_at": "2027-01-03T00:54:42+08:00"
  }
 }

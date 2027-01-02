@@ -1,16 +1,16 @@
 {
- "generated_at": "2027-01-02T23:17:45+08:00",
+ "generated_at": "2027-01-03T01:08:24+08:00",
  "source": "danf-tv pipeline (build_danf_tv.py)",
  "tmdb": true,
  "inputs": {
-  "douban-hot.json": "local:output/douban-hot.json@2027-01-02T22:51:48+08:00",
-  "douban-upcoming.json": "local:output/douban-upcoming.json@2027-01-02T22:51:48+08:00",
-  "bangumi-hot.json": "local:data/bangumi-hot.json@2027-01-02T23:02:25+08:00",
-  "bangumi-rank.json": "local:data/bangumi-rank.json@2027-01-02T23:03:20+08:00",
-  "guduo-hot.json": "local:data/guduo-hot.json@2027-01-02T23:01:32+08:00",
-  "mgtv-hot.json": "local:data/mgtv-hot.json@2027-01-02T23:05:05+08:00",
-  "qq-teaser.json": "local:data/qq-teaser.json@2027-01-02T23:05:24+08:00",
-  "theater-data.json": "local:data/theater-data.json@2027-01-02T23:05:24+08:00"
+  "douban-hot.json": "local:output/douban-hot.json@2027-01-03T00:40:42+08:00",
+  "douban-upcoming.json": "local:output/douban-upcoming.json@2027-01-03T00:40:42+08:00",
+  "bangumi-hot.json": "local:data/bangumi-hot.json@2027-01-03T00:53:01+08:00",
+  "bangumi-rank.json": "local:data/bangumi-rank.json@2027-01-03T00:53:54+08:00",
+  "guduo-hot.json": "local:data/guduo-hot.json@2027-01-03T00:52:09+08:00",
+  "mgtv-hot.json": "local:data/mgtv-hot.json@2027-01-03T00:55:39+08:00",
+  "qq-teaser.json": "local:data/qq-teaser.json@2027-01-03T00:55:56+08:00",
+  "theater-data.json": "local:data/theater-data.json@2027-01-03T00:55:56+08:00"
  },
  "groups": [
   {
@@ -113,7 +113,7 @@
       {
        "name": "沧元图",
        "pic": "https://image.tmdb.org/t/p/w500/iuwef91ktseWClTvNAlcl8PPslf.jpg",
-       "remarks": "★9.1",
+       "remarks": "更新至26集 · ★9.1",
        "year": "2023"
       },
       {
@@ -161,19 +161,19 @@
       {
        "name": "师兄啊师兄",
        "pic": "https://image.tmdb.org/t/p/w500/xVjWvorankXeJBMUnzYywlHpwfe.jpg",
-       "remarks": "★8.8",
+       "remarks": "更新至26集 · ★8.8",
        "year": "2023"
       },
       {
        "name": "中国奇谭",
        "pic": "https://image.tmdb.org/t/p/w500/lyDRtY01krTcs1JP74XL2XxqUb4.jpg",
-       "remarks": "★7.5",
+       "remarks": "更新至8集 · ★7.5",
        "year": "2023"
       },
       {
        "name": "三体",
        "pic": "https://image.tmdb.org/t/p/w500/pHimzLXxMSZjUvDxRA4fFjvvtxa.jpg",
-       "remarks": "★3.7",
+       "remarks": "全15集 · ★3.7",
        "year": "2022"
       },
       {
@@ -431,31 +431,31 @@
       {
        "name": "躲在超市后门抽烟的两人",
        "pic": "https://image.tmdb.org/t/p/w500/1ZkivwzRnJOTMyZvyE88EvjK4ML.jpg",
-       "remarks": "★8.4",
+       "remarks": "更新至12集 · ★8.4",
        "year": "2026"
       },
       {
        "name": "天是红河岸",
        "pic": "https://image.tmdb.org/t/p/w500/32NYJq7RER89UU0ByXo5hwAkFaD.jpg",
-       "remarks": "★6.7",
+       "remarks": "更新至24集 · ★6.7",
        "year": "2026"
       },
       {
        "name": "奇招百出的维多利亚",
        "pic": "https://image.tmdb.org/t/p/w500/2odRPZeecKXpTboMutt4X49NRDD.jpg",
-       "remarks": "★7.2",
+       "remarks": "更新至9集 · ★7.2",
        "year": "2026"
       },
       {
        "name": "不虐待我的继母与继姐",
        "pic": "https://image.tmdb.org/t/p/w500/67EGk9hsaBtpzmNNtA0kCXvmi2F.jpg",
-       "remarks": "★7.0",
+       "remarks": "更新至12集 · ★7.0",
        "year": "2026"
       },
       {
        "name": "与你相恋到生命尽头",
        "pic": "https://image.tmdb.org/t/p/w500/j7nHlTnxXIMLMzCflcpEDqRm3TH.jpg",
-       "remarks": "★8.2",
+       "remarks": "更新至13集 · ★8.2",
        "year": "2026"
       },
       {
@@ -864,7 +864,7 @@
     {
      "name": "沧元图",
      "pic": "https://image.tmdb.org/t/p/w500/iuwef91ktseWClTvNAlcl8PPslf.jpg",
-     "remarks": "★9.1",
+     "remarks": "更新至26集 · ★9.1",
      "year": "2023",
      "from": "最新·国漫"
     },
@@ -920,21 +920,21 @@
     {
      "name": "师兄啊师兄",
      "pic": "https://image.tmdb.org/t/p/w500/xVjWvorankXeJBMUnzYywlHpwfe.jpg",
-     "remarks": "★8.8",
+     "remarks": "更新至26集 · ★8.8",
      "year": "2023",
      "from": "最新·国漫"
     },
     {
      "name": "中国奇谭",
      "pic": "https://image.tmdb.org/t/p/w500/lyDRtY01krTcs1JP74XL2XxqUb4.jpg",
-     "remarks": "★7.5",
+     "remarks": "更新至8集 · ★7.5",
      "year": "2023",
      "from": "最新·国漫"
     },
     {
      "name": "三体",
      "pic": "https://image.tmdb.org/t/p/w500/pHimzLXxMSZjUvDxRA4fFjvvtxa.jpg",
-     "remarks": "★3.7",
+     "remarks": "全15集 · ★3.7",
      "year": "2022",
      "from": "最新·国漫"
     },
@@ -1228,35 +1228,35 @@
     {
      "name": "躲在超市后门抽烟的两人",
      "pic": "https://image.tmdb.org/t/p/w500/1ZkivwzRnJOTMyZvyE88EvjK4ML.jpg",
-     "remarks": "★8.4",
+     "remarks": "更新至12集 · ★8.4",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "天是红河岸",
      "pic": "https://image.tmdb.org/t/p/w500/32NYJq7RER89UU0ByXo5hwAkFaD.jpg",
-     "remarks": "★6.7",
+     "remarks": "更新至24集 · ★6.7",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "奇招百出的维多利亚",
      "pic": "https://image.tmdb.org/t/p/w500/2odRPZeecKXpTboMutt4X49NRDD.jpg",
-     "remarks": "★7.2",
+     "remarks": "更新至9集 · ★7.2",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "不虐待我的继母与继姐",
      "pic": "https://image.tmdb.org/t/p/w500/67EGk9hsaBtpzmNNtA0kCXvmi2F.jpg",
-     "remarks": "★7.0",
+     "remarks": "更新至12集 · ★7.0",
      "year": "2026",
      "from": "最新·日漫"
     },
     {
      "name": "与你相恋到生命尽头",
      "pic": "https://image.tmdb.org/t/p/w500/j7nHlTnxXIMLMzCflcpEDqRm3TH.jpg",
-     "remarks": "★8.2",
+     "remarks": "更新至13集 · ★8.2",
      "year": "2026",
      "from": "最新·日漫"
     },
@@ -1902,7 +1902,7 @@
       {
        "name": "Blade Runner 2099",
        "pic": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
-       "remarks": "★6.6",
+       "remarks": "★6.5",
        "year": "2026"
       },
       {
@@ -2484,13 +2484,13 @@
       {
        "name": "我的偶像总裁",
        "pic": "https://image.tmdb.org/t/p/w500/5nIm7u64PRXFAHrfNYvOunROSDg.jpg",
-       "remarks": "★7.9",
+       "remarks": "★7.7",
        "year": "2026"
       },
       {
        "name": "现在不是出轨的问题",
        "pic": "https://image.tmdb.org/t/p/w500/jQ9mNZfvnGzXIedlT5IpBVhAzUi.jpg",
-       "remarks": "★8.2",
+       "remarks": "★8.3",
        "year": "2026"
       },
       {
@@ -2836,18 +2836,6 @@
      "source": "douban-upcoming.items",
      "items": [
       {
-       "name": "猫与龙 第二季",
-       "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
-       "remarks": "★8.1 · 2027-01-02 上线",
-       "year": "2027"
-      },
-      {
-       "name": "不能播的秘密",
-       "pic": "https://image.tmdb.org/t/p/w500/p0RPslLaVJxJ8sTMytWyW6XBJxh.jpg",
-       "remarks": "★3.0 · 2027-01-02 上线",
-       "year": "2027"
-      },
-      {
        "name": "不可遗忘 第七季",
        "pic": "https://image.tmdb.org/t/p/w500/iPmvcL7WU98bAJiSQl6EmYk4Q3Z.jpg",
        "remarks": "★7.5 · 2027-01-03 上线",
@@ -2868,6 +2856,12 @@
       {
        "name": "启程的魔王城",
        "pic": "https://image.tmdb.org/t/p/w500/2gwJeBRvedChtST7BepOnhig2lj.jpg",
+       "remarks": "2027-01-04 上线",
+       "year": "2027"
+      },
+      {
+       "name": "乡村恋曲",
+       "pic": "https://image.tmdb.org/t/p/w500/bj1k5KK6xZPkrNTAyFYy9RV5Cly.jpg",
        "remarks": "2027-01-04 上线",
        "year": "2027"
       },
@@ -3073,6 +3067,12 @@
        "name": "金斯敦市长 第五季",
        "pic": "https://image.tmdb.org/t/p/w500/8x4ScJJcOsCJFuguJliu7fzkm9f.jpg",
        "remarks": "★7.9 · 2027-01-15 上线",
+       "year": "2027"
+      },
+      {
+       "name": "少年歌行",
+       "pic": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg",
+       "remarks": "2027-01-15 上线 · ★8.2",
        "year": "2027"
       }
      ]
@@ -3418,7 +3418,7 @@
     {
      "name": "Blade Runner 2099",
      "pic": "https://image.tmdb.org/t/p/w500/q3n6nEjq433I1OE64ZYkAvCqlKO.jpg",
-     "remarks": "★6.6",
+     "remarks": "★6.5",
      "year": "2026",
      "from": "最新·欧美剧"
     },
@@ -4083,14 +4083,14 @@
     {
      "name": "我的偶像总裁",
      "pic": "https://image.tmdb.org/t/p/w500/5nIm7u64PRXFAHrfNYvOunROSDg.jpg",
-     "remarks": "★7.9",
+     "remarks": "★7.7",
      "year": "2026",
      "from": "最新·韩剧"
     },
     {
      "name": "现在不是出轨的问题",
      "pic": "https://image.tmdb.org/t/p/w500/jQ9mNZfvnGzXIedlT5IpBVhAzUi.jpg",
-     "remarks": "★8.2",
+     "remarks": "★8.3",
      "year": "2026",
      "from": "最新·韩剧"
     },
@@ -4473,20 +4473,6 @@
      "from": "最新·国产综艺"
     },
     {
-     "name": "猫与龙 第二季",
-     "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
-     "remarks": "★8.1 · 2027-01-02 上线",
-     "year": "2027",
-     "from": "新片来袭"
-    },
-    {
-     "name": "不能播的秘密",
-     "pic": "https://image.tmdb.org/t/p/w500/p0RPslLaVJxJ8sTMytWyW6XBJxh.jpg",
-     "remarks": "★3.0 · 2027-01-02 上线",
-     "year": "2027",
-     "from": "新片来袭"
-    },
-    {
      "name": "不可遗忘 第七季",
      "pic": "https://image.tmdb.org/t/p/w500/iPmvcL7WU98bAJiSQl6EmYk4Q3Z.jpg",
      "remarks": "★7.5 · 2027-01-03 上线",
@@ -4510,6 +4496,13 @@
     {
      "name": "启程的魔王城",
      "pic": "https://image.tmdb.org/t/p/w500/2gwJeBRvedChtST7BepOnhig2lj.jpg",
+     "remarks": "2027-01-04 上线",
+     "year": "2027",
+     "from": "新片来袭"
+    },
+    {
+     "name": "乡村恋曲",
+     "pic": "https://image.tmdb.org/t/p/w500/bj1k5KK6xZPkrNTAyFYy9RV5Cly.jpg",
      "remarks": "2027-01-04 上线",
      "year": "2027",
      "from": "新片来袭"
@@ -4751,6 +4744,13 @@
      "remarks": "★7.9 · 2027-01-15 上线",
      "year": "2027",
      "from": "新片来袭"
+    },
+    {
+     "name": "少年歌行",
+     "pic": "https://image.tmdb.org/t/p/w500/cfGlXuYq51NSTiomsLgiIgyETEl.jpg",
+     "remarks": "2027-01-15 上线 · ★8.2",
+     "year": "2027",
+     "from": "新片来袭"
     }
    ]
   },
@@ -4769,7 +4769,7 @@
       },
       {
        "name": "Salute!",
-       "pic": "https://image.tmdb.org/t/p/w500/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+       "pic": "https://image.tmdb.org/t/p/w500/h8dXfxoJDLqzfTjhVG5zJ9IeSOO.jpg",
        "remarks": "★5.9",
        "year": "2026"
       },
@@ -4974,7 +4974,7 @@
       {
        "name": "橘子味的婚礼",
        "pic": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-       "remarks": "★6.8",
+       "remarks": "★6.7",
        "year": "2026"
       },
       {
@@ -5014,7 +5014,7 @@
     },
     {
      "name": "Salute!",
-     "pic": "https://image.tmdb.org/t/p/w500/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+     "pic": "https://image.tmdb.org/t/p/w500/h8dXfxoJDLqzfTjhVG5zJ9IeSOO.jpg",
      "remarks": "★5.9",
      "year": "2026",
      "from": "最新·电影"
@@ -5253,7 +5253,7 @@
     {
      "name": "橘子味的婚礼",
      "pic": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-     "remarks": "★6.8",
+     "remarks": "★6.7",
      "year": "2026",
      "from": "最新·电影"
     },
@@ -5313,22 +5313,10 @@
        "year": "2027"
       },
       {
-       "name": "黑色五叶草",
-       "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
-       "remarks": "★8.5",
-       "year": "2017"
-      },
-      {
-       "name": "信号",
-       "pic": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+       "name": "猫与龙",
+       "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
        "remarks": "★8.1",
-       "year": "2016"
-      },
-      {
-       "name": "设得兰谜案",
-       "pic": "https://image.tmdb.org/t/p/w500/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
-       "remarks": "★7.5",
-       "year": "2013"
+       "year": "2026"
       },
       {
        "name": "弗里斯科之王",
@@ -5337,28 +5325,34 @@
        "year": "2026"
       },
       {
-       "name": "药屋少女的呢喃",
-       "pic": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
-       "remarks": "★8.7",
-       "year": "2023"
-      },
-      {
-       "name": "夜行杀机",
-       "pic": "https://image.tmdb.org/t/p/w500/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
-       "remarks": "★7.5",
-       "year": "2026"
-      },
-      {
-       "name": "梦魇绝镇",
-       "pic": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-       "remarks": "★8.5",
-       "year": "2022"
-      },
-      {
        "name": "物语系列",
        "pic": "https://image.tmdb.org/t/p/w500/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg",
        "remarks": "★8.1",
        "year": "2009"
+      },
+      {
+       "name": "信号",
+       "pic": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+       "remarks": "★8.1",
+       "year": "2016"
+      },
+      {
+       "name": "黑色五叶草",
+       "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
+       "remarks": "★8.5",
+       "year": "2017"
+      },
+      {
+       "name": "新聊斋",
+       "pic": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+       "remarks": "★8.0",
+       "year": "2026"
+      },
+      {
+       "name": "Ahsoka",
+       "pic": "https://image.tmdb.org/t/p/w500/336cqyPUQxHAFn8bVv0VozyES4m.jpg",
+       "remarks": "★7.4",
+       "year": "2023"
       },
       {
        "name": "匹兹堡医护前线",
@@ -5367,14 +5361,74 @@
        "year": "2025"
       },
       {
+       "name": "梦魇绝镇",
+       "pic": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+       "remarks": "★8.5",
+       "year": "2022"
+      },
+      {
+       "name": "黄蜂",
+       "pic": "https://image.tmdb.org/t/p/w500/sCxnWfzQvJDzrkfopQfa66jW8gw.jpg",
+       "remarks": "★7.4",
+       "year": "2021"
+      },
+      {
+       "name": "梦响年代",
+       "pic": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "一日危机",
+       "pic": "https://image.tmdb.org/t/p/w500/5sqvnoBp1ifJkbeIpTdb9N0Bkmn.jpg",
+       "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
        "name": "埃什夫·泰克",
        "pic": "https://image.tmdb.org/t/p/w500/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
        "remarks": "★8.8",
        "year": "2026"
       },
       {
+       "name": "12 12 12",
+       "pic": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+       "remarks": "★6.2",
+       "year": "2026"
+      },
+      {
+       "name": "航海王",
+       "pic": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
+       "remarks": "更新至1180集 · ★8.8",
+       "year": "1999"
+      },
+      {
+       "name": "在遍地都是丧尸的世界里唯独我不被袭击",
+       "pic": "https://image.tmdb.org/t/p/w500/tIhWFS3qGCjY27dPIUJvgtrfdqV.jpg",
+       "remarks": "★10.0",
+       "year": "2027"
+      },
+      {
+       "name": "我们生活在南京",
+       "pic": "https://image.tmdb.org/t/p/w500/bw4n4eRzlDUzsfI6EeViuhZNPcb.jpg",
+       "remarks": "更新至5/12集 · ★8.7",
+       "year": "2026"
+      },
+      {
        "name": "青春共体",
        "pic": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+       "remarks": "★8.1",
+       "year": "2026"
+      },
+      {
+       "name": "奥勒谋杀案",
+       "pic": "https://image.tmdb.org/t/p/w500/vKoIEn8ReYSrDrQsDV9XxZTf1iH.jpg",
+       "remarks": "★6.7",
+       "year": "2025"
+      },
+      {
+       "name": "幻视任务",
+       "pic": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
        "remarks": "★8.1",
        "year": "2026"
       },
@@ -5385,40 +5439,10 @@
        "year": "2020"
       },
       {
-       "name": "新聊斋",
-       "pic": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-       "remarks": "★8.0",
-       "year": "2026"
-      },
-      {
-       "name": "一日危机",
-       "pic": "https://image.tmdb.org/t/p/w500/5sqvnoBp1ifJkbeIpTdb9N0Bkmn.jpg",
-       "remarks": "★7.4",
-       "year": "2026"
-      },
-      {
-       "name": "12 12 12",
-       "pic": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-       "remarks": "★6.2",
-       "year": "2026"
-      },
-      {
-       "name": "梦响年代",
-       "pic": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-       "remarks": "★7.8",
-       "year": "2026"
-      },
-      {
-       "name": "奥勒谋杀案",
-       "pic": "https://image.tmdb.org/t/p/w500/vKoIEn8ReYSrDrQsDV9XxZTf1iH.jpg",
-       "remarks": "★6.7",
+       "name": "MobLand",
+       "pic": "https://image.tmdb.org/t/p/w500/33Lga6r9lYdjDX1Bty6zV28TlFu.jpg",
+       "remarks": "★8.7",
        "year": "2025"
-      },
-      {
-       "name": "航海王",
-       "pic": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-       "remarks": "更新至1180集 · ★8.8",
-       "year": "1999"
       },
       {
        "name": "辛普森一家",
@@ -5433,28 +5457,22 @@
        "year": "2022"
       },
       {
+       "name": "药屋少女的呢喃",
+       "pic": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+       "remarks": "★8.7",
+       "year": "2023"
+      },
+      {
        "name": "塔尔萨之王",
        "pic": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
        "remarks": "★8.3",
        "year": "2022"
       },
       {
-       "name": "实习医生风云",
-       "pic": "https://image.tmdb.org/t/p/w500/i0vOZQrOTnGLyaFKanojV0aVyRf.jpg",
-       "remarks": "★7.6",
+       "name": "天赋",
+       "pic": "https://image.tmdb.org/t/p/w500/mLt9ra3NoSgF1zEwEbsQa7m2eGa.jpg",
+       "remarks": "★8.0",
        "year": "2026"
-      },
-      {
-       "name": "幻视任务",
-       "pic": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-       "remarks": "★8.1",
-       "year": "2026"
-      },
-      {
-       "name": "Stick",
-       "pic": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
-       "remarks": "★7.5",
-       "year": "2025"
       },
       {
        "name": "死神",
@@ -5463,16 +5481,16 @@
        "year": "2004"
       },
       {
-       "name": "孤独的美食家",
-       "pic": "https://image.tmdb.org/t/p/w500/v24XIPs3NZmiDSLnBX2qHf8aIaR.jpg",
-       "remarks": "★8.8",
-       "year": "2012"
+       "name": "Stick",
+       "pic": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+       "remarks": "★7.5",
+       "year": "2025"
       },
       {
-       "name": "猫与龙",
-       "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
-       "remarks": "★8.1",
-       "year": "2026"
+       "name": "3 Body Problem",
+       "pic": "https://image.tmdb.org/t/p/w500/v96LmQ0mJ5l8IW7EhOZ1AKKSm6D.jpg",
+       "remarks": "★7.5",
+       "year": "2024"
       },
       {
        "name": "菜鸟老警",
@@ -5481,46 +5499,34 @@
        "year": "2018"
       },
       {
+       "name": "夜行杀机",
+       "pic": "https://image.tmdb.org/t/p/w500/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+       "remarks": "★7.5",
+       "year": "2026"
+      },
+      {
        "name": "大楼里只有谋杀",
        "pic": "https://image.tmdb.org/t/p/w500/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
        "remarks": "★8.4",
        "year": "2021"
       },
       {
-       "name": "Lupin",
-       "pic": "https://image.tmdb.org/t/p/w500/pUgzEc6Rn9NOgkn9cL1XUmjxvQl.jpg",
+       "name": "海绵宝宝",
+       "pic": "https://image.tmdb.org/t/p/w500/sl8dabGsTXQ3ebtfL1muLf7v1SU.jpg",
        "remarks": "★7.7",
-       "year": "2021"
+       "year": "1999"
       },
       {
-       "name": "梅菲尔女巫",
-       "pic": "https://image.tmdb.org/t/p/w500/azUhTuVKAkDoPKIc1PBE57Yqnhz.jpg",
-       "remarks": "★7.3",
-       "year": "2023"
-      },
-      {
-       "name": "神探默多克",
-       "pic": "https://image.tmdb.org/t/p/w500/gMXlZrd9iuPUdVQg9CTVXtLwnVV.jpg",
-       "remarks": "★7.7",
-       "year": "2008"
-      },
-      {
-       "name": "MobLand",
-       "pic": "https://image.tmdb.org/t/p/w500/33Lga6r9lYdjDX1Bty6zV28TlFu.jpg",
-       "remarks": "★8.7",
-       "year": "2025"
+       "name": "孤独的美食家",
+       "pic": "https://image.tmdb.org/t/p/w500/v24XIPs3NZmiDSLnBX2qHf8aIaR.jpg",
+       "remarks": "★8.8",
+       "year": "2012"
       },
       {
        "name": "喜人奇妙夜",
        "pic": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
        "remarks": "★6.2",
        "year": "2024"
-      },
-      {
-       "name": "海绵宝宝",
-       "pic": "https://image.tmdb.org/t/p/w500/sl8dabGsTXQ3ebtfL1muLf7v1SU.jpg",
-       "remarks": "★7.7",
-       "year": "1999"
       }
      ]
     },
@@ -6119,7 +6125,7 @@
       {
        "name": "沧元图",
        "pic": "https://image.tmdb.org/t/p/w500/iuwef91ktseWClTvNAlcl8PPslf.jpg",
-       "remarks": "★9.1",
+       "remarks": "更新至26集 · ★9.1",
        "year": "2023"
       },
       {
@@ -6143,7 +6149,7 @@
       {
        "name": "师兄啊师兄",
        "pic": "https://image.tmdb.org/t/p/w500/xVjWvorankXeJBMUnzYywlHpwfe.jpg",
-       "remarks": "★8.8",
+       "remarks": "更新至26集 · ★8.8",
        "year": "2023"
       },
       {
@@ -6371,7 +6377,7 @@
       {
        "name": "离巢的魔王城",
        "pic": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
-       "remarks": "★6.2",
+       "remarks": "★6.1",
        "year": "2027"
       },
       {
@@ -6455,7 +6461,7 @@
       {
        "name": "ゾンビのあふれた世界で俺だけが襲われない",
        "pic": "https://image.tmdb.org/t/p/w500/ylPLLC1FI991hQo3OcxLjDLDY8c.jpg",
-       "remarks": "★6.0",
+       "remarks": "★5.9",
        "year": "2027"
       },
       {
@@ -6760,24 +6766,10 @@
      "from": "热门·全球剧集"
     },
     {
-     "name": "黑色五叶草",
-     "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
-     "remarks": "★8.5",
-     "year": "2017",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "信号",
-     "pic": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+     "name": "猫与龙",
+     "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
      "remarks": "★8.1",
-     "year": "2016",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "设得兰谜案",
-     "pic": "https://image.tmdb.org/t/p/w500/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
-     "remarks": "★7.5",
-     "year": "2013",
+     "year": "2026",
      "from": "热门·全球剧集"
     },
     {
@@ -6788,31 +6780,38 @@
      "from": "热门·全球剧集"
     },
     {
-     "name": "药屋少女的呢喃",
-     "pic": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
-     "remarks": "★8.7",
-     "year": "2023",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "夜行杀机",
-     "pic": "https://image.tmdb.org/t/p/w500/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
-     "remarks": "★7.5",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "梦魇绝镇",
-     "pic": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-     "remarks": "★8.5",
-     "year": "2022",
-     "from": "热门·全球剧集"
-    },
-    {
      "name": "物语系列",
      "pic": "https://image.tmdb.org/t/p/w500/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg",
      "remarks": "★8.1",
      "year": "2009",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "信号",
+     "pic": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+     "remarks": "★8.1",
+     "year": "2016",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "黑色五叶草",
+     "pic": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
+     "remarks": "★8.5",
+     "year": "2017",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "新聊斋",
+     "pic": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+     "remarks": "★8.0",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "Ahsoka",
+     "pic": "https://image.tmdb.org/t/p/w500/336cqyPUQxHAFn8bVv0VozyES4m.jpg",
+     "remarks": "★7.4",
+     "year": "2023",
      "from": "热门·全球剧集"
     },
     {
@@ -6823,6 +6822,34 @@
      "from": "热门·全球剧集"
     },
     {
+     "name": "梦魇绝镇",
+     "pic": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+     "remarks": "★8.5",
+     "year": "2022",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "黄蜂",
+     "pic": "https://image.tmdb.org/t/p/w500/sCxnWfzQvJDzrkfopQfa66jW8gw.jpg",
+     "remarks": "★7.4",
+     "year": "2021",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "梦响年代",
+     "pic": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
+     "remarks": "★7.8",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "一日危机",
+     "pic": "https://image.tmdb.org/t/p/w500/5sqvnoBp1ifJkbeIpTdb9N0Bkmn.jpg",
+     "remarks": "★7.4",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
      "name": "埃什夫·泰克",
      "pic": "https://image.tmdb.org/t/p/w500/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
      "remarks": "★8.8",
@@ -6830,8 +6857,50 @@
      "from": "热门·全球剧集"
     },
     {
+     "name": "12 12 12",
+     "pic": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+     "remarks": "★6.2",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "航海王",
+     "pic": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
+     "remarks": "更新至1180集 · ★8.8",
+     "year": "1999",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "在遍地都是丧尸的世界里唯独我不被袭击",
+     "pic": "https://image.tmdb.org/t/p/w500/tIhWFS3qGCjY27dPIUJvgtrfdqV.jpg",
+     "remarks": "★10.0",
+     "year": "2027",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "我们生活在南京",
+     "pic": "https://image.tmdb.org/t/p/w500/bw4n4eRzlDUzsfI6EeViuhZNPcb.jpg",
+     "remarks": "更新至5/12集 · ★8.7",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
      "name": "青春共体",
      "pic": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+     "remarks": "★8.1",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "奥勒谋杀案",
+     "pic": "https://image.tmdb.org/t/p/w500/vKoIEn8ReYSrDrQsDV9XxZTf1iH.jpg",
+     "remarks": "★6.7",
+     "year": "2025",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "幻视任务",
+     "pic": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
      "remarks": "★8.1",
      "year": "2026",
      "from": "热门·全球剧集"
@@ -6844,45 +6913,10 @@
      "from": "热门·全球剧集"
     },
     {
-     "name": "新聊斋",
-     "pic": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-     "remarks": "★8.0",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "一日危机",
-     "pic": "https://image.tmdb.org/t/p/w500/5sqvnoBp1ifJkbeIpTdb9N0Bkmn.jpg",
-     "remarks": "★7.4",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "12 12 12",
-     "pic": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-     "remarks": "★6.2",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "梦响年代",
-     "pic": "https://image.tmdb.org/t/p/w500/fNnENAkPtJr4omYbEtnzPx8oq9c.jpg",
-     "remarks": "★7.8",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "奥勒谋杀案",
-     "pic": "https://image.tmdb.org/t/p/w500/vKoIEn8ReYSrDrQsDV9XxZTf1iH.jpg",
-     "remarks": "★6.7",
+     "name": "MobLand",
+     "pic": "https://image.tmdb.org/t/p/w500/33Lga6r9lYdjDX1Bty6zV28TlFu.jpg",
+     "remarks": "★8.7",
      "year": "2025",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "航海王",
-     "pic": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-     "remarks": "更新至1180集 · ★8.8",
-     "year": "1999",
      "from": "热门·全球剧集"
     },
     {
@@ -6900,6 +6934,13 @@
      "from": "热门·全球剧集"
     },
     {
+     "name": "药屋少女的呢喃",
+     "pic": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+     "remarks": "★8.7",
+     "year": "2023",
+     "from": "热门·全球剧集"
+    },
+    {
      "name": "塔尔萨之王",
      "pic": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
      "remarks": "★8.3",
@@ -6907,24 +6948,10 @@
      "from": "热门·全球剧集"
     },
     {
-     "name": "实习医生风云",
-     "pic": "https://image.tmdb.org/t/p/w500/i0vOZQrOTnGLyaFKanojV0aVyRf.jpg",
-     "remarks": "★7.6",
+     "name": "天赋",
+     "pic": "https://image.tmdb.org/t/p/w500/mLt9ra3NoSgF1zEwEbsQa7m2eGa.jpg",
+     "remarks": "★8.0",
      "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "幻视任务",
-     "pic": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-     "remarks": "★8.1",
-     "year": "2026",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "Stick",
-     "pic": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
-     "remarks": "★7.5",
-     "year": "2025",
      "from": "热门·全球剧集"
     },
     {
@@ -6935,17 +6962,17 @@
      "from": "热门·全球剧集"
     },
     {
-     "name": "孤独的美食家",
-     "pic": "https://image.tmdb.org/t/p/w500/v24XIPs3NZmiDSLnBX2qHf8aIaR.jpg",
-     "remarks": "★8.8",
-     "year": "2012",
+     "name": "Stick",
+     "pic": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+     "remarks": "★7.5",
+     "year": "2025",
      "from": "热门·全球剧集"
     },
     {
-     "name": "猫与龙",
-     "pic": "https://image.tmdb.org/t/p/w500/lSloeMq52OkhxCWH8GsomYziVGa.jpg",
-     "remarks": "★8.1",
-     "year": "2026",
+     "name": "3 Body Problem",
+     "pic": "https://image.tmdb.org/t/p/w500/v96LmQ0mJ5l8IW7EhOZ1AKKSm6D.jpg",
+     "remarks": "★7.5",
+     "year": "2024",
      "from": "热门·全球剧集"
     },
     {
@@ -6956,45 +6983,17 @@
      "from": "热门·全球剧集"
     },
     {
+     "name": "夜行杀机",
+     "pic": "https://image.tmdb.org/t/p/w500/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+     "remarks": "★7.5",
+     "year": "2026",
+     "from": "热门·全球剧集"
+    },
+    {
      "name": "大楼里只有谋杀",
      "pic": "https://image.tmdb.org/t/p/w500/sZo4XGjnbCVAnEE9KSFD0X5Go3d.jpg",
      "remarks": "★8.4",
      "year": "2021",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "Lupin",
-     "pic": "https://image.tmdb.org/t/p/w500/pUgzEc6Rn9NOgkn9cL1XUmjxvQl.jpg",
-     "remarks": "★7.7",
-     "year": "2021",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "梅菲尔女巫",
-     "pic": "https://image.tmdb.org/t/p/w500/azUhTuVKAkDoPKIc1PBE57Yqnhz.jpg",
-     "remarks": "★7.3",
-     "year": "2023",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "神探默多克",
-     "pic": "https://image.tmdb.org/t/p/w500/gMXlZrd9iuPUdVQg9CTVXtLwnVV.jpg",
-     "remarks": "★7.7",
-     "year": "2008",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "MobLand",
-     "pic": "https://image.tmdb.org/t/p/w500/33Lga6r9lYdjDX1Bty6zV28TlFu.jpg",
-     "remarks": "★8.7",
-     "year": "2025",
-     "from": "热门·全球剧集"
-    },
-    {
-     "name": "喜人奇妙夜",
-     "pic": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
-     "remarks": "★6.2",
-     "year": "2024",
      "from": "热门·全球剧集"
     },
     {
@@ -7005,16 +7004,23 @@
      "from": "热门·全球剧集"
     },
     {
+     "name": "孤独的美食家",
+     "pic": "https://image.tmdb.org/t/p/w500/v24XIPs3NZmiDSLnBX2qHf8aIaR.jpg",
+     "remarks": "★8.8",
+     "year": "2012",
+     "from": "热门·全球剧集"
+    },
+    {
+     "name": "喜人奇妙夜",
+     "pic": "https://image.tmdb.org/t/p/w500/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+     "remarks": "★6.2",
+     "year": "2024",
+     "from": "热门·全球剧集"
+    },
+    {
      "name": "美顺与长生",
      "pic": "https://image.tmdb.org/t/p/w500/sMYSDPQ4WAnXBA0lGMAGFGmwLQ.jpg",
      "remarks": "★8.0 · 更新至14/34集",
-     "year": "2026",
-     "from": "热门·豆瓣剧集"
-    },
-    {
-     "name": "我们生活在南京",
-     "pic": "https://image.tmdb.org/t/p/w500/mR9YC2veEm8Gckm0UJDeMuqhh7g.jpg",
-     "remarks": "★9.0 · 更新至5/12集",
      "year": "2026",
      "from": "热门·豆瓣剧集"
     },
@@ -7609,7 +7615,7 @@
     {
      "name": "沧元图",
      "pic": "https://image.tmdb.org/t/p/w500/iuwef91ktseWClTvNAlcl8PPslf.jpg",
-     "remarks": "★9.1",
+     "remarks": "更新至26集 · ★9.1",
      "year": "2023",
      "from": "热门·国漫"
     },
@@ -7637,7 +7643,7 @@
     {
      "name": "师兄啊师兄",
      "pic": "https://image.tmdb.org/t/p/w500/xVjWvorankXeJBMUnzYywlHpwfe.jpg",
-     "remarks": "★8.8",
+     "remarks": "更新至26集 · ★8.8",
      "year": "2023",
      "from": "热门·国漫"
     },
@@ -7889,7 +7895,7 @@
     {
      "name": "离巢的魔王城",
      "pic": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
-     "remarks": "★6.2",
+     "remarks": "★6.1",
      "year": "2027",
      "from": "热门·Bangumi动漫"
     },
@@ -7987,7 +7993,7 @@
     {
      "name": "ゾンビのあふれた世界で俺だけが襲われない",
      "pic": "https://image.tmdb.org/t/p/w500/ylPLLC1FI991hQo3OcxLjDLDY8c.jpg",
-     "remarks": "★6.0",
+     "remarks": "★5.9",
      "year": "2027",
      "from": "热门·Bangumi动漫"
     },
@@ -8330,7 +8336,7 @@
       {
        "name": "饥饿游戏：收获日出",
        "pic": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-       "remarks": "★7.6",
+       "remarks": "★7.5",
        "year": "2026"
       },
       {
@@ -8346,12 +8352,6 @@
        "year": "2026"
       },
       {
-       "name": "寒夜怪谈",
-       "pic": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
-       "remarks": "★7.4",
-       "year": "2026"
-      },
-      {
        "name": "奥德赛",
        "pic": "https://image.tmdb.org/t/p/w500/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
        "remarks": "★8.0",
@@ -8364,9 +8364,21 @@
        "year": "2026"
       },
       {
+       "name": "寒夜怪谈",
+       "pic": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+       "remarks": "★7.5",
+       "year": "2026"
+      },
+      {
        "name": "鬼影战士",
        "pic": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
        "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
+       "name": "痴迷",
+       "pic": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
+       "remarks": "★8.1",
        "year": "2026"
       },
       {
@@ -8382,9 +8394,9 @@
        "year": "2026"
       },
       {
-       "name": "痴迷",
-       "pic": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
-       "remarks": "★8.1",
+       "name": "生化危机：爆发夜",
+       "pic": "https://image.tmdb.org/t/p/w500/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
+       "remarks": "★7.5",
        "year": "2026"
       },
       {
@@ -8412,33 +8424,21 @@
        "year": "2026"
       },
       {
-       "name": "生化危机：爆发夜",
-       "pic": "https://image.tmdb.org/t/p/w500/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-       "remarks": "★7.5",
+       "name": "挽救计划",
+       "pic": "https://image.tmdb.org/t/p/w500/qf8HaEGNUFXU6nVAq9BVEk4Tiqb.jpg",
+       "remarks": "★8.6",
        "year": "2026"
       },
       {
-       "name": "玩具总动员5",
-       "pic": "https://image.tmdb.org/t/p/w500/oo46YfPuMcV9t7KsTiaMVUVRjvJ.jpg",
-       "remarks": "★8.2",
+       "name": "哥斯拉-0.0",
+       "pic": "https://image.tmdb.org/t/p/w500/51RBWzkFd4zEsOGg4ZIqYlNszHc.jpg",
+       "remarks": "★7.6",
        "year": "2026"
       },
       {
        "name": "国王",
        "pic": "https://image.tmdb.org/t/p/w500/uRJAI0Lu8Yj225e9OyodzrHK6jw.jpg",
        "remarks": "★6.0",
-       "year": "2026"
-      },
-      {
-       "name": "一切如你所见",
-       "pic": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-       "remarks": "★8.2",
-       "year": "2026"
-      },
-      {
-       "name": "黑球",
-       "pic": "https://image.tmdb.org/t/p/w500/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
-       "remarks": "★7.8",
        "year": "2026"
       },
       {
@@ -8454,9 +8454,21 @@
        "year": "2026"
       },
       {
-       "name": "哥斯拉-0.0",
-       "pic": "https://image.tmdb.org/t/p/w500/51RBWzkFd4zEsOGg4ZIqYlNszHc.jpg",
-       "remarks": "★7.6",
+       "name": "黑球",
+       "pic": "https://image.tmdb.org/t/p/w500/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "一切如你所见",
+       "pic": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+       "remarks": "★8.2",
+       "year": "2026"
+      },
+      {
+       "name": "希望",
+       "pic": "https://image.tmdb.org/t/p/w500/jSf41YqESYjA79y4DorTfgNp4Zm.jpg",
+       "remarks": "★7.1",
        "year": "2026"
       },
       {
@@ -8478,15 +8490,9 @@
        "year": "2026"
       },
       {
-       "name": "跨界任务2",
-       "pic": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
-       "remarks": "★6.9",
-       "year": "2026"
-      },
-      {
-       "name": "希望",
-       "pic": "https://image.tmdb.org/t/p/w500/jSf41YqESYjA79y4DorTfgNp4Zm.jpg",
-       "remarks": "★7.1",
+       "name": "愤怒的小鸟3",
+       "pic": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+       "remarks": "★6.6",
        "year": "2026"
       },
       {
@@ -8496,32 +8502,20 @@
        "year": "2026"
       },
       {
-       "name": "愤怒的小鸟3",
-       "pic": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
-       "remarks": "★6.6",
-       "year": "2026"
-      },
-      {
        "name": "故土",
        "pic": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
        "remarks": "★7.2",
        "year": "2026"
       },
       {
-       "name": "戴帽子的猫",
-       "pic": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-       "remarks": "★7.1",
+       "name": "跨界任务2",
+       "pic": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
+       "remarks": "★6.9",
        "year": "2026"
       },
       {
        "name": "首演",
        "pic": "https://image.tmdb.org/t/p/w500/jyjdBt7wak4rukZK0K9cDfZM0BQ.jpg",
-       "remarks": "★7.4",
-       "year": "2026"
-      },
-      {
-       "name": "可能的爱",
-       "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
        "remarks": "★7.4",
        "year": "2026"
       },
@@ -8532,9 +8526,21 @@
        "year": "2026"
       },
       {
+       "name": "可能的爱",
+       "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
+       "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
        "name": "En nombre de otro",
        "pic": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
        "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "GROTESQQQUE -怪异-",
+       "pic": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+       "remarks": "★7.2",
        "year": "2026"
       },
       {
@@ -8544,9 +8550,15 @@
        "year": "2026"
       },
       {
-       "name": "野马九号",
-       "pic": "https://image.tmdb.org/t/p/w500/6ukRHPoxyQWhxmOwH0jXwCtqAay.jpg",
-       "remarks": "★7.9",
+       "name": "戴帽子的猫",
+       "pic": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+       "remarks": "★7.1",
+       "year": "2026"
+      },
+      {
+       "name": "复仇者联盟5：全球首映礼",
+       "pic": "https://image.tmdb.org/t/p/w500/d0myMlwmmGuaskGxeSYi16r1SDs.jpg",
+       "remarks": "★5.8",
        "year": "2026"
       }
      ]
@@ -8616,39 +8628,9 @@
        "year": "2026"
       },
       {
-       "name": "泥面人",
-       "pic": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-       "remarks": "★7.7",
-       "year": "2026"
-      },
-      {
-       "name": "目击者约瑟芬",
-       "pic": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-       "remarks": "★8.4",
-       "year": "2026"
-      },
-      {
-       "name": "戴高乐之战：淬炼时代",
-       "pic": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
-       "remarks": "★7.8",
-       "year": "2026"
-      },
-      {
-       "name": "饥饿游戏：收获日出",
-       "pic": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-       "remarks": "★7.6",
-       "year": "2026"
-      },
-      {
        "name": "西游记之真假美猴王",
        "pic": "https://image.tmdb.org/t/p/w500/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
        "remarks": "★5.0",
-       "year": "2026"
-      },
-      {
-       "name": "奥德赛",
-       "pic": "https://image.tmdb.org/t/p/w500/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
-       "remarks": "★8.0",
        "year": "2026"
       },
       {
@@ -8658,33 +8640,9 @@
        "year": "2026"
       },
       {
-       "name": "编个丈夫",
-       "pic": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-       "remarks": "★7.4",
-       "year": "2026"
-      },
-      {
-       "name": "沧海琴声",
-       "pic": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
-       "remarks": "★7.7",
-       "year": "2026"
-      },
-      {
        "name": "魔法秘境",
        "pic": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
        "remarks": "★6.5",
-       "year": "2026"
-      },
-      {
-       "name": "蜘蛛侠：崭新之日",
-       "pic": "https://image.tmdb.org/t/p/w500/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
-       "remarks": "★8.4",
-       "year": "2026"
-      },
-      {
-       "name": "金哲",
-       "pic": "https://image.tmdb.org/t/p/w500/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
-       "remarks": "★8.0",
        "year": "2026"
       },
       {
@@ -8700,24 +8658,6 @@
        "year": "2026"
       },
       {
-       "name": "王俊凯“当·潮汐漫溢”演唱会",
-       "pic": "https://image.tmdb.org/t/p/w500/cJmCtd9HPXFXDoLCDpV8hGi9q12.jpg",
-       "remarks": "",
-       "year": "2026"
-      },
-      {
-       "name": "恰同学少年",
-       "pic": "https://image.tmdb.org/t/p/w500/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
-       "remarks": "",
-       "year": "2026"
-      },
-      {
-       "name": "偷偷藏不住",
-       "pic": "https://image.tmdb.org/t/p/w500/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-       "remarks": "★6.0",
-       "year": "2026"
-      },
-      {
        "name": "蛛楼",
        "pic": "https://image.tmdb.org/t/p/w500/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
        "remarks": "★5.9",
@@ -8730,69 +8670,141 @@
        "year": "2027"
       },
       {
-       "name": "狼牙行动",
-       "pic": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg",
-       "remarks": "",
-       "year": "2026"
-      },
-      {
-       "name": "骗我一辈子",
-       "pic": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
-       "remarks": "",
-       "year": "2026"
-      },
-      {
-       "name": "珠穆朗玛：云中彼岸",
-       "pic": "https://image.tmdb.org/t/p/w500/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
-       "remarks": "★6.5",
-       "year": "2026"
-      },
-      {
-       "name": "倒“忌”时",
-       "pic": "https://image.tmdb.org/t/p/w500/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
-       "remarks": "",
-       "year": "2026"
-      },
-      {
-       "name": "时间里的爱人",
-       "pic": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-       "remarks": "★7.2",
-       "year": "2024"
-      },
-      {
-       "name": "海上钢琴师",
-       "pic": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-       "remarks": "★8.2",
-       "year": "1998"
-      },
-      {
        "name": "灰耳朵也是勇士",
        "pic": "https://image.tmdb.org/t/p/w500/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
        "remarks": "",
        "year": "2026"
       },
       {
-       "name": "狗镇",
-       "pic": "https://image.tmdb.org/t/p/w500/isUerLEvLqwSGx6IaMHlFvWnNL5.jpg",
-       "remarks": "★7.7",
-       "year": "2003"
+       "name": "以他人之名",
+       "pic": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
       },
       {
-       "name": "小羊肖恩3：怪兽来袭",
-       "pic": "https://image.tmdb.org/t/p/w500/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
+       "name": "可能的爱",
+       "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
+       "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
+       "name": "峡湾",
+       "pic": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
+       "remarks": "★7.3",
+       "year": "2026"
+      },
+      {
+       "name": "一切如你所见",
+       "pic": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+       "remarks": "★8.2",
+       "year": "2026"
+      },
+      {
+       "name": "罗摩衍那：传奇崛起",
+       "pic": "https://image.tmdb.org/t/p/w500/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
+       "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
+       "name": "故土",
+       "pic": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
        "remarks": "★7.2",
        "year": "2026"
       },
       {
-       "name": "杀死比尔：血色全传",
-       "pic": "https://image.tmdb.org/t/p/w500/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-       "remarks": "★8.1",
-       "year": "2011"
+       "name": "纸老虎",
+       "pic": "https://image.tmdb.org/t/p/w500/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
+       "remarks": "★7.0",
+       "year": "2026"
       },
       {
-       "name": "一封没有送出的鸡毛信",
-       "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938739472.jpg",
-       "remarks": "",
+       "name": "黑球",
+       "pic": "https://image.tmdb.org/t/p/w500/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "疯了！我女友是女性主义者",
+       "pic": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+       "remarks": "★6.4",
+       "year": "2026"
+      },
+      {
+       "name": "夜店小子",
+       "pic": "https://image.tmdb.org/t/p/w500/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
+       "remarks": "★7.7",
+       "year": "2026"
+      },
+      {
+       "name": "突如其来",
+       "pic": "https://image.tmdb.org/t/p/w500/doj7KCyppxhVKJptwMUqIxLfzRl.jpg",
+       "remarks": "★7.9",
+       "year": "2026"
+      },
+      {
+       "name": "无处安放我的双眼",
+       "pic": "https://image.tmdb.org/t/p/w500/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
+       "remarks": "★6.0",
+       "year": "2026"
+      },
+      {
+       "name": "冷藏",
+       "pic": "https://image.tmdb.org/t/p/w500/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg",
+       "remarks": "★6.6",
+       "year": "2026"
+      },
+      {
+       "name": "功夫",
+       "pic": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
+       "remarks": "★6.5",
+       "year": "2026"
+      },
+      {
+       "name": "克里夫·布斯的惊险再冒险",
+       "pic": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+       "remarks": "★7.2",
+       "year": "2026"
+      },
+      {
+       "name": "挖掘者",
+       "pic": "https://image.tmdb.org/t/p/w500/c8UJ50GM0jiVIk6YO9hEiqEe0dP.jpg",
+       "remarks": "★7.4",
+       "year": "2026"
+      },
+      {
+       "name": "我们不是什么",
+       "pic": "https://image.tmdb.org/t/p/w500/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
+       "remarks": "★7.2",
+       "year": "2026"
+      },
+      {
+       "name": "蚊子杯：最后一役",
+       "pic": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
+       "remarks": "★7.3",
+       "year": "2026"
+      },
+      {
+       "name": "雷·古恩：黑暗星城",
+       "pic": "https://image.tmdb.org/t/p/w500/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "罗斯",
+       "pic": "https://image.tmdb.org/t/p/w500/c4p2lQ5JdubYmPiY1gyizOhSJ71.jpg",
+       "remarks": "★7.8",
+       "year": "2026"
+      },
+      {
+       "name": "干一票大的",
+       "pic": "https://image.tmdb.org/t/p/w500/qAoG1zAfc3Phd0u4A6TY2JjikyW.jpg",
+       "remarks": "★6.7",
+       "year": "2026"
+      },
+      {
+       "name": "附带伤亡",
+       "pic": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
+       "remarks": "★8.1",
        "year": "2026"
       }
      ]
@@ -9062,7 +9074,7 @@
     {
      "name": "饥饿游戏：收获日出",
      "pic": "https://image.tmdb.org/t/p/w500/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-     "remarks": "★7.6",
+     "remarks": "★7.5",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9081,13 +9093,6 @@
      "from": "热门·电影"
     },
     {
-     "name": "寒夜怪谈",
-     "pic": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
-     "remarks": "★7.4",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
      "name": "奥德赛",
      "pic": "https://image.tmdb.org/t/p/w500/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
      "remarks": "★8.0",
@@ -9102,9 +9107,23 @@
      "from": "热门·电影"
     },
     {
+     "name": "寒夜怪谈",
+     "pic": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+     "remarks": "★7.5",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
      "name": "鬼影战士",
      "pic": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
      "remarks": "★7.4",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
+     "name": "痴迷",
+     "pic": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
+     "remarks": "★8.1",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9123,9 +9142,9 @@
      "from": "热门·电影"
     },
     {
-     "name": "痴迷",
-     "pic": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
-     "remarks": "★8.1",
+     "name": "生化危机：爆发夜",
+     "pic": "https://image.tmdb.org/t/p/w500/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
+     "remarks": "★7.5",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9158,16 +9177,16 @@
      "from": "热门·电影"
     },
     {
-     "name": "生化危机：爆发夜",
-     "pic": "https://image.tmdb.org/t/p/w500/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-     "remarks": "★7.5",
+     "name": "挽救计划",
+     "pic": "https://image.tmdb.org/t/p/w500/qf8HaEGNUFXU6nVAq9BVEk4Tiqb.jpg",
+     "remarks": "★8.6",
      "year": "2026",
      "from": "热门·电影"
     },
     {
-     "name": "玩具总动员5",
-     "pic": "https://image.tmdb.org/t/p/w500/oo46YfPuMcV9t7KsTiaMVUVRjvJ.jpg",
-     "remarks": "★8.2",
+     "name": "哥斯拉-0.0",
+     "pic": "https://image.tmdb.org/t/p/w500/51RBWzkFd4zEsOGg4ZIqYlNszHc.jpg",
+     "remarks": "★7.6",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9175,20 +9194,6 @@
      "name": "国王",
      "pic": "https://image.tmdb.org/t/p/w500/uRJAI0Lu8Yj225e9OyodzrHK6jw.jpg",
      "remarks": "★6.0",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
-     "name": "一切如你所见",
-     "pic": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-     "remarks": "★8.2",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
-     "name": "黑球",
-     "pic": "https://image.tmdb.org/t/p/w500/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
-     "remarks": "★7.8",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9207,9 +9212,23 @@
      "from": "热门·电影"
     },
     {
-     "name": "哥斯拉-0.0",
-     "pic": "https://image.tmdb.org/t/p/w500/51RBWzkFd4zEsOGg4ZIqYlNszHc.jpg",
-     "remarks": "★7.6",
+     "name": "黑球",
+     "pic": "https://image.tmdb.org/t/p/w500/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
+     "remarks": "★7.8",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
+     "name": "一切如你所见",
+     "pic": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+     "remarks": "★8.2",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
+     "name": "希望",
+     "pic": "https://image.tmdb.org/t/p/w500/jSf41YqESYjA79y4DorTfgNp4Zm.jpg",
+     "remarks": "★7.1",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9235,16 +9254,9 @@
      "from": "热门·电影"
     },
     {
-     "name": "跨界任务2",
-     "pic": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
-     "remarks": "★6.9",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
-     "name": "希望",
-     "pic": "https://image.tmdb.org/t/p/w500/jSf41YqESYjA79y4DorTfgNp4Zm.jpg",
-     "remarks": "★7.1",
+     "name": "愤怒的小鸟3",
+     "pic": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+     "remarks": "★6.6",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9256,13 +9268,6 @@
      "from": "热门·电影"
     },
     {
-     "name": "愤怒的小鸟3",
-     "pic": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
-     "remarks": "★6.6",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
      "name": "故土",
      "pic": "https://image.tmdb.org/t/p/w500/fZS9t0ve4mAFnMfkbH2pKsdAq1u.jpg",
      "remarks": "★7.2",
@@ -9270,22 +9275,15 @@
      "from": "热门·电影"
     },
     {
-     "name": "戴帽子的猫",
-     "pic": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-     "remarks": "★7.1",
+     "name": "跨界任务2",
+     "pic": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
+     "remarks": "★6.9",
      "year": "2026",
      "from": "热门·电影"
     },
     {
      "name": "首演",
      "pic": "https://image.tmdb.org/t/p/w500/jyjdBt7wak4rukZK0K9cDfZM0BQ.jpg",
-     "remarks": "★7.4",
-     "year": "2026",
-     "from": "热门·电影"
-    },
-    {
-     "name": "可能的爱",
-     "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
      "remarks": "★7.4",
      "year": "2026",
      "from": "热门·电影"
@@ -9298,9 +9296,23 @@
      "from": "热门·电影"
     },
     {
+     "name": "可能的爱",
+     "pic": "https://image.tmdb.org/t/p/w500/1711oAcfNH3YCWXGCU7L6GFSE0V.jpg",
+     "remarks": "★7.4",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
      "name": "En nombre de otro",
      "pic": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
      "remarks": "★7.8",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
+     "name": "GROTESQQQUE -怪异-",
+     "pic": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+     "remarks": "★7.2",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9312,9 +9324,16 @@
      "from": "热门·电影"
     },
     {
-     "name": "野马九号",
-     "pic": "https://image.tmdb.org/t/p/w500/6ukRHPoxyQWhxmOwH0jXwCtqAay.jpg",
-     "remarks": "★7.9",
+     "name": "戴帽子的猫",
+     "pic": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+     "remarks": "★7.1",
+     "year": "2026",
+     "from": "热门·电影"
+    },
+    {
+     "name": "复仇者联盟5：全球首映礼",
+     "pic": "https://image.tmdb.org/t/p/w500/d0myMlwmmGuaskGxeSYi16r1SDs.jpg",
+     "remarks": "★5.8",
      "year": "2026",
      "from": "热门·电影"
     },
@@ -9368,20 +9387,6 @@
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "目击者约瑟芬",
-     "pic": "https://image.tmdb.org/t/p/w500/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
-     "remarks": "★8.4",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "戴高乐之战：淬炼时代",
-     "pic": "https://image.tmdb.org/t/p/w500/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
-     "remarks": "★7.8",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
      "name": "西游记之真假美猴王",
      "pic": "https://image.tmdb.org/t/p/w500/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
      "remarks": "★5.0",
@@ -9396,20 +9401,6 @@
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "编个丈夫",
-     "pic": "https://image.tmdb.org/t/p/w500/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
-     "remarks": "★7.4",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "沧海琴声",
-     "pic": "https://image.tmdb.org/t/p/w500/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
-     "remarks": "★7.7",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
      "name": "魔法秘境",
      "pic": "https://image.tmdb.org/t/p/w500/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
      "remarks": "★6.5",
@@ -9417,37 +9408,9 @@
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "金哲",
-     "pic": "https://image.tmdb.org/t/p/w500/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
-     "remarks": "★8.0",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
      "name": "师生",
      "pic": "https://image.tmdb.org/t/p/w500/zMMicc9GdMncRXLWxBqMg0vKtXZ.jpg",
      "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "王俊凯“当·潮汐漫溢”演唱会",
-     "pic": "https://image.tmdb.org/t/p/w500/cJmCtd9HPXFXDoLCDpV8hGi9q12.jpg",
-     "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "恰同学少年",
-     "pic": "https://image.tmdb.org/t/p/w500/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
-     "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "偷偷藏不住",
-     "pic": "https://image.tmdb.org/t/p/w500/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-     "remarks": "★6.0",
      "year": "2026",
      "from": "热门·豆瓣电影"
     },
@@ -9466,48 +9429,6 @@
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "狼牙行动",
-     "pic": "https://image.tmdb.org/t/p/w500/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg",
-     "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "骗我一辈子",
-     "pic": "https://image.tmdb.org/t/p/w500/tl8YoyKezc90MwpZN982iAZShUa.jpg",
-     "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "珠穆朗玛：云中彼岸",
-     "pic": "https://image.tmdb.org/t/p/w500/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
-     "remarks": "★6.5",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "倒“忌”时",
-     "pic": "https://image.tmdb.org/t/p/w500/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
-     "remarks": "",
-     "year": "2026",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "时间里的爱人",
-     "pic": "https://image.tmdb.org/t/p/w500/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
-     "remarks": "★7.2",
-     "year": "2024",
-     "from": "热门·豆瓣电影"
-    },
-    {
-     "name": "海上钢琴师",
-     "pic": "https://image.tmdb.org/t/p/w500/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
-     "remarks": "★8.2",
-     "year": "1998",
-     "from": "热门·豆瓣电影"
-    },
-    {
      "name": "灰耳朵也是勇士",
      "pic": "https://image.tmdb.org/t/p/w500/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
      "remarks": "",
@@ -9515,30 +9436,100 @@
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "狗镇",
-     "pic": "https://image.tmdb.org/t/p/w500/isUerLEvLqwSGx6IaMHlFvWnNL5.jpg",
-     "remarks": "★7.7",
-     "year": "2003",
+     "name": "以他人之名",
+     "pic": "https://image.tmdb.org/t/p/w500/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+     "remarks": "★7.8",
+     "year": "2026",
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "小羊肖恩3：怪兽来袭",
-     "pic": "https://image.tmdb.org/t/p/w500/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
+     "name": "峡湾",
+     "pic": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
+     "remarks": "★7.3",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "罗摩衍那：传奇崛起",
+     "pic": "https://image.tmdb.org/t/p/w500/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
+     "remarks": "★7.4",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "纸老虎",
+     "pic": "https://image.tmdb.org/t/p/w500/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
+     "remarks": "★7.0",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "疯了！我女友是女性主义者",
+     "pic": "https://image.tmdb.org/t/p/w500/wWDf7exT80LnYkbHNWo6nwz6OoL.jpg",
+     "remarks": "★6.4",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "突如其来",
+     "pic": "https://image.tmdb.org/t/p/w500/doj7KCyppxhVKJptwMUqIxLfzRl.jpg",
+     "remarks": "★7.9",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "无处安放我的双眼",
+     "pic": "https://image.tmdb.org/t/p/w500/tTXZaN7yt1raRKKNW6ivAruVIfm.jpg",
+     "remarks": "★6.0",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "冷藏",
+     "pic": "https://image.tmdb.org/t/p/w500/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg",
+     "remarks": "★6.6",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "功夫",
+     "pic": "https://image.tmdb.org/t/p/w500/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",
+     "remarks": "★6.5",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "我们不是什么",
+     "pic": "https://image.tmdb.org/t/p/w500/qFRPXe5SBXPwfHHEX0CKVZyXI18.jpg",
      "remarks": "★7.2",
      "year": "2026",
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "杀死比尔：血色全传",
-     "pic": "https://image.tmdb.org/t/p/w500/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
-     "remarks": "★8.1",
-     "year": "2011",
+     "name": "蚊子杯：最后一役",
+     "pic": "https://image.tmdb.org/t/p/w500/4FHPhPmtaYNoaUZ10kbrUuZzwzV.jpg",
+     "remarks": "★7.3",
+     "year": "2026",
      "from": "热门·豆瓣电影"
     },
     {
-     "name": "一封没有送出的鸡毛信",
-     "pic": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938739472.jpg",
-     "remarks": "",
+     "name": "罗斯",
+     "pic": "https://image.tmdb.org/t/p/w500/c4p2lQ5JdubYmPiY1gyizOhSJ71.jpg",
+     "remarks": "★7.8",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "干一票大的",
+     "pic": "https://image.tmdb.org/t/p/w500/qAoG1zAfc3Phd0u4A6TY2JjikyW.jpg",
+     "remarks": "★6.7",
+     "year": "2026",
+     "from": "热门·豆瓣电影"
+    },
+    {
+     "name": "附带伤亡",
+     "pic": "https://image.tmdb.org/t/p/w500/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
+     "remarks": "★8.1",
      "year": "2026",
      "from": "热门·豆瓣电影"
     },
@@ -9571,13 +9562,6 @@
      "from": "热门·TMDB电影"
     },
     {
-     "name": "挽救计划",
-     "pic": "https://image.tmdb.org/t/p/w500/qf8HaEGNUFXU6nVAq9BVEk4Tiqb.jpg",
-     "remarks": "★8.6",
-     "year": "2026",
-     "from": "热门·TMDB电影"
-    },
-    {
      "name": "沙丘",
      "pic": "https://image.tmdb.org/t/p/w500/pJ39749QfmtCJELCct9JzMTtrjE.jpg",
      "remarks": "★7.8",
@@ -9595,13 +9579,6 @@
      "name": "இரண்டு வானம்",
      "pic": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
      "remarks": "★9.3",
-     "year": "2026",
-     "from": "热门·TMDB电影"
-    },
-    {
-     "name": "罗摩衍那：传奇崛起",
-     "pic": "https://image.tmdb.org/t/p/w500/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
-     "remarks": "★7.3",
      "year": "2026",
      "from": "热门·TMDB电影"
     },
