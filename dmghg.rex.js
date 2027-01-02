@@ -15,12 +15,12 @@
 // detailCacheDuration=600 (默认 60, 详情分集 10 分钟内基本不变)。
 var WidgetMetadata = {
     id: "rex.dmghg",
-    title: "动漫共和国",
-    version: "2.2.32",
+    title: "动漫源",
+    version: "2.2.33",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
-    description: "动漫共和国视频源：日漫、国漫、剧场、美漫、特摄等分类浏览、搜索与播放。（v2.2.20：国漫 native 轮播原生条目；播出角标；Danf 维护）",
+    description: "国漫、日漫、剧场版、美漫、特摄、少儿分类浏览、搜索与播放；动漫更新按检测到的更新时间排序，集数与评分角标。（Danf 维护，数据来自动漫共和国，致谢数据源）",
     author: "Danf",
     modules: [
         {id: "loadLatestAnime", title: "最新动漫（合并）", functionName: "loadLatestAnime", type: "video", cacheDuration: 3600, params: [

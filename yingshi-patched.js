@@ -6,11 +6,11 @@
 // =============UserScript=============
 WidgetMetadata = {
   id: "rex.yingshi.patched",
-  title: "影视榜单（修复版）",
-  description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
+  title: "高分榜单",
+  description: "豆瓣、TMDB、IMDb、Bangumi 高分剧集与电影榜单，分类页做满 250–400 条分页，来源、地区、类型筛选与评分、时间、热度排序，集数与评分角标。（Danf 维护，fork 自阿米诺斯，致谢原作者）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.48",
+  version: "1.3.49",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
