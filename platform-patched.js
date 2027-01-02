@@ -1937,7 +1937,7 @@ const TmdbInfo = {
         // 位置在集数首行之后，与豆瓣 builder 的 [集数, 首播, 简介] 结构一致，
         // 不覆盖集数首行通道。日期取回填后的 releaseDate、缺失退 TMDB 首播日，
         // 全日期才补、不编造。
-        const gtSegs = String(it.genreTitle || "").split(/[,，]|\s\/\s/).map(s => s.trim()).filter(Boolean)
+        const gtSegs = String(it.genreTitle || "").split(/[,，•·]|\s\/\s/).map(s => s.trim()).filter(Boolean)
           .filter(s => s.indexOf("★") < 0 && !/^总\d+(?:集|期|话)$/.test(s) && !/^S\d{1,2}:(?:全\d+|\d+-\d+)$/i.test(s));
         if (!gtSegs.length) {
           const gtxt = genreRankGenreText(info.genres);
@@ -3213,8 +3213,8 @@ async function loadMergedHotAnime(params = {}) {
 // TMDB 侧 without_genres=16动画,99纪录片,10764真人秀,10767脱口秀；
 // 豆瓣侧条目类型在 genreTitle，按类型段过滤（综艺含真人秀/脱口秀/综艺）。
 function __pfIsDocAnimeShow(it) {
-  var segs = String((it && it.genreTitle) || "").split(/[,，]|\s\/\s/).map(function (s) { return s.trim(); });
-  return segs.some(function (s) { return ["纪录片", "动画", "真人秀", "脱口秀", "综艺"].includes(s); });
+  var segs = String((it && it.genreTitle) || "").split(/[,，•·]|\s\/\s/).map(function (s) { return s.trim(); });
+  return segs.some(function (s) { return ["纪录片", "纪录", "动画", "真人秀", "脱口秀", "综艺"].includes(s); });
 }
 function __pfNoDocAnimeShow(list) { return (list || []).filter(function (it) { return !__pfIsDocAnimeShow(it); }); }
 async function loadMergedHotDomesticTV(params = {}) {

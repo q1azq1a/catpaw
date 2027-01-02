@@ -10,7 +10,7 @@ WidgetMetadata = {
   description: "聚合豆瓣、TMDB、IMDB和Bangumi的影视动画榜单（修复版：IMDb 榜单改用官方数据集+TMDB匹配，列表页副标题：剧集上线年月日·更新集数/总集数、电影年月·★评分，剧集补 TMDB 集数角标；Danf 维护，fork 自阿米诺斯）",
   author: "Danf",
   site: "https://widgets-xd.vercel.app",
-  version: "1.3.45",
+  version: "1.3.46",
   requiredVersion: "0.0.2",
   detailCacheDuration: 3600,
   modules: [
@@ -6414,13 +6414,19 @@ async function __ysLoadDoubanTopTV(page){
     var k=__ysNormTitle(__ysBaseTitle(it.title));
     if(seen[k]) return; seen[k]=1; out.push(it);
   });});
-  out=out.slice(0,40);
+  out=out.slice(0,60);
   await Promise.all(out.map(function(it){return __ysMatchDoubanTv(it).catch(function(){});}));
   // 转 tmdb 型后补集数/季 tag 并转 url 型（详情还原原生季度信息卡），副标题重算
   await __ysEpisodeInfo.apply(out);
   __ysApplySubtitle(out,"tv");
   return out;
 }
+// 高分剧集排除纪录片/动漫/综艺（下方已有专行含 Bangumi，2027-01-02 用户定）
+function __ysIsDocAnimeShow(it){
+  var segs=String((it&&it.genreTitle)||"").split(/[,，•·]|\s\/\s/).map(function(x){return x.trim();});
+  return segs.some(function(x){return ["纪录片","纪录","动画","真人秀","脱口秀","综艺"].includes(x);});
+}
+function __ysNoDocAnimeShow(list){return (list||[]).filter(function(it){return !__ysIsDocAnimeShow(it);});}
 async function loadMergedTopTV(params){
   var page=(params&&params.page)||1;
   var defs=[
@@ -6429,12 +6435,12 @@ async function loadMergedTopTV(params){
     // 高分剧集走豆瓣剧集推荐官方「高分优先」排序 sort=S（大明王朝1566 9.8 打头），
     // 多季合并 + TMDB 匹配见 __ysLoadDoubanTopTV
     ["douban",function(){return __ysLoadDoubanTopTV(page);}],
-    ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250",limit:"40"});}]
+    ["imdb",function(){return page>1?[]:loadImdbCardItems({url:"https://www.imdb.com/chart/toptv/?ref_=nv_tvv_250",limit:"80"});}]
   ];
   var src=(params&&params.source)||"all";
-  if(src!=="all") return __ysMerged(params,defs);
+  if(src!=="all") return __ysNoDocAnimeShow(await __ysMerged(params,defs));
   var lists=await Promise.all(defs.map(function(d){return Promise.resolve().then(d[1]).catch(function(){return[];});}));
-  lists=lists.map(function(a){return Array.isArray(a)?a:[];});
+  lists=lists.map(function(a){return __ysNoDocAnimeShow(Array.isArray(a)?a:[]);});
   // TMDB 独有（豆瓣/IMDb 都没有）且评分人数 <500 的排除（2027-01-02 用户定）；
   // 与豆瓣/IMDb 重合的保留（多榜互证），voteCount 缺失不误杀
   var otherKeys={};
