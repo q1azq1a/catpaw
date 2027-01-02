@@ -26,5 +26,15 @@
   "detail_airing": 14,
   "detail_error": 3,
   "comment": 30
+ },
+ "hot_documentary": {
+  "weights": {
+   "douban": 45,
+   "imdb": 35,
+   "tmdb": 20
+  },
+  "k": 10,
+  "window_days": 365,
+  "cap": 40
  }
 }
