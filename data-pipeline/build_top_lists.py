@@ -542,7 +542,9 @@ def match_douban_entry(tmdb: Tmdb, cache: JsonCache, entry: dict,
                        media_type: str) -> dict | None:
     """豆瓣条目 -> TMDB 轻量 item（带 doubanRating）；未匹配 None。"""
     cache_key = f"{media_type}|{_norm(entry['title'])}"
-    rec = cache.get_fresh(cache_key, ttl_days=7)
+    rec = cache.get_fresh(cache_key, ttl_days=30)
+    if rec is not None and rec.get("miss"):
+        rec = cache.get_fresh(cache_key, ttl_days=7)
     if rec is not None:
         if rec.get("miss"):
             return None
@@ -729,7 +731,9 @@ def load_imdb_embedded(http: Http) -> dict[str, list[tuple]]:
 def find_imdb(tmdb: Tmdb, cache: JsonCache, imdb_id: str,
               prefer: str) -> dict | None:
     """TMDB find/{imdb_id} -> 轻量 item（不带 imdbRating，调用方加）。"""
-    rec = cache.get_fresh(imdb_id, ttl_days=7)
+    rec = cache.get_fresh(imdb_id, ttl_days=30)
+    if rec is not None and rec.get("miss"):
+        rec = cache.get_fresh(imdb_id, ttl_days=7)
     if rec is not None:
         if rec.get("miss"):
             return None
@@ -1033,10 +1037,29 @@ def interleave(lists: list[list[dict]], cap: int) -> list[dict]:
 
 # 高分综合 RRF 定版参数（2027-01-03 用户拍板）：豆瓣 45 / IMDb 35 /
 # TMDB 20，k=10；TMDB 贝叶斯 m=300 重排；单源近 2 年新作候选尾部。
-RRF_WEIGHTS = {"douban": 45, "imdb": 35, "tmdb": 20}
-RRF_K = 10
-TMDB_BAYES_M = 300
-CANDIDATE_YEARS = 2
+def _load_ranking_config() -> dict:
+    """算法参数集中配置 config/ranking.json，改权重/k/规则不用改代码、
+    不用重抓原始榜单（sources 原序落盘，items 由配置重算）。缺失/损坏
+    回退定版默认值（全量兜底）。"""
+    defaults = {"weights": {"douban": 45, "imdb": 35, "tmdb": 20},
+                "k": 10, "tmdb_bayes_m": 300, "candidate_years": 2}
+    try:
+        raw = json.loads((Path(__file__).parent / "config" /
+                          "ranking.json").read_text(encoding="utf-8"))
+        top = raw.get("top") or {}
+        for key in defaults:
+            if top.get(key) is not None:
+                defaults[key] = top[key]
+    except Exception:
+        pass
+    return defaults
+
+
+_RANKING = _load_ranking_config()
+RRF_WEIGHTS = {k: float(v) for k, v in _RANKING["weights"].items()}
+RRF_K = float(_RANKING["k"])
+TMDB_BAYES_M = float(_RANKING["tmdb_bayes_m"])
+CANDIDATE_YEARS = int(_RANKING["candidate_years"])
 _FILL_FIELDS = ("doubanRating", "imdbRating", "posterPath",
                 "backdropPath", "description", "genreTitle",
                 "releaseDate", "origin", "ended", "lastAirDate")
@@ -1426,6 +1449,35 @@ def build_all(out_dir: Path, lists: tuple[str, ...] = tuple(LISTS),
     return report
 
 
+def recompute_from_sources(out_dir: Path, lists=tuple(LISTS), log=print) -> dict:
+    """纯重算：读已有 top-*.json 的 sources 原始榜单，按 config/ranking.json
+    当前参数重排 items，不联网、不重抓。改权重/k/候选规则后跑这个即可。"""
+    out_dir = Path(out_dir); report = {"ok": True, "lists": {}}
+    for name in lists:
+        payload = load_json(out_dir / LISTS[name])
+        if not payload or not payload.get("sources"):
+            report["ok"] = False
+            report["lists"][name] = {"ok": False, "error": "无上一版 sources"}
+            continue
+        sources = {s: [dict(i) for i in (payload["sources"].get(s) or [])]
+                   for s in ("tmdb", "douban", "imdb")}
+        if name == "tv":
+            merged, low, stats = merge_top_tv(sources)
+        else:
+            merged, stats = merge_rrf(sources); low = None
+        counts = dict(payload.get("counts") or {}); counts.update(stats)
+        counts["merged"] = len(merged); counts["recomputed"] = True
+        if low is not None: counts["tmdb_low_vote_excluded"] = low
+        payload.update({"generated_at": now_iso(), "total": len(merged),
+                        "counts": counts,
+                        "items": [emit_item(i) for i in merged]})
+        atomic_write_json(out_dir / LISTS[name], payload)
+        report["lists"][name] = {"ok": True, "count": len(merged)}
+        log(f"[recompute-{name}] {len(merged)} 条，前3: "
+            + "、".join(i.get("title","") for i in merged[:3]))
+    return report
+
+
 # ---------------------------------------------------------------- CLI ----
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Danf V2 高分管道预构建")
@@ -1437,12 +1489,16 @@ def main(argv: list[str] | None = None) -> int:
                     help="title.basics.tsv.gz URL 或本地路径")
     ap.add_argument("--imdb-ratings", default=DATASETS["ratings"],
                     help="title.ratings.tsv.gz URL 或本地路径")
+    ap.add_argument("--recompute", action="store_true", help="只按 config/ranking.json 重算已有 sources，不联网")
     ap.add_argument("--check-imdb-doc", action="store_true",
                     help="只构建 IMDb 纪录片候选名单并打印样本（无需 TMDB key）")
     ap.add_argument("--check-douban", action="store_true",
                     help="只拉豆瓣原始榜单并打印条数/样本（无需 TMDB key）")
     args = ap.parse_args(argv)
 
+    if args.recompute:
+        only=[x.strip() for x in args.only.split(',') if x.strip() in LISTS]
+        return 0 if recompute_from_sources(Path(args.out), tuple(only))['ok'] else 1
     if args.check_imdb_doc:
         candidates, stats = imdb_doc_candidates(args.imdb_basics,
                                                 args.imdb_ratings)

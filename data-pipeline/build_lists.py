@@ -387,8 +387,10 @@ def build_guduo(matcher: TmdbMatcher, previous: dict | None) -> dict:
                 "sourceCover": row.get("cover_img") or "",
                 "source": "guduo",
             })
+            _before = matcher.stats["matched"] + matcher.stats["unmatched"]
             items.append(matcher.match(item))
-            time.sleep(REQUEST_DELAY / 2)
+            if matcher.stats["matched"] + matcher.stats["unmatched"] > _before:
+                time.sleep(REQUEST_DELAY / 2)  # 缓存命中不等待（增量）
         categories[label] = items
     if not categories:
         raise FetchError("骨朵四类全部失败：" + "; ".join(errors.values()))
@@ -484,8 +486,10 @@ def build_bangumi(matcher: TmdbMatcher, pages: int, sort: str = "trends") -> dic
             "sourceCover": raw["sourceCover"],
             "source": "bangumi",
         })
+        _before = matcher.stats["matched"] + matcher.stats["unmatched"]
         items.append(matcher.match(item))
-        time.sleep(REQUEST_DELAY / 2)
+        if matcher.stats["matched"] + matcher.stats["unmatched"] > _before:
+            time.sleep(REQUEST_DELAY / 2)  # 缓存命中不等待（增量）
     # 瘦身（2027-01-01）：删 items 重复键与 overview/sourceUrl 等冗余字段，
     # 文件约减半；消费端 platform/ultime/yingshi 均读 hot_anime
     for it in items:

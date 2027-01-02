@@ -913,7 +913,8 @@ def main():
                 print(f"  沿用上一版 {channel}: {len(hot[channel])} 条", file=sys.stderr)
 
     # 热评：键为 "<mediaType>.<tmdbId>"，无 TMDB 匹配的条目挂不上键，跳过
-    comments = dict(prev_hot.get("comments") or {}) if failed_channels else {}
+    # 增量：热评复用上一版，只抓新增条目（热评变化慢，旧条目不重抓）
+    comments = dict(prev_hot.get("comments") or {})
     if tmdb.enabled and args.comments_per_channel > 0:
         wanted = {}
         for channel in CHANNELS:
@@ -922,6 +923,8 @@ def main():
                     wanted[f"{item['mediaType']}.{item['tmdbId']}"] = item
         got = 0
         for key, item in wanted.items():
+            if key in comments:
+                continue  # 已有热评复用，不重复请求
             try:
                 c = fetch_hot_comment(fetcher, item)
             except Exception as e:
@@ -930,7 +933,8 @@ def main():
             if c:
                 comments[key] = c
                 got += 1
-        print(f"comments: {got}/{len(wanted)} 条热评")
+        comments = {k: v for k, v in comments.items() if k in wanted}
+        print(f"comments: 新抓 {got}，复用 {len(comments)-got}/{len(wanted)} 条热评")
     hot["comments"] = comments
 
     ok_hot = any(hot.get(c) for c in CHANNELS)

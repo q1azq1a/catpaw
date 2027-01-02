@@ -1,0 +1,29 @@
+{
+ "top": {
+  "weights": {
+   "douban": 45,
+   "imdb": 35,
+   "tmdb": 20
+  },
+  "k": 10,
+  "tmdb_bayes_m": 300,
+  "candidate_years": 2,
+  "merged_cap": 400,
+  "tmdb_exclusive_min_votes": 500
+ },
+ "hot": {
+  "weights": {
+   "douban": 60,
+   "tmdb": 40
+  },
+  "k": 10
+ },
+ "cache_ttl_days": {
+  "match_hit": 30,
+  "match_miss": 7,
+  "detail_ended": 180,
+  "detail_airing": 14,
+  "detail_error": 3,
+  "comment": 30
+ }
+}
