@@ -4110,5 +4110,47 @@
  "tv|物理魔法使马修三魔对争神觉者最终试验篇|2027": {
   "tmdbId": null,
   "checked_at": "2027-01-02T09:03:51+08:00"
+ },
+ "tv|芳名三九|2027": {
+  "tmdbId": 294442,
+  "mediaType": "tv",
+  "tmdbTitle": "芳名三九",
+  "releaseDate": "2027-01-01",
+  "posterPath": "/23j7rSOcdecWHFBVbNlYvuaVjZ9.jpg",
+  "backdropPath": "/9pubKDfP6vZUXC2cCWuOiOP2QoH.jpg",
+  "rating": 9.0,
+  "voteCount": 2,
+  "popularity": 11.9822,
+  "genreTitle": "剧情",
+  "description": "　　陈三九出身贫寒、性情刚烈，为改变命运，二十岁时从贫瘠的塬头村出走，扒火车南下结果被梁志成抓捕。后与商贩高大林结婚，两人共同经营鞭炮作坊，一场爆炸事故让她成了寡妇。但她不认命，带着婆婆改嫁周家辉，对他的两个儿子视同己出。周家辉酗酒病故，走投无路的陈三九重操旧业做花炮，很快成为当地的“花炮西施”，却也得罪了对她惦记的黄自力。后来她只身前往广州，通过倒卖服装小赚一笔，回乡开服装店，却又屡遭生活打击。改革开放后她重办花炮厂，在梁志成等人的帮助下一次次击破黄自力的商业阴谋，最终建立涵盖制造、物流、酒店的商贸集团，陈三九在时代沉浮中蜕变为有温度的女企业家。在共同经历了风风雨雨后，她与梁志成终于走在一起。",
+  "checked_at": "2027-01-02T20:36:52+08:00"
+ },
+ "tv|傀戏|2026": {
+  "tmdbId": 338105,
+  "mediaType": "tv",
+  "tmdbTitle": "大明奇侠传之傀戏楼",
+  "releaseDate": "",
+  "posterPath": "/4etEK1mfrrzZTv3E4mDrMVqgUYR.jpg",
+  "backdropPath": "",
+  "rating": 10.0,
+  "voteCount": 1,
+  "popularity": 0.4131,
+  "genreTitle": "",
+  "description": "大明奇侠传之傀戏楼 (2030)",
+  "checked_at": "2027-01-02T20:36:57+08:00"
+ },
+ "tv|王牌对王牌第十季|2027": {
+  "tmdbId": 88580,
+  "mediaType": "tv",
+  "tmdbTitle": "王牌对王牌",
+  "releaseDate": "2016-01-29",
+  "posterPath": "/kogycCzsTOcR6B6i0sGOdlVmXgb.jpg",
+  "backdropPath": "/3wjYnzQQUBLcWTwV2yi4PfWmjJG.jpg",
+  "rating": 5.6,
+  "voteCount": 8,
+  "popularity": 75.7323,
+  "genreTitle": "真人秀",
+  "description": "《王牌对王牌》是浙江卫视推出的大型原创室内竞技真人秀节目，由浙江卫视节目中心制作。节目每期围绕一个主题，邀请两支王牌团队，由两队固定队长各带领多名热门IP嘉宾进行PK对战，通过才艺比拼、游戏竞技，决出王牌中的王牌。",
+  "checked_at": "2027-01-02T20:37:14+08:00"
  }
 }
