@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.39",
+  version: "2.2.40",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -3217,11 +3217,91 @@ function __pfIsDocAnimeShow(it) {
   return segs.some(function (s) { return ["纪录片", "纪录", "动画", "真人秀", "脱口秀", "综艺"].includes(s); });
 }
 function __pfNoDocAnimeShow(list) { return (list || []).filter(function (it) { return !__pfIsDocAnimeShow(it); }); }
+
+// 热门剧集 TMDB 侧换近期趋势（2027-01-02 用户拍板）：discover popularity 是全球
+// 长尾热度、无时间窗口，漫长的季节/大秦帝国/欢乐颂等经典老剧长期压过新剧；
+// 改 trending/tv/week（周趋势比日趋势稳）。trending 不能服务端按地区/类型过滤，
+// 多拉几页客户端过滤：国产只留 CN 出品，海外排除 CN（含欧美/日韩不收窄）；
+// 两行继续排除动画16/纪录片99/真人秀10764/脱口秀10767。trending 条目带
+// genre_ids 与 origin_country；字段缺失的候选走 detail（fetchOne，有缓存）核
+// origin/genres 再决定，不漏纪录片/动漫、也不误杀。全球榜 CN 密度低，国产侧
+// 拉 10 页（200 条）凑数；海外侧 3 页（60 条）足够。条目形态与 discover 侧一致
+// （url 型 + 首播行），经 TmdbInfo.apply 出角标/最新季副标题年月。
+var __PF_TREND_EXCLUDE_GENRES = [16, 99, 10764, 10767];
+function __pfTrendClassify(item, wantCN) {
+  var gids = Array.isArray(item.genre_ids) ? item.genre_ids.map(function (g) { return Math.floor(Number(g)) || 0; }) : [];
+  if (gids.some(function (g) { return __PF_TREND_EXCLUDE_GENRES.includes(g); })) return "bad";
+  var origin = (Array.isArray(item.origin_country) ? item.origin_country : []).map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean);
+  if (!gids.length || !origin.length) return "unknown";
+  var isCN = origin.includes("CN");
+  return (wantCN ? isCN : !isCN) ? "good" : "bad";
+}
+async function loadTmdbTrendingTV(wantCN, page) {
+  var p0 = Math.max(1, parseInt(page, 10) || 1);
+  var pages = wantCN ? 10 : 3;
+  var start = (p0 - 1) * pages + 1;
+  var reqs = [];
+  for (var i = 0; i < pages; i++) {
+    reqs.push(TmdbInfo.tmdbGet("trending/tv/week", { language: "zh-CN", page: start + i }).catch(function () { return null; }));
+  }
+  var resps = await Promise.all(reqs);
+  var seen = {}, good = [], unknown = [], ord = 0;
+  for (var r = 0; r < resps.length; r++) {
+    var results = (resps[r] && Array.isArray(resps[r].results)) ? resps[r].results : [];
+    for (var j = 0; j < results.length; j++) {
+      var item = results[j];
+      var id = Math.floor(Number(item && item.id)) || 0;
+      if (!id || seen[id] || item.adult || !(item.name || item.title)) continue;
+      seen[id] = 1; item.__ord = ord++;
+      var cls = __pfTrendClassify(item, wantCN);
+      if (cls === "good") good.push(item);
+      else if (cls === "unknown") unknown.push(item);
+    }
+  }
+  // 字段缺失候选：条数不够时按趋势原序逐批 detail 核对（4 并发、最多核 24 条）
+  var need = wantCN ? 24 : 40;
+  if (good.length < need && unknown.length) {
+    var checkList = unknown.slice(0, 24);
+    for (var k = 0; k < checkList.length && good.length < need; k += 4) {
+      var batch = checkList.slice(k, k + 4);
+      var infos = await Promise.all(batch.map(function (it) {
+        return TmdbInfo.fetchOne(Math.floor(Number(it.id)) || 0).catch(function () { return null; });
+      }));
+      for (var b = 0; b < batch.length; b++) {
+        var info = infos[b];
+        if (!info) continue;
+        var genres = Array.isArray(info.genres) ? info.genres : [];
+        if (genres.some(function (g) { return __PF_TREND_EXCLUDE_GENRES.includes(g); })) continue;
+        var origin2 = Array.isArray(info.origin) ? info.origin : [];
+        if (!origin2.length) continue;
+        var isCN2 = origin2.includes("CN");
+        if (wantCN ? isCN2 : !isCN2) good.push(batch[b]);
+      }
+    }
+  }
+  good.sort(function (a, b) { return (a.__ord || 0) - (b.__ord || 0); });
+  var items = good.slice(0, 40).map(function (item) {
+    var date = item.first_air_date || "";
+    var id = Math.floor(Number(item.id)) || 0;
+    var vote = Number(item.vote_average) || 0;
+    var premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    return {
+      id: "tmdb:tv:" + id, link: "tmdb:tv:" + id,
+      type: "url", mediaType: "tv", title: item.name || item.title || "",
+      genreTitle: genreRankGenreText(item.genre_ids), releaseDate: date,
+      description: [premiere, item.overview || ""].filter(Boolean).join("\n"),
+      posterPath: item.poster_path || "", backdropPath: item.backdrop_path || "",
+      rating: vote > 0 ? Math.round(vote * 10) / 10 : 0
+    };
+  }).filter(function (it) { return it.title; });
+  if (!items.length) return [];
+  return TmdbInfo.apply(items);
+}
 async function loadMergedHotDomesticTV(params = {}) {
   var page = params.page || 1;
   var out = await __pfMerged(params, [
     ["douban", function () { return loadDouban({ channel: "tv_domestic", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
-    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "cn", order_rule: "popularity", exclude_genres: "16,99,10764,10767", page: page }); }]
+    ["tmdb", function () { return loadTmdbTrendingTV(true, page); }]
   ]);
   return __pfNoDocAnimeShow(out);
 }
@@ -3231,7 +3311,7 @@ async function loadMergedHotOverseasTV(params = {}) {
     ["western", function () { return loadDouban({ channel: "tv_american", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
     ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
     ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "heat", page: page }).then(__pfNoDocAnimeShow); }],
-    ["tmdb", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "us", order_rule: "popularity", exclude_genres: "16,99,10764,10767", page: page }); }]
+    ["tmdb", function () { return loadTmdbTrendingTV(false, page); }]
   ]);
   return __pfNoDocAnimeShow(out);
 }
