@@ -32,9 +32,10 @@ anigamer-status.json）。骨朵按分类粒度兜底：单个分类失败时该
 只写状态文件（模块据此走 status.reason 报错路径）。
 
 用法：
-  python3 build_lists.py                 # 全跑（含高分三榜 top），输出到 ./data
+  python3 build_lists.py                 # 全跑（含高分三榜 top、最新动漫 anime），输出到 ./data
   python3 build_lists.py --only guduo,bangumi
   python3 build_lists.py --only top      # 只跑高分三榜（build_top_lists.py）
+  python3 build_lists.py --only anime    # 只跑最新·动漫（build_anime_latest.py）
   TMDB_API_KEY=xxxx python3 build_lists.py --out /path/to/data
 退出码：全部成功 0；任一源失败（已保留上一版）1，方便定时任务告警。
 仅用标准库，Python 3.9+。
@@ -616,13 +617,13 @@ def build_anigamer(matcher: TmdbMatcher, pages: int) -> dict:
 
 
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer", "top")
+SOURCES = ("guduo", "bangumi", "anigamer", "top", "anime")
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="骨朵/动画疯/Bangumi 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer,top（top=高分三榜）")
+                    help="逗号分隔：guduo,bangumi,anigamer,top,anime（top=高分三榜，anime=最新·动漫）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -717,6 +718,34 @@ def main(argv: list[str] | None = None) -> int:
             failures += 1
             status["sources"]["top"] = {"ok": False, "reason": str(e)}
             print(f"[top] 失败：{e}（保留上一版三文件）", file=sys.stderr)
+
+    if "anime" in only:
+        # Danf「最新·动漫」预构建（anime-latest.json）：Bangumi 日漫新番/
+        # 新季 + TMDB 国漫 + 豆瓣动漫频道 + TMDB 剧场版，180 天窗口合并
+        # 封顶 120；与 bangumi 源共用 matcher/TMDB 缓存。失败保留上一版、
+        # 不拖垮其他源，计入 failures 与 pipeline-status；无 TMDB key
+        # 时整批跳过且不写文件（本地跑不会冲掉线上榜单）。
+        # workflow 现有 cp data-pipeline/data/*.json 到 data/ 自动带走。
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import build_anime_latest
+            anime_report = build_anime_latest.build_all(out, matcher=matcher)
+            status["sources"]["anime"] = {
+                "ok": anime_report["ok"],
+                "file": anime_report["file"],
+                "count": anime_report["count"],
+                "tmdb_calls": anime_report["tmdb_calls"],
+            }
+            if anime_report.get("error"):
+                status["sources"]["anime"]["error"] = anime_report["error"]
+                status["sources"]["anime"]["retained_previous"] = \
+                    anime_report.get("retained_previous", False)
+            failures += anime_report["failures"]
+        except Exception as e:
+            failures += 1
+            status["sources"]["anime"] = {"ok": False, "reason": str(e)}
+            print(f"[anime] 失败：{e}（保留上一版 anime-latest.json）",
+                  file=sys.stderr)
 
     matcher.save_cache()
     status["tmdb"] = {"enabled": matcher.enabled, **matcher.stats}

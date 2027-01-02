@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.43",
+  version: "2.2.44",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -141,7 +141,7 @@ WidgetMetadata = {
     },
     {
       title: "新剧即将上线",
-      description: "豆瓣即将上线的剧；支持按热度/时间排序、按地区/类型筛选",
+      description: "豆瓣即将播出/上映主源 + TMDB 补充源；支持按热度/时间排序、按来源/地区/类型筛选",
       functionName: "loadUpcoming",
       type: "video",
       cacheDuration: 3600,
@@ -171,6 +171,19 @@ WidgetMetadata = {
           ]
         },
         {
+          name: "category",
+          title: "分類",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部", value: "all" },
+            { title: "劇集", value: "tv" },
+            { title: "電影", value: "movie" },
+            { title: "紀錄片", value: "documentary" },
+            { title: "動漫", value: "anime" }
+          ]
+        },
+        {
           name: "genre",
           title: "類型",
           type: "enumeration",
@@ -196,6 +209,17 @@ WidgetMetadata = {
             { title: "動作冒險", value: "动作冒险" },
             { title: "科幻奇幻", value: "科幻奇幻" },
             { title: "戰爭政治", value: "战争政治" }
+          ]
+        },
+        {
+          name: "source",
+          title: "來源",
+          type: "enumeration",
+          value: "all",
+          enumOptions: [
+            { title: "全部來源", value: "all" },
+            { title: "豆瓣", value: "douban" },
+            { title: "TMDB補充", value: "tmdb" }
           ]
         },
         { name: "language", title: "語言", type: "language", value: "zh-CN" }
@@ -918,6 +942,24 @@ WidgetMetadata = {
         { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
         { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
         { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "历史", value: "历史" }, { title: "传记", value: "传记" }, { title: "自然", value: "自然" }, { title: "社会", value: "社会" }, { title: "音乐", value: "音乐" }, { title: "体育", value: "体育" }, { title: "犯罪", value: "犯罪" }, { title: "剧情", value: "剧情" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      // 无 id 字段：functionId 由宿主按标题 MD5 派生（最新·动漫
+      // = 1a09e4529e67e73c7fafc84f3fb2f1ff），Danf 首页行按此绑定，
+      // 标题逐字不可改。
+      title: "最新·动漫",
+      description: "最新动漫合并榜（Bangumi+TMDB+豆瓣管道预构建），支持按国漫/日漫/剧场版、来源、连载/完结筛选与时间/评分/热度排序",
+      functionName: "loadMergedLatestAnime",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "国漫", value: "cn" }, { title: "日漫", value: "jp" }, { title: "剧场版", value: "theater" }] },
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（Bangumi+TMDB+豆瓣）", value: "all" }, { title: "Bangumi", value: "bangumi" }, { title: "TMDB", value: "tmdb" }, { title: "豆瓣", value: "douban" }] },
+        { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
+        { name: "sort", title: "排序", type: "enumeration", value: "time_desc", enumOptions: [{ title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "评分最高", value: "rating" }, { title: "热度优先", value: "heat" }] },
         { name: "page", title: "页码", type: "page", startPage: 1 },
         { name: "language", title: "语言", type: "language", value: "zh-CN" }
       ]
@@ -1893,6 +1935,9 @@ const TmdbInfo = {
     const exposeAiring = !!(opts && opts.exposeAiring);
     const exposeOrigin = !!(opts && opts.exposeOrigin);
     const exposeHeat = !!(opts && opts.exposeHeat);
+    // opts.fullDate（最新栏目专用，2027-01-02 用户定）：副标题日期写
+    // YYYY-MM-DD 完整日期；只有年月/年-only 垫日期降级年月，不编日。
+    const fullDate = !!(opts && opts.fullDate);
     const jobs = [];
     for (const it of items) {
       if (!it) continue;
@@ -1911,7 +1956,7 @@ const TmdbInfo = {
         const mr = Number(it.rating) > 0 ? Math.round(Number(it.rating) * 10) / 10 : 0;
         const mdate = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(it.releaseDate || ""));
         if (mdate) {
-          it.subtitle = mdate[1] + "-" + mdate[2] + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
+          it.subtitle = (fullDate && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate) : mdate[1] + "-" + mdate[2]) + (mr > 0 ? "  ★" + mr.toFixed(1) : "");
           // 首页 meta 日期通道：简介补首播行（url 条目 releaseDate 可能到不了模板）
           if (!/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
             it.description = "首播：" + String(it.releaseDate) + (it.description ? "\n" + it.description : "");
@@ -1931,7 +1976,7 @@ const TmdbInfo = {
           .replace(/^(\d+)(集|期|话)(?=\s★|$)/g, (m, n, unit) => normEnded("", n, unit));
       } else {
         const fst = parseEpisodeState(it.durationText) || {};
-        const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? String(it.releaseDate).slice(0, 7) : "";
+        const fym = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) && !/-01-01$/.test(String(it.releaseDate)) ? (fullDate ? String(it.releaseDate) : String(it.releaseDate).slice(0, 7)) : "";
         const fu = fst.unit && fst.unit !== "集" ? fst.unit : "";
         let fseg = "";
         if (fst.ended && fst.total > 0) fseg = "全" + fst.total + fu;
@@ -2055,7 +2100,7 @@ const TmdbInfo = {
         // （用户只要求去「集」）；SxxEyy 原样。集数段与右上药丸 durationText 分开算
         // （药丸仍用「更新至N集/全N集/共N集」旧形态，见 EXPERIENCE 13.21 待确认问题）。
         // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关。
-        const ym = airDate ? airDate.slice(0, 7) : "";
+        const ym = airDate ? (fullDate && !/-01-01$/.test(airDate) ? airDate : airDate.slice(0, 7)) : "";
         const u = unit === "集" ? "" : unit;
         let epSeg = "";
         if (ended) { const t = Math.max(total, cur); if (t > 0) epSeg = "全" + t + u; }
@@ -2218,7 +2263,7 @@ async function loadDouban(params = {}) {
       ...(params._exposeHeat ? { _voteCount: Number(raw.voteCount || raw.vote_count) || 0, _popularity: Number(raw.popularity) || 0 } : {}),
       ...(episodeText ? { durationText: episodeText } : {}) };
   }).filter(Boolean);
-  return TmdbInfo.apply(airingItems, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat });
+  return TmdbInfo.apply(airingItems, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat, fullDate: !!params._fullDate || params.sort_type === "recent" || params.sort_type === "updated" });
 }
 
 /**
@@ -2398,6 +2443,7 @@ function toUpcomingItem(item) {
   if (item.platform) out.platform = item.platform;
   if (typeof item.wishCount === "number" && item.wishCount > 0) out.wishCount = item.wishCount;
   if (item.region) out.region = item.region;
+  out.source = item.source === "tmdb" ? "tmdb" : "douban";
   if (item.doubanId) out.doubanId = String(item.doubanId);
   return out;
 }
@@ -2431,7 +2477,7 @@ function toUpcomingAiringItem(item) {
   const ud = /^(\d{4})-(\d{2})-\d{2}$/.exec(String(item.releaseDate || ""));
   if (ud) {
     const ur = Number(item.rating) > 0 ? Math.round(Number(item.rating) * 10) / 10 : 0;
-    base.subtitle = ud[1] + "-" + ud[2] + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
+    base.subtitle = String(item.releaseDate) + (ur > 0 ? "  ★" + ur.toFixed(1) : "");
   }
   return base;
 }
@@ -2445,10 +2491,26 @@ async function loadUpcoming(params = {}) {
   if (data === Utils.emptyTips) return data;
 
   let items = (data.items || []).slice();
+  // 来源筛选：豆瓣主源 / TMDB 补充源（旧数据无 source 字段按豆瓣算）
+  const source = String(params.source || "all");
+  if (source !== "all") {
+    items = items.filter(item => (item.source === "tmdb" ? "tmdb" : "douban") === source);
+  }
   // 地区筛选：按播出地区归组
   const region = String(params.region || "all");
   if (region !== "all") {
     items = items.filter(item => upcomingGroupRegion(item.region) === region);
+  }
+  // 分类筛选：剧集/电影按 mediaType，纪录片/动漫按 genreTitle 命中
+  // （纪录片与动漫新片保留入榜，靠此筛选单独看）
+  const category = String(params.category || "all");
+  if (category !== "all") {
+    items = items.filter(item => {
+      const genres = String(item.genreTitle || "").split(",").map(g => g.trim());
+      if (category === "documentary") return genres.includes("纪录片");
+      if (category === "anime") return genres.includes("动画") || genres.includes("动漫");
+      return item.mediaType === category;
+    });
   }
   // 类型筛选：genreTitle 是逗号拼接的多个类型，命中其一即可
   const genre = String(params.genre || "all");
@@ -3224,7 +3286,7 @@ async function loadGenreRank(params = {}) {
     delete it._date;
     if (!params._exposeHeat) { delete it._popularity; delete it._voteCount; }
   }
-  return TmdbInfo.apply(items, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat });
+  return TmdbInfo.apply(items, { exposeAiring: !!params._exposeAiring, exposeOrigin: !!params._exposeOrigin, exposeHeat: !!params._exposeHeat, fullDate: sortRule === "time" });
 }
 
 
@@ -3750,6 +3812,177 @@ async function loadMergedTopDocumentary(params = {}) {
   }), reshape.sort).map(function (x) { return x.raw; });
   var pageItems = sortedRaw.slice((page - 1) * 40, page * 40).map(mapItem);
   var enriched = await TmdbInfo.apply(pageItems, { exposeAiring: true, exposeHeat: true });
+  return __pfStripInternal(enriched);
+}
+
+// 最新·动漫合并入口（Danf V2）：管道预构建 data/anime-latest.json
+// （raw 优先、jsDelivr 兜底，Utils.fetch 同其它管道文件），schema 与
+// 高分纪录片同款 { generated_at, total, counts,
+// sources: { bangumi: [], tmdb: [], douban: [] }, items: [] }，
+// item 轻量字段 { tmdbId, id, title, mediaType, releaseDate,
+// genreTitle, rating, posterPath, backdropPath, description, origin,
+// episodeText?, ended/status?, voteCount/popularity? }。
+// all 用管道合并序 items（缺失时本地交错合并三源），单源用 sources
+// （sources 缺失时按 items 的 source/sources 标签过滤，单源为空返空
+// 不冒充）；地区/状态过滤与排序在全量上做完再按页切 40，只富集当页
+// （首页=page1），副标题年月日 fullDate。地区口径：国漫=出品含 CN
+// 或管道标签国漫/国产/中国，日漫=出品含 JP 或标签日漫/日本，
+// 剧场版=movie 或标签剧场（国漫/日漫剧场版可同时命中两筛，同
+// __pfRegionMatch 多国合拍口径）；origin 与标签皆不可得只进「全部」。
+// 状态：管道 ended/status 可得时全量预过滤只富集当页，剧场版 movie
+// 视为完结；tv 状态不可得或 heat 无管道热度值时才全量富集后
+// 过滤/排序切页（仅分类页选状态/热度时发生，同高分纪录片）。
+// 文件拉不到/全空回退 TMDB discover 动画（tv+movie，genre 16，
+// 时间倒序；地区 cn/jp 服务端 origin 过滤，剧场版只取 movie）；
+// 回退只有 TMDB 一源，source=bangumi/douban 时返空+说明不冒充。
+function __pfAnimeEndedOf(raw) {
+  if (!raw) return null;
+  if (typeof raw.ended === "boolean") return raw.ended;
+  var s = String(raw.status || "");
+  if (/^(Ended|Canceled|完结|已完结)$/i.test(s)) return true;
+  if (/^(Returning Series|In Production|连载|更新中)$/i.test(s)) return false;
+  if (raw.mediaType === "movie") return true;
+  return null;
+}
+function __pfAnimeRegionMatch(raw, region) {
+  if (!region || region === "all") return true;
+  if (!raw) return false;
+  var tag = String(raw.region || raw.category || raw.animeType || raw.kind || "");
+  var originRaw = Array.isArray(raw.origin) ? raw.origin : (Array.isArray(raw.origin_country) ? raw.origin_country : []);
+  var origin = originRaw.map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean);
+  if (region === "theater") return raw.mediaType === "movie" || /剧场/.test(tag);
+  if (region === "cn") return origin.includes("CN") || tag === "cn" || /国漫|国产|中国/.test(tag);
+  if (region === "jp") return origin.includes("JP") || tag === "jp" || /日漫|日本/.test(tag);
+  return true;
+}
+function __pfAnimeSourceMatch(raw, src) {
+  var tags = [];
+  if (raw && typeof raw.source === "string") tags.push(raw.source);
+  if (raw && Array.isArray(raw.sources)) tags = tags.concat(raw.sources);
+  return tags.some(function (t) {
+    var v = String(t || "").toLowerCase();
+    return v === src || (src === "douban" && v === "豆瓣");
+  });
+}
+async function __pfLatestAnimeFallback(page, region, src, status, sort) {
+  if (src === "bangumi" || src === "douban") {
+    return page === 1 ? [{ id: "empty", type: "text", title: "最新·动漫数据暂不可用", description: "管道文件拉取失败，该来源暂无回退数据" }] : [];
+  }
+  var mediaTypes = region === "theater" ? ["movie"] : ["tv", "movie"];
+  var fetchRegion = region === "cn" ? "cn" : region === "jp" ? "jp" : "all";
+  var sortRule = sort === "heat" ? "popularity" : "time";
+  var lists = await Promise.all(mediaTypes.map(function (mt) {
+    return fetchGenreRank(mt, "animation", fetchRegion, sortRule, page, "all", "", {}).catch(function () { return []; });
+  }));
+  var seen = new Set(), pool = [];
+  lists.forEach(function (list) {
+    (list || []).forEach(function (it) {
+      if (!it || !it.title || seen.has(it.id)) return;
+      seen.add(it.id);
+      delete it._date;
+      pool.push(it);
+    });
+  });
+  if (!pool.length) return page === 1 ? Utils.emptyTips : [];
+  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true, fullDate: true };
+  if (status !== "all") {
+    var enriched = await TmdbInfo.apply(pool, applyOpts);
+    enriched.forEach(function (it) { if (it.mediaType === "movie") it._ended = true; });
+    var filtered = enriched.filter(function (it) { return __pfStatusMatch(it, status); });
+    return __pfStripInternal(__pfSortMerged(filtered, sort).slice(0, 40));
+  }
+  var pageItems = __pfSortMerged(pool, sort).slice(0, 40);
+  return __pfStripInternal(await TmdbInfo.apply(pageItems, applyOpts));
+}
+async function loadMergedLatestAnime(params = {}) {
+  var page = Math.max(1, parseInt(params.page, 10) || 1);
+  var region = __pfRegionOf(params, ["all", "cn", "jp", "theater"]);
+  var src = ["all", "bangumi", "tmdb", "douban"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
+  var status = ["all", "airing", "ended"].includes(String(params.status || "all")) ? String(params.status || "all") : "all";
+  var sort = ["time_desc", "time_asc", "rating", "heat"].includes(String(params.sort || "time_desc")) ? String(params.sort || "time_desc") : "time_desc";
+  var data = await Utils.fetch("anime-latest.json");
+  var sources = (data && typeof data === "object" && !Array.isArray(data) && data.sources) || {};
+  var bangumiList = Array.isArray(sources.bangumi) ? sources.bangumi : [];
+  var tmdbList = Array.isArray(sources.tmdb) ? sources.tmdb : [];
+  var doubanList = Array.isArray(sources.douban) ? sources.douban : [];
+  var mergedList = (data && Array.isArray(data.items)) ? data.items : [];
+  if (!mergedList.length && !bangumiList.length && !tmdbList.length && !doubanList.length) {
+    return __pfLatestAnimeFallback(page, region, src, status, sort);
+  }
+  var rawList;
+  if (src === "all") {
+    rawList = mergedList.length ? mergedList
+      : __pfMergeLists([bangumiList, tmdbList, doubanList], bangumiList.length + tmdbList.length + doubanList.length);
+  } else if (Array.isArray(sources[src])) {
+    rawList = sources[src];
+  } else {
+    rawList = mergedList.filter(function (raw) { return __pfAnimeSourceMatch(raw, src); });
+  }
+  var seen = new Set(), valid = [];
+  for (var i = 0; i < rawList.length; i++) {
+    var raw = rawList[i];
+    if (!raw || !raw.title) continue;
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    var mediaType = raw.mediaType === "movie" ? "movie" : raw.mediaType === "tv" ? "tv" : "";
+    if (!id || !mediaType) continue;
+    var key = mediaType + "." + id;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (!__pfAnimeRegionMatch(raw, region)) continue;
+    valid.push(raw);
+  }
+  var mapItem = function (raw) {
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    var date = String(raw.releaseDate || raw.updateDate || raw.lastUpdateDate || "");
+    var premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    var desc = String(raw.description || "");
+    if (premiere && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(desc)) desc = [premiere, desc].filter(Boolean).join("\n");
+    var originRaw = Array.isArray(raw.origin) ? raw.origin : (Array.isArray(raw.origin_country) ? raw.origin_country : []);
+    return {
+      id: "tmdb:" + raw.mediaType + ":" + id, link: "tmdb:" + raw.mediaType + ":" + id,
+      type: "url", mediaType: raw.mediaType, title: raw.title,
+      genreTitle: raw.genreTitle || "动画", releaseDate: date,
+      description: desc,
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: Number(raw.rating) > 0 ? Math.round(Number(raw.rating) * 10) / 10 : 0,
+      ...(raw.doubanRating ? { doubanRating: raw.doubanRating } : {}),
+      ...(raw.episodeText ? { durationText: raw.episodeText } : {}),
+      _ended: __pfAnimeEndedOf(raw), _lastAir: "", _seasonPremiere: "",
+      _origin: originRaw.map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean),
+      _voteCount: Number(raw.voteCount || raw.vote_count) || 0,
+      _popularity: Number(raw.popularity) || 0
+    };
+  };
+  var applyOpts = { exposeAiring: true, exposeOrigin: true, exposeHeat: true, fullDate: true };
+  var statusKnown = valid.every(function (raw) { return __pfAnimeEndedOf(raw) !== null; });
+  var heatKnown = valid.some(function (raw) { return (Number(raw.voteCount || raw.vote_count) || 0) > 0 || (Number(raw.popularity) || 0) > 0; });
+  if ((status !== "all" && !statusKnown) || (sort === "heat" && !heatKnown)) {
+    var presetEnded = {};
+    valid.forEach(function (raw) { presetEnded[raw.mediaType + "." + (Math.floor(Number(raw.tmdbId || raw.id)) || 0)] = __pfAnimeEndedOf(raw); });
+    var allItems = await TmdbInfo.apply(valid.map(mapItem), applyOpts);
+    allItems.forEach(function (it) {
+      // apply 预置 _ended=null 覆盖管道预置：富集失败/movie 时恢复
+      // 管道状态，movie 恒完结（剧场版进「完结」筛选）。
+      var preset = presetEnded[it.mediaType + "." + String(it.id).split(":").pop()];
+      if (it._ended === null && preset !== null && preset !== undefined) it._ended = preset;
+      if (it.mediaType === "movie") it._ended = true;
+    });
+    var filtered = allItems.filter(function (it) { return __pfStatusMatch(it, status); });
+    return __pfStripInternal(__pfSortMerged(filtered, sort).slice((page - 1) * 40, page * 40));
+  }
+  var pool = status === "all" ? valid : valid.filter(function (raw) {
+    return __pfStatusMatch({ _ended: __pfAnimeEndedOf(raw) }, status);
+  });
+  var sortedRaw = __pfSortMerged(pool.map(function (raw) {
+    return {
+      raw: raw, rating: Number(raw.rating) || 0,
+      releaseDate: String(raw.releaseDate || raw.updateDate || raw.lastUpdateDate || ""),
+      _voteCount: Number(raw.voteCount || raw.vote_count) || 0,
+      _popularity: Number(raw.popularity) || 0
+    };
+  }), sort).map(function (x) { return x.raw; });
+  var pageItems = sortedRaw.slice((page - 1) * 40, page * 40).map(mapItem);
+  var enriched = await TmdbInfo.apply(pageItems, applyOpts);
   return __pfStripInternal(enriched);
 }
 
