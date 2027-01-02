@@ -12,8 +12,8 @@
       "id": "rex.platform.patched",
       "requiredVersion": "0.0.1",
       "title": "平台剧场（角标补丁版）",
-      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform.patched.2235.js",
-      "version": "2.2.35"
+      "url": "https://raw.githubusercontent.com/q1azq1a/catpaw/main/rex.platform.patched.2236.js",
+      "version": "2.2.36"
     }
   ]
 }
