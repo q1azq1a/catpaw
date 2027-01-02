@@ -16,7 +16,7 @@ var WidgetMetadata = {
     title: "终极聚合（角标补丁版）",
     description: "动漫、影剧、综艺、流行风向与平台分流一网打尽（角标补丁版，基于上游 1.4.0：补 TMDB 总集数/当前集数/评分，列表副标题剧集年月+集数、电影年月+评分；Danf 维护，fork 自 MakkaPakka518）",
     author: "Danf",
-    version: "1.4.21",
+    version: "1.4.22",
     requiredVersion: "0.0.1",
     site: "https://t.me/MakkaPakkaOvO",
 
@@ -1657,7 +1657,10 @@ const UltimeInfo = {
     // 首页模板副标题另走 metaText「年月·类型」，与 subtitle 无关；durationText
     // （右上角集数药丸）与 genreTitle（★评分/总N集 tag）保持原口径不动
     // （dur 仍为「更新至N集」/「全N集」/「共N集」）。
-    const dateStr = typeof info.firstAir === "string" && /^\d{4}-\d{2}-\d{2}/.test(info.firstAir) ? info.firstAir.slice(0, 10) : "";
+    // 副标题日期统一最新季时间（2027-01-02 用户定）：多季剧取最新季首播日
+    // （seasonPremiere），只往后取；单季/电影保持首播日。releaseDate 同源。
+    let dateStr = typeof info.firstAir === "string" && /^\d{4}-\d{2}-\d{2}/.test(info.firstAir) ? info.firstAir.slice(0, 10) : "";
+    if (mediaType === "tv" && /^\d{4}-\d{2}-\d{2}$/.test(String(info.seasonPremiere || "")) && String(info.seasonPremiere) > dateStr) dateStr = String(info.seasonPremiere);
     const ym = dateStr ? dateStr.slice(0, 7) : "";
     const rTxt = rating > 0 ? "★" + rating.toFixed(1) : "";
     let subtitle = "";
@@ -1677,7 +1680,7 @@ const UltimeInfo = {
       title: info.title,
       description: [dur, dateStr ? "首播：" + dateStr : "", mediaType === "tv" && this.newSeasonDate(info) ? "新季：" + this.newSeasonDate(info) : "", info.overview || ""].filter(Boolean).join("\n"),
       genreTitle: gt,
-      releaseDate: info.firstAir,
+      releaseDate: dateStr || info.firstAir,
       posterPath: info.poster,
       backdropPath: info.backdrop,
       rating: rating

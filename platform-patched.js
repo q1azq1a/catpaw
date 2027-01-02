@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.37",
+  version: "2.2.38",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -1946,10 +1946,16 @@ const TmdbInfo = {
         const rdFull = /^\d{4}-\d{2}-\d{2}$/.test(String(it.releaseDate || "")) ? String(it.releaseDate) : "";
         const faFull = /^\d{4}-\d{2}-\d{2}$/.test(String(info.firstAir || "")) ? String(info.firstAir) : "";
         // -01-01 是年-only 垫日期：TMDB 有真实首播日时优先用真实日期纠正月份
-        const airDate = (rdFull && !/-01-01$/.test(rdFull)) ? rdFull : (faFull || rdFull);
+        let airDate = (rdFull && !/-01-01$/.test(rdFull)) ? rdFull : (faFull || rdFull);
+        // 副标题日期统一最新季时间（2027-01-02 用户定，全行全模块）：多季剧取
+        // 最新季首播日（seasonPremiere，detail 已有、缓存 v8 已存，不升缓存键），
+        // 如法律与秩序 S28 显 2026-10 而非 1999-09；单季/无季数据保持首播日。
+        // 只往后取（max），防季数据异常把日期改早。releaseDate/首播行/副标题年月同源。
+        const spFull = /^\d{4}-\d{2}-\d{2}$/.test(String(info.seasonPremiere || "")) ? String(info.seasonPremiere) : "";
+        if (spFull && spFull > airDate) airDate = spFull;
         if (airDate && airDate !== rdFull) it.releaseDate = airDate;
-        if (airDate && /首播[:：]\s*\d{4}-01-01/.test(String(it.description || "")) && !/-01-01$/.test(airDate)) {
-          it.description = String(it.description).replace(/首播[:：]\s*\d{4}-01-01/, "首播：" + airDate);
+        if (airDate && /首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
+          it.description = String(it.description).replace(/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/, "首播：" + airDate);
         }
         if (airDate && !/首播[:：]\s*\d{4}-\d{1,2}-\d{1,2}/.test(String(it.description || ""))) {
           const lines = typeof it.description === "string" && it.description ? it.description.split("\n") : [];

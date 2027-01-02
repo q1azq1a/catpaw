@@ -16,7 +16,7 @@
 var WidgetMetadata = {
     id: "rex.dmghg",
     title: "动漫共和国",
-    version: "2.2.30",
+    version: "2.2.31",
     requiredVersion: "0.0.7",
     contentType: "video",
     detailCacheDuration: 600,
@@ -1321,6 +1321,10 @@ function buildTmdbItem(base, m, airing) {
         else if (base.coverUrl) item.backdropPath = base.coverUrl;
     }
     var air = String(m.first_air_date || "").trim();
+    // 副标题日期统一最新季时间（2027-01-02 用户定）：多季取最新季首播日
+    // （seasonPremiere），只往后取；releaseDate/首播行/首播年月tag/列表副标题同源。
+    var spAir = String(m.seasonPremiere || "").trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(spAir) && spAir > air) air = spAir;
     if (/^\d{4}-\d{2}-\d{2}$/.test(air)) item.releaseDate = air;
     // TMDB 评分 (v2.2.6): rating 字段供 App 卡片评分位渲染; vote_average=0 表示尚无评分,
     // 不伪造不显示。副标题形态分开关:
@@ -1844,6 +1848,10 @@ async function loadAiringDetail(mediaType, tmdbId, upstreamId) {
         if (info.poster_path) item.posterPath = String(info.poster_path);
         if (info.backdrop_path) item.backdropPath = String(info.backdrop_path);
         var air = String(info.first_air_date || info.release_date || "");
+        if ((mediaType || "tv") !== "movie") {
+            var spD = tmdbSeasonFields(info).seasonPremiere;
+            if (/^\d{4}-\d{2}-\d{2}$/.test(spD) && spD > air) air = spD;
+        }
         if (/^\d{4}-\d{2}-\d{2}$/.test(air)) item.releaseDate = air;
         if (typeof info.vote_average === "number" && info.vote_average > 0) item.rating = Math.round(info.vote_average * 10) / 10;
         var desc = stripHtml(info.overview);
@@ -1888,7 +1896,9 @@ async function loadAiringDetail(mediaType, tmdbId, upstreamId) {
             if (c && c.id === Number(tmdbId)) {
                 if (c.posterPath) item.posterPath = c.posterPath;
                 if (c.backdropPath) item.backdropPath = c.backdropPath;
-                if (/^\d{4}-\d{2}-\d{2}$/.test(String(c.firstAirDate || ""))) item.releaseDate = c.firstAirDate;
+                var cAir = String(c.firstAirDate || "");
+                if (/^\d{4}-\d{2}-\d{2}$/.test(String(c.seasonPremiere || "")) && String(c.seasonPremiere) > cAir) cAir = String(c.seasonPremiere);
+                if (/^\d{4}-\d{2}-\d{2}$/.test(cAir)) item.releaseDate = cAir;
                 if (Number(c.rating) > 0) item.rating = Math.round(Number(c.rating) * 10) / 10;
                 if (c.overview) item.description = String(c.overview);
             } else if (s.pic) item.coverUrl = String(s.pic);
