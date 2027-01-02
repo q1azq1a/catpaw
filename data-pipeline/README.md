@@ -213,8 +213,8 @@ python3 build_lists.py --only anime               # 主流程单跑（全跑自�
 
 # IMDb Most Popular TV/Movies（build_lists.py --only imdb）
 
-产出 `data/imdb-popular.json` — `{generated_at, source, tv:[100],
-movies:[100]}`，条目含 `rank / imdbId / sourceTitle / year /
+产出 `data/imdb-popular.json` — `{generated_at, source, tv:[50],
+movies:[50]}`，条目含 `rank / imdbId / sourceTitle / year /
 imdbRating / imdbVotes` + TMDB 回填 `tmdbId / id / title（中文名）/
 releaseDate / posterPath / backdropPath / genreTitle / genreIds /
 origin / rating / voteCount`（`rating` 为 TMDB 分，IMDb 分在
@@ -222,7 +222,7 @@ origin / rating / voteCount`（`rating` 为 TMDB 分，IMDb 分在
 
 数据源：GraphQL `https://api.graphql.imdb.com/` 的
 `chartTitles(chart:{chartType:MOST_POPULAR_TV_SHOWS /
-MOST_POPULAR_MOVIES}, first:100)`，头 `x-imdb-client-name:
+MOST_POPULAR_MOVIES}, first:50)`，头 `x-imdb-client-name:
 imdb-web-next`。IMDb 官方数据集只有评分/票数、无热度榜，Most
 Popular 只能走此接口；其响应 `extensions.disclaimer` 明确限制
 公开/商业/非私人使用，本管线仅个人非商业用途，公开分发前须自行
@@ -232,7 +232,7 @@ TMDB 匹配走 `find/{imdb_id}?external_source=imdb_id` 精确匹配
 （不做标题模糊搜）；movie 结果缺 `origin_country` 时补一次
 detail（`production_countries` 兜底）。缓存与标题匹配共用
 `data/tmdb-cache.json`（键 `imdb|<tt号>`）：命中不重查、未命中
-7 天内不重查、`--rematch` 强制。任一榜抓取失败或解析 <50 条整源
+7 天内不重查、`--rematch` 强制。任一榜抓取失败或解析 <25 条整源
 失败、保留上一版并计入 `pipeline-status.json`。无 TMDB key 时
 源字段照常落盘、`tmdbId` 为空。`config/ranking.json` 的 `hot`
 权重为豆瓣 45 / IMDb 35 / TMDB 20（与 `top` 一致）。

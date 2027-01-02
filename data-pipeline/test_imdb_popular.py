@@ -79,7 +79,7 @@ class TestParseChart(unittest.TestCase):
         self.assertEqual(captured["headers"]["x-imdb-client-name"],
                          "imdb-web-next")
         self.assertIn("chartTitles(chart: {chartType: MOST_POPULAR_TV_SHOWS}"
-                      ", first: 100)", captured["payload"]["query"])
+                      ", first: 50)", captured["payload"]["query"])
 
 
 class TestBuildImdb(unittest.TestCase):

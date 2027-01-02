@@ -18,7 +18,7 @@ fetchRecentHot）的同名 JSON，托管到自有仓库后把模块的数据基�
   - Bangumi：https://bgm.tv/anime/browser?sort=trends（近期注目/trends）。
   - IMDb Most Popular TV/Movies：GraphQL https://api.graphql.imdb.com/
     chartTitles(chart:{chartType:MOST_POPULAR_TV_SHOWS /
-    MOST_POPULAR_MOVIES}, first:100)，头 x-imdb-client-name:
+    MOST_POPULAR_MOVIES}, first:50)，头 x-imdb-client-name:
     imdb-web-next（IMDb 网页端自身调用的接口）。IMDb 官方数据集
     （datasets.imdbws.com）只有评分/票数、没有热度榜，Most Popular
     只能走此 GraphQL；其响应 extensions.disclaimer 明确限制公开/
@@ -46,6 +46,7 @@ anigamer-status.json）。骨朵按分类粒度兜底：单个分类失败时该
   python3 build_lists.py --only top      # 只跑高分三榜（build_top_lists.py）
   python3 build_lists.py --only anime    # 只跑最新·动漫（build_anime_latest.py）
   python3 build_lists.py --only imdb     # 只跑 IMDb Most Popular TV/Movies
+  python3 build_lists.py --only hotdoc   # 只跑热门纪录片 IMDb/TMDB 近1年源
   TMDB_API_KEY=xxxx python3 build_lists.py --out /path/to/data
 退出码：全部成功 0；任一源失败（已保留上一版）1，方便定时任务告警。
 仅用标准库，Python 3.9+。
@@ -207,7 +208,8 @@ class TmdbMatcher:
         self.rematch = rematch
         self.cache_path = cache_path
         self.cache: dict = load_previous(cache_path) or {}
-        self.stats = {"matched": 0, "cached": 0, "unmatched": 0, "skipped": 0}
+        self.stats = {"matched": 0, "cached": 0, "unmatched": 0, "skipped": 0,
+                      "detail_fetched": 0, "detail_cached": 0}
 
     def _tmdb_get(self, path: str, params: dict | None = None) -> dict:
         params = {"language": "zh-CN", **(params or {})}
@@ -438,6 +440,64 @@ class TmdbMatcher:
         self._apply(item, record)
         self.stats["matched"] += 1
         return item
+
+    def tv_detail(self, tmdb_id: int) -> dict | None:
+        """TMDB tv detail 增量缓存（热门纪录片最新季筛选专用）。
+
+        缓存键 docdetail|tv|<id> 与匹配缓存共用 tmdb-cache.json，
+        14 天内命中不重查；请求失败时有旧缓存用旧缓存、无则 None
+        （调用方据此过滤，不把未知最新季冒充近1年）。
+        """
+        if not self.enabled or not tmdb_id:
+            return None
+        cache_key = f"docdetail|tv|{tmdb_id}"
+        hit = self.cache.get(cache_key)
+        if hit and not self.rematch:
+            try:
+                fresh = datetime.fromisoformat(hit.get("checked_at") or "") \
+                    > datetime.now(TZ) - timedelta(days=14)
+            except ValueError:
+                fresh = False
+            if fresh:
+                self.stats["detail_cached"] += 1
+                return hit
+        try:
+            detail = self._tmdb_get(f"tv/{tmdb_id}")
+        except FetchError:
+            return hit
+        seasons = [x for x in (detail.get("seasons") or [])
+                   if int(x.get("season_number") or 0) > 0
+                   and re.fullmatch(r"\d{4}-\d{2}-\d{2}",
+                                    str(x.get("air_date") or ""))]
+        latest = max(seasons, key=lambda x: x["air_date"], default=None)
+        genre_ids = [int(g.get("id")) for g in (detail.get("genres") or [])
+                     if g.get("id")]
+        record = {
+            "tmdbId": tmdb_id,
+            "mediaType": "tv",
+            "title": detail.get("name") or detail.get("original_name") or "",
+            "releaseDate": detail.get("first_air_date") or "",
+            "latestSeasonDate": (latest or {}).get("air_date") or "",
+            "latestSeasonNumber": (latest or {}).get("season_number"),
+            "lastAirDate": ((detail.get("last_episode_to_air") or {})
+                            .get("air_date") or ""),
+            "status": detail.get("status") or "",
+            "posterPath": detail.get("poster_path") or "",
+            "backdropPath": detail.get("backdrop_path") or "",
+            "rating": detail.get("vote_average") or None,
+            "voteCount": detail.get("vote_count") or None,
+            "popularity": detail.get("popularity") or None,
+            "genreIds": genre_ids,
+            "genreTitle": ",".join(TMDB_GENRES[g] for g in genre_ids
+                                   if g in TMDB_GENRES),
+            "origin": [str(c).upper() for c in
+                       (detail.get("origin_country") or []) if c],
+            "description": detail.get("overview") or "",
+            "checked_at": now_iso(),
+        }
+        self.cache[cache_key] = record
+        self.stats["detail_fetched"] += 1
+        return record
 
     def save_cache(self) -> None:
         if self.enabled:
@@ -769,8 +829,8 @@ IMDB_CHARTS = {  # 输出键 -> (chartType, mediaType)
     "tv": ("MOST_POPULAR_TV_SHOWS", "tv"),
     "movies": ("MOST_POPULAR_MOVIES", "movie"),
 }
-IMDB_CHART_FIRST = 100
-IMDB_CHART_MIN = 50  # first=100，解析不足半数视为接口异常，保留上一版
+IMDB_CHART_FIRST = 50
+IMDB_CHART_MIN = 25  # first=50，解析不足半数视为接口异常，保留上一版
 IMDB_QUERY = (
     "query { chartTitles(chart: {chartType: %s}, first: %d) { edges { node {"
     " id titleText { text } releaseYear { year }"
@@ -822,7 +882,7 @@ def fetch_imdb_chart(chart_type: str) -> list[dict]:
 
 
 def build_imdb(matcher: TmdbMatcher, previous: dict | None) -> dict:
-    """tv/movies 两榜各 100 条；任一榜抓取/校验失败整源抛错，
+    """tv/movies 两榜各 50 条；任一榜抓取/校验失败整源抛错，
     由主流程保留上一版 imdb-popular.json（不半新半旧）。"""
     out: dict[str, list] = {}
     for key, (chart_type, media_type) in IMDB_CHARTS.items():
@@ -847,22 +907,196 @@ def build_imdb(matcher: TmdbMatcher, previous: dict | None) -> dict:
     return {
         "generated_at": now_iso(),
         "source": ("IMDb Most Popular TV/Movies（api.graphql.imdb.com "
-                   "chartTitles，first=100）"),
+                   "chartTitles，first=50）"),
         "tv": out["tv"],
         "movies": out["movies"],
     }
 
 
+
+# ------------------------------------------------- 热门纪录片三源 ----
+# 豆瓣源由模块读 douban-hot.json；此处管道缓存 IMDb/TMDB 两源，
+# 均只留剧集纪录片且最新季首播在近 365 天内。IMDb 用
+# advancedTitleSearch（tvSeries/tvMiniSeries + Documentary，
+# POPULARITY ASC 即热度名次升序）取候选 100，TMDB find 精确匹配后
+# 以 TMDB genre 99 + detail 最新季日期过滤；TMDB 用 discover/tv
+# genre99 + air_date 近1年窗口按 popularity 取候选，同样 detail 过滤。
+# 匹配与 detail 均走 tmdb-cache.json 增量缓存；任一源不足 5 条整源
+# 抛错保留上一版 hot-documentary.json，模块无文件时回退豆瓣现行口径。
+HOTDOC_WINDOW_DAYS = 365
+HOTDOC_CAP = 40
+HOTDOC_MIN = 5
+HOTDOC_IMDB_FIRST = 100
+HOTDOC_WEIGHTS = {"douban": 45, "imdb": 35, "tmdb": 20}
+HOTDOC_QUERY = (
+    "query { advancedTitleSearch(first: %d, "
+    "sort: {sortBy: POPULARITY, sortOrder: ASC}, constraints: {"
+    "titleTypeConstraint: {anyTitleTypeIds: [\"tvSeries\", \"tvMiniSeries\"]}, "
+    "genreConstraint: {allGenreIds: [\"Documentary\"]}}) { total edges { node { "
+    "title { id titleText { text } releaseYear { year endYear } "
+    "titleType { text } ratingsSummary { aggregateRating voteCount } "
+    "genres { genres { text } } } } } } }"
+)
+
+
+def parse_imdb_documentary(payload: dict) -> list[dict]:
+    errors = payload.get("errors") or []
+    if errors:
+        msgs = "; ".join(str(e.get("message") or e) for e in errors[:3])
+        raise FetchError(f"IMDb GraphQL errors: {msgs}")
+    edges = ((payload.get("data") or {}).get("advancedTitleSearch")
+             or {}).get("edges")
+    if not isinstance(edges, list):
+        raise FetchError("IMDb GraphQL 响应缺 advancedTitleSearch.edges")
+    items, seen = [], set()
+    for edge in edges:
+        title = ((edge or {}).get("node") or {}).get("title") or {}
+        imdb_id = str(title.get("id") or "").strip()
+        name = str((title.get("titleText") or {}).get("text") or "").strip()
+        if not imdb_id or not name or imdb_id in seen:
+            continue
+        seen.add(imdb_id)
+        year = (title.get("releaseYear") or {}).get("year")
+        ratings = title.get("ratingsSummary") or {}
+        items.append({
+            "rank": len(items) + 1, "imdbId": imdb_id,
+            "sourceTitle": name,
+            "year": int(year) if isinstance(year, (int, float)) else None,
+            "imdbRating": ratings.get("aggregateRating"),
+            "imdbVotes": ratings.get("voteCount"),
+        })
+    return items
+
+
+def fetch_imdb_documentary() -> list[dict]:
+    payload = http_post_json(
+        IMDB_GRAPHQL_URL, {"query": HOTDOC_QUERY % HOTDOC_IMDB_FIRST},
+        headers={"x-imdb-client-name": "imdb-web-next"})
+    items = parse_imdb_documentary(payload)
+    if len(items) < HOTDOC_MIN:
+        raise FetchError(f"IMDb 纪录片候选仅 {len(items)} 条，疑似异常")
+    return items
+
+
+def _hotdoc_recent(detail: dict | None, cutoff: str, today: str) -> bool:
+    date = str((detail or {}).get("latestSeasonDate") or "")
+    return bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", date)
+                and cutoff <= date <= today)
+
+
+def _hotdoc_apply_detail(item: dict, detail: dict) -> dict:
+    for key in ("latestSeasonDate", "latestSeasonNumber", "lastAirDate",
+                "status", "genreIds", "genreTitle", "origin"):
+        if detail.get(key) not in (None, "", []):
+            item[key] = detail[key]
+    if detail.get("title"):
+        item["title"] = detail["title"]
+    if detail.get("releaseDate"):
+        item["releaseDate"] = detail["releaseDate"]
+    for key in ("posterPath", "backdropPath", "rating", "voteCount",
+                "popularity", "description"):
+        if detail.get(key):
+            item[key] = detail[key]
+            if key == "description":
+                item["overview"] = detail[key]
+    return item
+
+
+def build_hot_documentary(matcher: TmdbMatcher,
+                          previous: dict | None = None,
+                          today: str | None = None) -> dict:
+    if not matcher.enabled:
+        raise FetchError("热门纪录片需 TMDB key 做匹配与最新季筛选")
+    today_date = (datetime.strptime(today, "%Y-%m-%d").date()
+                  if today else datetime.now(TZ).date())
+    today = today_date.isoformat()
+    cutoff = (today_date - timedelta(days=HOTDOC_WINDOW_DAYS)).isoformat()
+
+    imdb_items, seen = [], set()
+    for raw in fetch_imdb_documentary():
+        if len(imdb_items) >= HOTDOC_CAP:
+            break
+        item = base_item(rank=raw["rank"], title=raw["sourceTitle"],
+                         media_type="tv")
+        item.update({"imdbId": raw["imdbId"], "year": raw["year"],
+                     "imdbRating": raw["imdbRating"],
+                     "imdbVotes": raw["imdbVotes"], "genreIds": [],
+                     "origin": [], "source": "imdb"})
+        before = (matcher.stats["matched"] + matcher.stats["unmatched"]
+                  + matcher.stats["detail_fetched"])
+        matcher.match_imdb(item)
+        tmdb_id = int(item.get("tmdbId") or 0)
+        if (item.get("mediaType") == "tv" and tmdb_id
+                and tmdb_id not in seen and item.get("posterPath")):
+            detail = matcher.tv_detail(tmdb_id)
+            if (detail and 99 in (detail.get("genreIds") or [])
+                    and _hotdoc_recent(detail, cutoff, today)):
+                seen.add(tmdb_id)
+                _hotdoc_apply_detail(item, detail)
+                item["rank"] = len(imdb_items) + 1
+                imdb_items.append(item)
+        if (matcher.stats["matched"] + matcher.stats["unmatched"]
+                + matcher.stats["detail_fetched"] > before):
+            time.sleep(REQUEST_DELAY / 2)
+
+    tmdb_items, seen = [], set()
+    for page in range(1, 4):
+        if len(tmdb_items) >= HOTDOC_CAP:
+            break
+        data = matcher._tmdb_get("discover/tv", {
+            "with_genres": "99", "sort_by": "popularity.desc",
+            "air_date.gte": cutoff, "air_date.lte": today,
+            "vote_count.gte": 10, "include_adult": "false",
+            "page": page})
+        for raw in data.get("results") or []:
+            if len(tmdb_items) >= HOTDOC_CAP:
+                break
+            tmdb_id = int(raw.get("id") or 0)
+            if not tmdb_id or tmdb_id in seen or not raw.get("poster_path"):
+                continue
+            seen.add(tmdb_id)
+            before = matcher.stats["detail_fetched"]
+            detail = matcher.tv_detail(tmdb_id)
+            if (detail and 99 in (detail.get("genreIds") or [])
+                    and _hotdoc_recent(detail, cutoff, today)):
+                item = base_item(rank=len(tmdb_items) + 1,
+                                 title=raw.get("name") or "", media_type="tv")
+                item.update({"tmdbId": tmdb_id, "id": tmdb_id,
+                             "source": "tmdb", "genreIds": [99],
+                             "origin": [str(c).upper() for c in
+                                        (raw.get("origin_country") or [])
+                                        if c]})
+                _hotdoc_apply_detail(item, detail)
+                tmdb_items.append(item)
+            if matcher.stats["detail_fetched"] > before:
+                time.sleep(REQUEST_DELAY / 2)
+
+    if len(imdb_items) < HOTDOC_MIN or len(tmdb_items) < HOTDOC_MIN:
+        raise FetchError(
+            f"热门纪录片近1年源不足：IMDb {len(imdb_items)} / "
+            f"TMDB {len(tmdb_items)}，保留上一版")
+    return {
+        "generated_at": now_iso(),
+        "source": ("IMDb advancedTitleSearch Documentary TV popularity + "
+                   "TMDB discover/tv genre99 air_date近1年；"
+                   "两源均以 TMDB detail 最新季首播近365天过滤"),
+        "window_days": HOTDOC_WINDOW_DAYS,
+        "weights": HOTDOC_WEIGHTS, "k": 10,
+        "counts": {"imdb": len(imdb_items), "tmdb": len(tmdb_items)},
+        "sources": {"imdb": imdb_items, "tmdb": tmdb_items},
+    }
+
+
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "top", "anime")
+SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "hotdoc", "top", "anime")
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="骨朵/动画疯/Bangumi/IMDb 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer,imdb,top,anime"
-                         "（imdb=IMDb Most Popular，top=高分三榜，anime=最新·动漫）")
+                    help="逗号分隔：guduo,bangumi,anigamer,imdb,hotdoc,top,anime"
+                         "（imdb=IMDb Most Popular，hotdoc=热门纪录片，top=高分三榜，anime=最新·动漫）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -941,6 +1175,11 @@ def main(argv: list[str] | None = None) -> int:
         run("imdb", "imdb-popular.json",
             lambda prev: build_imdb(matcher, prev),
             lambda p: {"tv": len(p["tv"]), "movies": len(p["movies"])})
+
+    if "hotdoc" in only:
+        run("hotdoc", "hot-documentary.json",
+            lambda prev: build_hot_documentary(matcher, prev),
+            lambda p: p["counts"])
 
     if "top" in only:
         # Danf V2 高分三榜预构建（top-tv/top-movies/top-documentary.json）：
