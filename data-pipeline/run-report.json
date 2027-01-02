@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-03T00:55:39+08:00",
+ "run_at": "2027-01-03T01:45:39+08:00",
  "tmdb_enabled": true,
  "products": {
   "mgtv-hot.json": {
@@ -13,7 +13,7 @@
      "matched_ratio": 0.5
     }
    },
-   "generated_at": "2027-01-03T00:55:39+08:00",
+   "generated_at": "2027-01-03T01:45:39+08:00",
    "status": "written",
    "reason": "ok",
    "bytes": 51548
@@ -21,8 +21,8 @@
   "qq-teaser.json": {
    "stats": {
     "tv": {
-     "count": 76,
-     "matched_ratio": 0.566
+     "count": 77,
+     "matched_ratio": 0.571
     },
     "movie": {
      "count": 77,
@@ -37,10 +37,10 @@
      "matched_ratio": 0.408
     }
    },
-   "generated_at": "2027-01-03T00:55:56+08:00",
+   "generated_at": "2027-01-03T01:45:57+08:00",
    "status": "written",
    "reason": "ok",
-   "bytes": 165702
+   "bytes": 166375
   },
   "theater-data.json": {
    "stats": {
@@ -60,16 +60,16 @@
     "萤火单元": 0,
     "迷雾剧场": 9
    },
-   "generated_at": "2027-01-03T00:55:56+08:00",
+   "generated_at": "2027-01-03T01:45:57+08:00",
    "status": "written",
    "reason": "ok",
    "bytes": 26295
   }
  },
  "tmdb_stats": {
-  "cache_hit": 457,
-  "searched": 8,
-  "matched": 227,
+  "cache_hit": 465,
+  "searched": 1,
+  "matched": 228,
   "unmatched": 238
  }
 }

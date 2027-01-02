@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T00:55:14+08:00",
+ "generated_at": "2027-01-03T01:42:39+08:00",
  "total": 400,
  "counts": {
   "tmdb_raw": 215,
@@ -26,12 +26,12 @@
   "imdb": 250,
   "imdb_unmatched": 1,
   "rrf_weights": {
-   "douban": 45,
-   "imdb": 35,
-   "tmdb": 20
+   "douban": 45.0,
+   "imdb": 35.0,
+   "tmdb": 20.0
   },
-  "rrf_k": 10,
-  "tmdb_bayes_m": 300,
+  "rrf_k": 10.0,
+  "tmdb_bayes_m": 300.0,
   "tmdb_pool_mean": 7.738,
   "rrf_union": 482,
   "rrf_candidate_tail": 0,

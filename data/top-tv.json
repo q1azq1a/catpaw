@@ -1,35 +1,35 @@
 {
- "generated_at": "2027-01-03T00:55:14+08:00",
- "total": 290,
+ "generated_at": "2027-01-03T01:42:39+08:00",
+ "total": 289,
  "counts": {
   "tmdb_raw": 250,
   "tmdb_genre_excluded": 144,
   "tmdb": 106,
   "douban_raw": 240,
-  "douban_merged": 134,
+  "douban_merged": 133,
   "douban_genre_excluded": 5,
-  "douban": 113,
+  "douban": 112,
   "douban_unmatched": 16,
-  "douban_match_rate": 0.881,
+  "douban_match_rate": 0.88,
   "imdb_raw": 250,
   "imdb": 167,
   "imdb_unmatched": 4,
   "tmdb_low_vote_excluded": 29,
   "rrf_weights": {
-   "douban": 45,
-   "imdb": 35,
-   "tmdb": 20
+   "douban": 45.0,
+   "imdb": 35.0,
+   "tmdb": 20.0
   },
-  "rrf_k": 10,
-  "tmdb_bayes_m": 300,
+  "rrf_k": 10.0,
+  "tmdb_bayes_m": 300.0,
   "tmdb_pool_mean": 8.564,
-  "rrf_union": 290,
+  "rrf_union": 289,
   "rrf_candidate_tail": 4,
   "rrf_candidate_total": 4,
-  "merged": 290,
+  "merged": 289,
   "region": {
    "US": 126,
-   "GB": 44,
+   "GB": 43,
    "KR": 29,
    "CN": 27,
    "IN": 19,
@@ -63,8 +63,8 @@
    "genreTitle": 0.99,
    "ended": 1.0,
    "lastAirDate": 0.993,
-   "_n": 290,
-   "_tv_n": 290
+   "_n": 289,
+   "_tv_n": 289
   }
  },
  "sources": {
@@ -4108,25 +4108,6 @@
     "doubanRating": 9.4,
     "ended": true,
     "lastAirDate": "1982-03-26"
-   },
-   {
-    "tmdbId": 2508,
-    "id": 2508,
-    "title": "请讲普通话",
-    "mediaType": "tv",
-    "releaseDate": "1977-12-30",
-    "genreTitle": "喜剧",
-    "rating": 8.206,
-    "posterPath": "/9otTjxe8MPnxkpvQGJVod9tjQdS.jpg",
-    "backdropPath": "/dO4lLOgNzlGylCOuZ0moy5xpQtX.jpg",
-    "description": "讲述了伦敦一家成人学校英语外语课课堂所发生的各种喜剧故事，主角即英文老师杰里米·布朗需要同林林总总具有各种背景的外籍学生打交道。  请讲普通话是1977年首播于在英国独立电视台的情景喜剧，1977年至1979年间共播出3季，1979年因刻板印象嫌疑而停播。1986年由原班人马制作第4季。",
-    "voteCount": 80,
-    "origin": [
-     "GB"
-    ],
-    "doubanRating": 9.4,
-    "ended": true,
-    "lastAirDate": "1986-04-12"
    }
   ],
   "imdb": [
@@ -11802,29 +11783,6 @@
    "rrfScore": 0.3684,
    "sourceRanks": {
     "imdb": 85
-   }
-  },
-  {
-   "tmdbId": 2508,
-   "id": 2508,
-   "title": "请讲普通话",
-   "mediaType": "tv",
-   "releaseDate": "1977-12-30",
-   "genreTitle": "喜剧",
-   "rating": 8.206,
-   "posterPath": "/9otTjxe8MPnxkpvQGJVod9tjQdS.jpg",
-   "backdropPath": "/dO4lLOgNzlGylCOuZ0moy5xpQtX.jpg",
-   "description": "讲述了伦敦一家成人学校英语外语课课堂所发生的各种喜剧故事，主角即英文老师杰里米·布朗需要同林林总总具有各种背景的外籍学生打交道。  请讲普通话是1977年首播于在英国独立电视台的情景喜剧，1977年至1979年间共播出3季，1979年因刻板印象嫌疑而停播。1986年由原班人马制作第4季。",
-   "voteCount": 80,
-   "origin": [
-    "GB"
-   ],
-   "doubanRating": 9.4,
-   "ended": true,
-   "lastAirDate": "1986-04-12",
-   "rrfScore": 0.3659,
-   "sourceRanks": {
-    "douban": 113
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T00:55:56+08:00",
+ "generated_at": "2027-01-03T01:45:57+08:00",
  "source": "iqiyi pcw-api + mgtv pianku + bilibili guochuang + manual extra",
  "channels": {
   "tv": [
@@ -604,6 +604,38 @@
    },
    {
     "source": "iq",
+    "cid": "iq2480798154854701",
+    "title": "烈焰",
+    "displayTitle": "烈焰",
+    "teaser": "任嘉伦重生护三界",
+    "tags": [
+     "奇幻",
+     "武侠",
+     "古装"
+    ],
+    "episodeText": "全40集",
+    "year": "2024",
+    "tmdbId": 231040,
+    "mediaType": "tv",
+    "posterPath": "/ymVy4xQMq5sZ6vZeVP9fKY3fZGD.jpg",
+    "backdropPath": "/wwJ5jO4ZCFWG3JmYoO24y0YjIpY.jpg",
+    "genreIds": [
+     10759,
+     10765,
+     18,
+     10768
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2024-03-13",
+    "lastUpdateDate": "2024-03-29",
+    "rating": 7.5,
+    "voteCount": 6,
+    "popularity": 15.2392
+   },
+   {
+    "source": "iq",
     "cid": "iq5030081218848201",
     "title": "绝境通缉令",
     "displayTitle": "绝境通缉令",
@@ -842,32 +874,31 @@
    },
    {
     "source": "iq",
-    "cid": "iq8978341521237101",
-    "title": "开标之战",
-    "displayTitle": "开标之战",
-    "teaser": "塌方四年腐根一朝挖尽",
+    "cid": "iq7603429258268101",
+    "title": "佳偶天成",
+    "displayTitle": "佳偶天成",
+    "teaser": "任嘉伦战鬼成人护苍生",
     "tags": [
-     "普通话",
-     "内地",
-     "都市"
+     "古装"
     ],
-    "episodeText": "全12集",
+    "episodeText": "全40集",
     "year": "2026",
-    "tmdbId": 336187,
+    "tmdbId": 272715,
     "mediaType": "tv",
-    "posterPath": "/zAUoebDjfkOaYQWNLRpUz82CeYK.jpg",
-    "backdropPath": "/gme81r21SGOvUJ9vsSWU7DPgmz5.jpg",
+    "posterPath": "/vx4qAH1kt7WzqLoy5sGCZ7j0yEr.jpg",
+    "backdropPath": "/caMAXpi8r9nc5aPkn0qkOBSMzn6.jpg",
     "genreIds": [
-     18
+     18,
+     10765
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-09-26",
-    "lastUpdateDate": "2026-09-26",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.9014
+    "releaseDate": "2026-04-25",
+    "lastUpdateDate": "2026-05-06",
+    "rating": 7.0,
+    "voteCount": 10,
+    "popularity": 16.432
    },
    {
     "source": "iq",
@@ -899,34 +930,6 @@
    },
    {
     "source": "iq",
-    "cid": "iq7603429258268101",
-    "title": "佳偶天成",
-    "displayTitle": "佳偶天成",
-    "teaser": "任嘉伦战鬼成人护苍生",
-    "tags": [
-     "古装"
-    ],
-    "episodeText": "全40集",
-    "year": "2026",
-    "tmdbId": 272715,
-    "mediaType": "tv",
-    "posterPath": "/vx4qAH1kt7WzqLoy5sGCZ7j0yEr.jpg",
-    "backdropPath": "/caMAXpi8r9nc5aPkn0qkOBSMzn6.jpg",
-    "genreIds": [
-     18,
-     10765
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-04-25",
-    "lastUpdateDate": "2026-05-06",
-    "rating": 7.0,
-    "voteCount": 10,
-    "popularity": 16.432
-   },
-   {
-    "source": "iq",
     "cid": "iq3242855710174101",
     "title": "暗金",
     "displayTitle": "暗金",
@@ -953,6 +956,35 @@
     "rating": 10.0,
     "voteCount": 1,
     "popularity": 1.1643
+   },
+   {
+    "source": "iq",
+    "cid": "iq8978341521237101",
+    "title": "开标之战",
+    "displayTitle": "开标之战",
+    "teaser": "塌方四年腐根一朝挖尽",
+    "tags": [
+     "普通话",
+     "内地",
+     "都市"
+    ],
+    "episodeText": "全12集",
+    "year": "2026",
+    "tmdbId": 336187,
+    "mediaType": "tv",
+    "posterPath": "/zAUoebDjfkOaYQWNLRpUz82CeYK.jpg",
+    "backdropPath": "/gme81r21SGOvUJ9vsSWU7DPgmz5.jpg",
+    "genreIds": [
+     18
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-09-26",
+    "lastUpdateDate": "2026-09-26",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.9014
    },
    {
     "source": "iq",
@@ -4007,29 +4039,30 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg926355",
-    "title": "好好生活",
-    "displayTitle": "好好生活",
-    "teaser": "探索好好生活的N种方式",
+    "cid": "mg927203",
+    "title": "先出发再说",
+    "displayTitle": "先出发再说",
+    "teaser": "花少姐弟三人组开启随机旅行",
     "tags": [
-     "真人秀"
+     "真人秀",
+     "旅游"
     ],
     "year": "2026",
-    "tmdbId": 343957,
+    "tmdbId": 344323,
     "mediaType": "tv",
-    "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
-    "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
+    "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
+    "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-11-28",
+    "releaseDate": "2026-12-04",
     "lastUpdateDate": "2027-01-02",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 1.683
+    "popularity": 4.0726
    },
    {
     "source": "mgtv",
@@ -4061,30 +4094,29 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg927203",
-    "title": "先出发再说",
-    "displayTitle": "先出发再说",
-    "teaser": "花少姐弟三人组开启随机旅行",
+    "cid": "mg926355",
+    "title": "好好生活",
+    "displayTitle": "好好生活",
+    "teaser": "探索好好生活的N种方式",
     "tags": [
-     "真人秀",
-     "旅游"
+     "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 344323,
+    "tmdbId": 343957,
     "mediaType": "tv",
-    "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
-    "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
+    "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
+    "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2026-12-04",
+    "releaseDate": "2026-11-28",
     "lastUpdateDate": "2027-01-02",
     "rating": 0.0,
     "voteCount": 0,
-    "popularity": 4.0726
+    "popularity": 1.683
    },
    {
     "source": "mgtv",
@@ -4243,6 +4275,29 @@
    },
    {
     "source": "mgtv",
+    "cid": "mg910415",
+    "title": "佳佳的花园",
+    "displayTitle": "佳佳的花园",
+    "teaser": "女性治愈陪伴视频播客",
+    "tags": [
+     "播客"
+    ],
+    "year": "2026",
+    "tmdbId": 339488,
+    "mediaType": "tv",
+    "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
+    "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2026-10-02",
+    "lastUpdateDate": "2026-12-31",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 0.3023
+   },
+   {
+    "source": "mgtv",
     "cid": "mg936003",
     "title": "甜蜜的任务 2027",
     "displayTitle": "甜蜜的任务 2027",
@@ -4282,29 +4337,6 @@
     "rating": 9.5,
     "voteCount": 4,
     "popularity": 33.9866
-   },
-   {
-    "source": "mgtv",
-    "cid": "mg910415",
-    "title": "佳佳的花园",
-    "displayTitle": "佳佳的花园",
-    "teaser": "女性治愈陪伴视频播客",
-    "tags": [
-     "播客"
-    ],
-    "year": "2026",
-    "tmdbId": 339488,
-    "mediaType": "tv",
-    "posterPath": "/osgHAsIInlQ3whr9NyUtlfbZCkh.jpg",
-    "backdropPath": "/rPq8LM6f0Ja0QJPEt8Yh5RdAPEr.jpg",
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-10-02",
-    "lastUpdateDate": "2026-12-31",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 0.3023
    },
    {
     "source": "mgtv",
@@ -4389,34 +4421,6 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg913872",
-    "title": "快乐老家",
-    "displayTitle": "快乐老家",
-    "teaser": "老友团再次集结",
-    "tags": [
-     "明星",
-     "旅游",
-     "真人秀"
-    ],
-    "year": "2026",
-    "tmdbId": 326406,
-    "mediaType": "tv",
-    "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
-    "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
-    "genreIds": [
-     10764
-    ],
-    "originCountry": [
-     "CN"
-    ],
-    "releaseDate": "2026-06-28",
-    "lastUpdateDate": "2027-01-01",
-    "rating": 0.0,
-    "voteCount": 0,
-    "popularity": 2.5596
-   },
-   {
-    "source": "mgtv",
     "cid": "mg913972",
     "title": "当家爸爸的聚会",
     "displayTitle": "当家爸爸的聚会",
@@ -4445,31 +4449,31 @@
    },
    {
     "source": "mgtv",
-    "cid": "mg872155",
-    "title": "马栏花花便利店",
-    "displayTitle": "马栏花花便利店",
-    "teaser": "花花合伙人抒写都市人生百态",
+    "cid": "mg913872",
+    "title": "快乐老家",
+    "displayTitle": "快乐老家",
+    "teaser": "老友团再次集结",
     "tags": [
      "明星",
-     "生活",
-     "芒果出品"
+     "旅游",
+     "真人秀"
     ],
     "year": "2026",
-    "tmdbId": 154538,
+    "tmdbId": 326406,
     "mediaType": "tv",
-    "posterPath": "/iU5B5B6PeEyCFBgKPEbS70KvgI1.jpg",
-    "backdropPath": "/nxWqZWdSEIA3eXbxOgRdZnzX6PA.jpg",
+    "posterPath": "/ceK9b0SohjHeymlrzPb4blR0fWA.jpg",
+    "backdropPath": "/8r8t8DFLvBXQ9eoou4wuj4TNZP4.jpg",
     "genreIds": [
      10764
     ],
     "originCountry": [
      "CN"
     ],
-    "releaseDate": "2021-12-21",
-    "lastUpdateDate": "2026-12-30",
-    "rating": 4.0,
-    "voteCount": 1,
-    "popularity": 1.6373
+    "releaseDate": "2026-06-28",
+    "lastUpdateDate": "2027-01-01",
+    "rating": 0.0,
+    "voteCount": 0,
+    "popularity": 2.5596
    },
    {
     "source": "mgtv",
@@ -4495,6 +4499,34 @@
     "rating": 10.0,
     "voteCount": 1,
     "popularity": 0.5702
+   },
+   {
+    "source": "mgtv",
+    "cid": "mg872155",
+    "title": "马栏花花便利店",
+    "displayTitle": "马栏花花便利店",
+    "teaser": "花花合伙人抒写都市人生百态",
+    "tags": [
+     "明星",
+     "生活",
+     "芒果出品"
+    ],
+    "year": "2026",
+    "tmdbId": 154538,
+    "mediaType": "tv",
+    "posterPath": "/iU5B5B6PeEyCFBgKPEbS70KvgI1.jpg",
+    "backdropPath": "/nxWqZWdSEIA3eXbxOgRdZnzX6PA.jpg",
+    "genreIds": [
+     10764
+    ],
+    "originCountry": [
+     "CN"
+    ],
+    "releaseDate": "2021-12-21",
+    "lastUpdateDate": "2026-12-30",
+    "rating": 4.0,
+    "voteCount": 1,
+    "popularity": 1.6373
    },
    {
     "source": "mgtv",

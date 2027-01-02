@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T00:55:39+08:00",
+ "generated_at": "2027-01-03T01:45:39+08:00",
  "source": "mgtv pianku pcweb v3",
  "tv": [
   {
@@ -459,19 +459,19 @@
    "rating": 0
   },
   {
-   "id": 343957,
-   "tmdbId": 343957,
+   "id": 344323,
+   "tmdbId": 344323,
    "mediaType": "tv",
-   "title": "好好生活",
-   "description": "《好好生活》是一档生活实验真人秀节目，节目将讲述4位嘉宾用20天，在“预支”一定生活费并按期结清的设定下探索好好生活的N种方式。传递“好好生活不是花掉多少成本，而是能够奋斗出多少成本”的生活哲学。",
+   "title": "先出发再说",
+   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-11-28",
+   "releaseDate": "2026-12-04",
    "lastUpdateDate": "2027-01-02",
-   "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
-   "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
+   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
+   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
    "rating": 0.0,
    "voteCount": 0,
-   "popularity": 1.683
+   "popularity": 4.0726
   },
   {
    "id": 342259,
@@ -489,19 +489,19 @@
    "popularity": 2.6364
   },
   {
-   "id": 344323,
-   "tmdbId": 344323,
+   "id": 343957,
+   "tmdbId": 343957,
    "mediaType": "tv",
-   "title": "先出发再说",
-   "description": "花少姐弟“马思纯、李沁、张晚意”三人组限时组队出发，延续花少经典自驾公路质感，开启一场真正的“随机旅行”，除了感受旅行途中带来的美好之外，将以“游戏决定谁出钱”作为串接旅行的玩法。看三五好友一路随机穿梭于国内宝藏旅行地，在互帮互助中，来一场说走就走的真实旅行。",
+   "title": "好好生活",
+   "description": "《好好生活》是一档生活实验真人秀节目，节目将讲述4位嘉宾用20天，在“预支”一定生活费并按期结清的设定下探索好好生活的N种方式。传递“好好生活不是花掉多少成本，而是能够奋斗出多少成本”的生活哲学。",
    "genreTitle": "真人秀",
-   "releaseDate": "2026-12-04",
+   "releaseDate": "2026-11-28",
    "lastUpdateDate": "2027-01-02",
-   "posterPath": "/wbMiTw63XoO8Nf7KLEIK6qqNy47.jpg",
-   "backdropPath": "/nAoL0ozeEw0YG19lt2AjimIfRZl.jpg",
+   "posterPath": "/oeJeYfquiOBLDaQdB9rBxEMbLgN.jpg",
+   "backdropPath": "/mXt8cmWZb3utwqNCkabFuF13ytM.jpg",
    "rating": 0.0,
    "voteCount": 0,
-   "popularity": 4.0726
+   "popularity": 1.683
   },
   {
    "mediaType": "tv",
@@ -672,21 +672,6 @@
    "rating": 0
   },
   {
-   "id": 304080,
-   "tmdbId": 304080,
-   "mediaType": "tv",
-   "title": "当家爸爸的聚会",
-   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
-   "genreTitle": "真人秀, 家庭",
-   "releaseDate": "2025-10-15",
-   "lastUpdateDate": "2026-12-31",
-   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
-   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
-   "rating": 0.0,
-   "voteCount": 0,
-   "popularity": 0.7514
-  },
-  {
    "id": 326406,
    "tmdbId": 326406,
    "mediaType": "tv",
@@ -702,18 +687,19 @@
    "popularity": 2.5596
   },
   {
-   "id": 345379,
-   "tmdbId": 345379,
+   "id": 304080,
+   "tmdbId": 304080,
    "mediaType": "tv",
-   "title": "单程博弈法",
-   "description": "八位性格迥异的青年首发集结，每人持有一张不可交易、不可摧毁的“单程车票”。他们以“宝藏猎人”身份入局，通过主游戏、1v1 挑战等环节，以极简博弈规则搭建真实青年社交实验场，让年轻人在竞争与合作、取舍与担当中照见诚信、规则意识与互助精神。",
-   "genreTitle": "真人秀",
-   "releaseDate": "2026-12-09",
-   "lastUpdateDate": "2026-12-30",
-   "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
-   "rating": 10.0,
-   "voteCount": 1,
-   "popularity": 0.5702
+   "title": "当家爸爸的聚会",
+   "description": "《当家爸爸的聚会 第二季》旨在展现中国不同地域特色和历史文化，记录家庭温暖群像，见证父母与孩子的成长时光。每季由《爸爸当家》中的一组家庭作为“东道主”发起聚会邀请，邀约全职爸爸互助会中有时间聚会的家庭，开启一段以“来我家聚一聚”为主题的家乡团建和研学之旅。",
+   "genreTitle": "真人秀, 家庭",
+   "releaseDate": "2025-10-15",
+   "lastUpdateDate": "2026-12-31",
+   "posterPath": "/12LyvRx6OHbwx5DTnjOKSwWJRZ2.jpg",
+   "backdropPath": "/zIxgzMsXIOBSxHlkpbsHiKuBCyO.jpg",
+   "rating": 0.0,
+   "voteCount": 0,
+   "popularity": 0.7514
   },
   {
    "id": 154538,
@@ -729,6 +715,20 @@
    "rating": 4.0,
    "voteCount": 1,
    "popularity": 1.6373
+  },
+  {
+   "id": 345379,
+   "tmdbId": 345379,
+   "mediaType": "tv",
+   "title": "单程博弈法",
+   "description": "八位性格迥异的青年首发集结，每人持有一张不可交易、不可摧毁的“单程车票”。他们以“宝藏猎人”身份入局，通过主游戏、1v1 挑战等环节，以极简博弈规则搭建真实青年社交实验场，让年轻人在竞争与合作、取舍与担当中照见诚信、规则意识与互助精神。",
+   "genreTitle": "真人秀",
+   "releaseDate": "2026-12-09",
+   "lastUpdateDate": "2026-12-30",
+   "posterPath": "/wqKqtFIUHAiPjo38ZTZpaphMOYb.jpg",
+   "rating": 10.0,
+   "voteCount": 1,
+   "popularity": 0.5702
   },
   {
    "id": 346346,
@@ -868,16 +868,16 @@
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 限定企划",
-   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
+   "title": "好一个出道发布会 无损全景声",
+   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0
   },
   {
    "mediaType": "tv",
-   "title": "好一个出道发布会 无损全景声",
-   "description": "《好一个出道发布会 无损全景声》好好好推理社暂别推理谜题，齐聚这场专属出道发布会。原汁原味收录现场互动声响与鲜活状态，全景声打造环绕声场，带你置身现场，感受发布会独有的热烈氛围。",
+   "title": "好一个出道发布会 限定企划",
+   "description": "《好一个出道发布会 限定企划》跳出探案主线，好好好推理社相聚这场特别的出道发布会。在轻松热闹的氛围里畅谈心声，分享结伴探案途中的趣味过往与内心感触。这场限时专属企划，带你看见侦探们褪去推理身份后的别样魅力。",
    "genreTitle": "推理",
    "lastUpdateDate": "2026-12-15",
    "rating": 0

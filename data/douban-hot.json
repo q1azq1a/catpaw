@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-03T00:40:42+08:00",
+ "generated_at": "2027-01-03T01:33:43+08:00",
  "source": "douban-public (self-built pipeline)",
  "tv": [
   {
@@ -3216,7 +3216,7 @@
    "releaseDate": "2026-10-09",
    "genreTitle": "剧情,喜剧,科幻,动画",
    "rating": 7.5,
-   "doubanRating": 7.3,
+   "doubanRating": 7.4,
    "posterPath": "/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
    "backdropPath": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
    "description": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力（Level 0）”到“超能力（Level 5）”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。\n“道具（Item）”是由四名少女组成的精锐部队：能够自由操控氮气，构筑铁壁防御的绢旗最爱；善用爆炸物与陷阱，将战场玩弄于股掌之间的芙兰达·塞维伦；能够读取并追踪能力者所释放的微弱力量的泷壶理后；在学园都市中仅有的七位“超能力者（Level 5）”之一的麦野沉利。出现在她们面前的第五位少女，这份相遇将“道具”引向了新的黑暗深渊……\n这是一个描绘暴力、不义与背德交织，一群相当特立独行的超能力少女们的日常、羁绊，以及那深邃无边的“黑暗”的故事。",
@@ -3325,7 +3325,7 @@
    "posterPath": "/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
    "backdropPath": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
    "description": "镇魂街世界纷争四起，各方势力蠢蠢欲动，曹、孙、刘三方精诚合作势不可挡，群英殿遭遇重创，灵域统治岌岌可危，无数英雄崭露头角，而新的危机在王国组织的野心之下即将爆发。在镇魂街的世界，谁都敢说“不！”曹焱兵的称王之路就此正式开启！",
-   "episodeText": "更新至4集"
+   "episodeText": "更新至5集"
   },
   {
    "title": "闹鬼酒店 第二季",
@@ -3381,7 +3381,7 @@
    "releaseDate": "2026-10-02",
    "genreTitle": "动画,冒险",
    "rating": 7.6,
-   "doubanRating": 6.4,
+   "doubanRating": 6.3,
    "posterPath": "/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
    "backdropPath": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
    "description": "全世界有20亿人游玩的超人气VR游戏《SATISFY》。\n在这个游戏内获得的财富与名声也会影响现实世界的背景下，\n长岭巧以玩家名“贪婪”为名，目标是摆脱平淡无奇的日常，实现人生逆袭。\n某天，贪婪在完成一项超高难度任务后，\n获得了传说级道具，并转职成为传说中的锻造工匠“法格玛的后裔”。\n虽然等级归零、装备几乎等于全裸，一切要从头开始——但……\n“既然打不到强力的装备，那就自己造！”\n贪婪既贪婪又工于算计，却也有着古怪的毅力和重情义的一面。\n他凭借制作装备的力量，开始剧烈撼动《SATISFY》的世界。\n一无所有者创造传说，\n逆袭成王幻想剧，开幕！",
@@ -3747,7 +3747,7 @@
    "posterPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
    "backdropPath": "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937496815.jpg",
    "description": "守护，锲而不舍！第七季如期而至，本季以\"传承\"为价值核心，以坡子街派出所为轴扩展守护版图，解锁全新派出所场景，雨花刑侦和天心交警强强联手，建立本季三大故事核心。王牌老警带领全新警组，95后警长领衔，00后成为警队主力，以\"新一代守护者\"传承\"守护信仰\"，通过沉浸式跟警拍摄，深入出警第一现场，展现一线警察的能力、魄力、共情力，以案普法，传递法律的公平和正义，以情动人，展现新时代法治社会的情理共存。",
-   "episodeText": "更新至6集"
+   "episodeText": "更新至7集"
   },
   {
    "title": "守护大三巴",
@@ -5648,6 +5648,66 @@
    "episodeText": ""
   },
   {
+   "title": "泥面人",
+   "mediaType": "movie",
+   "tmdbId": 1400940,
+   "id": 1400940,
+   "doubanId": "37154591",
+   "releaseDate": "2026-10-19",
+   "genreTitle": "科幻,惊悚,恐怖,犯罪",
+   "rating": 7.7,
+   "doubanRating": 7.5,
+   "posterPath": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+   "backdropPath": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+   "description": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+   "episodeText": ""
+  },
+  {
+   "title": "目击者约瑟芬",
+   "mediaType": "movie",
+   "tmdbId": 1299329,
+   "id": 1299329,
+   "doubanId": "36963105",
+   "releaseDate": "2026-11-19",
+   "genreTitle": "剧情,惊悚,犯罪",
+   "rating": 8.4,
+   "doubanRating": 8.3,
+   "posterPath": "/ic7sgKaVQrS9cLiORwfaVkx5wGT.jpg",
+   "backdropPath": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+   "description": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭作证。",
+   "episodeText": ""
+  },
+  {
+   "title": "戴高乐之战：淬炼时代",
+   "mediaType": "movie",
+   "tmdbId": 1165366,
+   "id": 1165366,
+   "doubanId": "35524329",
+   "releaseDate": "2026-06-03",
+   "genreTitle": "剧情,传记,历史,战争",
+   "rating": 7.8,
+   "doubanRating": 7.7,
+   "posterPath": "/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
+   "backdropPath": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+   "description": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
+   "episodeText": ""
+  },
+  {
+   "title": "饥饿游戏：收获日出",
+   "mediaType": "movie",
+   "tmdbId": 1300968,
+   "id": 1300968,
+   "doubanId": "36915988",
+   "releaseDate": "2026-11-18",
+   "genreTitle": "动作,科幻,冒险",
+   "rating": 7.6,
+   "doubanRating": 6.2,
+   "posterPath": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
+   "backdropPath": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "description": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年黑密斯·阿伯纳西入选第50届饥饿游戏，第二届世纪极限赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对都城的统治。改编自苏珊·柯林斯的同名小说。",
+   "episodeText": ""
+  },
+  {
    "title": "西游记之真假美猴王",
    "mediaType": "movie",
    "tmdbId": 1839745,
@@ -5660,6 +5720,21 @@
    "posterPath": "/oyaHMf2MuIwr6aVWIF9FLCEqDxq.jpg",
    "backdropPath": "/7z32iiM5N7XsnQh8k6ywVXYBoEs.jpg",
    "description": "讲述了唐僧师徒四人去西天取经途中，悟空偶遇五百年前同自己一起“大闹天宫”的兄弟六耳。六耳希望悟空为当年一战复仇，这使悟空陷入了两难的境地。两人的矛盾愈演愈烈，而这背后似乎隐藏着更大的阴谋。",
+   "episodeText": ""
+  },
+  {
+   "title": "奥德赛",
+   "mediaType": "movie",
+   "tmdbId": 1368337,
+   "id": 1368337,
+   "doubanId": "36808876",
+   "releaseDate": "2026-07-15",
+   "genreTitle": "动作,历史,奇幻,冒险",
+   "rating": 8.0,
+   "doubanRating": 8.6,
+   "posterPath": "/Aj0Uykxj0vhwVsyrRJka0aM3SP1.jpg",
+   "backdropPath": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+   "description": "特洛伊战争结束后，伊萨卡国王奥德修斯率领部下踏上漫长的归乡之旅。一路上，他们历经重重磨难与恐怖威胁，奥德修斯也因自己的抉择而陷入挣扎，开始怀疑自己是否还能、又是否应该回到妻子和儿子身边。改编自古希腊诗人荷马的同名史诗。",
    "episodeText": ""
   },
   {
@@ -5678,6 +5753,36 @@
    "episodeText": ""
   },
   {
+   "title": "编个丈夫",
+   "mediaType": "movie",
+   "tmdbId": 1195803,
+   "id": 1195803,
+   "doubanId": "36618556",
+   "releaseDate": "2026-10-21",
+   "genreTitle": "剧情,爱情,奇幻",
+   "rating": 7.4,
+   "doubanRating": 7.4,
+   "posterPath": "/2cmkk84vXmcQWtjAurvHuvgD53Z.jpg",
+   "backdropPath": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+   "description": "海边小镇里有一个身上散发臭味的打渔女，饱受狭隘的邻居嘲讽，而她为自己找了个柳条做成的丈夫。这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。根据厄休拉·威尔斯的寓言故事《柳条丈夫》改编。",
+   "episodeText": ""
+  },
+  {
+   "title": "沧海琴声",
+   "mediaType": "movie",
+   "tmdbId": 748681,
+   "id": 748681,
+   "doubanId": "36575404",
+   "releaseDate": "2026-09-17",
+   "genreTitle": "动画",
+   "rating": 7.7,
+   "doubanRating": 8.0,
+   "posterPath": "/cg6y09U0NFbB1ey0vKq13CBDuZ1.jpg",
+   "backdropPath": "/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+   "description": "一九三零年代的新加坡，菲与凯因音乐结缘，共同梦想登上世界顶尖舞台。然而战火席卷东南亚，两人被迫分离。凯投身保卫家园，将小提琴托付给菲，并承诺归来。数十年后，菲虽已成为著名小提琴家，却始终无法忘记失去的挚友与那段未曾放下的往事。",
+   "episodeText": ""
+  },
+  {
    "title": "魔法秘境",
    "mediaType": "movie",
    "tmdbId": 1538497,
@@ -5690,6 +5795,36 @@
    "posterPath": "/jsAhBolI6Rn9Iva635bNf27rJc2.jpg",
    "backdropPath": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
    "description": "一名冲动、不拘一格的少女比莉意外发现自己拥有隐藏的魔法能力，由此进入广阔的女巫王国赫克塞。她与谨慎的母亲艾丽丝联手，揭开可能改变女巫世界的家族秘密。",
+   "episodeText": ""
+  },
+  {
+   "title": "蜘蛛侠：崭新之日",
+   "mediaType": "movie",
+   "tmdbId": 969681,
+   "id": 969681,
+   "doubanId": "36246195",
+   "releaseDate": "2026-07-29",
+   "genreTitle": "动作,科幻,冒险",
+   "rating": 8.4,
+   "doubanRating": 7.7,
+   "posterPath": "/9zFVOpQ0QSg0pOHQdFtNj7NDamp.jpg",
+   "backdropPath": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "description": "彼得·帕克以蜘蛛侠的身份全职打击犯罪，但在一个无人记得他的世界里，看着昔日好友各自开启新生活的压力，正引发他无法掌控的变化。而这场蜕变，或许也是阻止威胁城市及他所爱之人的强大隐形反派的唯一希望。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
+   "episodeText": ""
+  },
+  {
+   "title": "金哲",
+   "mediaType": "movie",
+   "tmdbId": 1822400,
+   "id": 1822400,
+   "doubanId": "39031675",
+   "releaseDate": "2026-11-20",
+   "genreTitle": "剧情,喜剧,家庭",
+   "rating": 8.0,
+   "doubanRating": 8.0,
+   "posterPath": "/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
+   "backdropPath": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+   "description": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤赛开场，金哲第一次代表村子站上赛场赢得尊严。",
    "episodeText": ""
   },
   {
@@ -5723,6 +5858,51 @@
    "episodeText": ""
   },
   {
+   "title": "王俊凯“当·潮汐漫溢”演唱会",
+   "mediaType": "movie",
+   "tmdbId": 1855273,
+   "id": 1855273,
+   "doubanId": "39049133",
+   "releaseDate": "2026-12-10",
+   "genreTitle": "纪录片,音乐",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "/cJmCtd9HPXFXDoLCDpV8hGi9q12.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938103910.jpg",
+   "description": "2026「当・潮汐漫溢」巡回演唱会，是王俊凯亲手构建的潮汐音乐宇宙，以日升月落、潮汐涌动为舞台概念。错落铺展的全新歌单，灯光与旋律交织，心跳在乐园盘旋，王俊凯释放无限音乐魅力，把舞台热浪搬上银幕。",
+   "episodeText": ""
+  },
+  {
+   "title": "恰同学少年",
+   "mediaType": "movie",
+   "tmdbId": 1666330,
+   "id": 1666330,
+   "doubanId": "36405676",
+   "releaseDate": "2026-12-26",
+   "genreTitle": "剧情,历史",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "/d1xMexyYG5r8yX9GTtDqnppcn98.jpg",
+   "backdropPath": "/pVJVXMFRPmE3ZERebqrKqVqclcF.jpg",
+   "description": "该片围绕20世纪初，青年时代的毛泽东、蔡和森、向警予、杨开慧革命先辈在湖南一师求学时期的青春校园生活，展现他们立志求学，寻找人生方向，探索救国救民道路的故事。",
+   "episodeText": ""
+  },
+  {
+   "title": "偷偷藏不住",
+   "mediaType": "movie",
+   "tmdbId": 1609560,
+   "id": 1609560,
+   "doubanId": "37452950",
+   "releaseDate": "2026-12-12",
+   "genreTitle": "剧情,爱情",
+   "rating": 6.0,
+   "doubanRating": 0,
+   "posterPath": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+   "backdropPath": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+   "description": "　　暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处中因她身上的光芒而心动。曾经悄无声息的喜欢，终于变成了彼此心照不宣的悸动……",
+   "episodeText": ""
+  },
+  {
    "title": "蛛楼",
    "mediaType": "movie",
    "tmdbId": 1376400,
@@ -5753,6 +5933,96 @@
    "episodeText": ""
   },
   {
+   "title": "狼牙行动",
+   "mediaType": "movie",
+   "tmdbId": 1674632,
+   "id": 1674632,
+   "doubanId": "38412138",
+   "releaseDate": "2026-12-31",
+   "genreTitle": "动作,犯罪",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "/jTJuePGMPTHbcGHaO1T7Llc2Rxt.jpg",
+   "backdropPath": "/h07NK5hOYjczxwDsxWfpNlllzht.jpg",
+   "description": "退伍侦察兵尊言在境外遭遇突发冲突与恶意诬陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护无辜人质，尊言凭借专业能力与坚定意志组建临时小队，深入险境与不法团伙展开激烈对抗，在重重危机中坚守正义、探寻真相。",
+   "episodeText": ""
+  },
+  {
+   "title": "骗我一辈子",
+   "mediaType": "movie",
+   "tmdbId": 1858780,
+   "id": 1858780,
+   "doubanId": "37469798",
+   "releaseDate": "2026-12-31",
+   "genreTitle": "剧情,喜剧,家庭",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "/tl8YoyKezc90MwpZN982iAZShUa.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937992877.jpg",
+   "description": "　　中年音乐制作人骆阳与年轻的女歌手程心儿结婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽略女儿的照顾，一次意外导致骆可可高烧后失明，导致程心儿精神衰弱而失踪。  　　在记者围攻下，骆阳决定放弃一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的童话世界让可可不知道自己与别的小朋友不一样。两人住的小村庄里与一群老人和留守儿童为邻。  　　程心儿身体恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆阳与骆可可时，两人对可可的教育方式有着不一样的价值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与程心儿的心结。",
+   "episodeText": ""
+  },
+  {
+   "title": "珠穆朗玛：云中彼岸",
+   "mediaType": "movie",
+   "tmdbId": 1603262,
+   "id": 1603262,
+   "doubanId": "37822528",
+   "releaseDate": "2026-10-29",
+   "genreTitle": "纪录片,运动",
+   "rating": 6.5,
+   "doubanRating": 8.6,
+   "posterPath": "/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
+   "backdropPath": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+   "description": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
+   "episodeText": ""
+  },
+  {
+   "title": "倒“忌”时",
+   "mediaType": "movie",
+   "tmdbId": 1863399,
+   "id": 1863399,
+   "doubanId": "37930778",
+   "releaseDate": "2026-12-18",
+   "genreTitle": "悬疑,惊悚,恐怖",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "/usqQj0X3WHtsCg5VjbMk5lZyzI0.jpg",
+   "backdropPath": "/5xdAB8SJAU3lJWCW7sUcmb2druB.jpg",
+   "description": "　　影片讲述了方晴（詹媛源 饰）陷入了一个恐怖的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨阳 饰）的忌日，必死无疑。在这恐怖的一天当中，尸变、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着一股神秘力量。层层反转直至让你后背发凉，不到最后一刻，永远猜不到真相是什么！",
+   "episodeText": ""
+  },
+  {
+   "title": "时间里的爱人",
+   "mediaType": "movie",
+   "tmdbId": 1100099,
+   "id": 1100099,
+   "doubanId": "36313679",
+   "releaseDate": "2024-10-10",
+   "genreTitle": "剧情,爱情",
+   "rating": 7.2,
+   "doubanRating": 6.4,
+   "posterPath": "/ytOxdx2jwJtRgx8jc0kUqp6HMnD.jpg",
+   "backdropPath": "/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+   "description": "阿尔穆特与托比亚斯因一次意外相遇，人生从此改变。两人相恋、组建家庭，在时间的考验与生活的变故中，学会珍惜彼此相伴的每一刻。",
+   "episodeText": ""
+  },
+  {
+   "title": "海上钢琴师",
+   "mediaType": "movie",
+   "tmdbId": 10376,
+   "id": 10376,
+   "doubanId": "1292001",
+   "releaseDate": "1998-10-28",
+   "genreTitle": "剧情,音乐",
+   "rating": 8.2,
+   "doubanRating": 9.3,
+   "posterPath": "/bXk1kSDSiVPj06LtpESZK7C8HsL.jpg",
+   "backdropPath": "/muSeX7fnNw0pv4zHK7RSwZln6Hk.jpg",
+   "description": "1900年，一个被遗弃的婴儿出现在往返欧美的弗吉尼亚号上，被船上的锅炉工丹尼收养，并以新世纪的年份取名为“1900”。丹尼意外去世后，1900继续在船上长大，并逐渐展现出无师自通的惊人钢琴天赋，成为弗吉尼亚号上的钢琴师。他的演奏吸引着来自世界各地的乘客，也让他与小号手麦克斯结下深厚友谊。然而无论船只多少次靠岸，1900始终没有真正踏上陆地，对他而言，这艘船和八十八个琴键就是自己熟悉的整个世界。直到一次偶然的邂逅，让从未离开过大海的他第一次认真考虑走下弗吉尼亚号，面对那个没有边界的陌生世界……",
+   "episodeText": ""
+  },
+  {
    "title": "灰耳朵也是勇士",
    "mediaType": "movie",
    "tmdbId": 1843354,
@@ -5765,6 +6035,216 @@
    "posterPath": "/8mSQl6YCDd05fWeSmNGjVT2lH7f.jpg",
    "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938141780.jpg",
    "description": "影片致敬革命先辈、纪念中国工农红军长征胜利90周年，从战马与红军战士的双重视角切入，讲述一支红军小分队护送重要通信物资、在绝境中闯出生路的故事，展现了革命先辈坚定的信念与无畏的勇气。",
+   "episodeText": ""
+  },
+  {
+   "title": "狗镇",
+   "mediaType": "movie",
+   "tmdbId": 553,
+   "id": 553,
+   "doubanId": "1298759",
+   "releaseDate": "2003-05-21",
+   "genreTitle": "剧情,悬疑,惊悚",
+   "rating": 7.7,
+   "doubanRating": 8.4,
+   "posterPath": "/isUerLEvLqwSGx6IaMHlFvWnNL5.jpg",
+   "backdropPath": "/r3xsFBD1VTUusk393bBc7SsDUJe.jpg",
+   "description": "封闭守旧的美国小镇闯进了一个神秘女子格蕾斯（妮可·基德曼 饰）。她美丽善良，正在逃避歹徒追杀。镇中的作家汤姆力劝村民留下这个女子，让她暂时在镇里避过难关。然而条件就是格蕾丝要干各种农活来偿还。人们同意了，不久后却发现格蕾丝是一个通缉中的逃犯。大家要把格蕾丝赶走，最后答应，如果她更卖力的干活，才可以在这里逗留。 格蕾丝日以继夜的劳作，终难逃过不幸的事情发生。一个镇民在警察搜捕后，强暴了格蕾丝。龌龊的事情拉开了序幕：人们开始随意的污辱她，甚至连汤姆，也揭开了善良的面具，格蕾斯沦为镇上的一条狗，干活，受罪，善良的心也有了渐渐的改变。镇上的人怎么也想不到，这个女子的神秘身世，让此刻的污辱成为了他日的灭顶之灾。",
+   "episodeText": ""
+  },
+  {
+   "title": "小羊肖恩3：怪兽来袭",
+   "mediaType": "movie",
+   "tmdbId": 1477104,
+   "id": 1477104,
+   "doubanId": "37344902",
+   "releaseDate": "2026-09-17",
+   "genreTitle": "喜剧,动画",
+   "rating": 7.2,
+   "doubanRating": 8.0,
+   "posterPath": "/xJDyxCdAmzmkPt5rKrjRFvkZ88D.jpg",
+   "backdropPath": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+   "description": "青苔农场的居民正翘首以盼万圣节的到来，而笨手笨脚的农夫意外毁了羊群心爱的南瓜地。为了解决问题，肖恩化身疯狂科学家，结果事情失控，森林中一只神秘怪兽横空出世。",
+   "episodeText": ""
+  },
+  {
+   "title": "杀死比尔：血色全传",
+   "mediaType": "movie",
+   "tmdbId": 414419,
+   "id": 414419,
+   "doubanId": "10756537",
+   "releaseDate": "2011-03-27",
+   "genreTitle": "动作,犯罪",
+   "rating": 8.1,
+   "doubanRating": 8.7,
+   "posterPath": "/8w8bV7nmHq25mH68bqZaopMxnV7.jpg",
+   "backdropPath": "/d7cJhO6i2ZFnm2pPFdLUzwezQIy.jpg",
+   "description": "昆汀·塔伦蒂诺的本片将第一卷与第二卷合二为一，呈现出一部未分级的完整史诗一一完全以导演原本意图呈现，并包含一段前所未见的新动画片段。新娘（乌玛·瑟曼 Uma Thurman 饰）曾是暗杀组织中的一名成员，也是组织首脑比尔（大卫·卡拉丁 David Carradine 饰）的情人，金盆洗手后的她结识了一个单纯的小伙子并准备忘掉过去与之结婚。没想到，婚礼当天比尔突然出现，并带领手下大开杀戒，霎时间，圣洁的教堂变成人间地狱。新娘头部中弹昏迷4年，醒来后脑中首先想起的便是昏迷前的几张残酷的面孔，他们是曾经的同僚和爱人，是如今的敌人。满腔怒火的新娘要一一找到这些人，开启血色复仇……",
+   "episodeText": ""
+  },
+  {
+   "title": "一封没有送出的鸡毛信",
+   "mediaType": "movie",
+   "tmdbId": 0,
+   "id": 0,
+   "doubanId": "39173169",
+   "releaseDate": "2026",
+   "genreTitle": "剧情,历史,战争",
+   "rating": 0,
+   "doubanRating": 0,
+   "posterPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938739472.jpg",
+   "backdropPath": "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938739472.jpg",
+   "description": "",
+   "episodeText": ""
+  },
+  {
+   "title": "我爱2026",
+   "mediaType": "movie",
+   "tmdbId": 1317672,
+   "id": 1317672,
+   "doubanId": "39173242",
+   "releaseDate": "2026-02-12",
+   "genreTitle": "剧情,喜剧,爱情",
+   "rating": 6.0,
+   "doubanRating": 0,
+   "posterPath": "/mcYOnJBjWMAOoYwfl67gM2XKML0.jpg",
+   "backdropPath": "/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg",
+   "description": "　　琼在弟弟离世后搬往意大利，寻求全新的生活。在新就读的精英学校里，她被危险的校园霸凌者詹姆斯吸引，此人还参与地下综合格斗赛，可琼却与詹姆斯的挚友、完美的优等生威尔展开了交往。但表象往往具有欺骗性，琼很快发现，这所学校里的每个人都并非表面看上去的模样，人人都藏着秘密。随着矛盾不断升级，隐藏的真相逐一浮出水面，琼必须做出抉择，弄清自己的真心究竟归向何方。",
+   "episodeText": ""
+  },
+  {
+   "title": "英雄本色",
+   "mediaType": "movie",
+   "tmdbId": 11471,
+   "id": 11471,
+   "doubanId": "1297574",
+   "releaseDate": "1986-08-02",
+   "genreTitle": "剧情,动作,犯罪",
+   "rating": 7.4,
+   "doubanRating": 8.6,
+   "posterPath": "/qvdvGB9d58zjberXoCX5RihD5PY.jpg",
+   "backdropPath": "/o3NOUSFVCHjQFUUvS6OYPvC4sBE.jpg",
+   "description": "香港某个国际伪钞集团重要分子宋子豪（狄龙）和Mark（周润发）情同手足，某次宋子豪带手下谭成（李子雄）去台北交易时被其出卖受枪伤被捕入狱，为替好兄弟报仇，Mark孤身赴台，结果被人打成瘸子，江湖地位自此一落千丈，而宋子豪的父亲也在不久丧命。一向视宋子豪为偶像的宋子杰得知哥哥的真实身份后，对黑社会及他恨之人骨，立誓利用警察身份将黑帮势力斩草除根，宋子豪出狱后不顾苦等他想重创辉煌的Mark的劝阻，决心弃暗投明，无奈得不到宋子杰的谅解。而此时已成帮会老大的谭成欲找宋子豪再合作，遭拒绝后放言会害宋子杰，被逼走投无路，宋子豪决定再与Mark连手共抗强敌。",
+   "episodeText": ""
+  },
+  {
+   "title": "喜欢了你一整个青春",
+   "mediaType": "movie",
+   "tmdbId": 1335881,
+   "id": 1335881,
+   "doubanId": "36494168",
+   "releaseDate": "2025-02-27",
+   "genreTitle": "剧情,爱情",
+   "rating": 6.6,
+   "doubanRating": 6.8,
+   "posterPath": "/bGEUwOeVCbHVQFd0hSJLPPvvUHe.jpg",
+   "backdropPath": "/hm2rWgEZJrxHP8gv9Pg6yRhOZFB.jpg",
+   "description": "高中联考失手的小爱被妈妈安排升读名校「一女中」的夜校部，但即使与日校生共享课室和书桌，成绩上的差距却总让小爱心存距离感，自卑感油然而生。幸好共享书桌的「桌友」敏敏没有因此嫌弃，两人更成为好友，甚至一同喜欢上隔壁学校的资优男生卢克。为了方便走堂，两人经常互换校服，但小爱渐渐舍不得日校生的制服光环，更使用冒牌的一女中身份，瞒着敏敏接近卢克，巨大的谎言坑洞最终变得一发不可收拾。《最乖巧的杀人犯》导演庄景燊延续台湾校园电影浪潮，由新生代演员主演，带领观众重修青春的成长课。",
+   "episodeText": ""
+  },
+  {
+   "title": "何处是我朋友的家",
+   "mediaType": "movie",
+   "tmdbId": 49964,
+   "id": 49964,
+   "doubanId": "1301897",
+   "releaseDate": "1987-07-01",
+   "genreTitle": "剧情",
+   "rating": 7.9,
+   "doubanRating": 9.0,
+   "posterPath": "/qULkpJ4fq9wbtautj4Jq4PFc0W5.jpg",
+   "backdropPath": "/ylBiGZhgBsly0frseG2PvqoYM4o.jpg",
+   "description": "伊朗的偏僻山村小学里，一群孩子在课堂里聆听老师讲课。在检查作业的时候，老师发现穆罕德屡次没有完成家庭作业，于是严厉地批评了他，说如若再犯立马开除。老师对学生强调这是帮助他们树立良好的规矩。当天放学后，小男孩阿穆德却赫然发现自己把同桌穆罕德的作业本带回了家。听懂了老师的谆谆善诱，所以阿穆德明白这作业本就是穆罕德继续听讲的凭证。为了把作业本还给同桌，阿穆德曾希望母亲和祖父可以施以援手，但是均告失败。所以，他只能孤身前行，到对面大山里的村落去寻找同桌，归还作业本。然而，由于不认识同桌的家，所以他处处碰壁，遭遇到了无法想象的艰难险阻……",
+   "episodeText": ""
+  },
+  {
+   "title": "戴帽子的猫",
+   "mediaType": "movie",
+   "tmdbId": 1117898,
+   "id": 1117898,
+   "doubanId": "23774856",
+   "releaseDate": "2026-10-31",
+   "genreTitle": "喜剧,动画,奇幻,冒险",
+   "rating": 7.1,
+   "doubanRating": 7.2,
+   "posterPath": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+   "backdropPath": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+   "description": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
+   "episodeText": ""
+  },
+  {
+   "title": "脸庞，村庄",
+   "mediaType": "movie",
+   "tmdbId": 451995,
+   "id": 451995,
+   "doubanId": "26764928",
+   "releaseDate": "2017-06-28",
+   "genreTitle": "纪录片",
+   "rating": 7.6,
+   "doubanRating": 9.1,
+   "posterPath": "/idIv93FXHay1KIMVLZiP9Qeav3r.jpg",
+   "backdropPath": "/w4uYP6ebNaLQIjsHcjQhjz3BB2m.jpg",
+   "description": "作为阿涅斯·瓦尔达提名奥斯卡的晚年力作，这部充满手工温度的人文主义杰作，记录下八旬导演与三十余岁的街头摄影师JR的跨界合作。二人驾驶可即时输出巨幅肖像的摄影车，穿梭于法国乡间，将沿途相遇的农民、退役矿工、码头工人等普通人的肖像张贴于当地墙垣。这些故事拼贴出一幅传统在现代化浪潮中绵延的国度图景。这部布满岔路的公路电影、迷人的跨代际伙伴电影，以及献给各行匠人的颂歌，在瓦尔达追溯往昔与编织新忆的过程中，最终凝结成对艺术、人际关系与生命本身转瞬即逝的深刻沉思。[标准收藏]",
+   "episodeText": ""
+  },
+  {
+   "title": "都灵之马",
+   "mediaType": "movie",
+   "tmdbId": 81401,
+   "id": 81401,
+   "doubanId": "3285632",
+   "releaseDate": "2011-03-31",
+   "genreTitle": "剧情",
+   "rating": 7.6,
+   "doubanRating": 8.3,
+   "posterPath": "/wZRROvVJWfuQNYV7Zzerv1Bmh6x.jpg",
+   "backdropPath": "/eMgNa5dbU34qyF0KA9DMA4TrEzn.jpg",
+   "description": "“1889年1月3日，都灵。弗里德里克·尼采在维亚·卡罗·艾尔波特酒店的六号门前驻足。他的目光被酒店外的一个马车吸引。不远的地方，停着一辆小马车。马车的车夫遭遇到了一匹倔强的马。不管车夫怎么喊叫，马匹根本没有要移动的意思。最终，车夫失去了耐心，拿起了鞭子，朝马匹打去。尼采见到此番情景，挤进人群，冲到马匹跟前，阻止住马夫，抱住马的脖子，痛哭起来。酒店的主人赶来，拉走了尼采。回到酒店的尼采在沙发上安安静静地、一动不动地躺了两天。随后，他小声地说了几句话。接下来，就是尼采精神错乱、神经颠颠的十年，由他的妹妹和母亲照顾的日子。谁也不知道，在都灵，在那匹马的身上，在尼采的心里，发生了什么。”",
+   "episodeText": ""
+  },
+  {
+   "title": "牺牲",
+   "mediaType": "movie",
+   "tmdbId": 24657,
+   "id": 24657,
+   "doubanId": "1294531",
+   "releaseDate": "1986-05-09",
+   "genreTitle": "剧情",
+   "rating": 7.7,
+   "doubanRating": 8.4,
+   "posterPath": "/qIgApPFxHNHZQ53SlqRF48uyjcr.jpg",
+   "backdropPath": "/48y1eAboPFgt7rKcynRAPPvtJ1E.jpg",
+   "description": "当一个富裕的瑞典家庭正在庆祝家长亚历山大（厄兰·约瑟夫森 饰）的生日时，第三次世界大战爆发的消息传到了他们偏远的波罗的海小岛上——欢快的气氛骤然转为恐怖。这个家庭陷入了心理上的崩塌，塔尔科夫斯基以引人注目的、发光的灰色调笼罩着家园周围荒凉的风景，精彩地渲染出这种状态。对于这位因人类缺乏灵性而深感困扰的哲学家亚历山大来说，即将到来的毁灭迫使他做出终极牺牲；为了拯救被恐惧笼罩的亲人，他与上帝达成了一场浮士德式的交易。",
+   "episodeText": ""
+  },
+  {
+   "title": "血迷宫",
+   "mediaType": "movie",
+   "tmdbId": 11368,
+   "id": 11368,
+   "doubanId": "1302542",
+   "releaseDate": "1985-01-18",
+   "genreTitle": "剧情,悬疑,惊悚,犯罪",
+   "rating": 7.2,
+   "doubanRating": 7.8,
+   "posterPath": "/AgZYRlHfZUdrcG70loMrI5kcP6N.jpg",
+   "backdropPath": "/rGPoNNk4fvgG2mvkNAxJJPlszOu.jpg",
+   "description": "科恩兄弟贯穿创作生涯的、穿越边缘美国的暗黑喜剧之旅，正是从这部锐利冰冷的德州新黑色电影启程。片中一位卑劣的酒馆老板因一念杀机掀起了腥风血雨，演员麦·艾美特·华许以黄西装、牛仔帽和全然失序的道德准则化身游走于罪案中的滑头侦探，弗兰西斯·麦克多蒙德精妙的银幕首秀则预示了她通往巨星之路的起点。科恩兄弟数十年创作中标志性的严密剧本与独创风格，在此首部作品中已全然显现：摄影指导巴里·索南菲尔德摒弃黑白明暗对照法，转而运用霓虹灯与点唱机色彩的视觉交响，搭配卡特·伯威尔萦绕心头的配乐，营造出悚丽而震颤的视听效果。本片融汇廉价小说与低成本恐怖片的元素，为新一代观众重塑了黑色电影范式，标志着一个将改变美国独立电影格局的创作集体的登场。",
+   "episodeText": ""
+  },
+  {
+   "title": "接近终点",
+   "mediaType": "movie",
+   "tmdbId": 1151272,
+   "id": 1151272,
+   "doubanId": "35409362",
+   "releaseDate": "2025-06-06",
+   "genreTitle": "剧情,惊悚,冒险",
+   "rating": 6.8,
+   "doubanRating": 7.5,
+   "posterPath": "/x2fvCwk1xEasxhdGwkvIV45SxWQ.jpg",
+   "backdropPath": "/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+   "description": "在地下狂欢派对的震耳低音中，路易斯（塞尔希·洛佩斯 饰）与儿子埃斯特班穿越沙漠，寻找几个月前在派对中失踪的女儿兼姐姐玛尔。随着他们深入这片炽热、混乱的边境地带，面对陌生的自由与逐渐崩塌的秩序，他们不仅在寻找亲人，也在寻找自我。影片以纪录片质感的长镜头与沉默的凝视，构建出一场关于极限、信仰与家庭的灵性旅程。",
    "episodeText": ""
   }
  ],
@@ -6457,25 +6937,33 @@
    "text": "如果不与其探讨任何深入的亲缘，结局只是通过战斗打败反派后，又简单粗暴地把人关起来，那何必设定成亲姥姥呢，既然是纯黑到底的恶人的话，换个其他什么亲戚，甚至是毫无血缘关系的人也照样能偷取魔法天赋，这个角色关系对故事发展没有唯一必要性啊\n人物建模不好看，剧情太普通，还不唱歌😐此类魔法世界观除了witch女本位之外也并不新颖，小动物们就马马虎虎没有特别令人眼前一亮，虽然我是很支持，塑造单亲妈妈确实没啥提爹的必要，但仅限故事范围在孩子出生以后，既然解咒时探索了过往，却还避开提及任何男女之情的部分，这实在过于生硬刻意了",
    "author": "栀紫"
   },
-  "movie.1880604": {
-   "text": "毛主席与他的四个老师！",
-   "author": "素鸢"
+  "movie.1400940": {
+   "text": "看过最浪漫的body horror，爱恨到极致时骨血拆塑肉身相融的渴望竟可以被如此精准地具像化。以及Tom Harries单看脸一般，但电影动态帅得吓人，在歌舞厅人潮中心挥手时简直呼风唤雨，恍若鬼神……",
+   "author": "霖霖霖霖霖子"
   },
-  "movie.1423191": {
-   "text": "还好最后大家都不计前嫌的拥抱在一起了",
-   "author": "dipper"
+  "movie.1299329": {
+   "text": "电影揪心，我们还是坚持把sex翻译成亲密关系……",
+   "author": "Drizzle"
   },
-  "movie.1376400": {
-   "text": "前1小时节奏巨好，不仅毫无尿点，还把惊悚的氛围感渲染得相当到位，观感不可谓不炸；只是最后20分钟女主圣母加降智的操作实在有些大可不必，硬凑时长的操作太过明显，差点就要因为这一段而扣掉一颗星，但考虑到这莫名其妙的6.4分，我就还是维持原本要给的四星好了。",
-   "author": "南宫非攻"
+  "movie.1165366": {
+   "text": "我真的希望所有中国观众都能看看这部电影，当你对主旋律早已失去兴趣，甚至颇为厌烦之时，你可以感受下法国工业体系下是如何处理这样的题材的。文戏幽默风趣，又充满力量；对抗场面充满有效设计，足够激烈。跟随那群热血青年，戴高乐早已不止是一个名字，你会笃信这场战斗存在的必要性。",
+   "author": "HarperDie"
   },
-  "movie.1888987": {
-   "text": "一部被片名和海报耽误的好电影，不仅仅是麻将知识科普片，融合历史、民族、爱情、商战、武侠、文旅等元素的较好尝试，兼顾主旋律价值观和自身艺术追求，大众题材的小成本影片，可谓湖湘版《阿嬷的情书》！",
-   "author": "星海船长"
+  "movie.1300968": {
+   "text": "50届大旬祭最大的噱头就是48个贡品，结果真正拍出来还是老问题：除了主角团，其他人几乎都是一次性消耗品。人是变多了，但人物关系一点没复杂，联盟也没玩出什么新花样。很多角色刚露脸就没了，我不是觉得死得快，是根本来不及认识。48个人最后拍出了24个人都不到的存在感，这个设定真的浪费。",
+   "author": "球宝宝"
   },
-  "movie.1843354": {
-   "text": "前半段非常温馨，时而有点小幽默，让人放松了警惕。红军长征题材还是不能掉以轻心，后半段刀的人想哭😭四岁的小朋友从头看到尾，虽然有点没理解剧情，但是灰耳朵的幽默善良和坚毅还是让她印象深刻❤",
-   "author": "Tomorrow"
+  "movie.1368337": {
+   "text": "那么多部诺兰里最爱的一部。雅典娜是特洛伊城一个普通的女孩，I'm lost其实是从那天晚上攻破特洛伊城后就开始了。不想回家是因为那些传颂的胜利者的歌谣都是对自己的讽刺，连打猎都要提醒猎物的人，竟然悄无声息偷偷潜入了一座城，造成了一场惨无人道的屠杀，自己所信仰的东西毁在自己手上，亲手葬送了那个青铜时代。\n所以只有强迫自己听海女的歌声，那些渴望的，失去的，本来得到又失去的。那些痛苦一定要承受，因为是对那个idea的惩罚。所以回家的路要足够痛苦足够漫长，才能赎回那些罪恶。\n甚至在想那些神的指引是否是奥德修斯的必须经过的detour。\n越想保护所有人越会让大家失去性命，越想获得和平越容易让这个世界燃起",
+   "author": "离坚白"
+  },
+  "movie.1195803": {
+   "text": "很妙。被人看不起的大龄单身女定制了一个完美老公，幸福日子过了没几天就被嫉妒的人投来流言蜚语。这个电影最厉害的是宣发期莫名其妙跟宜家联动上了，预告片一放出来人们纷纷晒出自己的柳编家具。",
+   "author": "兔安叽"
+  },
+  "movie.748681": {
+   "text": "这部电影让我真正看到制作战争片的意义所在。许多伤痛或许我们倾一生之力也无法抚平。音乐太棒了，真的哭到心碎。@2026昂西国际动画电影节最佳动画水晶奖、最佳原创音乐奖",
+   "author": "晚安小点点"
   }
  }
 }

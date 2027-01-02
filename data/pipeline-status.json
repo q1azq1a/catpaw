@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-03T00:51:26+08:00",
+ "generated_at": "2027-01-03T01:36:20+08:00",
  "sources": {
   "guduo": {
    "ok": true,
-   "generated_at": "2027-01-03T00:52:09+08:00",
+   "generated_at": "2027-01-03T01:37:00+08:00",
    "count": {
     "剧集": 20,
     "动漫": 20,
@@ -14,13 +14,13 @@
   },
   "bangumi": {
    "ok": true,
-   "generated_at": "2027-01-03T00:53:01+08:00",
+   "generated_at": "2027-01-03T01:38:07+08:00",
    "count": 120,
    "file": "bangumi-hot.json"
   },
   "bangumi-rank": {
    "ok": true,
-   "generated_at": "2027-01-03T00:53:54+08:00",
+   "generated_at": "2027-01-03T01:39:35+08:00",
    "count": 120,
    "file": "bangumi-rank.json"
   },
@@ -31,15 +31,24 @@
    "previous_generated_at": null,
    "file": "anigamer-hot.json"
   },
+  "imdb": {
+   "ok": true,
+   "generated_at": "2027-01-03T01:41:25+08:00",
+   "count": {
+    "tv": 100,
+    "movies": 100
+   },
+   "file": "imdb-popular.json"
+  },
   "top": {
    "ok": true,
-   "tmdb_calls": 41,
+   "tmdb_calls": 37,
    "lists": {
     "tv": {
      "ok": true,
      "degraded": false,
      "file": "top-tv.json",
-     "count": 290
+     "count": 289
     },
     "movies": {
      "ok": true,
@@ -64,7 +73,7 @@
  },
  "tmdb": {
   "enabled": true,
-  "matched": 0,
+  "matched": 200,
   "cached": 321,
   "unmatched": 31,
   "skipped": 0
