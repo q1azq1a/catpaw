@@ -15,6 +15,10 @@
     打分择优，只要海报不强制横图）；清洗同 TMDB ID 只留最早、国产动画
     想看<50 丢、国产高季数>=10 季且想看<200 丢；按上线日期升序最多 64 条。
     （2027-01-01 用户定版：筛选/匹配按此口径，样式仍用 Danf 自己的。）
+    2027-01-02 加 TMDB 补充源：电影 discover 未来 90 天 + 剧集未来首播
+    （新季不做），popularity 门槛 + 须有海报，与豆瓣 64 条按 TMDB id
+    去重后独立配额最多补 16 条（总上限 80），条目 source="tmdb" 标注、
+    日期用 TMDB 首映/首播、地区按出品国家；日志输出候选/重合/独有增量。
   - 热评：m.douban.com/rexxar/api/v2/<tv|movie>/<id>/interests?order_by=hot
 
 TMDB 匹配：key 从环境变量 TMDB_API_KEY 读取（v3 api_key；若为 JWT 形态则按
@@ -527,6 +531,142 @@ def platform_from_vendor_icons(raw):
     return ""
 
 
+# TMDB genre id -> 中文名（与模块 GENRE_RANK_NAMES 同口径，类型筛选值对齐）
+TMDB_GENRE_NAMES = {
+    28: "动作", 12: "冒险", 16: "动画", 35: "喜剧", 80: "犯罪", 99: "纪录片",
+    18: "剧情", 10751: "家庭", 14: "奇幻", 36: "历史", 27: "恐怖",
+    10402: "音乐", 9648: "悬疑", 10749: "爱情", 878: "科幻",
+    10770: "电视电影", 53: "惊悚", 10752: "战争", 37: "西部",
+    10759: "动作冒险", 10762: "儿童", 10763: "新闻", 10764: "真人秀",
+    10765: "科幻奇幻", 10766: "肥皂剧", 10767: "脱口秀", 10768: "战争政治",
+}
+# 国家代码 -> 中文地区名（REGION_COUNTRIES 反查，取首个；模块按地区名归组）
+COUNTRY_REGION_NAMES = {}
+for _name, _codes in REGION_COUNTRIES.items():
+    for _code in _codes:
+        COUNTRY_REGION_NAMES.setdefault(_code, _name)
+
+TMDB_UPCOMING_MIN_POPULARITY = 10
+TMDB_UPCOMING_QUOTA = 16
+# 豆瓣新片质量门槛（2027-01-02 干跑：剧集 90 天池 336 条，想看>=100
+# 剩 114 条够填满且日期覆盖到 1 月中；电影池仅 10 条，门槛 50 保
+# 池子不被掏空。大片/新季想看普遍数百至上万，不误杀。）
+DOUBAN_UPCOMING_MIN_WISH = {"tv": 100, "movie": 50}
+
+# 新片口径（2027-01-02 用户修正）：即将播出/即将上映保留纪录片与
+# 动漫新片，不排除；只过滤乱七八糟的——综艺/真人秀/脱口秀/新闻、
+# 演唱会（音乐/歌舞）、成人、短片。豆瓣 genres 中文名与 TMDB
+# genre id 两套口径同步过滤。分类页靠类型筛选分剧集/电影/纪录片/动漫。
+UPCOMING_EXCLUDED_GENRES = {
+    "tv": {"综艺", "真人秀", "脱口秀", "成人", "短片"},
+    "movie": {"音乐", "歌舞", "成人", "短片"},
+}
+UPCOMING_EXCLUDED_TMDB_GENRE_IDS = {
+    "tv": {10764, 10767, 10763},   # 真人秀/脱口秀/新闻（纪录99/动画16保留）
+    "movie": {10402},              # 音乐含演唱会（纪录99保留）
+}
+
+
+def upcoming_excluded_reason(media_type, genres):
+    """genres 为豆瓣中文类型列表，命中排除口径返回类型名，否则空串。"""
+    excluded = UPCOMING_EXCLUDED_GENRES.get(media_type) or set()
+    for g in genres or []:
+        if str(g) in excluded:
+            return str(g)
+    return ""
+
+
+def fetch_tmdb_upcoming_supplement(tmdb, today, existing_items, quota=TMDB_UPCOMING_QUOTA):
+    """TMDB 补充源：未来 90 天电影首映 + 剧集首播（新季不做）。
+
+    discover 按 popularity 降序各拉 5 页，门槛 popularity>=10、须有海报、
+    日期在窗口内；与豆瓣条目按 (mediaType, tmdbId) 去重，独有候选按
+    popularity 降序取 quota 条。地区按出品国家（剧集 origin_country，
+    电影逐条查详情 production_countries，仅入选条目）。日志输出
+    候选/重合/独有/补入数供干跑评估增量。失败抛错由调用方兜底。
+    """
+    if not tmdb.enabled or quota <= 0:
+        print("  TMDB 补充源: 跳过（无 key 或配额 0）")
+        return []
+    today_d = datetime.strptime(today, "%Y-%m-%d").date()
+    deadline = (today_d + timedelta(days=90)).isoformat()
+    have = {(i.get("mediaType"), i.get("tmdbId")) for i in existing_items}
+    candidates, overlap = [], 0
+    for media_type, date_key in (("movie", "primary_release_date"),
+                                 ("tv", "first_air_date")):
+        raw_count = 0
+        for page in range(1, 6):
+            data = tmdb._get(f"/discover/{media_type}", {
+                "language": "zh-CN", "include_adult": "false",
+                "sort_by": "popularity.desc", "page": page,
+                f"{date_key}.gte": today, f"{date_key}.lte": deadline,
+            })
+            results = data.get("results") or []
+            if not results:
+                break
+            for r in results:
+                date = r.get("release_date") or r.get("first_air_date") or ""
+                if not (today <= date <= deadline):
+                    continue
+                if not r.get("poster_path"):
+                    continue
+                if float(r.get("popularity") or 0) < TMDB_UPCOMING_MIN_POPULARITY:
+                    continue
+                if UPCOMING_EXCLUDED_TMDB_GENRE_IDS[media_type] & \
+                        set(r.get("genre_ids") or []):
+                    continue  # 保留纪录/动漫；剧排综艺类，影排音乐演唱会
+                raw_count += 1
+                key = (media_type, int(r["id"]))
+                if key in have:
+                    overlap += 1
+                    continue
+                have.add(key)  # 同源内部去重
+                candidates.append((media_type, r, date))
+        print(f"  TMDB 补充源 {media_type}: 门槛后候选 {raw_count}")
+    candidates.sort(key=lambda x: -float(x[1].get("popularity") or 0))
+    print(f"  TMDB 补充源: 候选 {len(candidates) + overlap}，与豆瓣重合 "
+          f"{overlap}，独有增量 {len(candidates)}，配额 {quota}")
+    items = []
+    for media_type, r, date in candidates[:quota]:
+        codes = [str(c) for c in (r.get("origin_country") or [])]
+        if not codes and media_type == "movie":
+            try:
+                detail = tmdb._get(f"/movie/{r['id']}", {"language": "zh-CN"})
+                codes = [str(c.get("iso_3166_1") or "")
+                         for c in detail.get("production_countries") or []]
+            except Exception as e:
+                print(f"  ! TMDB 补充源详情失败 {r.get('title')}: {e}",
+                      file=sys.stderr)
+        region = next((COUNTRY_REGION_NAMES[c] for c in codes
+                       if c in COUNTRY_REGION_NAMES), "")
+        items.append({
+            "title": str(r.get("title") or r.get("name") or "").strip(),
+            "mediaType": media_type,
+            "tmdbId": int(r["id"]),
+            "id": int(r["id"]),
+            "doubanId": "",
+            "releaseDate": date,
+            "genreTitle": ",".join(
+                TMDB_GENRE_NAMES[g] for g in (r.get("genre_ids") or [])
+                if g in TMDB_GENRE_NAMES),
+            "rating": round(float(r.get("vote_average") or 0), 1),
+            "doubanRating": 0,
+            "posterPath": r.get("poster_path") or "",
+            "backdropPath": r.get("backdrop_path") or r.get("poster_path") or "",
+            "description": str(r.get("overview") or "")[:500],
+            "episodeText": "",
+            "region": region,
+            "origin": codes,
+            "popularity": round(float(r.get("popularity") or 0), 1),
+            "source": "tmdb",
+        })
+    items = [i for i in items if i["title"]]
+    print(f"  TMDB 补充源: 实际补入 {len(items)} 条 "
+          f"（电影 {sum(1 for i in items if i['mediaType'] == 'movie')} / "
+          f"剧集 {sum(1 for i in items if i['mediaType'] == 'tv')}）")
+    return items
+
+
 def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
                    hot_items=None):
     """新剧来袭：豆瓣即将播出榜单（剧+电影）全量 -> 筛选/清洗 -> TMDB 匹配。
@@ -574,7 +714,10 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
     # pubdate==今天，按想看人数取前 12，清洗/TMDB 口径一致。
     today_s = today_d.isoformat()
     prev_today = [i for i in prev_items or []
-                  if i.get("releaseDate") == today_s and i.get("tmdbId")]
+                  if i.get("releaseDate") == today_s and i.get("tmdbId")
+                  and not upcoming_excluded_reason(
+                      i.get("mediaType"),
+                      str(i.get("genreTitle") or "").split(","))]
     if not prev_today:
         known = {str(x[2].get("id")) for x in pool}
         supplement = []
@@ -613,17 +756,30 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
     pool.sort(key=lambda x: (x[0], -x[4]))
 
     items, seen_tmdb, pre_dropped, unmatched, deduped = [], set(), 0, 0, 0
+    genre_dropped = {}   # (media_type, 类型) -> [条数, 样本标题...]
+    wish_dropped = {}    # media_type -> [条数, 样本(标题,想看)...]
     for release_date, media_type, raw, region, wish in pool:
         if len(items) >= max_items:
             break
         genres = [str(g) for g in raw.get("genres") or []]
         season = extract_season(raw.get("title")) if media_type == "tv" else None
-        if region == "中国大陆" and ("动画" in genres or "动漫" in genres) \
-                and wish < 50:
+        reason = upcoming_excluded_reason(media_type, genres)
+        if reason:
             pre_dropped += 1
+            slot = genre_dropped.setdefault((media_type, reason), [0, []])
+            slot[0] += 1
+            if len(slot[1]) < 3:
+                slot[1].append(str(raw.get("title") or ""))
             continue
         if region == "中国大陆" and season and season >= 10 and wish < 200:
             pre_dropped += 1
+            continue
+        if wish < DOUBAN_UPCOMING_MIN_WISH[media_type]:
+            pre_dropped += 1
+            slot = wish_dropped.setdefault(media_type, [0, []])
+            slot[0] += 1
+            if len(slot[1]) < 5:
+                slot[1].append(f"{raw.get('title')}({wish})")
             continue
         item = base_item(raw, media_type)
         if not item["title"] or not item["doubanId"]:
@@ -646,11 +802,15 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
         if not tmdb.match_upcoming(item, region, genres):
             unmatched += 1
             continue
+        if not item.get("posterPath"):
+            pre_dropped += 1  # 无海报过滤（乱七八糟条目）
+            continue
         key = (media_type, item["tmdbId"])
         if key in seen_tmdb:  # 日期升序处理，先到即最早
             deduped += 1
             continue
         seen_tmdb.add(key)
+        item["source"] = "douban"
         items.append(item)
     # 上一版今日条目保留：昨天还是「明天」入选的，今天上线后榜单下架，
     # 已 TMDB 匹配的直接保留排最前（今日徽标靠它），未匹配的不带回。
@@ -662,8 +822,24 @@ def fetch_upcoming(fetcher, tmdb, today, max_items=64, prev_items=None,
                 and i.get("doubanId") not in have_db]
         items = (keep + items)[:max_items]
         print(f"  上一版今日保留 {len(keep)} 条")
+    for (mt, reason), (n, samples) in sorted(genre_dropped.items()):
+        print(f"  upcoming 类型过滤 {mt}/{reason}: {n} 条，样本 {'、'.join(samples)}")
+    for mt, (n, samples) in sorted(wish_dropped.items()):
+        print(f"  upcoming 想看门槛 {mt}>={DOUBAN_UPCOMING_MIN_WISH[mt]}: "
+              f"过滤 {n} 条，样本 {'、'.join(samples)}")
     print(f"  upcoming 池 {len(pool)}，清洗丢 {pre_dropped}，TMDB 未匹配丢 "
-          f"{unmatched}，同 TMDB 去重 {deduped}，保留 {len(items)}")
+          f"{unmatched}，同 TMDB 去重 {deduped}，豆瓣保留 {len(items)}")
+    for i in items:  # 上一版今日保留条目补来源标注
+        i.setdefault("source", "douban")
+    # TMDB 补充源独立配额：豆瓣 64 条口径不变，总上限 80；失败不拖垮主源
+    try:
+        quota = min(TMDB_UPCOMING_QUOTA, 80 - len(items))
+        items = items + fetch_tmdb_upcoming_supplement(tmdb, today, items, quota)
+    except Exception as e:
+        print(f"  ! TMDB 补充源失败，仅豆瓣条目: {e}", file=sys.stderr)
+    items.sort(key=lambda i: (str(i.get("releaseDate") or ""),
+                              -int(i.get("wishCount") or 0)))
+    print(f"  upcoming 合计 {len(items)} 条")
     return items
 
 
