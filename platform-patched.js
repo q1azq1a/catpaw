@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "热门与最新国产剧、海外剧、电影、动漫、纪录片、综艺，最新动漫、高分纪录片、即将播出与即将上映；豆瓣、TMDB、Bangumi 多源合并去重，来源、地区、类型、状态筛选与评分、时间、热度排序，集数与评分角标，最新栏目主页副标题年月日+首个类型、列表页年月。（Danf 维护，fork 自 MakkaPakka518，致谢原作者）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.49",
+  version: "2.2.51",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -915,17 +915,49 @@ WidgetMetadata = {
       ]
     },
     {
+      id: "loadMergedHotDocumentary",
+      title: "热门纪录片（合并）",
+      functionName: "loadMergedHotDocumentary",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（豆瓣+IMDb+TMDB）", value: "all" }, { title: "豆瓣纪录片热榜", value: "douban" }, { title: "IMDb", value: "imdb" }, { title: "TMDB", value: "tmdb" }] },
+        { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "中国", value: "cn" }, { title: "美国", value: "us" }, { title: "英国", value: "gb" }, { title: "其他", value: "other" }] },
+        { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
+        { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
+        { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "历史", value: "历史" }, { title: "传记", value: "传记" }, { title: "自然", value: "自然" }, { title: "社会", value: "社会" }, { title: "音乐", value: "音乐" }, { title: "体育", value: "体育" }, { title: "犯罪", value: "犯罪" }, { title: "剧情", value: "剧情" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
+      id: "loadMergedLatestDomestic",
+      title: "最新国产剧（合并）",
+      functionName: "loadMergedLatestDomestic",
+      type: "video",
+      cacheDuration: 3600,
+      params: [
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（国产剧+国产综艺+纪录片）", value: "all" }, { title: "国产剧", value: "domestic" }, { title: "国产综艺", value: "shows" }, { title: "纪录片", value: "documentary" }] },
+        { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "中国大陆", value: "cn" }, { title: "港台", value: "hktw" }] },
+        { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
+        { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
+        { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "剧情", value: "剧情" }, { title: "喜剧", value: "喜剧" }, { title: "爱情", value: "爱情" }, { title: "悬疑", value: "悬疑" }, { title: "犯罪", value: "犯罪" }, { title: "动作", value: "动作" }, { title: "科幻", value: "科幻" }, { title: "奇幻", value: "奇幻" }, { title: "历史", value: "历史" }, { title: "战争", value: "战争" }, { title: "家庭", value: "家庭" }, { title: "惊悚", value: "惊悚" }, { title: "恐怖", value: "恐怖" }, { title: "冒险", value: "冒险" }, { title: "纪录片", value: "纪录片" }, { title: "真人秀", value: "真人秀" }, { title: "脱口秀", value: "脱口秀" }, { title: "综艺", value: "综艺" }] },
+        { name: "page", title: "页码", type: "page", startPage: 1 },
+        { name: "language", title: "语言", type: "language", value: "zh-CN" }
+      ]
+    },
+    {
       id: "loadMergedLatestOverseas",
       title: "最新海外剧（合并）",
       functionName: "loadMergedLatestOverseas",
       type: "video",
       cacheDuration: 3600,
       params: [
-        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（欧美+日剧+韩剧）", value: "all" }, { title: "欧美剧", value: "western" }, { title: "日剧", value: "japanese" }, { title: "韩剧", value: "korean" }] },
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（欧美+日剧+韩剧+综艺+纪录片）", value: "all" }, { title: "欧美剧", value: "western" }, { title: "日剧", value: "japanese" }, { title: "韩剧", value: "korean" }, { title: "综艺", value: "shows" }, { title: "纪录片", value: "documentary" }] },
         { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "美国", value: "us" }, { title: "英国", value: "gb" }, { title: "日本", value: "jp" }, { title: "韩国", value: "kr" }, { title: "其他", value: "other" }] },
         { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
         { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
-        { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "剧情", value: "剧情" }, { title: "喜剧", value: "喜剧" }, { title: "爱情", value: "爱情" }, { title: "悬疑", value: "悬疑" }, { title: "犯罪", value: "犯罪" }, { title: "动作", value: "动作" }, { title: "科幻", value: "科幻" }, { title: "奇幻", value: "奇幻" }, { title: "历史", value: "历史" }, { title: "战争", value: "战争" }, { title: "家庭", value: "家庭" }, { title: "惊悚", value: "惊悚" }, { title: "恐怖", value: "恐怖" }, { title: "冒险", value: "冒险" }] },
+        { name: "type", title: "类型", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "剧情", value: "剧情" }, { title: "喜剧", value: "喜剧" }, { title: "爱情", value: "爱情" }, { title: "悬疑", value: "悬疑" }, { title: "犯罪", value: "犯罪" }, { title: "动作", value: "动作" }, { title: "科幻", value: "科幻" }, { title: "奇幻", value: "奇幻" }, { title: "历史", value: "历史" }, { title: "战争", value: "战争" }, { title: "家庭", value: "家庭" }, { title: "惊悚", value: "惊悚" }, { title: "恐怖", value: "恐怖" }, { title: "冒险", value: "冒险" }, { title: "纪录片", value: "纪录片" }, { title: "真人秀", value: "真人秀" }, { title: "脱口秀", value: "脱口秀" }, { title: "综艺", value: "综艺" }] },
         { name: "page", title: "页码", type: "page", startPage: 1 },
         { name: "language", title: "语言", type: "language", value: "zh-CN" }
       ]
@@ -2240,11 +2272,15 @@ async function loadDouban(params = {}) {
     page = await loadDerivedList(data, params.channel, params.sort_type, params.page, params.filter_year);
   } else {
     let list = data?.[params.channel] || [];
-    // 剧集频道（国产/欧美/日/韩）排除纪录片/动漫/综艺：热门与最新同理，
-    // 下方已有专行；动漫/纪录片/综艺频道本身不受影响（2027-01-02 用户定）
-    if (["tv_domestic", "tv_american", "tv_japanese", "tv_korean"].includes(params.channel)) list = __pfNoDocAnimeShow(list);
+    // 剧集频道（国产/欧美/日/韩）：热门（default）排除纪录片/动漫/综艺
+    // （下方已有专行）；最新（recent）纳入纪录片与综艺、只排除动漫
+    // （2027-01-03 用户定：最新纪录片/综艺放回各自国内外剧集行）。
+    // 动漫/纪录片/综艺频道本身不受影响。
+    if (["tv_domestic", "tv_american", "tv_japanese", "tv_korean"].includes(params.channel)) {
+      list = params.sort_type === "recent" ? __pfNoAnime(list) : __pfNoDocAnimeShow(list);
+    }
     list = Utils.sortList(filterByYear(list, params.filter_year), params.sort_type);
-    if ((!params.page || Number(params.page) === 1) && (!params.filter_year || params.filter_year === "all")) list = await __supplementTo40(list, params.channel);
+    if (!params._noSupplement && (!params.page || Number(params.page) === 1) && (!params.filter_year || params.filter_year === "all")) list = await __supplementTo40(list, params.channel);
     // 最新行：补充源按热度追加，必须并入后按首播日重排，不能排在日期序尾部
     if (params.sort_type === "recent") list = Utils.sortList(list, "recent");
     // 纪录片最多 40（Danf V2），其余补充频道保持 48、普通频道 40；
@@ -2271,7 +2307,10 @@ async function loadDouban(params = {}) {
   // 富集后 releaseDate 为展示口径（最新季首播）：recent 按展示日期降序，
   // 与副标题年月日一致；无完整日期垫底、同日保原序。
   if (params.sort_type === "recent") {
-    return enriched.map((it, i) => [it, i]).sort((a, b) => {
+    // 补充源条目 genreTitle 预富集为空，富集后按类型再滤动漫（最新行只排除动漫）
+    const pool = ["tv_domestic", "tv_american", "tv_japanese", "tv_korean"].includes(params.channel)
+      ? __pfNoAnime(enriched) : enriched;
+    return pool.map((it, i) => [it, i]).sort((a, b) => {
       const da = /^\d{4}-\d{2}-\d{2}/.test(String(a[0].releaseDate || "")) ? String(a[0].releaseDate).slice(0, 10) : "";
       const db = /^\d{4}-\d{2}-\d{2}/.test(String(b[0].releaseDate || "")) ? String(b[0].releaseDate).slice(0, 10) : "";
       if (!da && !db) return a[1] - b[1];
@@ -3661,6 +3700,12 @@ function __pfIsDocAnimeShow(it) {
   return segs.some(function (s) { return ["纪录片", "纪录", "动画", "真人秀", "脱口秀", "综艺"].includes(s); });
 }
 function __pfNoDocAnimeShow(list) { return (list || []).filter(function (it) { return !__pfIsDocAnimeShow(it); }); }
+// 最新国内外剧集行（2027-01-03 用户定）：纳入纪录片与综艺，只排除动漫。
+function __pfIsAnime(it) {
+  var segs = String((it && it.genreTitle) || "").split(/[,，•·]|\s\/\s/).map(function (s) { return s.trim(); });
+  return segs.includes("动画");
+}
+function __pfNoAnime(list) { return (list || []).filter(function (it) { return !__pfIsAnime(it); }); }
 
 // 热门剧集 TMDB 侧换近期趋势（2027-01-02 用户拍板）：discover popularity 是全球
 // 长尾热度、无时间窗口，漫长的季节/大秦帝国/欢乐颂等经典老剧长期压过新剧；
@@ -3858,19 +3903,135 @@ async function loadMergedHotOverseasTV(params = {}) {
   ], Object.assign({ filterStaleEnded: true, region: region, otherExclude: ["US", "GB", "JP", "KR"], weights: weights }, reshape));
   return __pfNoDocAnimeShow(out);
 }
+
+// 热门纪录片三源 RRF（2027-01-03 用户定）：豆瓣45/IMDb35/TMDB20、k=10。
+// IMDb/TMDB 源由管道预构建 data/hot-documentary.json（IMDb
+// advancedTitleSearch Documentary TV 热度候选 + TMDB discover genre99
+// 近1年播出候选，两源均已按 TMDB detail 最新季首播近365天过滤，
+// 匹配/detail 增量缓存）；模块再做一次近365天守卫，防旧文件过期条目。
+// 豆瓣源用 _noSupplement 纯热榜，避免旧 TMDB 补尾与 TMDB 源重复计分。
+// 文件拉不到/两源全空且默认视图时回退现行 loadDouban 纪录片
+// （豆瓣在前 + TMDB 补尾）；单源筛选保持各源原序。
+async function __pfHotDocItems(rawList, page) {
+  var today = TmdbInfo.todayStr();
+  var cutoffDate = new Date(today + "T00:00:00Z");
+  cutoffDate.setUTCDate(cutoffDate.getUTCDate() - 365);
+  var cutoff = cutoffDate.toISOString().slice(0, 10);
+  var ordered = (Array.isArray(rawList) ? rawList : []).map(function (raw, i) { return [raw, i]; }).sort(function (a, b) {
+    var ra = Number(a[0] && a[0].rank), rb = Number(b[0] && b[0].rank);
+    if (!(ra > 0)) ra = Infinity;
+    if (!(rb > 0)) rb = Infinity;
+    return (ra - rb) || (a[1] - b[1]);
+  });
+  var seen = {}, items = [];
+  ordered.forEach(function (pair) {
+    var raw = pair[0];
+    if (!raw || !raw.title || (raw.mediaType && raw.mediaType !== "tv")) return;
+    var id = Math.floor(Number(raw.tmdbId || raw.id)) || 0;
+    if (!id || seen[id]) return;
+    var gids = (Array.isArray(raw.genreIds) ? raw.genreIds : []).map(function (g) { return Math.floor(Number(g)) || 0; });
+    if (!gids.includes(99)) return;
+    var latest = String(raw.latestSeasonDate || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(latest) || latest < cutoff || latest > today) return;
+    seen[id] = 1;
+    var date = String(raw.releaseDate || "");
+    var vote = Number(raw.rating) || 0;
+    var premiere = /^\d{4}-\d{2}-\d{2}$/.test(date) ? "首播：" + date : "";
+    items.push({
+      id: "tmdb:tv:" + id, link: "tmdb:tv:" + id,
+      type: "url", mediaType: "tv", title: raw.title,
+      genreTitle: raw.genreTitle || "纪录片", releaseDate: date,
+      description: [premiere, raw.description || raw.overview || ""].filter(Boolean).join("\n"),
+      posterPath: raw.posterPath || "", backdropPath: raw.backdropPath || "",
+      rating: vote > 0 ? Math.round(vote * 10) / 10 : 0,
+      _origin: (Array.isArray(raw.origin) ? raw.origin : []).map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean),
+      _voteCount: Number(raw.voteCount) || 0,
+      _popularity: Number(raw.popularity) || 0
+    });
+  });
+  var p0 = Math.max(1, parseInt(page, 10) || 1);
+  items = items.slice((p0 - 1) * 40, p0 * 40);
+  if (!items.length) return [];
+  return TmdbInfo.apply(items, { exposeAiring: true, exposeOrigin: true, exposeHeat: true });
+}
+async function loadMergedHotDocumentary(params = {}) {
+  var page = params.page || 1;
+  var src = ["all", "douban", "imdb", "tmdb"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
+  var region = __pfRegionOf(params, ["all", "cn", "us", "gb", "other"]);
+  var reshape = __pfReshapeOf(params, ["历史", "传记", "自然", "社会", "音乐", "体育", "犯罪", "剧情"]);
+  var data = await Utils.fetch("hot-documentary.json").catch(function () { return null; });
+  var sources = (data && typeof data === "object" && !Array.isArray(data) && data.sources) || {};
+  var hasImdb = Array.isArray(sources.imdb) && sources.imdb.length > 0;
+  var hasTmdb = Array.isArray(sources.tmdb) && sources.tmdb.length > 0;
+  if (!hasImdb && !hasTmdb) {
+    if (src === "imdb" || src === "tmdb") return [];
+    if (src === "all" && region === "all" && !reshape.reshaping) {
+      return loadDouban({ channel: "tv_documentary", sort_type: "default", page: page });
+    }
+  }
+  var cand = (region !== "all" || reshape.reshaping || src !== "all") ? 2 : 1;
+  var weights = function (lists, chosen) {
+    var table = { douban: 45, imdb: 35, tmdb: 20 };
+    return chosen.map(function (d, i) {
+      return (Array.isArray(lists[i]) && lists[i].length) ? (table[d[0]] || 0) : 0;
+    });
+  };
+  return __pfMerged(Object.assign({}, params, { source: src }), [
+    ["douban", function () { return loadDouban({ channel: "tv_documentary", sort_type: "default", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true }); }],
+    ["imdb", function () { return __pfHotDocItems(sources.imdb, page); }],
+    ["tmdb", function () { return __pfHotDocItems(sources.tmdb, page); }]
+  ], Object.assign({ region: region, otherExclude: ["CN", "US", "GB"], weights: weights }, reshape));
+}
+// 最新国产/海外剧集行纳入纪录片与综艺、只排除动漫（2027-01-03 用户定）：
+// 热门/高分口径不变。纪录片频道国内外混排，按富集 origin 分流：
+// 国产行只收 CN（地区选港台时收 HK/TW），海外行只收非 CN；
+// origin 不可得的纪录片两行都不收，不把未知冒充国产/海外。
+// 综艺频道本身分国内/国外，直接归入对应行。合并统一日期降序。
+async function loadMergedLatestDomestic(params = {}) {
+  var page = params.page || 1;
+  var region = __pfRegionOf(params, ["all", "cn", "hktw"]);
+  var reshape = __pfReshapeOf(params, ["剧情","喜剧","爱情","悬疑","犯罪","动作","科幻","奇幻","历史","战争","家庭","惊悚","恐怖","冒险","纪录片","真人秀","脱口秀","综艺"]);
+  var cand = (region !== "all" || reshape.reshaping) ? 2 : 1;
+  var docAllowed = region === "hktw" ? ["HK", "TW"] : ["CN"];
+  var out = await __pfMerged(params, [
+    ["domestic", function () { return loadDouban({ channel: "tv_domestic", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoAnime); }],
+    ["shows", function () { return loadDouban({ channel: "show_domestic", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true }).then(__pfNoAnime); }],
+    ["documentary", function () {
+      return loadDouban({ channel: "tv_documentary", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true })
+        .then(function (list) {
+          return __pfNoAnime(list).filter(function (it) {
+            var origin = (Array.isArray(it._origin) ? it._origin : []).map(function (c) { return String(c || "").toUpperCase(); });
+            return origin.some(function (c) { return docAllowed.includes(c); });
+          });
+        });
+    }]
+  ], Object.assign({ region: region, mergeByDate: true }, reshape));
+  return __pfNoAnime(out);
+}
 async function loadMergedLatestOverseas(params = {}) {
   var page = params.page || 1;
   var region = __pfRegionOf(params, ["all", "us", "gb", "jp", "kr", "other"]);
-  var reshape = __pfReshapeOf(params, ["剧情","喜剧","爱情","悬疑","犯罪","动作","科幻","奇幻","历史","战争","家庭","惊悚","恐怖","冒险"]);
+  var reshape = __pfReshapeOf(params, ["剧情","喜剧","爱情","悬疑","犯罪","动作","科幻","奇幻","历史","战争","家庭","惊悚","恐怖","冒险","纪录片","真人秀","脱口秀","综艺"]);
   var cand = (region !== "all" || reshape.reshaping) ? 2 : 1;
   var out = await __pfMerged(params, [
-    // 欧美源扩到 western 国家组（原仅 US）；日剧改 recent（首播日序，
-    // 与韩剧同口径，原 updated 依赖 lastUpdateDate 不稳）
-    ["western", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "western", order_rule: "time", exclude_genres: "16,99,10764,10767", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }); }],
-    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoDocAnimeShow); }],
-    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoDocAnimeShow); }]
+    // 欧美源扩到 western 国家组（原仅 US）；只排除动画16，纪录片99/
+    // 真人秀10764/脱口秀10767 放行（最新行纳入纪录片与综艺）。
+    // 日剧改 recent（首播日序，与韩剧同口径，原 updated 不稳）。
+    ["western", function () { return loadGenreRank({ sort_by: "tv", genre: "all", region: "western", order_rule: "time", exclude_genres: "16", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }); }],
+    ["japanese", function () { return loadDouban({ channel: "tv_japanese", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoAnime); }],
+    ["korean", function () { return loadDouban({ channel: "tv_korean", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand }).then(__pfNoAnime); }],
+    ["shows", function () { return loadDouban({ channel: "show_foreign", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true }).then(__pfNoAnime); }],
+    ["documentary", function () {
+      return loadDouban({ channel: "tv_documentary", sort_type: "recent", page: page, _exposeAiring: true, _exposeOrigin: true, _exposeHeat: true, _candidatePages: cand, _noSupplement: true })
+        .then(function (list) {
+          return __pfNoAnime(list).filter(function (it) {
+            var origin = (Array.isArray(it._origin) ? it._origin : []).map(function (c) { return String(c || "").toUpperCase(); }).filter(Boolean);
+            return origin.length > 0 && !origin.includes("CN");
+          });
+        });
+    }]
   ], Object.assign({ region: region, otherExclude: ["US", "GB", "JP", "KR"], mergeByDate: true }, reshape));
-  return __pfNoDocAnimeShow(out);
+  return __pfNoAnime(out);
 }
 
 // 高分·纪录片合并入口（Danf V2）：管道预构建 data/top-documentary.json
