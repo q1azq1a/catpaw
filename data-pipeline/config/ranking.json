@@ -13,8 +13,9 @@
  },
  "hot": {
   "weights": {
-   "douban": 60,
-   "tmdb": 40
+   "douban": 45,
+   "imdb": 35,
+   "tmdb": 20
   },
   "k": 10
  },

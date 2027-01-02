@@ -16,6 +16,15 @@ fetchRecentHot）的同名 JSON，托管到自有仓库后把模块的数据基�
     以 403 拦截——此时保留上一版文件并写 anigamer-status.json 说明原因，
     与现模块 loadAniGamer 的失败处理约定一致。
   - Bangumi：https://bgm.tv/anime/browser?sort=trends（近期注目/trends）。
+  - IMDb Most Popular TV/Movies：GraphQL https://api.graphql.imdb.com/
+    chartTitles(chart:{chartType:MOST_POPULAR_TV_SHOWS /
+    MOST_POPULAR_MOVIES}, first:100)，头 x-imdb-client-name:
+    imdb-web-next（IMDb 网页端自身调用的接口）。IMDb 官方数据集
+    （datasets.imdbws.com）只有评分/票数、没有热度榜，Most Popular
+    只能走此 GraphQL；其响应 extensions.disclaimer 明确限制公开/
+    商业/非私人使用（"Public, commercial, and/or non-private use
+    ... is not allowed"），本管线仅作个人非商业用途抓取，公开分发
+    前须自行评估该限制——此处如实标注，不做合规背书。
 
 TMDB 前置匹配：环境变量 TMDB_API_KEY（v3 key）或 TMDB_ACCESS_TOKEN
 （v4 read token）任一存在时，逐条搜索 TMDB 回填 tmdbId/posterPath/
@@ -36,6 +45,7 @@ anigamer-status.json）。骨朵按分类粒度兜底：单个分类失败时该
   python3 build_lists.py --only guduo,bangumi
   python3 build_lists.py --only top      # 只跑高分三榜（build_top_lists.py）
   python3 build_lists.py --only anime    # 只跑最新·动漫（build_anime_latest.py）
+  python3 build_lists.py --only imdb     # 只跑 IMDb Most Popular TV/Movies
   TMDB_API_KEY=xxxx python3 build_lists.py --out /path/to/data
 退出码：全部成功 0；任一源失败（已保留上一版）1，方便定时任务告警。
 仅用标准库，Python 3.9+。
@@ -109,6 +119,40 @@ def http_get_text(url: str, **kw) -> str:
     return http_get(url, **kw).decode("utf-8", "ignore")
 
 
+def http_post_json(url: str, payload: dict, *, timeout: int = 25,
+                   retries: int = 2, headers: dict | None = None) -> dict:
+    """POST JSON -> JSON 响应；重试口径与 http_get 一致（403/404 不重试）。"""
+    body = json.dumps(payload).encode("utf-8")
+    last: Exception | None = None
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(url, data=body, method="POST", headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            **(headers or {}),
+        })
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read()
+            try:
+                return json.loads(raw.decode("utf-8"))
+            except Exception as e:
+                raise FetchError(f"JSON 解析失败 {url}: {e}") from e
+        except FetchError:
+            raise
+        except urllib.error.HTTPError as e:
+            last = FetchError(f"HTTP {e.code} {url}")
+            if e.code in (400, 403, 404, 410):
+                break
+            wait = min(float(e.headers.get("Retry-After") or 0) or 2 ** attempt, 30)
+        except Exception as e:  # URLError / 超时 / 连接重置
+            last = FetchError(f"{type(e).__name__}: {e} ({url})")
+            wait = 2 ** attempt
+        if attempt < retries:
+            time.sleep(wait)
+    raise last if last else FetchError(url)
+
+
 # ------------------------------------------------------------ 文件写入 ----
 def atomic_write_json(path: Path, payload: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -165,17 +209,20 @@ class TmdbMatcher:
         self.cache: dict = load_previous(cache_path) or {}
         self.stats = {"matched": 0, "cached": 0, "unmatched": 0, "skipped": 0}
 
-    def _search(self, media_type: str, query: str, year: str | None) -> list:
-        params = {"query": query, "language": "zh-CN",
-                  "include_adult": "false", "page": "1"}
-        if year:
-            params["first_air_date_year" if media_type == "tv" else "year"] = year
+    def _tmdb_get(self, path: str, params: dict | None = None) -> dict:
+        params = {"language": "zh-CN", **(params or {})}
         if self.api_key:
             params["api_key"] = self.api_key
-        url = (f"https://api.themoviedb.org/3/search/{media_type}?"
+        url = (f"https://api.themoviedb.org/3/{path}?"
                + urllib.parse.urlencode(params))
         headers = {"Authorization": f"Bearer {self.token}"} if self.token else {}
-        data = http_get_json(url, headers=headers)
+        return http_get_json(url, headers=headers)
+
+    def _search(self, media_type: str, query: str, year: str | None) -> list:
+        params = {"query": query, "include_adult": "false", "page": "1"}
+        if year:
+            params["first_air_date_year" if media_type == "tv" else "year"] = year
+        data = self._tmdb_get(f"search/{media_type}", params)
         return data.get("results") or []
 
     def _score(self, cand: dict, variants: list[str], year: str | None) -> float:
@@ -266,6 +313,9 @@ class TmdbMatcher:
                 "genreTitle": ",".join(
                     TMDB_GENRES[g] for g in (best.get("genre_ids") or [])
                     if g in TMDB_GENRES),
+                "genreIds": [int(g) for g in (best.get("genre_ids") or [])],
+                "origin": [str(c).upper()
+                           for c in (best.get("origin_country") or []) if c],
                 "description": best.get("overview") or "",
                 "checked_at": now_iso(),
             }
@@ -295,9 +345,99 @@ class TmdbMatcher:
             item["voteCount"] = rec["voteCount"]
         if rec.get("genreTitle"):
             item["genreTitle"] = rec["genreTitle"]
+        if rec.get("genreIds") is not None:
+            item["genreIds"] = list(rec["genreIds"])
+        if rec.get("origin") is not None:
+            item["origin"] = list(rec["origin"])
         if rec.get("description") and not item.get("description"):
             item["description"] = rec["description"]
             item["overview"] = rec["description"]
+
+    def match_imdb(self, item: dict) -> dict:
+        """TMDB find/{imdb_id} 精确匹配（IMDb 热门榜专用）。
+
+        缓存与标题匹配共用同一 tmdb-cache.json，键加 imdb| 前缀隔离；
+        命中不重查（--rematch 除外），未命中 7 天内不重查。find 的
+        movie 结果通常不带 origin_country，origin 为空时补一次
+        detail（production_countries 兜底）再落缓存；detail 失败则
+        本轮照常回填但不写缓存，避免把缺 origin 的记录锁死。
+        find 请求本身失败不写未命中缓存（与 match() 一致），下轮重试。
+        """
+        if not self.enabled:
+            self.stats["skipped"] += 1
+            return item
+        imdb_id = item.get("imdbId") or ""
+        if not imdb_id:
+            self.stats["unmatched"] += 1
+            return item
+        cache_key = f"imdb|{imdb_id}"
+        hit = self.cache.get(cache_key)
+        if hit and not self.rematch:
+            if hit.get("tmdbId"):
+                self._apply(item, hit)
+                self.stats["cached"] += 1
+                return item
+            try:
+                fresh = datetime.fromisoformat(hit.get("checked_at") or "") \
+                    > datetime.now(TZ) - timedelta(days=7)
+            except ValueError:
+                fresh = False
+            if fresh:
+                self.stats["unmatched"] += 1
+                return item
+        prefer = item.get("mediaType") or "tv"
+        try:
+            data = self._tmdb_get(f"find/{imdb_id}",
+                                  {"external_source": "imdb_id"})
+        except FetchError:
+            self.stats["unmatched"] += 1
+            return item
+        best, best_type = None, prefer
+        for media_type in (prefer, "movie" if prefer == "tv" else "tv"):
+            results = data.get(f"{media_type}_results") or []
+            if results and results[0].get("id"):
+                best, best_type = results[0], media_type
+                break
+        if not best:
+            self.cache[cache_key] = {"tmdbId": None, "checked_at": now_iso()}
+            self.stats["unmatched"] += 1
+            return item
+        genre_ids = [int(g) for g in (best.get("genre_ids") or [])]
+        record = {
+            "tmdbId": best.get("id"),
+            "mediaType": best_type,
+            "tmdbTitle": best.get("name") or best.get("title") or "",
+            "releaseDate": best.get("first_air_date") or best.get("release_date") or "",
+            "posterPath": best.get("poster_path") or "",
+            "backdropPath": best.get("backdrop_path") or "",
+            "rating": best.get("vote_average") or None,
+            "voteCount": best.get("vote_count") or None,
+            "popularity": best.get("popularity") or None,
+            "genreTitle": ",".join(TMDB_GENRES[g] for g in genre_ids
+                                   if g in TMDB_GENRES),
+            "genreIds": genre_ids,
+            "origin": [str(c).upper()
+                       for c in (best.get("origin_country") or []) if c],
+            "description": best.get("overview") or "",
+            "checked_at": now_iso(),
+        }
+        cacheable = True
+        if not record["origin"]:
+            try:
+                detail = self._tmdb_get(f"{best_type}/{best['id']}")
+                record["origin"] = (
+                    [str(c).upper()
+                     for c in (detail.get("origin_country") or []) if c]
+                    or [str(c.get("iso_3166_1") or "").upper()
+                        for c in (detail.get("production_countries") or [])
+                        if c.get("iso_3166_1")])
+            except FetchError:
+                cacheable = False  # 缺 origin 不落缓存，下轮补查
+        if cacheable:
+            self.cache[cache_key] = record
+        self._apply(item, record)
+        self.stats["matched"] += 1
+        return item
 
     def save_cache(self) -> None:
         if self.enabled:
@@ -620,14 +760,109 @@ def build_anigamer(matcher: TmdbMatcher, pages: int) -> dict:
     }
 
 
+# ------------------------------------------------- IMDb Most Popular ----
+# 数据源与使用限制见文件头：官方数据集无热度榜，Most Popular 只能走
+# IMDb 网页端 GraphQL；其 disclaimer 限制公开/商业/非私人使用，
+# 本管线仅个人非商业用途，公开分发前须自行评估。
+IMDB_GRAPHQL_URL = "https://api.graphql.imdb.com/"
+IMDB_CHARTS = {  # 输出键 -> (chartType, mediaType)
+    "tv": ("MOST_POPULAR_TV_SHOWS", "tv"),
+    "movies": ("MOST_POPULAR_MOVIES", "movie"),
+}
+IMDB_CHART_FIRST = 100
+IMDB_CHART_MIN = 50  # first=100，解析不足半数视为接口异常，保留上一版
+IMDB_QUERY = (
+    "query { chartTitles(chart: {chartType: %s}, first: %d) { edges { node {"
+    " id titleText { text } releaseYear { year }"
+    " ratingsSummary { aggregateRating voteCount } } } } }"
+)
+
+
+def parse_imdb_chart(payload: dict) -> list[dict]:
+    """GraphQL chartTitles 响应 -> 原始条目（按榜单原序、imdbId 去重）。"""
+    errors = payload.get("errors") or []
+    if errors:
+        msgs = "; ".join(str(e.get("message") or e) for e in errors[:3])
+        raise FetchError(f"IMDb GraphQL errors: {msgs}")
+    edges = ((payload.get("data") or {}).get("chartTitles") or {}).get("edges")
+    if not isinstance(edges, list):
+        raise FetchError("IMDb GraphQL 响应缺 data.chartTitles.edges，结构可能已变")
+    items, seen = [], set()
+    for edge in edges:
+        node = (edge or {}).get("node") or {}
+        imdb_id = str(node.get("id") or "").strip()
+        title = str((node.get("titleText") or {}).get("text") or "").strip()
+        if not imdb_id or not title or imdb_id in seen:
+            continue
+        seen.add(imdb_id)
+        year = (node.get("releaseYear") or {}).get("year")
+        ratings = node.get("ratingsSummary") or {}
+        items.append({
+            "rank": len(items) + 1,
+            "imdbId": imdb_id,
+            "sourceTitle": title,
+            "year": int(year) if isinstance(year, (int, float)) else None,
+            "imdbRating": ratings.get("aggregateRating"),
+            "imdbVotes": ratings.get("voteCount"),
+        })
+    return items
+
+
+def fetch_imdb_chart(chart_type: str) -> list[dict]:
+    payload = http_post_json(
+        IMDB_GRAPHQL_URL,
+        {"query": IMDB_QUERY % (chart_type, IMDB_CHART_FIRST)},
+        headers={"x-imdb-client-name": "imdb-web-next"})
+    items = parse_imdb_chart(payload)
+    if len(items) < IMDB_CHART_MIN:
+        raise FetchError(
+            f"IMDb {chart_type} 仅解析到 {len(items)} 条"
+            f"（first={IMDB_CHART_FIRST}），疑似异常")
+    return items
+
+
+def build_imdb(matcher: TmdbMatcher, previous: dict | None) -> dict:
+    """tv/movies 两榜各 100 条；任一榜抓取/校验失败整源抛错，
+    由主流程保留上一版 imdb-popular.json（不半新半旧）。"""
+    out: dict[str, list] = {}
+    for key, (chart_type, media_type) in IMDB_CHARTS.items():
+        items = []
+        for raw in fetch_imdb_chart(chart_type):
+            item = base_item(rank=raw["rank"], title=raw["sourceTitle"],
+                             media_type=media_type)
+            item.update({
+                "imdbId": raw["imdbId"],
+                "year": raw["year"],
+                "imdbRating": raw["imdbRating"],
+                "imdbVotes": raw["imdbVotes"],
+                "genreIds": [],
+                "origin": [],
+                "source": "imdb",
+            })
+            _before = matcher.stats["matched"] + matcher.stats["unmatched"]
+            items.append(matcher.match_imdb(item))
+            if matcher.stats["matched"] + matcher.stats["unmatched"] > _before:
+                time.sleep(REQUEST_DELAY / 2)  # 缓存命中不等待（增量）
+        out[key] = items
+    return {
+        "generated_at": now_iso(),
+        "source": ("IMDb Most Popular TV/Movies（api.graphql.imdb.com "
+                   "chartTitles，first=100）"),
+        "tv": out["tv"],
+        "movies": out["movies"],
+    }
+
+
 # ---------------------------------------------------------------- 主流程 ----
-SOURCES = ("guduo", "bangumi", "anigamer", "top", "anime")
+SOURCES = ("guduo", "bangumi", "anigamer", "imdb", "top", "anime")
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="骨朵/动画疯/Bangumi 自建榜单管线")
+    ap = argparse.ArgumentParser(
+        description="骨朵/动画疯/Bangumi/IMDb 自建榜单管线")
     ap.add_argument("--only", default=",".join(SOURCES),
-                    help="逗号分隔：guduo,bangumi,anigamer,top,anime（top=高分三榜，anime=最新·动漫）")
+                    help="逗号分隔：guduo,bangumi,anigamer,imdb,top,anime"
+                         "（imdb=IMDb Most Popular，top=高分三榜，anime=最新·动漫）")
     ap.add_argument("--out", default=str(Path(__file__).parent / "data"),
                     help="输出目录（默认脚本同级 data/）")
     ap.add_argument("--bangumi-pages", type=int, default=5,
@@ -701,6 +936,11 @@ def main(argv: list[str] | None = None) -> int:
         run("anigamer", "anigamer-hot.json", _anigamer,
             lambda p: {k: sum(len(v) for v in pages.values())
                        for k, pages in p["lists"].items()})
+
+    if "imdb" in only:
+        run("imdb", "imdb-popular.json",
+            lambda prev: build_imdb(matcher, prev),
+            lambda p: {"tv": len(p["tv"]), "movies": len(p["movies"])})
 
     if "top" in only:
         # Danf V2 高分三榜预构建（top-tv/top-movies/top-documentary.json）：

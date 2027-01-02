@@ -176,3 +176,63 @@ voteCount, popularity` + 源字段（`source, sourceId, sourceUrl, sourceCover`�
 Bangumi trends 120 条（榜首《学生会也有洞！》）；动画疯 403 无上一版，
 只写 `anigamer-status.json`。单测 5 项全过（解析器/标题清洗/失败保留）。
 真实 TMDB 匹配率与动画疯放行情况待配 Key、换出口实测确认。
+
+---
+
+# 最新·动漫预构建（build_anime_latest.py）
+
+Danf「最新·动漫」行管道数据 `data/anime-latest.json`（schema 与
+`top-*.json` 对齐：`{generated_at, total, counts, sources, items}`，
+条目另带 `source`（bangumi/tmdb/douban）、`region`
+（guoman/riman/juchang）、`origin`、`popularity`、`heat`、
+`ended`/`airing`）。四源统一过去 180 天窗口（未来不进）、按首播/
+上映日期降序合并去重封顶 120：
+
+- Bangumi trends 拉深 10 页（同 `build_lists` 解析），精确开始日期
+  + 票数 >=50，预匹配 TMDB（共用 `data/tmdb-cache.json`），按
+  TMDB origin 判日漫（movie 改剧场版）。
+- TMDB 国漫 discover/tv（动画 + CN + 首播窗口，须海报，
+  popularity >=2，取现行最新电影门槛而非新片补充源的 10）。
+- 豆瓣动漫频道 `tv_animation`（同 `fetch_douban` 频道），TMDB
+  匹配同高分榜口径，第 2 季起用 TMDB season air_date 定季首播日。
+- TMDB 剧场版 discover/movie（动画 + JP|CN + 上映窗口，须海报，
+  无 popularity 门槛）。
+
+```bash
+TMDB_API_KEY=<key> python3 build_anime_latest.py  # 单跑
+python3 build_anime_latest.py --check             # 无 key 实拉 Bangumi/豆瓣验条数
+python3 build_lists.py --only anime               # 主流程单跑（全跑自动带上）
+```
+
+无 TMDB key 整批跳过不写文件；单源失败沿用上一版该源；合并 <30
+条保留上一版。workflow 现有 `cp data-pipeline/data/*.json data/`
+自动带走产出，无需改 workflow。缓存 `.anime-detail-cache.json` /
+`.anime-season-cache.json`（点文件不进 `data/` 托管目录）。
+
+---
+
+# IMDb Most Popular TV/Movies（build_lists.py --only imdb）
+
+产出 `data/imdb-popular.json` — `{generated_at, source, tv:[100],
+movies:[100]}`，条目含 `rank / imdbId / sourceTitle / year /
+imdbRating / imdbVotes` + TMDB 回填 `tmdbId / id / title（中文名）/
+releaseDate / posterPath / backdropPath / genreTitle / genreIds /
+origin / rating / voteCount`（`rating` 为 TMDB 分，IMDb 分在
+`imdbRating`）。
+
+数据源：GraphQL `https://api.graphql.imdb.com/` 的
+`chartTitles(chart:{chartType:MOST_POPULAR_TV_SHOWS /
+MOST_POPULAR_MOVIES}, first:100)`，头 `x-imdb-client-name:
+imdb-web-next`。IMDb 官方数据集只有评分/票数、无热度榜，Most
+Popular 只能走此接口；其响应 `extensions.disclaimer` 明确限制
+公开/商业/非私人使用，本管线仅个人非商业用途，公开分发前须自行
+评估该限制。
+
+TMDB 匹配走 `find/{imdb_id}?external_source=imdb_id` 精确匹配
+（不做标题模糊搜）；movie 结果缺 `origin_country` 时补一次
+detail（`production_countries` 兜底）。缓存与标题匹配共用
+`data/tmdb-cache.json`（键 `imdb|<tt号>`）：命中不重查、未命中
+7 天内不重查、`--rematch` 强制。任一榜抓取失败或解析 <50 条整源
+失败、保留上一版并计入 `pipeline-status.json`。无 TMDB key 时
+源字段照常落盘、`tmdbId` 为空。`config/ranking.json` 的 `hot`
+权重为豆瓣 45 / IMDb 35 / TMDB 20（与 `top` 一致）。
