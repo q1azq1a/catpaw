@@ -9,7 +9,7 @@ WidgetMetadata = {
   description: "骨朵、平台剧场、流媒体 TOP 10、爱优腾芒哔看点与动画疯人气榜与新剧即将上线（角标补丁版，基于上游 2.3.3：补 TMDB 总集数/评分，当前集数三源取大——豆瓣/TMDB 播出日期/动漫共和国，含英/西语/台/欧美动画派生频道；v2.2.9 补 TOP10/骨朵/巴哈姆特首页副标题通道，芒果与排名版 TOP10 列表页副标题富集；Danf 维护，fork 自 MakkaPakka518）",
   author: "Danf",
   site: "https://t.me/MakkaPakkaOvO",
-  version: "2.2.42",
+  version: "2.2.43",
   requiredVersion: "0.0.1",
 
   modules: [
@@ -913,7 +913,7 @@ WidgetMetadata = {
       type: "video",
       cacheDuration: 604800,
       params: [
-        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（TMDB+IMDb）", value: "all" }, { title: "TMDB", value: "tmdb" }, { title: "IMDb", value: "imdb" }] },
+        { name: "source", title: "来源", type: "enumeration", value: "all", enumOptions: [{ title: "全部（TMDB+豆瓣+IMDb）", value: "all" }, { title: "TMDB", value: "tmdb" }, { title: "豆瓣", value: "douban" }, { title: "IMDb", value: "imdb" }] },
         { name: "region", title: "地区", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "中国", value: "cn" }, { title: "美国", value: "us" }, { title: "英国", value: "gb" }, { title: "其他", value: "other" }] },
         { name: "sort", title: "排序", type: "enumeration", value: "default", enumOptions: [{ title: "默认", value: "default" }, { title: "评分最高", value: "rating" }, { title: "时间倒序", value: "time_desc" }, { title: "时间正序", value: "time_asc" }, { title: "热度优先", value: "heat" }] },
         { name: "status", title: "播出状态", type: "enumeration", value: "all", enumOptions: [{ title: "全部", value: "all" }, { title: "连载", value: "airing" }, { title: "完结", value: "ended" }] },
@@ -3657,7 +3657,7 @@ async function loadMergedLatestOverseas(params = {}) {
 
 // 高分·纪录片合并入口（Danf V2）：管道预构建 data/top-documentary.json
 // （raw 优先、jsDelivr 兜底，Utils.fetch 同其它管道文件），schema
-// { generated_at, total, counts, sources: { tmdb: [], imdb: [] }, items: [] }，
+// { generated_at, total, counts, sources: { tmdb: [], douban: [], imdb: [] }, items: [] }，
 // item 轻量字段 { tmdbId, id, title, mediaType, releaseDate, genreTitle,
 // rating, posterPath, backdropPath, description, origin }。
 // all 用管道合并序 items（缺失时本地交错合并两源），单源用 sources；
@@ -3669,15 +3669,16 @@ async function loadMergedLatestOverseas(params = {}) {
 // 「全部」出现，剧集靠富集 origin 判定。
 async function loadMergedTopDocumentary(params = {}) {
   var page = Math.max(1, parseInt(params.page, 10) || 1);
-  var src = ["all", "tmdb", "imdb"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
+  var src = ["all", "tmdb", "douban", "imdb"].includes(String(params.source || "all")) ? String(params.source || "all") : "all";
   var region = __pfRegionOf(params, ["all", "cn", "us", "gb", "other"]);
   var reshape = __pfReshapeOf(params, ["历史","传记","自然","社会","音乐","体育","犯罪","剧情"]);
   var data = await Utils.fetch("top-documentary.json");
   var sources = (data && typeof data === "object" && !Array.isArray(data) && data.sources) || {};
   var tmdbList = Array.isArray(sources.tmdb) ? sources.tmdb : [];
   var imdbList = Array.isArray(sources.imdb) ? sources.imdb : [];
+  var doubanList = Array.isArray(sources.douban) ? sources.douban : [];
   var mergedList = (data && Array.isArray(data.items)) ? data.items : [];
-  if (!mergedList.length && !tmdbList.length && !imdbList.length) {
+  if (!mergedList.length && !tmdbList.length && !doubanList.length && !imdbList.length) {
     var needPool = region !== "all" || reshape.reshaping;
     var fallback = await loadGenreRank({ sort_by: "all", genre: "documentary", region: "all", order_rule: "rating", page: page, _exposeAiring: needPool, _exposeOrigin: needPool, _exposeHeat: needPool, _returnCandidates: needPool });
     if (!needPool) return fallback;
@@ -3688,8 +3689,8 @@ async function loadMergedTopDocumentary(params = {}) {
     });
     return __pfStripInternal(__pfSortMerged(pool, reshape.sort).slice(0, 40));
   }
-  var rawList = src === "tmdb" ? tmdbList : src === "imdb" ? imdbList
-    : (mergedList.length ? mergedList : __pfMergeLists([tmdbList, imdbList], tmdbList.length + imdbList.length));
+  var rawList = src === "tmdb" ? tmdbList : src === "douban" ? doubanList : src === "imdb" ? imdbList
+    : (mergedList.length ? mergedList : __pfMergeLists([tmdbList, doubanList, imdbList], tmdbList.length + doubanList.length + imdbList.length));
   var seen = new Set();
   var valid = [];
   for (var i = 0; i < rawList.length; i++) {

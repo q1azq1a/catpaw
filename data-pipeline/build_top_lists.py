@@ -35,6 +35,10 @@
     IMDb Top250 电影内嵌 250。无类型排除、无低票排除。
   高分纪录片：TMDB discover 纪录片（movie+tv 各取深 140，with_genres=99，
     vote_average.desc，vote_count.gte=200 现行口径）交错成 tmdb 源 250；
+    豆瓣纪录片高分源（tv/movie recommend tags=纪录片&sort=S 各拉 240，
+    过滤音乐/歌舞演唱会、剥季合并、评分人数>=1000，TMDB 匹配须带
+    纪录片 genre 99 防串，tv/movie 交错封顶 250，2027-01-02 用户拍板加，
+    补中国纪录片）；
     IMDb 纪录片源下载官方数据集 title.basics+title.ratings
     （datasets.imdbws.com，流式处理不全量载入），筛 genres 含
     Documentary、titleType movie/tvSeries/tvMiniSeries、非成人，
@@ -383,6 +387,13 @@ def parse_card_subtitle(s: str) -> tuple[str, str, list[str]]:
     return year, region, genres
 
 
+def douban_rating_count_of(raw: dict) -> int:
+    r = raw.get("rating")
+    if isinstance(r, dict):
+        return int(r.get("count") or 0)
+    return 0
+
+
 def douban_rating_of(raw: dict) -> float:
     r = raw.get("rating")
     if isinstance(r, dict):
@@ -453,6 +464,7 @@ def douban_entries_tv(raws: list[dict]) -> list[dict]:
             by_key[key] = {
                 "title": base, "year": year, "region": region,
                 "genres": list(genres), "doubanRating": douban_rating_of(raw),
+                "doubanRatingCount": douban_rating_count_of(raw),
                 "doubanId": str(raw.get("id") or ""),
                 "hadSeason": has_season(title), "seasonCount": 1,
             }
@@ -462,6 +474,7 @@ def douban_entries_tv(raws: list[dict]) -> list[dict]:
             e["seasonCount"] += 1
             e["hadSeason"] = e["hadSeason"] or has_season(title)
             e["doubanRating"] = max(e["doubanRating"], douban_rating_of(raw))
+            e["doubanRatingCount"] = max(e.get("doubanRatingCount", 0), douban_rating_count_of(raw))
             if year.isdigit() and (not e["year"].isdigit()
                                    or int(year) < int(e["year"])):
                 e["year"] = year
@@ -482,6 +495,7 @@ def douban_entries_movie(raws: list[dict]) -> list[dict]:
             "title": title, "year": str(raw.get("year") or year or ""),
             "region": region, "genres": genres,
             "doubanRating": douban_rating_of(raw),
+            "doubanRatingCount": douban_rating_count_of(raw),
             "doubanId": str(raw.get("id") or ""),
             "hadSeason": False, "seasonCount": 1,
         })
@@ -553,6 +567,83 @@ def match_douban_entry(tmdb: Tmdb, cache: JsonCache, entry: dict,
     if not item.get("genreTitle") and entry.get("genres"):
         item["genreTitle"] = ",".join(entry["genres"])
     return item
+
+
+def fetch_douban_doc_raw(http: Http, media_type: str,
+                         limit: int = 240) -> list[dict]:
+    """豆瓣纪录片高分：recommend tags=纪录片&sort=S 拉深 limit 条。"""
+    items: list[dict] = []
+    start = 0
+    while len(items) < limit:
+        count = min(50, limit - len(items))
+        data = http.get_json(
+            f"https://m.douban.com/rexxar/api/v2/{media_type}/recommend",
+            params={"refresh": 0, "start": start, "count": count,
+                    "selected_categories": "{}", "uncollect": "false",
+                    "score_range": "0,10", "sort": "S", "tags": "纪录片"},
+            headers={"User-Agent": MOBILE_UA,
+                     "Referer": "https://m.douban.com/movie/"})
+        batch = [b for b in (data.get("items") or [])
+                 if b.get("type") == media_type and b.get("title")]
+        if not batch:
+            break
+        items.extend(batch)
+        start += count
+        if start >= int(data.get("total") or 0):
+            break
+    return items[:limit]
+
+
+DOC_DOUBAN_VOTE_MIN = 1000
+DOC_DOUBAN_EXCLUDE_GENRES = {"音乐", "歌舞"}
+
+
+def build_douban_doc_source(http: Http, tmdb: Tmdb,
+                            cache: JsonCache) -> tuple[list[dict], dict]:
+    """豆瓣纪录片源：tv/movie 各拉 240，过滤演唱会/低票，剥季合并，
+    TMDB 匹配（决定性类型纪录片 genre 99 防串），交错封顶 250。"""
+    per_type: dict[str, list[dict]] = {}
+    counts: dict = {}
+    raw_total = attempted_total = unmatched_total = 0
+    for media_type in ("tv", "movie"):
+        raws = fetch_douban_doc_raw(http, media_type, 240)
+        entries = (douban_entries_tv(raws) if media_type == "tv"
+                   else douban_entries_movie(raws))
+        kept = [e for e in entries
+                if not (set(e["genres"]) & DOC_DOUBAN_EXCLUDE_GENRES)
+                and e.get("doubanRatingCount", 0) >= DOC_DOUBAN_VOTE_MIN]
+        counts[f"douban_{media_type}_raw"] = len(raws)
+        counts[f"douban_{media_type}_merged"] = len(entries)
+        counts[f"douban_{media_type}_kept"] = len(kept)
+        raw_total += len(raws)
+        attempted_total += len(kept)
+        items = []
+        for entry in kept:
+            try:
+                item = match_douban_entry(tmdb, cache, entry, media_type)
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! 豆瓣纪录片匹配失败 {entry['title']}: {e}",
+                      file=sys.stderr)
+                item = None
+            if item is None or 99 not in (item.get("_genreIds") or []):
+                unmatched_total += 1
+                continue
+            items.append(item)
+        per_type[media_type] = dedupe_source(items)
+        counts[f"douban_{media_type}"] = len(per_type[media_type])
+    items = interleave([per_type["tv"], per_type["movie"]], cap=250)
+    counts.update({
+        "douban_raw": raw_total,
+        "douban_merged": attempted_total,
+        "douban": len(items),
+        "douban_unmatched": unmatched_total,
+        "douban_match_rate": round(
+            (attempted_total - unmatched_total) / attempted_total, 3)
+        if attempted_total else 0,
+        "douban_vote_min": DOC_DOUBAN_VOTE_MIN,
+    })
+    return items, counts
+
 
 
 def build_douban_source(http: Http, tmdb: Tmdb, cache: JsonCache,
@@ -1109,9 +1200,10 @@ def build_all(out_dir: Path, lists: tuple[str, ...] = tuple(LISTS),
             sources["tmdb"], c = run_source(
                 "documentary", "tmdb", lambda: build_tmdb_doc_source(tmdb))
             counts.update(c)
-            sources["douban"] = []
-            counts.update({"douban_raw": 0, "douban_merged": 0,
-                           "douban": 0, "douban_unmatched": 0})
+            sources["douban"], c = run_source(
+                "documentary", "douban",
+                lambda: build_douban_doc_source(http, tmdb, douban_cache))
+            counts.update(c)
             sources["imdb"], c = run_source(
                 "documentary", "imdb",
                 lambda: build_imdb_doc_source(tmdb, imdb_cache, imdb_basics,
@@ -1233,6 +1325,20 @@ def main(argv: list[str] | None = None) -> int:
         raws_m = fetch_douban_movie_top250_raw(http, 250)
         entries_m = douban_entries_movie(raws_m)
         print(f"豆瓣 movie_top250: raw={len(raws_m)} entries={len(entries_m)}")
+        for mt in ("tv", "movie"):
+            raws_d = fetch_douban_doc_raw(http, mt, 240)
+            entries_d = (douban_entries_tv(raws_d) if mt == "tv"
+                         else douban_entries_movie(raws_d))
+            kept_d = [e for e in entries_d
+                      if not (set(e["genres"]) & DOC_DOUBAN_EXCLUDE_GENRES)
+                      and e.get("doubanRatingCount", 0)
+                      >= DOC_DOUBAN_VOTE_MIN]
+            cn = [e for e in kept_d if "CN" in region_codes(e["region"])]
+            print(f"豆瓣纪录片 {mt}: raw={len(raws_d)} 合并={len(entries_d)} "
+                  f"过滤后={len(kept_d)} 中国={len(cn)}")
+            for e in kept_d[:5]:
+                print(f"  {e['doubanRating']}({e['doubanRatingCount']}) "
+                      f"{e['year']} {e['title']} {e['region']}")
         for e in entries_m[:5]:
             print(f"  {e['doubanRating']} {e['year']} {e['title']} "
                   f"[{','.join(e['genres'])}] {e['region']}")
